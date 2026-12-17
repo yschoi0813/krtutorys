@@ -28,7 +28,19 @@ module.exports = async (req, res) => {
   const origin = req.headers.origin || '';
   if (ALLOWED.length && origin && !ALLOWED.includes(origin)) return res.status(403).json({ error: 'origin' });
 
-  if (req.method === 'GET') return res.status(200).json({ ok: Boolean(KEY), via: KEY ? (USE_GW ? 'gateway' : 'anthropic') : 'none' });
+  if (req.method === 'GET') {
+    const info = { ok: Boolean(KEY), via: KEY ? (USE_GW ? 'gateway' : 'anthropic') : 'none', model: MODEL };
+    // 점검용: /api/ai?test=1 로 열면 실제로 AI에 짧은 질문을 보내 결과를 보여 줍니다.
+    if (req.query && req.query.test && KEY) {
+      try {
+        const t = await fetch(URL, { method: 'POST', headers: { 'x-api-key': KEY, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
+          body: JSON.stringify({ model: MODEL, max_tokens: 30, messages: [{ role: 'user', content: '안녕하세요라고만 답하세요.' }] }) });
+        const body = (await t.text()).slice(0, 400);
+        info.test = { status: t.status, body };
+      } catch (e) { info.test = { error: String(e).slice(0, 200) }; }
+    }
+    return res.status(200).json(info);
+  }
   if (req.method !== 'POST') return res.status(405).json({ error: 'method' });
   if (!KEY) return res.status(503).json({ error: 'not_configured' });
 
@@ -53,11 +65,12 @@ module.exports = async (req, res) => {
       body: JSON.stringify({ model: MODEL, max_tokens: 600, system: SYSTEM, messages })
     });
     if (r.status === 429) return res.status(429).json({ error: 'rate_limited' });
-    if (!r.ok) { const detail = (await r.text()).slice(0, 300); return res.status(502).json({ error: 'upstream', status: r.status, detail }); }
+    if (!r.ok) { const detail = (await r.text()).slice(0, 300); console.error('AI upstream error', r.status, detail); return res.status(502).json({ error: 'upstream', status: r.status, detail }); }
     const data = await r.json();
     const text = (data.content || []).filter(c => c.type === 'text').map(c => c.text).join('');
     return res.status(200).json({ text });
   } catch (e) {
+    console.error('AI fetch failed', e);
     return res.status(502).json({ error: 'upstream' });
   }
 };
