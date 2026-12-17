@@ -105,6 +105,10 @@ a{color:var(--coral)}
 #tin{flex:1;font-size:16px;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
 .quick{display:flex;gap:6px;flex-wrap:wrap;padding:0 16px 8px}.quick button{height:36px;border-radius:18px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:13px;padding:0 12px}
 main{padding-bottom:90px!important}
+.stars{display:flex;gap:6px;margin:6px 0 10px}
+.stars button{width:48px;height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);font-size:24px;line-height:1;color:var(--mute)}
+.stars button.on{border-color:var(--coral);background:light-dark(#fdf3ec,#2c2a28);color:var(--coral)}
+.hp{position:absolute;left:-9999px}
 ul.check{list-style:none;padding:0;margin:0}ul.check li{padding:6px 0;border-bottom:1px solid var(--line)}
 </style>
 <main id="app"></main>
@@ -1432,6 +1436,7 @@ const D=JSON.parse(document.getElementById('data').textContent);
 const V=D.vocab.filter(v=>!v.is_example), S=D.sentences, R=D.grammar.rules;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const KEY='ys-eumeuro-basis-v2';
+const W3F_KEY='2af93d2d-e0e2-450e-9d96-04b6a16cd7e2'; // Web3Forms 접근 키 (공개해도 안전한 키)
 let st={view:0,vi:0,res:{},inp:{},att:{}};
 try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.res)st=Object.assign(st,s)}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
@@ -1535,12 +1540,41 @@ function doneView(){
   <div class="bars">${rows.map(r=>`<div><div class="lab"><span>${r[0]} <span class="de">${r[1]}</span></span><b>${r[2]} / ${r[3]}</b></div><div class="prog"><i style="width:${r[2]/r[3]*100}%"></i></div></div>`).join('')}</div></div>
   <div class="card"><h3 class="title" style="font-size:20px">스스로 점검 · Selbstcheck</h3><ul class="check">
   <li>□ 받침에 맞게 -므로 / -으므로 / 이므로를 쓸 수 있다</li><li>□ 두 문장을 한 문장으로 이을 수 있다</li><li>□ 단어 카드로 언제·어디·얼마나를 더할 수 있다</li><li>□ 이유 뒤에 나의 생각을 쓸 수 있다</li></ul></div>
+  ${fbCard()}
   <div class="card"><h3 class="title" style="font-size:20px">이어서 읽기 · Weiterlesen</h3>
   <p><a href="${esc(D.meta.links.grammar_post)}" target="_blank" rel="noopener">블로그 문법 글: -(으)므로</a><br>
   <a href="${esc(D.meta.links.culture_post)}" target="_blank" rel="noopener">한국문화 읽기 #23 · 버스에서 내릴 때 카드를 한 번 더 찍는 이유</a></p>
   <div class="row"><button class="btn ghost" data-act="reset">처음부터 다시 · Neu starten</button></div></div>`;
 }
 
+function fbCard(){
+  const sent=st.fbSent, r=st.fbRate||0;
+  if(sent)return `<div class="card"><h3 class="title" style="font-size:20px">고마워요! 💛</h3><p>보내 주신 의견은 다음 자료를 만드는 데 꼭 참고할게요.<br><span class="de">Danke! Deine Meinung hilft mir sehr bei den nächsten Materialien.</span></p></div>`;
+  return `<div class="card"><h3 class="title" style="font-size:20px">전체적으로 어땠어요? · Wie war's?</h3>
+  <p class="tip">짧은 한 줄도 큰 도움이 돼요. · Schon ein kurzer Satz hilft mir sehr.</p>
+  <div class="stars" role="radiogroup" aria-label="별점">${[1,2,3,4,5].map(n=>`<button data-rate="${n}" class="${n<=r?'on':''}" aria-label="${n}점">${n<=r?'★':'☆'}</button>`).join('')}</div>
+  <textarea id="fbtxt" aria-label="의견" placeholder="느낀 점, 어려웠던 점, 바라는 점… · Was hat dir gefallen? Was war schwierig?">${esc(st.fbTxt||'')}</textarea>
+  <input class="hp" type="checkbox" id="fbbot" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <div class="row"><button class="btn coral" data-act="fbsend" ${st.fbBusy?'disabled':''}>${st.fbBusy?'보내는 중… · Wird gesendet…':'의견 보내기 · Senden'}</button></div>
+  ${st.fbErr?fbBox('retry',st.fbErr,'Senden fehlgeschlagen – bitte später erneut versuchen.'):''}</div>`}
+async function sendFeedback(){
+  const txt=(document.getElementById('fbtxt').value||'').trim(), r=st.fbRate||0;
+  st.fbTxt=txt;
+  if(!txt&&!r){st.fbErr='별점이나 의견을 하나라도 남겨 주세요. (Bitte Sterne oder einen Satz)';render();return}
+  if(document.getElementById('fbbot').checked)return;
+  const c=ids=>ids.filter(x=>st.res[x]==='ok').length;
+  const score=`어휘 ${c(V.map(v=>v.id))}/${V.length} · 1단계 ${c(S.map(s=>s.id+'-1'))}/${S.length} · 2단계 ${c(S.map(s=>s.id+'-2'))}/${S.length} · 3단계 ${c(S.map(s=>s.id+'-3'))}/${S.length}`;
+  st.fbBusy=true;st.fbErr='';render();
+  try{
+    const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+      body:JSON.stringify({access_key:W3F_KEY,subject:`[-(으)므로 웹앱] 학습자 의견 ${r?'★'.repeat(r):''}`,from_name:'차곡차곡 한국어 노트 웹앱',
+        별점:r?`${r} / 5`:'-',의견:txt||'-',연습결과:score,botcheck:false})});
+    const j=await res.json().catch(()=>({}));
+    if(!res.ok||j.success===false)throw 0;
+    st.fbSent=true;
+  }catch(e){st.fbErr='지금은 보낼 수 없어요. 잠시 후 다시 시도해 주세요.'}
+  st.fbBusy=false;render();
+}
 function render(){
   nav();
   const v=st.view, app=document.getElementById('app');
@@ -1650,6 +1684,8 @@ document.querySelector('#tpanel .quick').addEventListener('click',e=>{const b=e.
 document.addEventListener('click',e=>{
   const g=e.target.closest('[data-go]');
   if(g){st.view=Math.max(0,Math.min(views.length-1,+g.dataset.go));render();window.scrollTo({top:0});return}
+  const rt=e.target.closest('[data-rate]');
+  if(rt){st.fbTxt=(document.getElementById('fbtxt')||{}).value||st.fbTxt;st.fbRate=+rt.dataset.rate;st.fbErr='';render();return}
   const ch=e.target.closest('[data-chip]');
   if(ch){const s=S[st.view-1], ta=document.getElementById('t2'), txt=s.stage2.chips[+ch.dataset.chip].text;
     const p=document.activeElement===ta||ta.dataset.pos?(+ta.dataset.pos||ta.selectionStart):0;
@@ -1673,10 +1709,12 @@ document.addEventListener('click',e=>{
   else if(act==='s1'){const [p]=pool(s),used=[];st.placed[s.id+'-1']=s.stage1.tiles.tokens.map(t=>{const k=p.findIndex((w,i)=>w===t&&!used.includes(i));used.push(k);return k});st.res[s.id+'-1']='shown';st.inp[s.id+'-1']=s.stage1.answer;st.inp['fb_'+s.id+'-1']=fbBox('almost','정답: '+s.stage1.answer,'Lösung – jetzt geht es mit Schritt 2 weiter.');render()}
   else if(act==='s2'){st.res[s.id+'-2']='shown';st.inp[s.id+'-2']=s.stage2.answer;st.inp['fb_'+s.id+'-2']=fbBox('almost','정답: '+s.stage2.answer,'Lösung – weiter mit Schritt 3.');render()}
   else if(act==='ask'){const n=a.dataset.st;const mine=s?st.inp[s.id+'-'+n]||'':'';openTutor(`${n}단계 제 답은 '${mine}'이에요. 어디를 고치면 좋을까요? 정답은 말하지 말고 힌트를 주세요.`)}
+  else if(act==='fbsend')sendFeedback();
   else if(act==='ex3'){st.inp['ex_'+s.id]=1;render()}
   else if(act==='reset'){st={view:0,vi:0,res:{},inp:{},att:{},pool:{},placed:{}};render()}
 });
 document.addEventListener('input',e=>{
+  if(e.target.id==='fbtxt'){st.fbTxt=e.target.value;save();return}
   const s=S[st.view-1];
   if(e.target.id==='vin')st.inp[V[st.vi].id]=e.target.value;
   if(s&&/^t[123]$/.test(e.target.id)){st.inp[s.id+'-'+e.target.id[1]]=e.target.value;if(e.target.id==='t2')e.target.dataset.pos=e.target.selectionStart}
