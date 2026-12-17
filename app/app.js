@@ -228,6 +228,8 @@ function checkVocab(){
   if(v.accepted.some(a=>tight(a)===tight(val))){st.res[v.id]='ok';html=fbBox('ok',FL.correct.ko,T('correct'))}
   else{attempt(v.id);const [ko,de]=ruleFb(v.rule);
     const known=(v.common_errors||[]).some(e=>tight(e.input)===tight(val));
+    const vce=(D.connector_errors||[]).find(e=>new RegExp(e.pattern).test(norm(val)));
+    if(vce){html=fbBox('almost',vce.ko,T('ce.'+D.connector_errors.indexOf(vce)));st.inp['fb_'+v.id]=html;render();document.getElementById('vin').focus();return}
     html=fbBox(known?'almost':'retry',(known?'자주 하는 실수예요. ':'')+ko,de)}
   st.inp['fb_'+v.id]=html; render(); document.getElementById('vin').focus();
 }
@@ -240,7 +242,7 @@ function check1(s){
   else{attempt(id);
     const bad=built.find(w=>c.tiles.distractors.includes(w));
     if(bad){const ce=D.connector_errors.find(e=>new RegExp(e.pattern).test(bad));
-      if(ce&&/(서)$/.test(bad))html=fbBox('retry',`‘${bad}’ → `+ce.ko,T('ce.'+D.connector_errors.indexOf(ce)));
+      if(ce)html=fbBox('retry',`‘${bad}’ → `+ce.ko,T('ce.'+D.connector_errors.indexOf(ce)));
       else{const [ko,de]=ruleFb(c.rule);html=fbBox('retry',`‘${bad}’는 틀린 형태예요. `+ko,T('s1_bad',bad)+' '+de)}}
     else if(built.length<c.tiles.tokens.length)html=fbBox('almost','좋아요! 아직 남은 단어가 있어요.',T('s1_missing'));
     else html=fbBox('almost',G+' 형태는 맞아요! 단어 순서를 다시 확인해 보세요.',T('s1_order'));

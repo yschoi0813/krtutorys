@@ -1,0 +1,1679 @@
+{
+ "meta": {
+  "title": "-아/어서 워크북 · 초급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "초급 2A · TOPIK 2급",
+   "cefr": "A1~A2"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-17",
+  "links": {
+   "grammar_post": "https://blog.naver.com/kr-tutor-ys/224517083317",
+   "culture_post": "https://blog.naver.com/kr-tutor-ys/224517083626"
+  },
+  "slug": "aseo",
+  "grammar": "-아/어서",
+  "title_ko": "-아/어서 연습",
+  "level_ko": "초급 2A · TOPIK 2급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "초급 2A, TOPIK 2급, A1~A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-aseo-basis-v1",
+  "quick": [
+   {
+    "label": "-아서 vs -니까?",
+    "q": "-아/어서와 -(으)니까는 어떻게 달라요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: -아/어서",
+  "part_ko": "이유·순서",
+  "s3_title_ko": "이유·순서 + 나의 생각·계획",
+  "s3_rule_ko": "(-아/어서: 앞이 이유이면 뒤는 그 결과·생각·계획, 앞이 먼저 한 행동이면 뒤는 그다음 행동이어야 자연스러움. 이유의 -아/어서 뒤에 -(으)세요, -(으)ㅂ시다는 어색함)",
+  "s3_bad_example": "배가 아파서 저는 매운 떡볶이를 많이 먹을 거예요",
+  "selfcheck_form_ko": "모음에 맞게 -아서 / -어서 / -해서를 쓸 수 있다 (과거형 ✗)",
+  "culture_label": "한국문화 읽기 #21 · 한국의 배달 문화"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "이유(~해서)와 순서(~하고 나서)를 연결해요.",
+   "de": "„weil …“ (Grund) und „… und dann …“ (Reihenfolge)."
+  },
+  "rules": {
+   "a_o": {
+    "label": "ㅏ, ㅗ + -아서",
+    "ko": "어간 끝 모음이 ㅏ, ㅗ이면 -아서를 붙여요. (앉다 → 앉아서, 오다 → 와서, 만나다 → 만나서)",
+    "de": "Endet der Stamm auf ㅏ/ㅗ: -아서 (앉다 → 앉아서, 오다 → 와서, 만나다 → 만나서)."
+   },
+   "eo": {
+    "label": "그 밖의 모음 + -어서",
+    "ko": "그 밖의 모음이면 -어서를 붙여요. (먹다 → 먹어서, 막히다 → 막혀서)",
+    "de": "Bei anderen Vokalen: -어서 (먹다 → 먹어서, 막히다 → 막혀서)."
+   },
+   "hada": {
+    "label": "-하다 → -해서",
+    "ko": "-하다는 -해서가 돼요. (공부하다 → 공부해서)",
+    "de": "-하다 wird zu -해서 (공부하다 → 공부해서)."
+   },
+   "b_irreg": {
+    "label": "ㅂ 불규칙",
+    "ko": "ㅂ이 ‘우’로 바뀌어 -워서가 돼요. (춥다 → 추워서, 어렵다 → 어려워서)",
+    "de": "ㅂ wird zu 우 → -워서 (춥다 → 추워서, 어렵다 → 어려워서)."
+   },
+   "eu_drop": {
+    "label": "ㅡ 탈락",
+    "ko": "ㅡ가 빠지고 -아서/-어서를 붙여요. (아프다 → 아파서, 바쁘다 → 바빠서)",
+    "de": "ㅡ fällt weg, dann -아서/-어서 (아프다 → 아파서, 바쁘다 → 바빠서)."
+   },
+   "d_irreg": {
+    "label": "ㄷ 불규칙",
+    "ko": "ㄷ이 ㄹ로 바뀌어요. (듣다 → 들어서)",
+    "de": "ㄷ wird zu ㄹ (듣다 → 들어서)."
+   },
+   "rieul": {
+    "label": "ㄹ 받침",
+    "ko": "ㄹ 받침은 그대로 두고 -어서를 붙여요. (열다 → 열어서)",
+    "de": "ㄹ bleibt, dann -어서 (열다 → 열어서)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "[갔갰걌걨겄겠겼곘곴괐괬굈굤궀궜궸귔귰긌긨깄깠깼꺘꺴껐껬꼈꼤꽀꽜꽸꾔꾰꿌꿨뀄뀠뀼끘끴낐났냈냤넀넜넸녔녰놌놨뇄뇠뇼눘눴뉐뉬늈늤닀닜닸댔댰덌덨뎄뎠뎼돘돴됐됬둈둤뒀뒜뒸듔듰딌딨땄땠땼떘떴뗐뗬똈똤뙀뙜뙸뚔뚰뛌뛨뜄뜠뜼띘띴랐랬럈럤렀렜렸롔롰뢌뢨룄룠룼뤘뤴륐륬릈릤맀맜맸먔먰멌멨몄몠몼뫘뫴묐묬뭈뭤뮀뮜뮸믔믰밌밨뱄뱠뱼벘벴볐볬봈봤뵀뵜뵸붔붰뷌뷨븄븠븼빘빴뺐뺬뻈뻤뼀뼜뼸뽔뽰뾌뾨뿄뿠뿼쀘쀴쁐쁬삈삤샀샜샸섔섰셌셨솄솠솼쇘쇴숐숬쉈쉤슀슜슸싔싰쌌쌨썄썠썼쎘쎴쏐쏬쐈쐤쑀쑜쑸쒔쒰쓌쓨씄씠씼았앴얐얬었엤였옜옸왔왰욌욨웄웠웼윘윴읐읬있잤쟀쟜쟸젔젰졌졨좄좠좼죘죴줐줬쥈쥤즀즜즸짔짰쨌쨨쩄쩠쩼쪘쪴쫐쫬쬈쬤쭀쭜쭸쮔쮰쯌쯨찄찠찼챘챴첐첬쳈쳤촀촜촸쵔쵰춌춨췄췠췼츘츴칐칬캈캤컀컜컸켔켰콌콨쾄쾠쾼쿘쿴퀐퀬큈큤킀킜킸탔탰턌턨텄텠텼톘톴퇐퇬툈툤퉀퉜퉸튔튰틌틨팄팠팼퍘퍴펐펬폈폤퐀퐜퐸푔푰풌풨퓄퓠퓼픘픴핐핬했햤헀헜헸혔혰홌홨횄횠횼훘훴휐휬흈흤힀힜]어서",
+   "ko": "‘-아/어서’ 앞에는 과거형(-았/었-)을 쓰지 않아요. 과거는 문장 끝에서 말해요. (왔어서 ✗ → 와서 ✓)",
+   "de": "Vor -아/어서 steht keine Vergangenheitsform (-았/었-). Die Vergangenheit kommt ans Satzende: 왔어서 ✗ → 와서 ✓."
+  },
+  {
+   "pattern": "도$",
+   "ko": "‘-아/어도’는 ‘~해도(auch wenn)’ 뜻이에요. 이유나 순서는 ‘-아/어서’로 말해요.",
+   "de": "-아/어도 heißt „auch wenn“. Für Grund oder Reihenfolge brauchst du -아/어서."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "가다",
+   "de": "gehen",
+   "answer": "가서",
+   "rule": "a_o",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "앉다",
+   "de": "sich setzen",
+   "answer": "앉아서",
+   "rule": "a_o",
+   "accepted": [
+    "앉아서"
+   ],
+   "common_errors": [
+    {
+     "input": "앉어서",
+     "rule": "a_o"
+    },
+    {
+     "input": "앉았어서",
+     "rule": "a_o"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "오다",
+   "de": "kommen",
+   "answer": "와서",
+   "rule": "a_o",
+   "accepted": [
+    "와서"
+   ],
+   "common_errors": [
+    {
+     "input": "오아서",
+     "rule": "a_o"
+    },
+    {
+     "input": "왔어서",
+     "rule": "a_o"
+    },
+    {
+     "input": "와어서",
+     "rule": "a_o"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "만나다",
+   "de": "treffen",
+   "answer": "만나서",
+   "rule": "a_o",
+   "accepted": [
+    "만나서"
+   ],
+   "common_errors": [
+    {
+     "input": "만나아서",
+     "rule": "a_o"
+    },
+    {
+     "input": "만났어서",
+     "rule": "a_o"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "먹다",
+   "de": "essen",
+   "answer": "먹어서",
+   "rule": "eo",
+   "accepted": [
+    "먹어서"
+   ],
+   "common_errors": [
+    {
+     "input": "먹아서",
+     "rule": "eo"
+    },
+    {
+     "input": "먹었어서",
+     "rule": "eo"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "늦다",
+   "de": "spät sein",
+   "answer": "늦어서",
+   "rule": "eo",
+   "accepted": [
+    "늦어서"
+   ],
+   "common_errors": [
+    {
+     "input": "늦아서",
+     "rule": "eo"
+    },
+    {
+     "input": "늦었어서",
+     "rule": "eo"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "공부하다",
+   "de": "lernen",
+   "answer": "공부해서",
+   "rule": "hada",
+   "accepted": [
+    "공부해서",
+    "공부하여서"
+   ],
+   "common_errors": [
+    {
+     "input": "공부하어서",
+     "rule": "hada"
+    },
+    {
+     "input": "공부했어서",
+     "rule": "hada"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "춥다",
+   "de": "kalt sein",
+   "answer": "추워서",
+   "rule": "b_irreg",
+   "accepted": [
+    "추워서"
+   ],
+   "common_errors": [
+    {
+     "input": "춥어서",
+     "rule": "b_irreg"
+    },
+    {
+     "input": "추어서",
+     "rule": "b_irreg"
+    },
+    {
+     "input": "추웠어서",
+     "rule": "b_irreg"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "아프다",
+   "de": "krank sein, wehtun",
+   "answer": "아파서",
+   "rule": "eu_drop",
+   "accepted": [
+    "아파서"
+   ],
+   "common_errors": [
+    {
+     "input": "아프어서",
+     "rule": "eu_drop"
+    },
+    {
+     "input": "아퍼서",
+     "rule": "eu_drop"
+    },
+    {
+     "input": "아팠어서",
+     "rule": "eu_drop"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "바쁘다",
+   "de": "beschäftigt sein",
+   "answer": "바빠서",
+   "rule": "eu_drop",
+   "accepted": [
+    "바빠서"
+   ],
+   "common_errors": [
+    {
+     "input": "바쁘어서",
+     "rule": "eu_drop"
+    },
+    {
+     "input": "바뻐서",
+     "rule": "eu_drop"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "듣다",
+   "de": "hören",
+   "answer": "들어서",
+   "rule": "d_irreg",
+   "accepted": [
+    "들어서"
+   ],
+   "common_errors": [
+    {
+     "input": "듣어서",
+     "rule": "d_irreg"
+    },
+    {
+     "input": "듣아서",
+     "rule": "d_irreg"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "B-S1",
+   "source": [
+    "비가 왔어요.",
+    "우산을 썼어요."
+   ],
+   "de": "Es hat geregnet. + Ich habe einen Regenschirm benutzt.",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어서 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "비가 와서 우산을 썼어요.",
+    "accepted": [
+     "비가 와서 우산을 썼어요."
+    ],
+    "target_form": "와서",
+    "rule": "a_o",
+    "tiles": {
+     "tokens": [
+      "비가",
+      "와서",
+      "우산을",
+      "썼어요."
+     ],
+     "distractors": [
+      "왔어서",
+      "와도"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "와서"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "아침에"
+     },
+     {
+      "type_ko": "누가",
+      "type_de": "wer",
+      "text": "저는"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "바로",
+     "optional": true
+    },
+    "answer": "아침에 비가 와서 저는 우산을 썼어요.",
+    "accepted": [
+     "아침에 비가 와서 저는 우산을 썼어요."
+    ],
+    "accepted_with_optional": [
+     "아침에 비가 와서 저는 바로 우산을 썼어요."
+    ],
+    "check": {
+     "must_contain": [
+      "아침에",
+      "저는",
+      "와서"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "이유(순서)는 그대로, 뒤에 나의 생각이나 계획을 쓰세요.",
+     "de": "Der Grund bleibt – ergänze, was du machst oder denkst."
+    },
+    "base": "비가 오다",
+    "question": {
+     "ko": "비가 와서 오늘 무엇을 할 거예요?",
+     "de": "Es regnet. Was wirst du heute machen?"
+    },
+    "frame": "비가 오다 ➜ ______아/어서, ______.",
+    "open_answer": true,
+    "samples": [
+     "비가 와서, 오늘은 집에서 영화를 볼 거예요.",
+     "비가 와서, 저는 따뜻한 커피를 마시고 싶어요."
+    ],
+    "check": {
+     "must_start_with": "비가 와서",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "배가 아팠어요.",
+    "병원에 갔어요."
+   ],
+   "de": "Ich hatte Bauchschmerzen. + Ich bin ins Krankenhaus gegangen.",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어서 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "배가 아파서 병원에 갔어요.",
+    "accepted": [
+     "배가 아파서 병원에 갔어요."
+    ],
+    "target_form": "아파서",
+    "rule": "eu_drop",
+    "tiles": {
+     "tokens": [
+      "배가",
+      "아파서",
+      "병원에",
+      "갔어요."
+     ],
+     "distractors": [
+      "아팠어서",
+      "아프어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "아파서"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "어제"
+     },
+     {
+      "type_ko": "누가",
+      "type_de": "wer",
+      "text": "저는"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "바로",
+     "optional": true
+    },
+    "answer": "어제 저는 배가 아파서 병원에 갔어요.",
+    "accepted": [
+     "어제 저는 배가 아파서 병원에 갔어요.",
+     "저는 어제 배가 아파서 병원에 갔어요."
+    ],
+    "accepted_with_optional": [
+     "어제 저는 배가 아파서 바로 병원에 갔어요.",
+     "저는 어제 배가 아파서 바로 병원에 갔어요."
+    ],
+    "check": {
+     "must_contain": [
+      "어제",
+      "저는",
+      "아파서"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "이유(순서)는 그대로, 뒤에 나의 생각이나 계획을 쓰세요.",
+     "de": "Der Grund bleibt – ergänze, was du machst oder denkst."
+    },
+    "base": "배가 아프다",
+    "question": {
+     "ko": "아플 때 여러분은 무엇을 먹어요? (한국에서는 죽!)",
+     "de": "Was isst du, wenn du krank bist? (In Korea: Juk – Reisbrei!)"
+    },
+    "frame": "배가 아프다 ➜ ______아/어서, ______.",
+    "open_answer": true,
+    "samples": [
+     "배가 아파서, 오늘은 따뜻한 죽을 먹을 거예요.",
+     "배가 아파서, 저는 집에서 푹 쉬고 싶어요."
+    ],
+    "check": {
+     "must_start_with": "배가 아파서",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "한국에서는 아플 때 따뜻한 죽을 많이 먹어요. 죽 가게도 많아요.",
+     "de": "In Korea isst man, wenn man krank ist, oft warmen Reisbrei (Juk). Es gibt sogar eigene Juk-Restaurants."
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "친구를 만났어요.",
+    "같이 점심을 먹었어요."
+   ],
+   "de": "Ich habe einen Freund getroffen. + Wir haben zusammen zu Mittag gegessen.",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어서 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "친구를 만나서 같이 점심을 먹었어요.",
+    "accepted": [
+     "친구를 만나서 같이 점심을 먹었어요."
+    ],
+    "target_form": "만나서",
+    "rule": "a_o",
+    "tiles": {
+     "tokens": [
+      "친구를",
+      "만나서",
+      "같이",
+      "점심을",
+      "먹었어요."
+     ],
+     "distractors": [
+      "만났어서",
+      "만나도"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "만나서"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "토요일에"
+     },
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "학교 앞에서"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "맛있게",
+     "optional": true
+    },
+    "answer": "토요일에 학교 앞에서 친구를 만나서 같이 점심을 먹었어요.",
+    "accepted": [
+     "토요일에 학교 앞에서 친구를 만나서 같이 점심을 먹었어요."
+    ],
+    "accepted_with_optional": [
+     "토요일에 학교 앞에서 친구를 만나서 같이 맛있게 점심을 먹었어요.",
+     "토요일에 학교 앞에서 친구를 만나서 같이 점심을 맛있게 먹었어요."
+    ],
+    "check": {
+     "must_contain": [
+      "토요일에",
+      "학교 앞에서",
+      "만나서"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "이유(순서)는 그대로, 뒤에 나의 생각이나 계획을 쓰세요.",
+     "de": "Der Grund bleibt – ergänze, was du machst oder denkst."
+    },
+    "base": "친구를 만나다",
+    "question": {
+     "ko": "친구를 만나서 무엇을 하고 싶어요?",
+     "de": "Was möchtest du machen, wenn du deine Freunde triffst?"
+    },
+    "frame": "친구를 만나다 ➜ ______아/어서, ______.",
+    "open_answer": true,
+    "samples": [
+     "친구를 만나서, 한강에서 자전거를 타고 싶어요.",
+     "친구를 만나서, 저는 같이 노래방에 갈 거예요."
+    ],
+    "check": {
+     "must_start_with": "친구를 만나서",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "길이 막혔어요.",
+    "늦었어요."
+   ],
+   "de": "Es gab Stau. + Ich bin zu spät gekommen.",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어서 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "길이 막혀서 늦었어요.",
+    "accepted": [
+     "길이 막혀서 늦었어요."
+    ],
+    "target_form": "막혀서",
+    "rule": "eo",
+    "tiles": {
+     "tokens": [
+      "길이",
+      "막혀서",
+      "늦었어요."
+     ],
+     "distractors": [
+      "막혔어서",
+      "막혀도"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "막혀서"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "아침에"
+     },
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "회사에"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "얼마나",
+     "type_de": "wie viel",
+     "text": "많이",
+     "optional": true
+    },
+    "answer": "아침에 길이 막혀서 회사에 늦었어요.",
+    "accepted": [
+     "아침에 길이 막혀서 회사에 늦었어요."
+    ],
+    "accepted_with_optional": [
+     "아침에 길이 많이 막혀서 회사에 늦었어요."
+    ],
+    "check": {
+     "must_contain": [
+      "아침에",
+      "회사에",
+      "막혀서"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "이유(순서)는 그대로, 뒤에 나의 생각이나 계획을 쓰세요.",
+     "de": "Der Grund bleibt – ergänze, was du machst oder denkst."
+    },
+    "base": "길이 막히다",
+    "question": {
+     "ko": "그래서 다음에는 어떻게 할 거예요?",
+     "de": "Was machst du deshalb nächstes Mal?"
+    },
+    "frame": "길이 막히다 ➜ ______아/어서, ______.",
+    "open_answer": true,
+    "samples": [
+     "길이 막혀서, 내일부터는 지하철을 탈 거예요.",
+     "길이 막혀서, 다음에는 10분 일찍 나가려고 해요."
+    ],
+    "check": {
+     "must_start_with": "길이 막혀서",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "날씨가 추웠어요.",
+    "따뜻한 차를 마셨어요."
+   ],
+   "de": "Es war kalt. + Ich habe warmen Tee getrunken.",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어서 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "날씨가 추워서 따뜻한 차를 마셨어요.",
+    "accepted": [
+     "날씨가 추워서 따뜻한 차를 마셨어요."
+    ],
+    "target_form": "추워서",
+    "rule": "b_irreg",
+    "tiles": {
+     "tokens": [
+      "날씨가",
+      "추워서",
+      "따뜻한",
+      "차를",
+      "마셨어요."
+     ],
+     "distractors": [
+      "추웠어서",
+      "춥어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "추워서"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "어제"
+     },
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "카페에서"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "천천히",
+     "optional": true
+    },
+    "answer": "어제 날씨가 추워서 카페에서 따뜻한 차를 마셨어요.",
+    "accepted": [
+     "어제 날씨가 추워서 카페에서 따뜻한 차를 마셨어요."
+    ],
+    "accepted_with_optional": [
+     "어제 날씨가 추워서 카페에서 따뜻한 차를 천천히 마셨어요.",
+     "어제 날씨가 추워서 카페에서 천천히 따뜻한 차를 마셨어요."
+    ],
+    "check": {
+     "must_contain": [
+      "어제",
+      "카페에서",
+      "추워서"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "이유(순서)는 그대로, 뒤에 나의 생각이나 계획을 쓰세요.",
+     "de": "Der Grund bleibt – ergänze, was du machst oder denkst."
+    },
+    "base": "날씨가 춥다",
+    "question": {
+     "ko": "추운 날 한국에서는 붕어빵을 먹어요. 여러분은 무엇을 먹고 싶어요?",
+     "de": "An kalten Tagen isst man in Korea Bungeoppang. Was möchtest du essen?"
+    },
+    "frame": "날씨가 춥다 ➜ ______아/어서, ______.",
+    "open_answer": true,
+    "samples": [
+     "날씨가 추워서, 저는 붕어빵을 먹고 싶어요.",
+     "날씨가 추워서, 오늘은 따뜻한 국물 요리를 먹을 거예요."
+    ],
+    "check": {
+     "must_start_with": "날씨가 추워서",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "붕어빵: 물고기 모양 빵 안에 팥이 들어 있어요. 겨울 길거리 간식이에요.",
+     "de": "Bungeoppang: Gebäck in Fischform mit süßer Bohnenpaste – ein Winter-Snack auf der Straße."
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "집에 왔어요.",
+    "손을 씻었어요."
+   ],
+   "de": "Ich bin nach Hause gekommen. + Ich habe mir die Hände gewaschen.",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어서 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "집에 와서 손을 씻었어요.",
+    "accepted": [
+     "집에 와서 손을 씻었어요."
+    ],
+    "target_form": "와서",
+    "rule": "a_o",
+    "tiles": {
+     "tokens": [
+      "집에",
+      "와서",
+      "손을",
+      "씻었어요."
+     ],
+     "distractors": [
+      "왔어서",
+      "오아서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "와서"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "저녁에"
+     },
+     {
+      "type_ko": "누가",
+      "type_de": "wer",
+      "text": "저는"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "깨끗하게",
+     "optional": true
+    },
+    "answer": "저는 저녁에 집에 와서 손을 씻었어요.",
+    "accepted": [
+     "저는 저녁에 집에 와서 손을 씻었어요.",
+     "저녁에 저는 집에 와서 손을 씻었어요."
+    ],
+    "accepted_with_optional": [
+     "저는 저녁에 집에 와서 손을 깨끗하게 씻었어요.",
+     "저녁에 저는 집에 와서 손을 깨끗하게 씻었어요."
+    ],
+    "check": {
+     "must_contain": [
+      "저녁에",
+      "저는",
+      "와서"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "이유(순서)는 그대로, 뒤에 나의 생각이나 계획을 쓰세요.",
+     "de": "Der Grund bleibt – ergänze, was du machst oder denkst."
+    },
+    "base": "집에 오다",
+    "question": {
+     "ko": "집에 와서 제일 먼저 무엇을 해요?",
+     "de": "Was machst du als Erstes, wenn du nach Hause kommst?"
+    },
+    "frame": "집에 오다 ➜ ______아/어서, ______.",
+    "open_answer": true,
+    "samples": [
+     "집에 와서, 저는 제일 먼저 샤워를 해요.",
+     "집에 와서, 저는 가족과 같이 저녁을 먹어요."
+    ],
+    "check": {
+     "must_start_with": "집에 와서",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "배달 앱을 열었어요.",
+    "치킨을 주문했어요."
+   ],
+   "de": "Ich habe die Liefer-App geöffnet. + Ich habe Hähnchen bestellt.",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어서 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "배달 앱을 열어서 치킨을 주문했어요.",
+    "accepted": [
+     "배달 앱을 열어서 치킨을 주문했어요."
+    ],
+    "target_form": "열어서",
+    "rule": "rieul",
+    "tiles": {
+     "tokens": [
+      "배달",
+      "앱을",
+      "열어서",
+      "치킨을",
+      "주문했어요."
+     ],
+     "distractors": [
+      "열었어서",
+      "여어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "열어서"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "밤에"
+     },
+     {
+      "type_ko": "누가",
+      "type_de": "wer",
+      "text": "친구와"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "빨리",
+     "optional": true
+    },
+    "answer": "밤에 친구와 배달 앱을 열어서 치킨을 주문했어요.",
+    "accepted": [
+     "밤에 친구와 배달 앱을 열어서 치킨을 주문했어요.",
+     "친구와 밤에 배달 앱을 열어서 치킨을 주문했어요."
+    ],
+    "accepted_with_optional": [
+     "밤에 친구와 배달 앱을 열어서 치킨을 빨리 주문했어요.",
+     "밤에 친구와 배달 앱을 열어서 빨리 치킨을 주문했어요.",
+     "친구와 밤에 배달 앱을 열어서 치킨을 빨리 주문했어요."
+    ],
+    "check": {
+     "must_contain": [
+      "밤에",
+      "친구와",
+      "열어서"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "이유(순서)는 그대로, 뒤에 나의 생각이나 계획을 쓰세요.",
+     "de": "Der Grund bleibt – ergänze, was du machst oder denkst."
+    },
+    "base": "배달 앱을 열다",
+    "question": {
+     "ko": "배달 앱을 열어서 무엇을 시키고 싶어요?",
+     "de": "Was möchtest du über die Liefer-App bestellen?"
+    },
+    "frame": "배달 앱을 열다 ➜ ______아/어서, ______.",
+    "open_answer": true,
+    "samples": [
+     "배달 앱을 열어서, 저는 떡볶이를 시켜 먹고 싶어요.",
+     "배달 앱을 열어서, 친구들과 피자를 주문할 거예요."
+    ],
+    "check": {
+     "must_start_with": "배달 앱을 열어서",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "한국에서는 앱으로 주문하면 음식이 문 앞까지 와요. 늦은 밤에도 배달돼요!",
+     "de": "In Korea kommt bestelltes Essen per App bis vor die Tür – sogar spät in der Nacht!"
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "한국어가 어려워요.",
+    "매일 연습해요."
+   ],
+   "de": "Koreanisch ist schwierig. + Ich übe jeden Tag.",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어서 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "한국어가 어려워서 매일 연습해요.",
+    "accepted": [
+     "한국어가 어려워서 매일 연습해요."
+    ],
+    "target_form": "어려워서",
+    "rule": "b_irreg",
+    "tiles": {
+     "tokens": [
+      "한국어가",
+      "어려워서",
+      "매일",
+      "연습해요."
+     ],
+     "distractors": [
+      "어렵어서",
+      "어려워도"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "어려워서"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "집에서"
+     },
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie lange",
+      "text": "30분씩"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "열심히",
+     "optional": true
+    },
+    "answer": "한국어가 어려워서 집에서 매일 30분씩 연습해요.",
+    "accepted": [
+     "한국어가 어려워서 집에서 매일 30분씩 연습해요.",
+     "한국어가 어려워서 매일 집에서 30분씩 연습해요."
+    ],
+    "accepted_with_optional": [
+     "한국어가 어려워서 집에서 매일 30분씩 열심히 연습해요.",
+     "한국어가 어려워서 매일 집에서 30분씩 열심히 연습해요."
+    ],
+    "check": {
+     "must_contain": [
+      "집에서",
+      "30분씩",
+      "어려워서"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "이유(순서)는 그대로, 뒤에 나의 생각이나 계획을 쓰세요.",
+     "de": "Der Grund bleibt – ergänze, was du machst oder denkst."
+    },
+    "base": "한국어가 어렵다",
+    "question": {
+     "ko": "한국어가 어려울 때 여러분은 어떻게 공부해요?",
+     "de": "Wie lernst du, wenn Koreanisch schwierig ist?"
+    },
+    "frame": "한국어가 어렵다 ➜ ______아/어서, ______.",
+    "open_answer": true,
+    "samples": [
+     "한국어가 어려워서, 저는 드라마를 보면서 공부하려고 해요.",
+     "한국어가 어려워서, 저는 매일 단어를 5개씩 외워요."
+    ],
+    "check": {
+     "must_start_with": "한국어가 어려워서",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.a_o": "Endet der Stamm auf ㅏ/ㅗ: -아서 (앉다 → 앉아서, 오다 → 와서, 만나다 → 만나서).",
+   "r.eo": "Bei anderen Vokalen: -어서 (먹다 → 먹어서, 막히다 → 막혀서).",
+   "r.hada": "-하다 wird zu -해서 (공부하다 → 공부해서).",
+   "r.b_irreg": "ㅂ wird zu 우 → -워서 (춥다 → 추워서, 어렵다 → 어려워서).",
+   "r.eu_drop": "ㅡ fällt weg, dann -아서/-어서 (아프다 → 아파서, 바쁘다 → 바빠서).",
+   "r.d_irreg": "ㄷ wird zu ㄹ (듣다 → 들어서).",
+   "r.rieul": "ㄹ bleibt, dann -어서 (열다 → 열어서).",
+   "ce.0": "Vor -아/어서 steht keine Vergangenheitsform (-았/었-). Die Vergangenheit kommt ans Satzende: 왔어서 ✗ → 와서 ✓.",
+   "ce.1": "-아/어도 heißt „auch wenn“. Für Grund oder Reihenfolge brauchst du -아/어서.",
+   "v.B-V1": "sich setzen",
+   "v.B-V2": "kommen",
+   "v.B-V3": "treffen",
+   "v.B-V4": "essen",
+   "v.B-V5": "spät sein",
+   "v.B-V6": "lernen",
+   "v.B-V7": "kalt sein",
+   "v.B-V8": "krank sein, wehtun",
+   "v.B-V9": "beschäftigt sein",
+   "v.B-V10": "hören",
+   "s.B-S1": "Es hat geregnet. + Ich habe einen Regenschirm benutzt.",
+   "q.B-S1": "Es regnet. Was wirst du heute machen?",
+   "s.B-S2": "Ich hatte Bauchschmerzen. + Ich bin ins Krankenhaus gegangen.",
+   "q.B-S2": "Was isst du, wenn du krank bist? (In Korea: Juk – Reisbrei!)",
+   "c.B-S2": "In Korea isst man, wenn man krank ist, oft warmen Reisbrei (Juk). Es gibt sogar eigene Juk-Restaurants.",
+   "s.B-S3": "Ich habe einen Freund getroffen. + Wir haben zusammen zu Mittag gegessen.",
+   "q.B-S3": "Was möchtest du machen, wenn du deine Freunde triffst?",
+   "s.B-S4": "Es gab Stau. + Ich bin zu spät gekommen.",
+   "q.B-S4": "Was machst du deshalb nächstes Mal?",
+   "s.B-S5": "Es war kalt. + Ich habe warmen Tee getrunken.",
+   "q.B-S5": "An kalten Tagen isst man in Korea Bungeoppang. Was möchtest du essen?",
+   "c.B-S5": "Bungeoppang: Gebäck in Fischform mit süßer Bohnenpaste – ein Winter-Snack auf der Straße.",
+   "s.B-S6": "Ich bin nach Hause gekommen. + Ich habe mir die Hände gewaschen.",
+   "q.B-S6": "Was machst du als Erstes, wenn du nach Hause kommst?",
+   "s.B-S7": "Ich habe die Liefer-App geöffnet. + Ich habe Hähnchen bestellt.",
+   "q.B-S7": "Was möchtest du über die Liefer-App bestellen?",
+   "c.B-S7": "In Korea kommt bestelltes Essen per App bis vor die Tür – sogar spät in der Nacht!",
+   "s.B-S8": "Koreanisch ist schwierig. + Ich übe jeden Tag.",
+   "q.B-S8": "Wie lernst du, wenn Koreanisch schwierig ist?",
+   "q_rule": "Warum kann man nicht „왔어서“ sagen? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "Warum nicht 왔어서?",
+   "s3_ins": "Der Grund bleibt – ergänze, was du machst oder denkst."
+  },
+  "en": {
+   "r.a_o": "If the stem’s last vowel is ㅏ or ㅗ: -아서 (앉다 → 앉아서, 오다 → 와서, 만나다 → 만나서).",
+   "r.eo": "With other vowels: -어서 (먹다 → 먹어서, 막히다 → 막혀서).",
+   "r.hada": "-하다 becomes -해서 (공부하다 → 공부해서).",
+   "r.b_irreg": "ㅂ changes to 우 → -워서 (춥다 → 추워서, 어렵다 → 어려워서).",
+   "r.eu_drop": "ㅡ drops, then -아서/-어서 (아프다 → 아파서, 바쁘다 → 바빠서).",
+   "r.d_irreg": "ㄷ changes to ㄹ (듣다 → 들어서).",
+   "r.rieul": "Keep the ㄹ, then add -어서 (열다 → 열어서).",
+   "ce.0": "Don’t use the past tense (-았/었-) before -아/어서. Show the past at the end of the sentence: 왔어서 ✗ → 와서 ✓.",
+   "ce.1": "-아/어도 means “even if”. For a reason or sequence, use -아/어서.",
+   "v.B-V1": "to sit down",
+   "v.B-V2": "to come",
+   "v.B-V3": "to meet",
+   "v.B-V4": "to eat",
+   "v.B-V5": "to be late",
+   "v.B-V6": "to study",
+   "v.B-V7": "to be cold",
+   "v.B-V8": "to be sick, to hurt",
+   "v.B-V9": "to be busy",
+   "v.B-V10": "to listen",
+   "s.B-S1": "It rained. + I used an umbrella.",
+   "q.B-S1": "It’s raining. What will you do today?",
+   "s.B-S2": "My stomach hurt. + I went to the hospital.",
+   "q.B-S2": "What do you eat when you’re sick? (In Korea: juk – rice porridge!)",
+   "c.B-S2": "In Korea, people often eat warm rice porridge (juk) when they’re sick. There are even juk restaurants.",
+   "s.B-S3": "I met a friend. + We had lunch together.",
+   "q.B-S3": "What do you want to do when you meet your friends?",
+   "s.B-S4": "There was a traffic jam. + I was late.",
+   "q.B-S4": "So what will you do next time?",
+   "s.B-S5": "It was cold. + I drank warm tea.",
+   "q.B-S5": "On cold days Koreans eat bungeoppang. What would you like to eat?",
+   "c.B-S5": "Bungeoppang: a fish-shaped pastry filled with sweet red beans – a winter street snack.",
+   "s.B-S6": "I came home. + I washed my hands.",
+   "q.B-S6": "What’s the first thing you do when you get home?",
+   "s.B-S7": "I opened the delivery app. + I ordered chicken.",
+   "q.B-S7": "What would you like to order on a delivery app?",
+   "c.B-S7": "In Korea, food ordered by app comes right to your door – even late at night!",
+   "s.B-S8": "Korean is difficult. + I practice every day.",
+   "q.B-S8": "How do you study when Korean feels difficult?",
+   "q_rule": "Why can’t I say “왔어서”? Please explain in English.",
+   "q_rule_label": "Why not 왔어서?",
+   "s3_ins": "Keep the reason and add what you do or think."
+  },
+  "uz": {
+   "r.a_o": "O‘zakning oxirgi unlisi ㅏ yoki ㅗ bo‘lsa: -아서 (앉다 → 앉아서, 오다 → 와서, 만나다 → 만나서).",
+   "r.eo": "Boshqa unlilarda: -어서 (먹다 → 먹어서, 막히다 → 막혀서).",
+   "r.hada": "-하다 → -해서 bo‘ladi (공부하다 → 공부해서).",
+   "r.b_irreg": "ㅂ 우 ga aylanadi → -워서 (춥다 → 추워서, 어렵다 → 어려워서).",
+   "r.eu_drop": "ㅡ tushib qoladi, keyin -아서/-어서 (아프다 → 아파서, 바쁘다 → 바빠서).",
+   "r.d_irreg": "ㄷ ㄹ ga aylanadi (듣다 → 들어서).",
+   "r.rieul": "ㄹ saqlanadi, keyin -어서 (열다 → 열어서).",
+   "ce.0": "-아/어서 dan oldin o‘tgan zamon (-았/었-) ishlatilmaydi. O‘tgan zamon gap oxirida: 왔어서 ✗ → 와서 ✓.",
+   "ce.1": "-아/어도 “...sa ham” degani. Sabab yoki ketma-ketlik uchun -아/어서 kerak.",
+   "v.B-V1": "o‘tirmoq",
+   "v.B-V2": "kelmoq",
+   "v.B-V3": "uchrashmoq",
+   "v.B-V4": "yemoq",
+   "v.B-V5": "kechikmoq",
+   "v.B-V6": "o‘qimoq",
+   "v.B-V7": "sovuq bo‘lmoq",
+   "v.B-V8": "og‘rimoq",
+   "v.B-V9": "band bo‘lmoq",
+   "v.B-V10": "eshitmoq",
+   "s.B-S1": "Yomg‘ir yog‘di. + Soyabon ishlatdim.",
+   "q.B-S1": "Yomg‘ir yog‘yapti. Bugun nima qilasiz?",
+   "s.B-S2": "Qornim og‘ridi. + Kasalxonaga bordim.",
+   "q.B-S2": "Kasal bo‘lganingizda nima yeysiz? (Koreyada: juk – guruch bo‘tqasi!)",
+   "c.B-S2": "Koreyada kasal bo‘lganda ko‘pincha iliq guruch bo‘tqasi (juk) yeyishadi. Hatto juk restoranlari ham bor.",
+   "s.B-S3": "Do‘stim bilan uchrashdim. + Birga tushlik qildik.",
+   "q.B-S3": "Do‘stlaringiz bilan uchrashib, nima qilmoqchisiz?",
+   "s.B-S4": "Yo‘lda tirbandlik bo‘ldi. + Kechikdim.",
+   "q.B-S4": "Shuning uchun keyingi safar nima qilasiz?",
+   "s.B-S5": "Havo sovuq edi. + Issiq choy ichdim.",
+   "q.B-S5": "Sovuq kunlarda Koreyada bungeoppang yeyishadi. Siz nima yemoqchisiz?",
+   "c.B-S5": "Bungeoppang: ichida shirin loviya pastasi bo‘lgan baliq shaklidagi non – qishki ko‘cha taomi.",
+   "s.B-S6": "Uyga keldim. + Qo‘limni yuvdim.",
+   "q.B-S6": "Uyga kelib, birinchi navbatda nima qilasiz?",
+   "s.B-S7": "Yetkazib berish ilovasini ochdim. + Tovuq buyurtma qildim.",
+   "q.B-S7": "Yetkazib berish ilovasini ochib, nima buyurtma qilmoqchisiz?",
+   "c.B-S7": "Koreyada ilova orqali buyurtma qilingan ovqat eshik oldigacha keladi – hatto kech tunda ham!",
+   "s.B-S8": "Koreys tili qiyin. + Har kuni mashq qilaman.",
+   "q.B-S8": "Koreys tili qiyin bo‘lganda qanday o‘qiysiz?",
+   "q_rule": "Nega “왔어서” deb bo‘lmaydi? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "Nega 왔어서 emas?",
+   "s3_ins": "Sababni qoldiring va nima qilishingiz yoki o‘ylashingizni qo‘shing."
+  },
+  "ru": {
+   "r.a_o": "Если последняя гласная основы ㅏ или ㅗ: -아서 (앉다 → 앉아서, 오다 → 와서, 만나다 → 만나서).",
+   "r.eo": "При других гласных: -어서 (먹다 → 먹어서, 막히다 → 막혀서).",
+   "r.hada": "-하다 превращается в -해서 (공부하다 → 공부해서).",
+   "r.b_irreg": "ㅂ → 우 → -워서 (춥다 → 추워서, 어렵다 → 어려워서).",
+   "r.eu_drop": "ㅡ выпадает, затем -아서/-어서 (아프다 → 아파서, 바쁘다 → 바빠서).",
+   "r.d_irreg": "ㄷ меняется на ㄹ (듣다 → 들어서).",
+   "r.rieul": "ㄹ сохраняется, затем -어서 (열다 → 열어서).",
+   "ce.0": "Перед -아/어서 не ставят прошедшее время (-았/었-). Прошедшее – в конце предложения: 왔어서 ✗ → 와서 ✓.",
+   "ce.1": "-아/어도 значит «даже если». Для причины или последовательности нужно -아/어서.",
+   "v.B-V1": "садиться",
+   "v.B-V2": "приходить",
+   "v.B-V3": "встречаться",
+   "v.B-V4": "есть",
+   "v.B-V5": "опаздывать",
+   "v.B-V6": "учиться",
+   "v.B-V7": "быть холодным (холодно)",
+   "v.B-V8": "болеть",
+   "v.B-V9": "быть занятым",
+   "v.B-V10": "слушать",
+   "s.B-S1": "Шёл дождь. + Я взял(а) зонт.",
+   "q.B-S1": "Идёт дождь. Что ты будешь делать сегодня?",
+   "s.B-S2": "У меня болел живот. + Я пошёл (пошла) в больницу.",
+   "q.B-S2": "Что ты ешь, когда болеешь? (В Корее – чук, рисовая каша!)",
+   "c.B-S2": "В Корее во время болезни часто едят тёплую рисовую кашу (чук). Есть даже отдельные кафе с чуком.",
+   "s.B-S3": "Я встретился (встретилась) с другом. + Мы вместе пообедали.",
+   "q.B-S3": "Что ты хочешь делать, когда встретишься с друзьями?",
+   "s.B-S4": "Была пробка. + Я опоздал(а).",
+   "q.B-S4": "И что ты сделаешь в следующий раз?",
+   "s.B-S5": "Было холодно. + Я выпил(а) тёплый чай.",
+   "q.B-S5": "В холодные дни в Корее едят пуноппан. А что хочешь съесть ты?",
+   "c.B-S5": "Пуноппан: выпечка в форме рыбки со сладкой фасолью – зимняя уличная еда.",
+   "s.B-S6": "Я пришёл (пришла) домой. + Я помыл(а) руки.",
+   "q.B-S6": "Что ты делаешь первым делом, когда приходишь домой?",
+   "s.B-S7": "Я открыл(а) приложение доставки. + Я заказал(а) курицу.",
+   "q.B-S7": "Что ты хочешь заказать в приложении доставки?",
+   "c.B-S7": "В Корее еда, заказанная через приложение, приезжает прямо к двери – даже поздно ночью!",
+   "s.B-S8": "Корейский трудный. + Я тренируюсь каждый день.",
+   "q.B-S8": "Как ты учишься, когда корейский кажется трудным?",
+   "q_rule": "Почему нельзя сказать «왔어서»? Объясни по-русски.",
+   "q_rule_label": "Почему не 왔어서?",
+   "s3_ins": "Оставь причину и добавь, что ты делаешь или думаешь."
+  },
+  "vi": {
+   "r.a_o": "Nếu nguyên âm cuối là ㅏ, ㅗ: -아서 (앉다 → 앉아서, 오다 → 와서, 만나다 → 만나서).",
+   "r.eo": "Với các nguyên âm khác: -어서 (먹다 → 먹어서, 막히다 → 막혀서).",
+   "r.hada": "-하다 thành -해서 (공부하다 → 공부해서).",
+   "r.b_irreg": "ㅂ đổi thành 우 → -워서 (춥다 → 추워서, 어렵다 → 어려워서).",
+   "r.eu_drop": "ㅡ bị lược bỏ rồi thêm -아서/-어서 (아프다 → 아파서, 바쁘다 → 바빠서).",
+   "r.d_irreg": "ㄷ đổi thành ㄹ (듣다 → 들어서).",
+   "r.rieul": "Giữ nguyên ㄹ rồi thêm -어서 (열다 → 열어서).",
+   "ce.0": "Không dùng thì quá khứ (-았/었-) trước -아/어서. Thì quá khứ đặt ở cuối câu: 왔어서 ✗ → 와서 ✓.",
+   "ce.1": "-아/어도 nghĩa là “dù”. Để nói lý do hay trình tự, dùng -아/어서.",
+   "v.B-V1": "ngồi",
+   "v.B-V2": "đến",
+   "v.B-V3": "gặp",
+   "v.B-V4": "ăn",
+   "v.B-V5": "muộn",
+   "v.B-V6": "học",
+   "v.B-V7": "lạnh",
+   "v.B-V8": "đau, ốm",
+   "v.B-V9": "bận",
+   "v.B-V10": "nghe",
+   "s.B-S1": "Trời mưa. + Tôi đã che ô.",
+   "q.B-S1": "Trời mưa. Hôm nay bạn sẽ làm gì?",
+   "s.B-S2": "Tôi bị đau bụng. + Tôi đã đi bệnh viện.",
+   "q.B-S2": "Khi ốm bạn ăn gì? (Ở Hàn Quốc: juk – cháo!)",
+   "c.B-S2": "Ở Hàn Quốc, khi ốm người ta thường ăn cháo (juk) nóng. Còn có cả quán chuyên bán cháo.",
+   "s.B-S3": "Tôi đã gặp bạn. + Chúng tôi cùng ăn trưa.",
+   "q.B-S3": "Gặp bạn bè rồi, bạn muốn làm gì?",
+   "s.B-S4": "Đường bị tắc. + Tôi đã đến muộn.",
+   "q.B-S4": "Vậy lần sau bạn sẽ làm thế nào?",
+   "s.B-S5": "Trời lạnh. + Tôi đã uống trà nóng.",
+   "q.B-S5": "Ngày lạnh ở Hàn Quốc người ta ăn bungeoppang. Bạn muốn ăn gì?",
+   "c.B-S5": "Bungeoppang: bánh hình cá nhân đậu đỏ ngọt – món ăn vặt đường phố mùa đông.",
+   "s.B-S6": "Tôi về nhà. + Tôi đã rửa tay.",
+   "q.B-S6": "Về nhà, việc đầu tiên bạn làm là gì?",
+   "s.B-S7": "Tôi mở ứng dụng giao đồ ăn. + Tôi đã đặt gà rán.",
+   "q.B-S7": "Mở ứng dụng giao đồ ăn, bạn muốn đặt món gì?",
+   "c.B-S7": "Ở Hàn Quốc, đồ ăn đặt qua ứng dụng được giao tận cửa – kể cả đêm khuya!",
+   "s.B-S8": "Tiếng Hàn khó. + Tôi luyện tập mỗi ngày.",
+   "q.B-S8": "Khi tiếng Hàn khó, bạn học như thế nào?",
+   "q_rule": "Tại sao không nói “왔어서” được? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "Sao không 왔어서?",
+   "s3_ins": "Giữ nguyên lý do và thêm việc bạn làm hoặc suy nghĩ."
+  },
+  "zh": {
+   "r.a_o": "词干最后的元音是 ㅏ、ㅗ：加 -아서（앉다 → 앉아서，오다 → 와서，만나다 → 만나서）。",
+   "r.eo": "其他元音：加 -어서（먹다 → 먹어서，막히다 → 막혀서）。",
+   "r.hada": "-하다 变成 -해서（공부하다 → 공부해서）。",
+   "r.b_irreg": "ㅂ 变成 우 → -워서（춥다 → 추워서，어렵다 → 어려워서）。",
+   "r.eu_drop": "ㅡ 脱落，再加 -아서/-어서（아프다 → 아파서，바쁘다 → 바빠서）。",
+   "r.d_irreg": "ㄷ 变成 ㄹ（듣다 → 들어서）。",
+   "r.rieul": "ㄹ 保留，再加 -어서（열다 → 열어서）。",
+   "ce.0": "-아/어서 前面不用过去式（-았/었-），过去时放在句末：왔어서 ✗ → 와서 ✓。",
+   "ce.1": "-아/어도 是“即使”的意思。表示原因或先后顺序要用 -아/어서。",
+   "v.B-V1": "坐",
+   "v.B-V2": "来",
+   "v.B-V3": "见面",
+   "v.B-V4": "吃",
+   "v.B-V5": "晚；迟到",
+   "v.B-V6": "学习",
+   "v.B-V7": "冷",
+   "v.B-V8": "疼；不舒服",
+   "v.B-V9": "忙",
+   "v.B-V10": "听",
+   "s.B-S1": "下雨了。+ 我打了伞。",
+   "q.B-S1": "下雨了，你今天要做什么？",
+   "s.B-S2": "我肚子疼。+ 我去了医院。",
+   "q.B-S2": "生病时你吃什么？（在韩国：粥！）",
+   "c.B-S2": "在韩国，生病时常吃热粥，还有专门卖粥的店。",
+   "s.B-S3": "我见了朋友。+ 我们一起吃了午饭。",
+   "q.B-S3": "见到朋友后你想做什么？",
+   "s.B-S4": "堵车了。+ 我迟到了。",
+   "q.B-S4": "那下次你会怎么做？",
+   "s.B-S5": "天气很冷。+ 我喝了热茶。",
+   "q.B-S5": "冷天韩国人吃鲫鱼饼。你想吃什么？",
+   "c.B-S5": "鲫鱼饼：鱼形的小饼，里面有红豆馅，是冬天的街头小吃。",
+   "s.B-S6": "我回到家。+ 我洗了手。",
+   "q.B-S6": "回到家你先做什么？",
+   "s.B-S7": "我打开了外卖软件。+ 我点了炸鸡。",
+   "q.B-S7": "打开外卖软件，你想点什么？",
+   "c.B-S7": "在韩国，用软件点的外卖会送到家门口，深夜也可以！",
+   "s.B-S8": "韩语很难。+ 我每天练习。",
+   "q.B-S8": "韩语难的时候，你怎么学习？",
+   "q_rule": "为什么不能说“왔어서”？请用中文解释。",
+   "q_rule_label": "为什么不是 왔어서？",
+   "s3_ins": "保留原因，补充你要做的事或你的想法。"
+  },
+  "ky": {
+   "r.a_o": "Уңгунун акыркы үндүүсү ㅏ же ㅗ болсо: -아서 (앉다 → 앉아서, 오다 → 와서, 만나다 → 만나서).",
+   "r.eo": "Башка үндүүлөрдө: -어서 (먹다 → 먹어서, 막히다 → 막혀서).",
+   "r.hada": "-하다 → -해서 болот (공부하다 → 공부해서).",
+   "r.b_irreg": "ㅂ 우 га айланат → -워서 (춥다 → 추워서, 어렵다 → 어려워서).",
+   "r.eu_drop": "ㅡ түшүп калат, анан -아서/-어서 (아프다 → 아파서, 바쁘다 → 바빠서).",
+   "r.d_irreg": "ㄷ ㄹ га айланат (듣다 → 들어서).",
+   "r.rieul": "ㄹ сакталып, -어서 кошулат (열다 → 열어서).",
+   "ce.0": "-아/어서 тан мурун өткөн чак (-았/었-) колдонулбайт. Өткөн чак сүйлөмдүн аягында: 왔어서 ✗ → 와서 ✓.",
+   "ce.1": "-아/어도 «...са да» дегенди билдирет. Себеп же ирет үчүн -아/어서 керек.",
+   "v.B-V1": "отуруу",
+   "v.B-V2": "келүү",
+   "v.B-V3": "жолугушуу",
+   "v.B-V4": "жеш",
+   "v.B-V5": "кечигүү",
+   "v.B-V6": "окуу",
+   "v.B-V7": "суук болуу",
+   "v.B-V8": "ооруу",
+   "v.B-V9": "бош эмес болуу",
+   "v.B-V10": "угуу",
+   "s.B-S1": "Жамгыр жаады. + Кол чатыр колдондум.",
+   "q.B-S1": "Жамгыр жаап жатат. Бүгүн эмне кыласыз?",
+   "s.B-S2": "Ичим ооруду. + Ооруканага бардым.",
+   "q.B-S2": "Ооруп калганда эмне жейсиз? (Кореяда: чук – күрүч ботко!)",
+   "c.B-S2": "Кореяда ооруганда көбүнчө жылуу күрүч ботко (чук) жешет. Атайын чук ресторандары да бар.",
+   "s.B-S3": "Досум менен жолуктум. + Чогуу түшкү тамак жедик.",
+   "q.B-S3": "Досторуңуз менен жолугуп, эмне кылгыңыз келет?",
+   "s.B-S4": "Жолдо тыгын болду. + Кечигип калдым.",
+   "q.B-S4": "Ошондуктан кийинки жолу эмне кыласыз?",
+   "s.B-S5": "Аба ырайы суук болчу. + Жылуу чай ичтим.",
+   "q.B-S5": "Суук күндөрү Кореяда пуноппан жешет. Сиз эмне жегиңиз келет?",
+   "c.B-S5": "Пуноппан: ичинде таттуу буурчак бар балык формасындагы нан – кышкы көчө тамагы.",
+   "s.B-S6": "Үйгө келдим. + Колумду жуудум.",
+   "q.B-S6": "Үйгө келгенде биринчи эмне кыласыз?",
+   "s.B-S7": "Жеткирүү тиркемесин ачтым. + Тоок заказ кылдым.",
+   "q.B-S7": "Жеткирүү тиркемесин ачып, эмне заказ кылгыңыз келет?",
+   "c.B-S7": "Кореяда тиркеме аркылуу заказ кылынган тамак эшиктин алдына чейин келет – түн ичинде да!",
+   "s.B-S8": "Корей тили кыйын. + Күн сайын машыгам.",
+   "q.B-S8": "Корей тили кыйын болгондо кантип окуйсуз?",
+   "q_rule": "Эмне үчүн “왔어서” деп айтууга болбойт? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "Эмне үчүн 왔어서 эмес?",
+   "s3_ins": "Себепти калтырып, эмне кыларыңызды же ойлоруңузду кошуңуз."
+  }
+ }
+}

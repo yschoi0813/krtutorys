@@ -16,6 +16,22 @@
   "blog": "https://blog.naver.com/kr-tutor-ys/224517697241"
  },
  {
+  "slug": "aseo",
+  "grammar": "-아/어서",
+  "level": "초급 2A · A1~A2",
+  "desc": {
+   "ko": "이유와 순서 연결하기",
+   "de": "weil … / und dann …",
+   "en": "because … / and then …",
+   "uz": "chunki … / keyin …",
+   "ru": "потому что … / и потом …",
+   "vi": "vì … / rồi …",
+   "zh": "因为…… / 然后……",
+   "ky": "анткени … / анан …"
+  },
+  "blog": "https://blog.naver.com/kr-tutor-ys/224517083317"
+ },
+ {
   "slug": "aado",
   "grammar": "-아/어도",
   "level": "TOPIK 2~3 · A2~B1",
