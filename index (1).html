@@ -1,0 +1,1853 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>-(으)므로 연습 · 차곡차곡 한국어 노트</title>
+<meta name="claude:search" content="An interactive Korean grammar practice app for German-speaking learners on the connective -(으)므로. Learners conjugate words, join two sentences, insert word cards to add a situation, and add their own opinion, getting instant feedback in Korean and German. It looks like a clean language-learning workbook with step tabs and progress, similar to a flashcard or drill app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f1e9,#14212b);--card:light-dark(#fff,#1c2c38);--ink:light-dark(#2b2a28,#ece6dc);--mute:light-dark(#6b655c,#a9a296);--navy:light-dark(#1f3442,#8fb3c8);--band:#1f3442;--coral:light-dark(#c0674a,#e58b6c);--peach:light-dark(#e3a37f,#c98a68);--de:light-dark(#4f6d7a,#9cc0cf);--line:light-dark(#ddd3c3,#33475a);--ok:light-dark(#2f7d5b,#6fd1a3);--okbg:light-dark(#e7f4ec,#1d3a2e);--al:light-dark(#9a6a10,#f0c060);--albg:light-dark(#fbf1dc,#3a3220);--rt:light-dark(#b3452c,#f08f74);--rtbg:light-dark(#fbe9e3,#3d2620)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo",system-ui,sans-serif;letter-spacing:-.01em;word-break:keep-all;overflow-x:clip}
+h1,h2,h3{font-weight:800;letter-spacing:-.03em;font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo",system-ui,sans-serif;margin:0;line-height:1.2}
+.de{color:var(--de);font-size:14px;font-style:italic}
+button,textarea,input{font:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--band);color:#fff;padding:22px 16px 18px}
+header .in{max-width:760px;margin:0 auto}
+.brand{font-size:13px;letter-spacing:.5px;color:#e3a37f;font-weight:700}
+header h1{font-size:clamp(30px,6vw,44px);margin-top:4px}
+header p{margin:6px 0 0;color:#d9e3ea;font-size:15px}
+header .de{color:#a9c4d3}
+nav{position:sticky;top:0;z-index:5;background:var(--band);border-top:1px solid #2e4a5c;padding:8px 16px}
+nav .in{max-width:760px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+nav button{flex:none;min-width:44px;height:40px;border-radius:20px;border:1.5px solid #4f6d7a;background:transparent;color:#d9e3ea;font-size:14px;padding:0 12px}
+nav button.on{background:#e3a37f;border-color:#e3a37f;color:#1f3442;font-weight:700}
+nav button.done{border-color:#6fd1a3;color:#bff0d8}
+nav button.done.on{color:#1f3442}
+</style>
+<header><div class="in">
+<div class="brand">차곡차곡 한국어 노트 · Tutor YS</div>
+<h1>-(으)므로 연습</h1>
+<p>기초 · TOPIK 2급 전후 · 어휘 바꾸기 + 문장 확장 3단계<br><span class="de">Grundstufe · Wörter umformen + Sätze in drei Schritten erweitern</span></p>
+</div></header>
+<nav aria-label="단계"><div class="in" id="nav"></div></nav>
+
+<style>
+main{max-width:760px;margin:0 auto;padding:18px 16px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:0 0 14px}
+.kick{font-size:13px;font-weight:700;color:var(--coral)}
+.title{font-size:24px;color:var(--navy);margin:2px 0 6px}
+.src{font-size:19px;font-weight:500;line-height:1.5}
+.plus{color:var(--coral);font-weight:700;padding:0 4px}
+.stage{border-left:5px solid var(--peach);}
+.stage.s2{border-left-color:var(--coral)}.stage.s3{border-left-color:var(--navy)}
+.stage.lock{opacity:.45}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:#fff;background:var(--peach);border-radius:8px;padding:1px 10px;margin-right:8px}
+.s2 .tag{background:var(--coral)}.s3 .tag{background:#1f3442}
+.ins{font-size:15px;margin:2px 0 10px}
+textarea,input[type=text]{width:100%;font-size:17px;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);resize:vertical}
+textarea{min-height:76px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.btn{height:44px;padding:0 18px;border-radius:22px;border:0;background:#1f3442;color:#fff;font-weight:700}
+.btn.ghost{background:transparent;color:var(--navy);border:1.5px solid var(--line)}
+.btn.coral{background:var(--coral)}
+.btn:disabled{opacity:.4;cursor:default}
+.chip{height:44px;border-radius:22px;border:1.5px solid var(--peach);background:light-dark(#fdf3ec,#2c2a28);color:var(--ink);padding:0 14px;font-size:16px}
+.chip b{font-size:12px;color:#fff;background:var(--peach);border-radius:8px;padding:1px 7px;margin-right:6px;font-weight:700}
+.chip.used{opacity:.45}
+.chip.opt{border-style:dashed}
+.chip.opt b{background:#4f6d7a}
+.fb{margin-top:12px;border-radius:10px;padding:10px 14px;font-size:15px}
+.fb.ok{background:var(--okbg);color:var(--ok)}.fb.almost{background:var(--albg);color:var(--al)}.fb.retry{background:var(--rtbg);color:var(--rt)}
+.fb .de{display:block;color:inherit;opacity:.85}
+.ans{margin-top:8px;font-size:15px;color:var(--mute)}
+.q{font-size:17px;font-weight:500;color:var(--navy)}
+.fix3{position:relative}
+.fix3 .pre{position:absolute;left:15.5px;top:13.5px;font-size:17px;line-height:1.6;color:var(--navy);font-weight:700;pointer-events:none;white-space:nowrap}
+.fix3 textarea{line-height:1.6}
+.frame{font-size:14px;color:var(--mute);margin:4px 0 8px}
+.cult{font-size:14px;background:var(--bg);border-radius:10px;padding:8px 12px;margin:8px 0}
+.prog{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:8px 0 4px}
+.prog i{display:block;height:100%;background:var(--coral)}
+.word{font-size:34px;font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo",system-ui,sans-serif;color:var(--navy);margin:6px 0 0}
+.foot{display:flex;justify-content:space-between;gap:8px;margin-top:6px}
+.tip{font-size:14px;color:var(--mute)}
+.bars div{margin:10px 0}
+.bars .lab{display:flex;justify-content:space-between;font-size:15px}
+a{color:var(--coral)}
+.build{min-height:64px;border:1.5px dashed var(--line);border-radius:12px;padding:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:var(--bg)}
+.build .ph{color:var(--mute);font-size:14px;padding:0 6px}
+.pool{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tile{height:44px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:17px;box-shadow:0 2px 0 var(--line)}
+.build .tile{border-color:var(--peach);background:light-dark(#fdf3ec,#2c2a28)}
+.tile.gone{visibility:hidden}
+.build .tile{touch-action:none;cursor:grab;position:relative}
+.build .tile.drag{z-index:5;cursor:grabbing;opacity:.9;box-shadow:0 6px 16px rgba(0,0,0,.25);transition:none}
+.build .tile.ins-before::before,.build .tile.ins-after::after{content:"";position:absolute;top:4px;bottom:4px;width:3px;border-radius:2px;background:var(--coral)}
+.build .tile.ins-before::before{left:-5px}.build .tile.ins-after::after{right:-5px}
+.ok .tile{border-color:var(--ok)}
+.ask{margin-top:8px;height:40px;font-size:14px}
+.aifb{margin-top:12px;border:1.5px solid var(--navy);border-radius:12px;padding:12px 14px;font-size:15px}
+.aifb .who{font-weight:700;color:var(--navy);font-size:14px;margin-bottom:4px}
+.aifb .lv{display:inline-block;font-size:12px;font-weight:700;border-radius:8px;padding:0 8px;margin-left:6px;color:#fff}
+.aifb p{margin:6px 0}.aifb .de{display:block}
+#tbtn{position:fixed;right:16px;bottom:16px;z-index:9;height:52px;padding:0 20px;border-radius:26px;border:0;background:var(--coral);color:#fff;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.25);display:none}
+#tpanel{position:fixed;left:0;right:0;bottom:0;z-index:10;max-width:560px;margin:0 auto;height:min(78vh,640px);background:var(--card);border:1px solid var(--line);border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.25);display:none;flex-direction:column}
+#tpanel.open{display:flex}
+#tpanel .hd{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+#tpanel .hd b{font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo",system-ui,sans-serif;color:var(--navy);font-size:18px}
+#tlog{flex:1;overflow-y:auto;padding:12px 16px}
+.m{margin:8px 0;padding:10px 12px;border-radius:12px;font-size:15px;white-space:pre-wrap;max-width:90%}
+.m.u{background:var(--bg);margin-left:auto}.m.a{background:light-dark(#eaf0f2,#22394a)}
+#tform{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}
+#tin{flex:1;font-size:16px;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.quick{display:flex;gap:6px;flex-wrap:wrap;padding:0 16px 8px}.quick button{height:36px;border-radius:18px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:13px;padding:0 12px}
+main{padding-bottom:90px!important}
+.stars{display:flex;gap:6px;margin:6px 0 10px}
+.stars button{width:48px;height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);font-size:24px;line-height:1;color:var(--mute)}
+.stars button.on{border-color:var(--coral);background:light-dark(#fdf3ec,#2c2a28);color:var(--coral)}
+.hp{position:absolute;left:-9999px}
+ul.check{list-style:none;padding:0;margin:0}ul.check li{padding:6px 0;border-bottom:1px solid var(--line)}
+</style>
+<main id="app"></main>
+<button id="tbtn" aria-haspopup="dialog">🤖 AI 튜터 YS</button>
+<section id="tpanel" role="dialog" aria-label="AI 튜터 YS">
+ <div class="hd"><div><b>AI 튜터 YS</b><div class="tip">AI가 답해요 · Antworten von einer KI</div></div><button class="btn ghost" id="tclose">닫기</button></div>
+ <div id="tlog"><div class="m a">안녕하세요! AI 튜터 YS예요. -(으)므로나 지금 푸는 문제에 대해 무엇이든 물어보세요. 독일어로 물어봐도 돼요.
+(Hallo! Ich bin der KI-Tutor YS. Frag mich alles zu -(으)므로 oder zur aktuellen Aufgabe – gern auch auf Deutsch.)</div></div>
+ <div class="quick"><button data-q="-(으)므로와 -아서/어서는 어떻게 달라요?">-므로 vs -아서?</button><button data-q="지금 문제의 힌트를 주세요. 정답은 아직 말하지 마세요.">힌트 · Tipp</button><button data-q="Kannst du mir die Regel für ㄹ-Verben bei -(으)므로 auf Deutsch erklären?">ㄹ-Regel (DE)</button></div>
+ <form id="tform"><input id="tin" autocomplete="off" placeholder="질문을 쓰세요 · Deine Frage…" aria-label="질문"><button class="btn" type="submit">보내기</button></form>
+</section>
+
+<script type="application/json" id="data">{
+  "meta": {
+    "title": "-(으)므로 워크북 · 기초",
+    "brand": "차곡차곡 한국어 노트 · Tutor YS",
+    "level": {
+      "ko": "TOPIK 2급 전후",
+      "cefr": "A2"
+    },
+    "languages": [
+      "ko",
+      "de"
+    ],
+    "version": "1.0",
+    "date": "2026-12-17",
+    "links": {
+      "grammar_post": "https://blog.naver.com/kr-tutor-ys/224517697241",
+      "culture_post": "https://blog.naver.com/kr-tutor-ys/224517710141"
+    }
+  },
+  "grammar": {
+    "meaning": {
+      "ko": "앞의 내용이 뒤의 내용의 이유예요. 글·안내문·발표에서 쓰는 격식 표현.",
+      "de": "Der erste Teil ist der Grund. ≈ „da …“ (formell, schriftlich)."
+    },
+    "rules": {
+      "vowel": {
+        "label": "모음 + -므로",
+        "ko": "받침이 없으면 -므로를 붙여요.",
+        "de": "Ohne Schlusskonsonant: -므로 anhängen."
+      },
+      "consonant": {
+        "label": "자음 + -으므로",
+        "ko": "받침이 있으면 -으므로를 붙여요.",
+        "de": "Mit Schlusskonsonant: -으므로 anhängen."
+      },
+      "rieul": {
+        "label": "ㄹ 받침 + -므로",
+        "ko": "ㄹ 받침은 그대로 두고 -므로를 붙여요. (-(으)니까와 달리 ㄹ이 없어지지 않아요.)",
+        "de": "Bei ㄹ bleibt das ㄹ und es folgt -므로 (anders als bei -(으)니까)."
+      },
+      "b_irreg": {
+        "label": "ㅂ 불규칙",
+        "ko": "ㅂ이 '우'로 바뀌고 -므로를 붙여요. 춥다 → 추우므로",
+        "de": "ㅂ wird zu 우, dann -므로: 춥다 → 추우므로."
+      },
+      "d_irreg": {
+        "label": "ㄷ 불규칙",
+        "ko": "ㄷ이 ㄹ로 바뀌고 -으므로를 붙여요. 걷다 → 걸으므로",
+        "de": "ㄷ wird zu ㄹ, dann -으므로: 걷다 → 걸으므로."
+      },
+      "noun": {
+        "label": "명사 + 이므로",
+        "ko": "명사 뒤에는 '이므로'를 써요.",
+        "de": "Nach einem Nomen steht 이므로."
+      },
+      "neg_noun": {
+        "label": "명사 + 이/가 아니므로",
+        "ko": "'아니다'는 받침이 없으니 '아니므로'가 돼요.",
+        "de": "아니다 hat keinen Schlusskonsonanten → 아니므로."
+      },
+      "past": {
+        "label": "과거 -았/었으므로",
+        "ko": "과거는 -았/었- 뒤에 -으므로를 붙여요. 왔다 → 왔으므로",
+        "de": "Vergangenheit: -았/었- + 으므로, z. B. 왔으므로."
+      }
+    }
+  },
+  "normalization": {
+    "trim": true,
+    "collapse_spaces": true,
+    "ignore_final_punctuation": true,
+    "ignore_comma_after_euro": true,
+    "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+  },
+  "connector_errors": [
+    {
+      "pattern": "그래서",
+      "ko": "'그래서'는 두 문장을 따로 쓸 때 써요. 이번에는 -(으)므로로 한 문장을 만들어 보세요.",
+      "de": "„그래서“ verbindet zwei getrennte Sätze. Bilde hier einen Satz mit -(으)므로."
+    },
+    {
+      "pattern": "(아서|어서|해서|와서|워서)",
+      "ko": "-아서/어서는 일상 대화에 어울려요. 글·안내문에서는 -(으)므로를 써 보세요.",
+      "de": "-아서/어서 klingt alltäglich. In Texten und Hinweisen passt -(으)므로 besser."
+    },
+    {
+      "pattern": "(으니까|니까)",
+      "ko": "-(으)니까는 말할 때 많이 써요. 격식 있는 글에서는 -(으)므로가 더 자연스러워요.",
+      "de": "-(으)니까 ist eher gesprochen. Formell passt -(으)므로."
+    }
+  ],
+  "opinion_patterns": [
+    {
+      "id": "want",
+      "pattern": "고 싶습니다",
+      "de": "Ich möchte …"
+    },
+    {
+      "id": "plan",
+      "pattern": "(으)?려고 합니다",
+      "de": "Ich habe vor …"
+    },
+    {
+      "id": "think",
+      "pattern": "다고 생각합니다",
+      "de": "Ich denke, dass …"
+    },
+    {
+      "id": "think_good",
+      "pattern": "는 것이 좋다고 생각합니다",
+      "de": "Ich finde es gut, …"
+    },
+    {
+      "id": "past_action",
+      "pattern": "었습니다|았습니다|였습니다|했습니다",
+      "de": "(Erlebnis in der Vergangenheit)"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "B-V0",
+      "word": "가다",
+      "de": "gehen",
+      "answer": "가므로",
+      "rule": "vowel",
+      "is_example": true
+    },
+    {
+      "id": "B-V1",
+      "word": "편리하다",
+      "de": "praktisch sein",
+      "answer": "편리하므로",
+      "rule": "vowel",
+      "accepted": [
+        "편리하므로"
+      ],
+      "common_errors": [
+        {
+          "input": "편리하으므로",
+          "rule": "vowel"
+        },
+        {
+          "input": "편리해므로",
+          "rule": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "B-V2",
+      "word": "많다",
+      "de": "viel sein",
+      "answer": "많으므로",
+      "rule": "consonant",
+      "accepted": [
+        "많으므로"
+      ],
+      "common_errors": [
+        {
+          "input": "많므로",
+          "rule": "consonant"
+        },
+        {
+          "input": "만으므로",
+          "rule": "consonant"
+        }
+      ]
+    },
+    {
+      "id": "B-V3",
+      "word": "좋다",
+      "de": "gut sein",
+      "answer": "좋으므로",
+      "rule": "consonant",
+      "accepted": [
+        "좋으므로"
+      ],
+      "common_errors": [
+        {
+          "input": "좋므로",
+          "rule": "consonant"
+        },
+        {
+          "input": "조으므로",
+          "rule": "consonant"
+        }
+      ]
+    },
+    {
+      "id": "B-V4",
+      "word": "살다",
+      "de": "wohnen",
+      "answer": "살므로",
+      "rule": "rieul",
+      "accepted": [
+        "살므로"
+      ],
+      "common_errors": [
+        {
+          "input": "살으므로",
+          "rule": "rieul"
+        },
+        {
+          "input": "사므로",
+          "rule": "rieul"
+        }
+      ]
+    },
+    {
+      "id": "B-V5",
+      "word": "만들다",
+      "de": "machen, kochen",
+      "answer": "만들므로",
+      "rule": "rieul",
+      "accepted": [
+        "만들므로"
+      ],
+      "common_errors": [
+        {
+          "input": "만들으므로",
+          "rule": "rieul"
+        },
+        {
+          "input": "만드므로",
+          "rule": "rieul"
+        }
+      ]
+    },
+    {
+      "id": "B-V6",
+      "word": "춥다",
+      "de": "kalt sein",
+      "answer": "추우므로",
+      "rule": "b_irreg",
+      "accepted": [
+        "추우므로"
+      ],
+      "common_errors": [
+        {
+          "input": "춥으므로",
+          "rule": "b_irreg"
+        },
+        {
+          "input": "춥므로",
+          "rule": "b_irreg"
+        },
+        {
+          "input": "추므로",
+          "rule": "b_irreg"
+        }
+      ]
+    },
+    {
+      "id": "B-V7",
+      "word": "걷다",
+      "de": "zu Fuß gehen",
+      "answer": "걸으므로",
+      "rule": "d_irreg",
+      "accepted": [
+        "걸으므로"
+      ],
+      "common_errors": [
+        {
+          "input": "걷으므로",
+          "rule": "d_irreg"
+        },
+        {
+          "input": "걷므로",
+          "rule": "d_irreg"
+        },
+        {
+          "input": "걸므로",
+          "rule": "d_irreg"
+        }
+      ]
+    },
+    {
+      "id": "B-V8",
+      "word": "휴일이다",
+      "de": "Feiertag sein",
+      "answer": "휴일이므로",
+      "rule": "noun",
+      "accepted": [
+        "휴일이므로"
+      ],
+      "common_errors": [
+        {
+          "input": "휴일므로",
+          "rule": "noun"
+        },
+        {
+          "input": "휴일으므로",
+          "rule": "noun"
+        }
+      ]
+    },
+    {
+      "id": "B-V9",
+      "word": "학생이 아니다",
+      "de": "kein Student sein",
+      "answer": "학생이 아니므로",
+      "rule": "neg_noun",
+      "accepted": [
+        "학생이 아니므로"
+      ],
+      "common_errors": [
+        {
+          "input": "학생이 아니으므로",
+          "rule": "neg_noun"
+        },
+        {
+          "input": "학생이 아니이므로",
+          "rule": "neg_noun"
+        }
+      ]
+    },
+    {
+      "id": "B-V10",
+      "word": "비가 왔다",
+      "de": "es hat geregnet",
+      "answer": "비가 왔으므로",
+      "rule": "past",
+      "accepted": [
+        "비가 왔으므로"
+      ],
+      "common_errors": [
+        {
+          "input": "비가 왔므로",
+          "rule": "past"
+        },
+        {
+          "input": "비가 오므로었",
+          "rule": "past"
+        },
+        {
+          "input": "비가 왔이므로",
+          "rule": "past"
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "B-S1",
+      "source": [
+        "지하철이 아주 편리합니다.",
+        "여행하기가 좋습니다."
+      ],
+      "de": "Die U-Bahn ist sehr praktisch. + Man kann gut reisen.",
+      "stage1": {
+        "id": "B-S1-1",
+        "instruction": {
+          "ko": "단어 타일을 순서대로 눌러 -(으)므로 문장을 만드세요.",
+          "de": "Tippe die Wortkarten der Reihe nach an und bilde einen Satz mit -(으)므로."
+        },
+        "answer": "지하철이 아주 편리하므로 여행하기가 좋습니다.",
+        "accepted": [
+          "지하철이 아주 편리하므로 여행하기가 좋습니다.",
+          "지하철이 아주 편리하므로, 여행하기가 좋습니다."
+        ],
+        "target_form": "편리하므로",
+        "rule": "vowel",
+        "tiles": {
+          "tokens": [
+            "지하철이",
+            "아주",
+            "편리하므로",
+            "여행하기가",
+            "좋습니다."
+          ],
+          "distractors": [
+            "편리해서",
+            "편리하으므로"
+          ]
+        },
+        "check": {
+          "must_contain": [
+            "편리하므로"
+          ],
+          "connector_errors": true
+        }
+      },
+      "stage2": {
+        "id": "B-S1-2",
+        "instruction": {
+          "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+          "de": "Setze die Wortkarten ein. Die Karte „wie“ ist freiwillig."
+        },
+        "chips": [
+          {
+            "type_ko": "어디",
+            "type_de": "wo",
+            "text": "서울은"
+          },
+          {
+            "type_ko": "누가",
+            "type_de": "wer",
+            "text": "외국인도"
+          }
+        ],
+        "optional_chip": {
+          "type_ko": "어떻게",
+          "type_de": "wie",
+          "text": "혼자",
+          "optional": true
+        },
+        "answer": "서울은 지하철이 아주 편리하므로 외국인도 여행하기가 좋습니다.",
+        "accepted": [
+          "서울은 지하철이 아주 편리하므로 외국인도 여행하기가 좋습니다."
+        ],
+        "accepted_with_optional": [
+          "서울은 지하철이 아주 편리하므로 외국인도 혼자 여행하기가 좋습니다."
+        ],
+        "check": {
+          "must_contain": [
+            "서울은",
+            "외국인도",
+            "편리하므로"
+          ]
+        },
+        "feedback": {
+          "missing_chip": {
+            "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+            "de": "Setze noch die Karte „{chip}“ ein."
+          },
+          "missing_form": {
+            "ko": "이유 부분의 '{form}'를 확인하세요.",
+            "de": "Prüfe die Form „{form}“ im Grundteil."
+          }
+        }
+      },
+      "stage3": {
+        "id": "B-S1-3",
+        "instruction": {
+          "ko": "이유는 그대로, 뒤에 나의 생각을 쓰세요.",
+          "de": "Behalte den Grund und ergänze deine eigene Meinung."
+        },
+        "base": "지하철이 아주 편리하다",
+        "question": {
+          "ko": "그래서 여러분은 무엇을 하고 싶어요?",
+          "de": "Was möchtest du deshalb machen?"
+        },
+        "frame": "지하철이 아주 편리하다 ➜ ______(으)므로, 저는 ______.",
+        "open_answer": true,
+        "samples": [
+          "지하철이 아주 편리하므로, 저는 다음 방학에 지하철로 서울의 여러 동네를 구경하고 싶습니다.",
+          "지하철이 아주 편리하므로, 저는 한국에서 차를 사지 않으려고 합니다."
+        ],
+        "check": {
+          "must_start_with": "지하철이 아주 편리하므로",
+          "must_contain_any": [
+            "저는",
+            "제가"
+          ],
+          "opinion_patterns": [
+            "want",
+            "plan",
+            "think",
+            "think_good",
+            "past_action"
+          ],
+          "recommended_ending": "-(으)ㅂ니다/-습니다"
+        }
+      }
+    },
+    {
+      "id": "B-S2",
+      "source": [
+        "오늘은 휴일입니다.",
+        "도서관 문을 닫습니다."
+      ],
+      "de": "Heute ist ein Feiertag. + Die Bibliothek ist geschlossen.",
+      "stage1": {
+        "id": "B-S2-1",
+        "instruction": {
+          "ko": "단어 타일을 순서대로 눌러 -(으)므로 문장을 만드세요.",
+          "de": "Tippe die Wortkarten der Reihe nach an und bilde einen Satz mit -(으)므로."
+        },
+        "answer": "오늘은 휴일이므로 도서관 문을 닫습니다.",
+        "accepted": [
+          "오늘은 휴일이므로 도서관 문을 닫습니다.",
+          "오늘은 휴일이므로, 도서관 문을 닫습니다."
+        ],
+        "target_form": "휴일이므로",
+        "rule": "noun",
+        "tiles": {
+          "tokens": [
+            "오늘은",
+            "휴일이므로",
+            "도서관",
+            "문을",
+            "닫습니다."
+          ],
+          "distractors": [
+            "휴일이어서",
+            "휴일므로"
+          ]
+        },
+        "check": {
+          "must_contain": [
+            "휴일이므로"
+          ],
+          "connector_errors": true
+        }
+      },
+      "stage2": {
+        "id": "B-S2-2",
+        "instruction": {
+          "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+          "de": "Setze die Wortkarten ein. Die Karte „wie“ ist freiwillig."
+        },
+        "chips": [
+          {
+            "type_ko": "어디",
+            "type_de": "wo",
+            "text": "학교"
+          },
+          {
+            "type_ko": "얼마나",
+            "type_de": "wie lange",
+            "text": "하루 종일"
+          }
+        ],
+        "optional_chip": {
+          "type_ko": "어떻게",
+          "type_de": "wie",
+          "text": "평소와 달리",
+          "optional": true
+        },
+        "answer": "오늘은 휴일이므로 학교 도서관 문을 하루 종일 닫습니다.",
+        "accepted": [
+          "오늘은 휴일이므로 학교 도서관 문을 하루 종일 닫습니다.",
+          "오늘은 휴일이므로 하루 종일 학교 도서관 문을 닫습니다."
+        ],
+        "accepted_with_optional": [
+          "오늘은 휴일이므로 평소와 달리 학교 도서관 문을 하루 종일 닫습니다.",
+          "오늘은 휴일이므로 학교 도서관 문을 평소와 달리 하루 종일 닫습니다.",
+          "오늘은 휴일이므로 평소와 달리 하루 종일 학교 도서관 문을 닫습니다."
+        ],
+        "check": {
+          "must_contain": [
+            "학교",
+            "하루 종일",
+            "휴일이므로"
+          ]
+        },
+        "feedback": {
+          "missing_chip": {
+            "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+            "de": "Setze noch die Karte „{chip}“ ein."
+          },
+          "missing_form": {
+            "ko": "이유 부분의 '{form}'를 확인하세요.",
+            "de": "Prüfe die Form „{form}“ im Grundteil."
+          }
+        }
+      },
+      "stage3": {
+        "id": "B-S2-3",
+        "instruction": {
+          "ko": "이유는 그대로, 뒤에 나의 생각을 쓰세요.",
+          "de": "Behalte den Grund und ergänze deine eigene Meinung."
+        },
+        "base": "오늘은 휴일이다",
+        "question": {
+          "ko": "휴일에 무엇을 할 거예요?",
+          "de": "Was machst du an dem Feiertag?"
+        },
+        "frame": "오늘은 휴일이다 ➜ ______(으)므로, 저는 ______.",
+        "open_answer": true,
+        "samples": [
+          "오늘은 휴일이므로, 저는 친구와 한강 공원에 가려고 합니다.",
+          "오늘은 휴일이므로, 저는 집에서 한국 드라마를 보고 싶습니다."
+        ],
+        "check": {
+          "must_start_with": "오늘은 휴일이므로",
+          "must_contain_any": [
+            "저는",
+            "제가"
+          ],
+          "opinion_patterns": [
+            "want",
+            "plan",
+            "think",
+            "think_good",
+            "past_action"
+          ],
+          "recommended_ending": "-(으)ㅂ니다/-습니다"
+        }
+      }
+    },
+    {
+      "id": "B-S3",
+      "source": [
+        "출근 시간에는 사람이 많습니다.",
+        "일찍 나가야 합니다."
+      ],
+      "de": "Zur Rushhour sind viele Leute unterwegs. + Man muss früh losgehen.",
+      "stage1": {
+        "id": "B-S3-1",
+        "instruction": {
+          "ko": "단어 타일을 순서대로 눌러 -(으)므로 문장을 만드세요.",
+          "de": "Tippe die Wortkarten der Reihe nach an und bilde einen Satz mit -(으)므로."
+        },
+        "answer": "출근 시간에는 사람이 많으므로 일찍 나가야 합니다.",
+        "accepted": [
+          "출근 시간에는 사람이 많으므로 일찍 나가야 합니다.",
+          "출근 시간에는 사람이 많으므로, 일찍 나가야 합니다."
+        ],
+        "target_form": "많으므로",
+        "rule": "consonant",
+        "tiles": {
+          "tokens": [
+            "출근",
+            "시간에는",
+            "사람이",
+            "많으므로",
+            "일찍",
+            "나가야",
+            "합니다."
+          ],
+          "distractors": [
+            "많아서",
+            "많므로"
+          ]
+        },
+        "check": {
+          "must_contain": [
+            "많으므로"
+          ],
+          "connector_errors": true
+        }
+      },
+      "stage2": {
+        "id": "B-S3-2",
+        "instruction": {
+          "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+          "de": "Setze die Wortkarten ein. Die Karte „wie“ ist freiwillig."
+        },
+        "chips": [
+          {
+            "type_ko": "어디",
+            "type_de": "wo",
+            "text": "지하철역에"
+          },
+          {
+            "type_ko": "얼마나",
+            "type_de": "wie viel",
+            "text": "30분"
+          }
+        ],
+        "optional_chip": {
+          "type_ko": "어떻게",
+          "type_de": "wie",
+          "text": "여유 있게",
+          "optional": true
+        },
+        "answer": "출근 시간에는 지하철역에 사람이 많으므로 30분 일찍 나가야 합니다.",
+        "accepted": [
+          "출근 시간에는 지하철역에 사람이 많으므로 30분 일찍 나가야 합니다."
+        ],
+        "accepted_with_optional": [
+          "출근 시간에는 지하철역에 사람이 많으므로 여유 있게 30분 일찍 나가야 합니다.",
+          "출근 시간에는 지하철역에 사람이 많으므로 30분 일찍 여유 있게 나가야 합니다."
+        ],
+        "check": {
+          "must_contain": [
+            "지하철역에",
+            "30분",
+            "많으므로"
+          ]
+        },
+        "feedback": {
+          "missing_chip": {
+            "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+            "de": "Setze noch die Karte „{chip}“ ein."
+          },
+          "missing_form": {
+            "ko": "이유 부분의 '{form}'를 확인하세요.",
+            "de": "Prüfe die Form „{form}“ im Grundteil."
+          }
+        }
+      },
+      "stage3": {
+        "id": "B-S3-3",
+        "instruction": {
+          "ko": "이유는 그대로, 뒤에 나의 생각을 쓰세요.",
+          "de": "Behalte den Grund und ergänze deine eigene Meinung."
+        },
+        "base": "출근 시간에는 사람이 많다",
+        "question": {
+          "ko": "어떻게 하는 것이 좋다고 생각해요?",
+          "de": "Was ist deiner Meinung nach am besten?"
+        },
+        "frame": "출근 시간에는 사람이 많다 ➜ ______(으)므로, 저는 ______.",
+        "open_answer": true,
+        "samples": [
+          "출근 시간에는 사람이 많으므로, 저는 자전거를 타는 것이 좋다고 생각합니다.",
+          "출근 시간에는 사람이 많으므로, 저는 집에서 일찍 나가려고 합니다."
+        ],
+        "check": {
+          "must_start_with": "출근 시간에는 사람이 많으므로",
+          "must_contain_any": [
+            "저는",
+            "제가"
+          ],
+          "opinion_patterns": [
+            "want",
+            "plan",
+            "think",
+            "think_good",
+            "past_action"
+          ],
+          "recommended_ending": "-(으)ㅂ니다/-습니다"
+        }
+      }
+    },
+    {
+      "id": "B-S4",
+      "source": [
+        "날씨가 춥습니다.",
+        "따뜻한 옷을 입으십시오."
+      ],
+      "de": "Es ist kalt. + Ziehen Sie bitte warme Kleidung an.",
+      "stage1": {
+        "id": "B-S4-1",
+        "instruction": {
+          "ko": "단어 타일을 순서대로 눌러 -(으)므로 문장을 만드세요.",
+          "de": "Tippe die Wortkarten der Reihe nach an und bilde einen Satz mit -(으)므로."
+        },
+        "answer": "날씨가 추우므로 따뜻한 옷을 입으십시오.",
+        "accepted": [
+          "날씨가 추우므로 따뜻한 옷을 입으십시오.",
+          "날씨가 추우므로, 따뜻한 옷을 입으십시오."
+        ],
+        "target_form": "추우므로",
+        "rule": "b_irreg",
+        "tiles": {
+          "tokens": [
+            "날씨가",
+            "추우므로",
+            "따뜻한",
+            "옷을",
+            "입으십시오."
+          ],
+          "distractors": [
+            "추워서",
+            "춥으므로"
+          ]
+        },
+        "check": {
+          "must_contain": [
+            "추우므로"
+          ],
+          "connector_errors": true
+        }
+      },
+      "stage2": {
+        "id": "B-S4-2",
+        "instruction": {
+          "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+          "de": "Setze die Wortkarten ein. Die Karte „wie“ ist freiwillig."
+        },
+        "chips": [
+          {
+            "type_ko": "언제",
+            "type_de": "wann",
+            "text": "오늘 아침에는"
+          },
+          {
+            "type_ko": "언제",
+            "type_de": "wann",
+            "text": "밖에 나갈 때"
+          }
+        ],
+        "optional_chip": {
+          "type_ko": "어떻게",
+          "type_de": "wie",
+          "text": "꼭",
+          "optional": true
+        },
+        "answer": "오늘 아침에는 날씨가 추우므로 밖에 나갈 때 따뜻한 옷을 입으십시오.",
+        "accepted": [
+          "오늘 아침에는 날씨가 추우므로 밖에 나갈 때 따뜻한 옷을 입으십시오."
+        ],
+        "accepted_with_optional": [
+          "오늘 아침에는 날씨가 추우므로 밖에 나갈 때 따뜻한 옷을 꼭 입으십시오.",
+          "오늘 아침에는 날씨가 추우므로 밖에 나갈 때 꼭 따뜻한 옷을 입으십시오."
+        ],
+        "check": {
+          "must_contain": [
+            "오늘 아침에는",
+            "밖에 나갈 때",
+            "추우므로"
+          ]
+        },
+        "feedback": {
+          "missing_chip": {
+            "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+            "de": "Setze noch die Karte „{chip}“ ein."
+          },
+          "missing_form": {
+            "ko": "이유 부분의 '{form}'를 확인하세요.",
+            "de": "Prüfe die Form „{form}“ im Grundteil."
+          }
+        }
+      },
+      "stage3": {
+        "id": "B-S4-3",
+        "instruction": {
+          "ko": "이유는 그대로, 뒤에 나의 생각을 쓰세요.",
+          "de": "Behalte den Grund und ergänze deine eigene Meinung."
+        },
+        "base": "날씨가 춥다",
+        "question": {
+          "ko": "추운 날, 무엇을 먹거나 하고 싶어요? (호떡? 어묵?)",
+          "de": "Was möchtest du an kalten Tagen essen oder tun?"
+        },
+        "frame": "날씨가 춥다 ➜ ______(으)므로, 저는 ______.",
+        "open_answer": true,
+        "samples": [
+          "날씨가 추우므로, 저는 길에서 파는 따뜻한 호떡을 먹고 싶습니다.",
+          "날씨가 추우므로, 저는 오늘 집에서 쉬려고 합니다."
+        ],
+        "check": {
+          "must_start_with": "날씨가 추우므로",
+          "must_contain_any": [
+            "저는",
+            "제가"
+          ],
+          "opinion_patterns": [
+            "want",
+            "plan",
+            "think",
+            "think_good",
+            "past_action"
+          ],
+          "recommended_ending": "-(으)ㅂ니다/-습니다"
+        }
+      }
+    },
+    {
+      "id": "B-S5",
+      "source": [
+        "이곳은 금연 구역입니다.",
+        "담배를 피우면 안 됩니다."
+      ],
+      "de": "Dies ist ein Nichtraucherbereich. + Hier darf man nicht rauchen.",
+      "stage1": {
+        "id": "B-S5-1",
+        "instruction": {
+          "ko": "단어 타일을 순서대로 눌러 -(으)므로 문장을 만드세요.",
+          "de": "Tippe die Wortkarten der Reihe nach an und bilde einen Satz mit -(으)므로."
+        },
+        "answer": "이곳은 금연 구역이므로 담배를 피우면 안 됩니다.",
+        "accepted": [
+          "이곳은 금연 구역이므로 담배를 피우면 안 됩니다.",
+          "이곳은 금연 구역이므로, 담배를 피우면 안 됩니다."
+        ],
+        "target_form": "금연 구역이므로",
+        "rule": "noun",
+        "tiles": {
+          "tokens": [
+            "이곳은",
+            "금연",
+            "구역이므로",
+            "담배를",
+            "피우면",
+            "안",
+            "됩니다."
+          ],
+          "distractors": [
+            "구역이라서",
+            "구역므로"
+          ]
+        },
+        "check": {
+          "must_contain": [
+            "금연 구역이므로"
+          ],
+          "connector_errors": true
+        }
+      },
+      "stage2": {
+        "id": "B-S5-2",
+        "instruction": {
+          "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+          "de": "Setze die Wortkarten ein. Die Karte „wie“ ist freiwillig."
+        },
+        "chips": [
+          {
+            "type_ko": "누가",
+            "type_de": "wer",
+            "text": "누구든지"
+          },
+          {
+            "type_ko": "얼마나",
+            "type_de": "wie lange",
+            "text": "24시간"
+          }
+        ],
+        "optional_chip": {
+          "type_ko": "어떻게",
+          "type_de": "wie",
+          "text": "절대로",
+          "optional": true
+        },
+        "answer": "이곳은 금연 구역이므로 누구든지 24시간 담배를 피우면 안 됩니다.",
+        "accepted": [
+          "이곳은 금연 구역이므로 누구든지 24시간 담배를 피우면 안 됩니다."
+        ],
+        "accepted_with_optional": [
+          "이곳은 금연 구역이므로 누구든지 24시간 절대로 담배를 피우면 안 됩니다.",
+          "이곳은 금연 구역이므로 누구든지 절대로 담배를 24시간 피우면 안 됩니다."
+        ],
+        "check": {
+          "must_contain": [
+            "누구든지",
+            "24시간",
+            "금연 구역이므로"
+          ]
+        },
+        "feedback": {
+          "missing_chip": {
+            "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+            "de": "Setze noch die Karte „{chip}“ ein."
+          },
+          "missing_form": {
+            "ko": "이유 부분의 '{form}'를 확인하세요.",
+            "de": "Prüfe die Form „{form}“ im Grundteil."
+          }
+        }
+      },
+      "stage3": {
+        "id": "B-S5-3",
+        "instruction": {
+          "ko": "이유는 그대로, 뒤에 나의 생각을 쓰세요.",
+          "de": "Behalte den Grund und ergänze deine eigene Meinung."
+        },
+        "base": "이곳은 금연 구역이다",
+        "question": {
+          "ko": "이 규칙, 어떻게 생각해요? 독일은요?",
+          "de": "Was hältst du von dieser Regel? Und in Deutschland?"
+        },
+        "frame": "이곳은 금연 구역이다 ➜ ______(으)므로, 저는 ______.",
+        "open_answer": true,
+        "samples": [
+          "이곳은 금연 구역이므로, 저는 아이들이 안심하고 놀 수 있어서 좋다고 생각합니다.",
+          "이곳은 금연 구역이므로, 저는 독일보다 규칙이 더 엄격하다고 생각합니다."
+        ],
+        "check": {
+          "must_start_with": "이곳은 금연 구역이므로",
+          "must_contain_any": [
+            "저는",
+            "제가"
+          ],
+          "opinion_patterns": [
+            "want",
+            "plan",
+            "think",
+            "think_good",
+            "past_action"
+          ],
+          "recommended_ending": "-(으)ㅂ니다/-습니다"
+        }
+      }
+    },
+    {
+      "id": "B-S6",
+      "source": [
+        "한국 식당에서 반찬은 무료입니다.",
+        "더 달라고 할 수 있습니다."
+      ],
+      "de": "In koreanischen Restaurants sind Beilagen kostenlos. + Man kann um mehr bitten.",
+      "stage1": {
+        "id": "B-S6-1",
+        "instruction": {
+          "ko": "단어 타일을 순서대로 눌러 -(으)므로 문장을 만드세요.",
+          "de": "Tippe die Wortkarten der Reihe nach an und bilde einen Satz mit -(으)므로."
+        },
+        "answer": "한국 식당에서 반찬은 무료이므로 더 달라고 할 수 있습니다.",
+        "accepted": [
+          "한국 식당에서 반찬은 무료이므로 더 달라고 할 수 있습니다.",
+          "한국 식당에서 반찬은 무료이므로, 더 달라고 할 수 있습니다."
+        ],
+        "target_form": "무료이므로",
+        "rule": "noun",
+        "tiles": {
+          "tokens": [
+            "한국",
+            "식당에서",
+            "반찬은",
+            "무료이므로",
+            "더",
+            "달라고",
+            "할",
+            "수",
+            "있습니다."
+          ],
+          "distractors": [
+            "무료라서",
+            "무료므로"
+          ]
+        },
+        "check": {
+          "must_contain": [
+            "무료이므로"
+          ],
+          "connector_errors": true
+        }
+      },
+      "stage2": {
+        "id": "B-S6-2",
+        "instruction": {
+          "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+          "de": "Setze die Wortkarten ein. Die Karte „wie“ ist freiwillig."
+        },
+        "chips": [
+          {
+            "type_ko": "무엇",
+            "type_de": "was",
+            "text": "김치나 나물 같은"
+          },
+          {
+            "type_ko": "어떻게",
+            "type_de": "wie",
+            "text": "편하게"
+          }
+        ],
+        "optional_chip": {
+          "type_ko": "얼마나",
+          "type_de": "wie viel",
+          "text": "얼마든지",
+          "optional": true
+        },
+        "answer": "한국 식당에서 김치나 나물 같은 반찬은 무료이므로 편하게 더 달라고 할 수 있습니다.",
+        "accepted": [
+          "한국 식당에서 김치나 나물 같은 반찬은 무료이므로 편하게 더 달라고 할 수 있습니다."
+        ],
+        "accepted_with_optional": [
+          "한국 식당에서 김치나 나물 같은 반찬은 무료이므로 편하게 얼마든지 더 달라고 할 수 있습니다.",
+          "한국 식당에서 김치나 나물 같은 반찬은 무료이므로 얼마든지 편하게 더 달라고 할 수 있습니다."
+        ],
+        "check": {
+          "must_contain": [
+            "김치나 나물 같은",
+            "편하게",
+            "무료이므로"
+          ]
+        },
+        "feedback": {
+          "missing_chip": {
+            "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+            "de": "Setze noch die Karte „{chip}“ ein."
+          },
+          "missing_form": {
+            "ko": "이유 부분의 '{form}'를 확인하세요.",
+            "de": "Prüfe die Form „{form}“ im Grundteil."
+          }
+        }
+      },
+      "stage3": {
+        "id": "B-S6-3",
+        "instruction": {
+          "ko": "이유는 그대로, 뒤에 나의 생각을 쓰세요.",
+          "de": "Behalte den Grund und ergänze deine eigene Meinung."
+        },
+        "base": "한국 식당에서 반찬은 무료이다",
+        "question": {
+          "ko": "이 문화를 어떻게 생각해요? 독일 식당과 달라요?",
+          "de": "Wie findest du das? Anders als in Deutschland?"
+        },
+        "frame": "한국 식당에서 반찬은 무료이다 ➜ ______(으)므로, 저는 ______.",
+        "open_answer": true,
+        "samples": [
+          "한국 식당에서 반찬은 무료이므로, 저는 이 문화에서 한국의 정을 느낄 수 있다고 생각합니다.",
+          "한국 식당에서 반찬은 무료이므로, 저는 독일 친구들에게 이 문화를 소개하고 싶습니다."
+        ],
+        "check": {
+          "must_start_with": "한국 식당에서 반찬은 무료이므로",
+          "must_contain_any": [
+            "저는",
+            "제가"
+          ],
+          "opinion_patterns": [
+            "want",
+            "plan",
+            "think",
+            "think_good",
+            "past_action"
+          ],
+          "recommended_ending": "-(으)ㅂ니다/-습니다"
+        },
+        "culture_note": {
+          "ko": "정(情): 사람 사이의 따뜻한 마음, 나눔",
+          "de": "정 (jeong): Herzlichkeit, Verbundenheit, Teilen"
+        }
+      }
+    },
+    {
+      "id": "B-S7",
+      "source": [
+        "저는 서울에 삽니다.",
+        "지하철을 자주 탑니다."
+      ],
+      "de": "Ich wohne in Seoul. + Ich fahre oft U-Bahn.",
+      "stage1": {
+        "id": "B-S7-1",
+        "instruction": {
+          "ko": "단어 타일을 순서대로 눌러 -(으)므로 문장을 만드세요.",
+          "de": "Tippe die Wortkarten der Reihe nach an und bilde einen Satz mit -(으)므로."
+        },
+        "answer": "저는 서울에 살므로 지하철을 자주 탑니다.",
+        "accepted": [
+          "저는 서울에 살므로 지하철을 자주 탑니다.",
+          "저는 서울에 살므로, 지하철을 자주 탑니다."
+        ],
+        "target_form": "살므로",
+        "rule": "rieul",
+        "tiles": {
+          "tokens": [
+            "저는",
+            "서울에",
+            "살므로",
+            "지하철을",
+            "자주",
+            "탑니다."
+          ],
+          "distractors": [
+            "살아서",
+            "살으므로"
+          ]
+        },
+        "check": {
+          "must_contain": [
+            "살므로"
+          ],
+          "connector_errors": true
+        }
+      },
+      "stage2": {
+        "id": "B-S7-2",
+        "instruction": {
+          "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+          "de": "Setze die Wortkarten ein. Die Karte „wie“ ist freiwillig."
+        },
+        "chips": [
+          {
+            "type_ko": "얼마나",
+            "type_de": "wie lange",
+            "text": "2년째"
+          },
+          {
+            "type_ko": "언제",
+            "type_de": "wann",
+            "text": "출근할 때"
+          }
+        ],
+        "optional_chip": {
+          "type_ko": "어떻게",
+          "type_de": "wie",
+          "text": "버스 대신",
+          "optional": true
+        },
+        "answer": "저는 2년째 서울에 살므로 출근할 때 지하철을 자주 탑니다.",
+        "accepted": [
+          "저는 2년째 서울에 살므로 출근할 때 지하철을 자주 탑니다.",
+          "저는 서울에 2년째 살므로 출근할 때 지하철을 자주 탑니다."
+        ],
+        "accepted_with_optional": [
+          "저는 2년째 서울에 살므로 출근할 때 버스 대신 지하철을 자주 탑니다."
+        ],
+        "check": {
+          "must_contain": [
+            "2년째",
+            "출근할 때",
+            "살므로"
+          ]
+        },
+        "feedback": {
+          "missing_chip": {
+            "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+            "de": "Setze noch die Karte „{chip}“ ein."
+          },
+          "missing_form": {
+            "ko": "이유 부분의 '{form}'를 확인하세요.",
+            "de": "Prüfe die Form „{form}“ im Grundteil."
+          }
+        }
+      },
+      "stage3": {
+        "id": "B-S7-3",
+        "instruction": {
+          "ko": "이유는 그대로, 뒤에 나의 생각을 쓰세요.",
+          "de": "Behalte den Grund und ergänze deine eigene Meinung."
+        },
+        "base": "저는 서울에 살다",
+        "question": {
+          "ko": "여러분 도시에서(또는 서울에서) 무엇을 해 보고 싶어요?",
+          "de": "Was möchtest du in deiner Stadt (oder in Seoul) ausprobieren?"
+        },
+        "frame": "저는 서울에 살다 ➜ ______(으)므로, 저는 ______.",
+        "open_answer": true,
+        "samples": [
+          "저는 서울에 살므로, 주말마다 새로운 동네의 맛집에 가 보고 싶습니다.",
+          "저는 서울에 살므로, 한국 친구를 더 많이 사귀고 싶습니다."
+        ],
+        "check": {
+          "must_start_with": "저는 서울에 살므로",
+          "must_contain_any": [
+            "저는",
+            "제가"
+          ],
+          "opinion_patterns": [
+            "want",
+            "plan",
+            "think",
+            "think_good",
+            "past_action"
+          ],
+          "recommended_ending": "-(으)ㅂ니다/-습니다"
+        }
+      }
+    },
+    {
+      "id": "B-S8",
+      "source": [
+        "어제 비가 많이 왔습니다.",
+        "축구 경기가 취소되었습니다."
+      ],
+      "de": "Gestern hat es stark geregnet. + Das Fußballspiel wurde abgesagt.",
+      "stage1": {
+        "id": "B-S8-1",
+        "instruction": {
+          "ko": "단어 타일을 순서대로 눌러 -(으)므로 문장을 만드세요.",
+          "de": "Tippe die Wortkarten der Reihe nach an und bilde einen Satz mit -(으)므로."
+        },
+        "answer": "어제 비가 많이 왔으므로 축구 경기가 취소되었습니다.",
+        "accepted": [
+          "어제 비가 많이 왔으므로 축구 경기가 취소되었습니다.",
+          "어제 비가 많이 왔으므로, 축구 경기가 취소되었습니다."
+        ],
+        "target_form": "왔으므로",
+        "rule": "past",
+        "tiles": {
+          "tokens": [
+            "어제",
+            "비가",
+            "많이",
+            "왔으므로",
+            "축구",
+            "경기가",
+            "취소되었습니다."
+          ],
+          "distractors": [
+            "와서",
+            "왔므로"
+          ]
+        },
+        "check": {
+          "must_contain": [
+            "왔으므로"
+          ],
+          "connector_errors": true
+        }
+      },
+      "stage2": {
+        "id": "B-S8-2",
+        "instruction": {
+          "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+          "de": "Setze die Wortkarten ein. Die Karte „wie“ ist freiwillig."
+        },
+        "chips": [
+          {
+            "type_ko": "언제",
+            "type_de": "wann",
+            "text": "오후 내내"
+          },
+          {
+            "type_ko": "어디",
+            "type_de": "wo",
+            "text": "학교 운동장의"
+          }
+        ],
+        "optional_chip": {
+          "type_ko": "어떻게",
+          "type_de": "wie",
+          "text": "갑자기",
+          "optional": true
+        },
+        "answer": "어제 오후 내내 비가 많이 왔으므로 학교 운동장의 축구 경기가 취소되었습니다.",
+        "accepted": [
+          "어제 오후 내내 비가 많이 왔으므로 학교 운동장의 축구 경기가 취소되었습니다."
+        ],
+        "accepted_with_optional": [
+          "어제 오후 내내 비가 많이 왔으므로 학교 운동장의 축구 경기가 갑자기 취소되었습니다."
+        ],
+        "check": {
+          "must_contain": [
+            "오후 내내",
+            "학교 운동장의",
+            "왔으므로"
+          ]
+        },
+        "feedback": {
+          "missing_chip": {
+            "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+            "de": "Setze noch die Karte „{chip}“ ein."
+          },
+          "missing_form": {
+            "ko": "이유 부분의 '{form}'를 확인하세요.",
+            "de": "Prüfe die Form „{form}“ im Grundteil."
+          }
+        }
+      },
+      "stage3": {
+        "id": "B-S8-3",
+        "instruction": {
+          "ko": "이유는 그대로, 뒤에 나의 생각을 쓰세요.",
+          "de": "Behalte den Grund und ergänze deine eigene Meinung."
+        },
+        "base": "어제 비가 많이 왔다",
+        "question": {
+          "ko": "한국에서는 비 오는 날 파전을 먹어요. 여러분은 그날 무엇을 했어요?",
+          "de": "In Korea isst man an Regentagen Pajeon. Was hast du an dem Tag gemacht?"
+        },
+        "frame": "어제 비가 많이 왔다 ➜ ______(으)므로, 저는 ______.",
+        "open_answer": true,
+        "samples": [
+          "어제 비가 많이 왔으므로, 저는 집에서 파전을 만들어 먹었습니다.",
+          "어제 비가 많이 왔으므로, 저는 카페에서 한국어를 공부했습니다."
+        ],
+        "check": {
+          "must_start_with": "어제 비가 많이 왔으므로",
+          "must_contain_any": [
+            "저는",
+            "제가"
+          ],
+          "opinion_patterns": [
+            "want",
+            "plan",
+            "think",
+            "think_good",
+            "past_action"
+          ],
+          "recommended_ending": "-(으)ㅂ니다/-습니다"
+        },
+        "culture_note": {
+          "ko": "비 오는 날에는 파전과 막걸리를 먹는 문화가 있어요.",
+          "de": "An Regentagen essen viele Koreaner Pajeon (Frühlingszwiebel-Pfannkuchen) mit Makgeolli."
+        }
+      }
+    }
+  ],
+  "feedback_levels": {
+    "correct": {
+      "ko": "정답이에요! 👏",
+      "de": "Richtig!"
+    },
+    "almost": {
+      "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+      "de": "Fast richtig – prüfe noch eine Stelle."
+    },
+    "retry": {
+      "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+      "de": "Schau dir die Regel an und versuch es noch einmal."
+    }
+  },
+  "ui": {
+    "check": {
+      "ko": "확인",
+      "de": "Prüfen"
+    },
+    "hint": {
+      "ko": "힌트",
+      "de": "Tipp"
+    },
+    "show_sample": {
+      "ko": "예시 보기",
+      "de": "Beispiel zeigen"
+    },
+    "next": {
+      "ko": "다음",
+      "de": "Weiter"
+    }
+  },
+  "ai_feedback_prompt": "당신은 독일어권 한국어 학습자(TOPIK 2급, A2)를 가르치는 튜터입니다. 학습자의 3단계 문장을 평가하세요. 기준: (1) 이유 부분 '{base}'가 -(으)므로 형태로 맞게 바뀌었는가 ('{form}') (2) 뒤에 '저는'으로 시작하는 학습자 자신의 생각·의견·계획이 있는가 (3) 격식체(-습니다)로 끝나는가. 질문: '{question}'. 학습자 답: '{user_answer}'. 칭찬 1문장 + 고칠 점 최대 1개 + 더 자연스러운 문장 1개를 한국어로 쓰고, 각 문장 뒤에 독일어 번역을 괄호로 붙이세요. 의견 내용 자체는 평가하지 마세요."
+}</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const V=D.vocab.filter(v=>!v.is_example), S=D.sentences, R=D.grammar.rules;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY='ys-eumeuro-basis-v2';
+const W3F_KEY='2af93d2d-e0e2-450e-9d96-04b6a16cd7e2'; // Web3Forms 접근 키 (공개해도 안전한 키)
+let st={view:0,vi:0,res:{},inp:{},att:{}};
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.res)st=Object.assign(st,s)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const norm=s=>String(s||'').trim().replace(/\s+/g,' ').replace(/[.!?。]+$/,'').replace(/므로,/g,'므로');
+const tight=s=>norm(s).replace(/[\s,]/g,'');
+const views=['어휘',...S.map((_,i)=>String(i+1)),'결과'];
+const fbBox=(lv,ko,de)=>`<div class="fb ${lv}" role="status">${esc(ko)}${de?`<span class="de">${esc(de)}</span>`:''}</div>`;
+const ruleFb=r=>[R[r].ko,R[r].de];
+const FL=D.feedback_levels;
+let sample=null;
+function remoteSample(){
+  const post=async msgs=>{const r=await fetch('/api/ai',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({messages:msgs})});
+    if(r.status===429)throw {code:'rate_limited'};if(!r.ok)throw {code:'error'};return r.json()};
+  const f=async(input,opts)=>{const msgs=typeof input==='string'?[{role:'user',content:input}]:input;const {text}=await post(msgs);if(opts&&opts.onText)opts.onText({text});return {text}};
+  f.json=async p=>{const {text}=await post([{role:'user',content:p}]);const m=String(text).match(/\{[\s\S]*\}/);return JSON.parse(m?m[0]:text)};
+  return f}
+const enableAI=x=>{sample=x;if(x)document.getElementById('tbtn').style.display='block';render()};
+if(window.claude&&claude.use)claude.use('sample').then(enableAI).catch(()=>{});
+else fetch('/api/ai').then(r=>r.ok?r.json():null).then(j=>{if(j&&j.ok)enableAI(remoteSample())}).catch(()=>{});
+const askBtn=n=>sample?`<button class="btn ghost ask" data-act="ask" data-st="${n}">🤖 AI 튜터 YS에게 물어보기 · Tutor fragen</button>`:'';
+const PERSONA='당신은 "AI 튜터 YS"입니다. "차곡차곡 한국어 노트"의 튜터 YS 스타일로, 독일어권 한국어 학습자(TOPIK 2급, A2)에게 -(으)므로를 가르칩니다. 따뜻하고 짧게, 쉬운 한국어로 답하고 각 문장 뒤에 독일어 번역을 괄호로 붙이세요. 학습자가 독일어로 물으면 독일어로 설명하고 한국어 예문을 주세요. 5문장 이내로 답하세요. 연습 문제의 정답은 바로 말하지 말고 먼저 힌트를 주세요. 학습자가 두 번 이상 요청하면 정답을 알려 줘도 됩니다. 이 워크북 범위(-(으)므로, 문장 확장, 한국 문화)를 벗어난 질문에는 짧게 답하고 학습으로 돌아오게 하세요. 마크다운 기호(*, #)는 쓰지 마세요.';
+function ctx(){
+  const v=st.view;
+  if(v===0){const w=V[st.vi];return `어휘 바꾸기. 단어 '${w.word}'를 -(으)므로로 바꾸기 (정답: ${w.answer}). 학습자 입력: '${st.inp[w.id]||''}'.`}
+  if(v<=S.length){const s=S[v-1];return `문장 확장 ${v}번. 원래 문장: '${s.source.join(' + ')}'. 1단계(단어 타일 배열) 정답: '${s.stage1.answer}', 틀린 형태 타일: ${s.stage1.tiles.distractors.join(', ')}. 2단계 단어 카드: ${s.stage2.chips.map(c=>c.text).join(', ')}, 2단계 정답: '${s.stage2.answer}' (선택 카드 '${s.stage2.optional_chip?s.stage2.optional_chip.text:''}' 포함 예: '${(s.stage2.accepted_with_optional||[''])[0]}'). 3단계 질문: '${s.stage3.question.ko}' (이유 '${s.stage3.base}' + 나의 생각, 정답 없음). 학습자 입력 - 1단계: '${st.inp[s.id+'-1']||''}', 2단계: '${st.inp[s.id+'-2']||''}', 3단계: '${st.inp[s.id+'-3']||''}'.`}
+  return '결과 페이지.'}
+
+
+function nav(){
+  const done=i=>i===0?V.every(v=>st.res[v.id]):i<=S.length?['1','2','3'].every(k=>st.res[S[i-1].id+'-'+k]):false;
+  document.getElementById('nav').innerHTML=views.map((v,i)=>`<button data-go="${i}" class="${i===st.view?'on':''} ${done(i)?'done':''}" aria-label="${i===0?'어휘':i<=S.length?'문장 '+v:'결과'}">${i===0?'A 어휘':i<=S.length?'B'+v:'결과'}</button>`).join('');
+  const on=document.querySelector('nav .on');if(on)on.scrollIntoView({inline:'center',block:'nearest'});
+}
+
+function vocabView(){
+  const v=V[st.vi], r=st.res[v.id], fb=st.inp['fb_'+v.id]||'';
+  const n=V.filter(x=>st.res[x.id]).length;
+  return `<div class="card"><div class="kick">A · 어휘 바꾸기 · Wörter umformen</div>
+  <div class="tip">예: 가다 → 가므로 · ${n} / ${V.length} 완료</div>
+  <div class="prog"><i style="width:${n/V.length*100}%"></i></div>
+  <div class="word">${esc(v.word)}</div><div class="de">${esc(v.de)}</div>
+  <div style="margin-top:12px"><label for="vin" class="ins">-(으)므로 형태로 바꾸세요 · <span class="de">Forme mit -(으)므로 um.</span></label>
+  <input type="text" id="vin" autocomplete="off" value="${esc(st.inp[v.id]||'')}" placeholder="${esc(v.word.replace(/다$/,''))}…"></div>
+  <div class="row"><button class="btn" data-act="vcheck">${D.ui.check.ko} · ${D.ui.check.de}</button>
+  ${(st.att[v.id]||0)>=2&&!r?`<button class="btn ghost" data-act="vshow">정답 보기 · Lösung</button>`:''}</div>
+  ${fb}
+  <div class="foot" style="margin-top:16px"><button class="btn ghost" data-act="vprev" ${st.vi===0?'disabled':''}>← 이전</button>
+  <button class="btn coral" data-act="vnext">${st.vi===V.length-1?'문장 확장으로 →':'다음 →'}</button></div></div>`;
+}
+
+function hash(t){let h=7;for(const c of t)h=(h*31+c.charCodeAt(0))>>>0;return h}
+function pool(s){const id=s.id+'-1';st.pool=st.pool||{};st.placed=st.placed||{};
+  if(!st.pool[id]){const a=[...s.stage1.tiles.tokens,...s.stage1.tiles.distractors];let h=hash(id);
+    for(let i=a.length-1;i>0;i--){h=(h*1103515245+12345)>>>0;const j=h%(i+1);[a[i],a[j]]=[a[j],a[i]]}
+    st.pool[id]=a}
+  if(!st.placed[id])st.placed[id]=[];return [st.pool[id],st.placed[id]]}
+function tileUI(s){const id=s.id+'-1',[p,pl]=pool(s),done=st.res[id];
+  return `<div class="build ${st.res[id]==='ok'?'ok':''}" aria-label="내 문장">${pl.length?pl.map((k,n)=>`<button class="tile" data-rm="${n}" aria-label="${esc(p[k])} (←/→ 키로 이동)" ${done?'disabled':''}>${esc(p[k])}</button>`).join(''):'<span class="ph">아래 단어를 순서대로 누르세요 · Tippe die Wörter unten an</span>'}</div>
+  ${done?'':`<div class="pool">${p.map((w,k)=>`<button class="tile ${pl.includes(k)?'gone':''}" data-tile="${k}" ${done?'disabled':''}>${esc(w)}</button>`).join('')}</div>`}`}
+function sentView(i){
+  const s=S[i], id=s.id, r1=st.res[id+'-1'], r2=st.res[id+'-2'], r3=st.res[id+'-3'];
+  const st2=s.stage2, st3=s.stage3;
+  const i2=st.inp[id+'-2']??(r1?s.stage1.answer:'');
+  const used=c=>tight(i2).includes(tight(c));
+  return `<div class="card"><div class="kick">B · 문장 확장 ${i+1} / ${S.length}</div>
+  <div class="src">${esc(s.source[0])}<span class="plus">+</span>${esc(s.source[1])}</div><div class="de">${esc(s.de)}</div></div>
+
+  <div class="card stage"><div><span class="tag">1단계</span><b>두 문장 잇기</b></div>
+  <p class="ins">${esc(s.stage1.instruction.ko)} <span class="de">${esc(s.stage1.instruction.de)} Tippe eine gelegte Karte an, um sie zurückzulegen, oder ziehe sie an eine andere Stelle.</span><br><span class="tip">놓은 단어를 누르면 되돌아가고, 끌면 자리를 옮길 수 있어요.</span></p>
+  ${tileUI(s)}
+  <div class="row"><button class="btn" data-act="c1">${D.ui.check.ko}</button><button class="btn ghost" data-act="clr1">다시 · Zurücksetzen</button>${(st.att[id+'-1']||0)>=2&&!r1?`<button class="btn ghost" data-act="s1">정답 보기</button>`:''}</div>
+  ${st.inp['fb_'+id+'-1']||''}</div>
+
+  <div class="card stage s2 ${r1?'':'lock'}"><div><span class="tag">2단계</span><b>단어 카드 넣기</b></div>
+  <p class="ins">${esc(st2.instruction.ko)} <span class="de">카드를 누르면 커서 위치에 들어가요 · Tippe eine Karte, sie wird an der Cursorposition eingefügt.</span></p>
+  <div class="row" style="margin:0 0 10px">${[...st2.chips,...(st2.optional_chip?[st2.optional_chip]:[])].map((c,k)=>`<button class="chip ${c.optional?'opt':''} ${used(c.text)?'used':''}" data-chip="${k}" ${r1?'':'disabled'}><b>${esc(c.type_ko)}${c.optional?' · 선택':''}</b>${esc(c.text)}</button>`).join('')}</div>
+  <textarea id="t2" aria-label="2단계 답" ${r1?'':'disabled'}>${esc(i2)}</textarea>
+  <div class="row"><button class="btn" data-act="c2" ${r1?'':'disabled'}>${D.ui.check.ko}</button>${(st.att[id+'-2']||0)>=2&&!r2?`<button class="btn ghost" data-act="s2">정답 보기</button>`:''}</div>
+  ${st.inp['fb_'+id+'-2']||''}</div>
+
+  <div class="card stage s3 ${r2?'':'lock'}"><div><span class="tag">3단계</span><b>이유 + 나의 생각</b></div>
+  <p class="ins">${esc(st3.instruction.ko)} <span class="de">${esc(st3.instruction.de)}</span></p>
+  <div class="q">💭 ${esc(st3.question.ko)}</div><div class="de">${esc(st3.question.de)}</div>
+  ${st3.culture_note?`<div class="cult">🇰🇷 ${esc(st3.culture_note.ko)}<br><span class="de">${esc(st3.culture_note.de)}</span></div>`:''}
+  <div class="fix3"><span class="pre">${esc(pre3(s))}</span>
+  <textarea id="t3" aria-label="3단계 나의 생각" ${r2?'':'disabled'} placeholder="나의 생각을 이어 쓰세요 …">${esc(st.inp[id+'-3']||'')}</textarea></div>
+  <div class="row"><button class="btn" data-act="c3" ${r2?'':'disabled'}>${D.ui.check.ko}</button><button class="btn ghost" data-act="ex3" ${r2?'':'disabled'}>${D.ui.show_sample.ko} · ${D.ui.show_sample.de}</button></div>
+  ${st.inp['fb_'+id+'-3']||''}${st.inp['ex_'+id]?`<div class="ans">예시 · Beispiel:<br>${st3.samples.map(esc).join('<br>')}</div>`:''}</div>
+
+  <div class="foot"><button class="btn ghost" data-go="${i}">← 이전</button><button class="btn coral" data-go="${i+2}">${i===S.length-1?'결과 보기 →':'다음 문장 →'}</button></div>`;
+}
+
+function doneView(){
+  const c=(ids)=>ids.filter(x=>st.res[x]==='ok').length;
+  const rows=[['A 어휘 바꾸기','Wörter umformen',c(V.map(v=>v.id)),V.length],
+   ['1단계 두 문장 잇기','Sätze verbinden',c(S.map(s=>s.id+'-1')),S.length],
+   ['2단계 단어 카드 넣기','Wortkarten einsetzen',c(S.map(s=>s.id+'-2')),S.length],
+   ['3단계 나의 생각 쓰기 (AI 확인)','Eigene Meinung (KI-geprüft)',c(S.map(s=>s.id+'-3')),S.length]];
+  return `<div class="card"><div class="kick">결과 · Ergebnis</div><h2 class="title">오늘의 연습 결과</h2>
+  <p class="tip">‘정답 보기’로 확인한 문제는 점수에 들어가지 않아요. · Mit „Lösung“ angezeigte Aufgaben zählen nicht.</p>
+  <div class="bars">${rows.map(r=>`<div><div class="lab"><span>${r[0]} <span class="de">${r[1]}</span></span><b>${r[2]} / ${r[3]}</b></div><div class="prog"><i style="width:${r[2]/r[3]*100}%"></i></div></div>`).join('')}</div></div>
+  <div class="card"><h3 class="title" style="font-size:20px">스스로 점검 · Selbstcheck</h3><ul class="check">
+  <li>□ 받침에 맞게 -므로 / -으므로 / 이므로를 쓸 수 있다</li><li>□ 두 문장을 한 문장으로 이을 수 있다</li><li>□ 단어 카드로 언제·어디·얼마나를 더할 수 있다</li><li>□ 이유 뒤에 나의 생각을 쓸 수 있다</li></ul></div>
+  ${fbCard()}
+  <div class="card"><h3 class="title" style="font-size:20px">이어서 읽기 · Weiterlesen</h3>
+  <p><a href="${esc(D.meta.links.grammar_post)}" target="_blank" rel="noopener">블로그 문법 글: -(으)므로</a><br>
+  <a href="${esc(D.meta.links.culture_post)}" target="_blank" rel="noopener">한국문화 읽기 #23 · 버스에서 내릴 때 카드를 한 번 더 찍는 이유</a></p>
+  <div class="row"><button class="btn ghost" data-act="reset">처음부터 다시 · Neu starten</button></div></div>`;
+}
+
+function fbCard(){
+  const sent=st.fbSent, r=st.fbRate||0;
+  if(sent)return `<div class="card"><h3 class="title" style="font-size:20px">고마워요! 💛</h3><p>보내 주신 의견은 다음 자료를 만드는 데 꼭 참고할게요.<br><span class="de">Danke! Deine Meinung hilft mir sehr bei den nächsten Materialien.</span></p></div>`;
+  return `<div class="card"><h3 class="title" style="font-size:20px">전체적으로 어땠어요? · Wie war's?</h3>
+  <p class="tip">짧은 한 줄도 큰 도움이 돼요. · Schon ein kurzer Satz hilft mir sehr.</p>
+  <div class="stars" role="radiogroup" aria-label="별점">${[1,2,3,4,5].map(n=>`<button data-rate="${n}" class="${n<=r?'on':''}" aria-label="${n}점">${n<=r?'★':'☆'}</button>`).join('')}</div>
+  <textarea id="fbtxt" aria-label="의견" placeholder="느낀 점, 어려웠던 점, 바라는 점… · Was hat dir gefallen? Was war schwierig?">${esc(st.fbTxt||'')}</textarea>
+  <input class="hp" type="checkbox" id="fbbot" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <div class="row"><button class="btn coral" data-act="fbsend" ${st.fbBusy?'disabled':''}>${st.fbBusy?'보내는 중… · Wird gesendet…':'의견 보내기 · Senden'}</button></div>
+  ${st.fbErr?fbBox('retry',st.fbErr,'Senden fehlgeschlagen – bitte später erneut versuchen.'):''}</div>`}
+async function sendFeedback(){
+  const txt=(document.getElementById('fbtxt').value||'').trim(), r=st.fbRate||0;
+  st.fbTxt=txt;
+  if(!txt&&!r){st.fbErr='별점이나 의견을 하나라도 남겨 주세요. (Bitte Sterne oder einen Satz)';render();return}
+  if(document.getElementById('fbbot').checked)return;
+  const c=ids=>ids.filter(x=>st.res[x]==='ok').length;
+  const score=`어휘 ${c(V.map(v=>v.id))}/${V.length} · 1단계 ${c(S.map(s=>s.id+'-1'))}/${S.length} · 2단계 ${c(S.map(s=>s.id+'-2'))}/${S.length} · 3단계 ${c(S.map(s=>s.id+'-3'))}/${S.length}`;
+  st.fbBusy=true;st.fbErr='';render();
+  try{
+    const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+      body:JSON.stringify({access_key:W3F_KEY,subject:`[-(으)므로 웹앱] 학습자 의견 ${r?'★'.repeat(r):''}`,from_name:'차곡차곡 한국어 노트 웹앱',
+        별점:r?`${r} / 5`:'-',의견:txt||'-',연습결과:score,botcheck:false})});
+    const j=await res.json().catch(()=>({}));
+    if(!res.ok||j.success===false)throw 0;
+    st.fbSent=true;
+  }catch(e){st.fbErr='지금은 보낼 수 없어요. 잠시 후 다시 시도해 주세요.'}
+  st.fbBusy=false;render();
+}
+let drag=null,dragJustEnded=false;
+function moveTile(s,from,to){const [p,pl]=pool(s);if(to<0||to>=pl.length||from===to)return;const [k]=pl.splice(from,1);pl.splice(to,0,k);st.inp[s.id+'-1']=pl.map(x=>p[x]).join(' ');delete st.inp['fb_'+s.id+'-1'];render()}
+function dropIndex(x,y){
+  const tiles=[...document.querySelectorAll('.build .tile')].filter(el=>el!==drag.el);
+  tiles.forEach(el=>el.classList.remove('ins-before','ins-after'));
+  let idx=tiles.length,mark=null,after=false;
+  for(let i=0;i<tiles.length;i++){const r=tiles[i].getBoundingClientRect();
+    if(y<r.top-4){idx=i;mark=tiles[i];break}
+    if(y<=r.bottom+4&&x<r.left+r.width/2){idx=i;mark=tiles[i];break}}
+  if(!mark&&tiles.length){mark=tiles[tiles.length-1];after=true}
+  if(mark)mark.classList.add(after?'ins-after':'ins-before');
+  return idx}
+document.addEventListener('pointerdown',e=>{
+  const el=e.target.closest('.build .tile');if(!el||el.disabled)return;
+  drag={el,from:+el.dataset.rm,x:e.clientX,y:e.clientY,moved:false,to:null};el.setPointerCapture(e.pointerId)});
+document.addEventListener('pointermove',e=>{
+  if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+  if(!drag.moved&&Math.hypot(dx,dy)<6)return;
+  drag.moved=true;drag.el.classList.add('drag');drag.el.style.transform=`translate(${dx}px,${dy}px)`;
+  drag.to=dropIndex(e.clientX,e.clientY)});
+function endDrag(){
+  if(!drag)return;const d=drag;drag=null;
+  if(!d.moved)return;
+  dragJustEnded=true;setTimeout(()=>{dragJustEnded=false},300);
+  const s=S[st.view-1];moveTile(s,d.from,d.to==null?d.from:d.to)}
+document.addEventListener('pointerup',endDrag);
+document.addEventListener('pointercancel',()=>{if(drag){drag.el.style.transform='';drag.el.classList.remove('drag');drag=null;render()}});
+document.addEventListener('keydown',e=>{const el=e.target.closest&&e.target.closest('.build .tile');if(!el||(e.key!=='ArrowLeft'&&e.key!=='ArrowRight'))return;
+  e.preventDefault();const s=S[st.view-1],n=+el.dataset.rm,to=n+(e.key==='ArrowLeft'?-1:1);moveTile(s,n,to);
+  const t=document.querySelector(`.build .tile[data-rm="${Math.max(0,to)}"]`);if(t)t.focus()});
+function render(){
+  nav();
+  requestAnimationFrame(indent3);
+  const v=st.view, app=document.getElementById('app');
+  app.innerHTML=v===0?vocabView():v<=S.length?sentView(v-1):doneView();
+  save();
+}
+
+function attempt(id){st.att[id]=(st.att[id]||0)+1}
+
+function checkVocab(){
+  const v=V[st.vi], val=document.getElementById('vin').value; st.inp[v.id]=val;
+  let html;
+  if(v.accepted.some(a=>tight(a)===tight(val))){st.res[v.id]='ok';html=fbBox('ok',FL.correct.ko,FL.correct.de)}
+  else{attempt(v.id);const [ko,de]=ruleFb(v.rule);
+    const known=(v.common_errors||[]).some(e=>tight(e.input)===tight(val));
+    html=fbBox(known?'almost':'retry',(known?'자주 하는 실수예요. ':'')+ko,de)}
+  st.inp['fb_'+v.id]=html; render(); document.getElementById('vin').focus();
+}
+
+function check1(s){
+  const id=s.id+'-1', c=s.stage1, [p,pl]=pool(s), built=pl.map(k=>p[k]), val=built.join(' '); st.inp[id]=val;
+  let html;
+  if(!built.length)html=fbBox('retry','단어를 눌러 문장을 만들어 보세요.','Tippe die Wörter an, um einen Satz zu bilden.');
+  else if(c.accepted.some(a=>tight(a)===tight(val))){st.res[id]='ok';html=fbBox('ok',FL.correct.ko,FL.correct.de)}
+  else{attempt(id);
+    const bad=built.find(w=>c.tiles.distractors.includes(w));
+    if(bad){const ce=D.connector_errors.find(e=>new RegExp(e.pattern).test(bad));
+      if(ce&&/(서)$/.test(bad))html=fbBox('retry',`‘${bad}’ → `+ce.ko,ce.de);
+      else{const [ko,de]=ruleFb(c.rule);html=fbBox('retry',`‘${bad}’는 틀린 형태예요. `+ko,`„${bad}“ ist keine richtige Form. `+de)}}
+    else if(built.length<c.tiles.tokens.length)html=fbBox('almost','좋아요! 아직 남은 단어가 있어요.','Gut! Es fehlen noch Wörter.');
+    else html=fbBox('almost','-(으)므로 형태는 맞아요! 단어 순서를 다시 확인해 보세요.','Die Form stimmt! Prüfe noch die Reihenfolge der Wörter.');
+    html+=askBtn(1)}
+  st.inp['fb_'+id]=html; render();
+}
+
+function check2(s){
+  const id=s.id+'-2', val=document.getElementById('t2').value; st.inp[id]=val; const c=s.stage2;
+  let html;
+  const opt=c.optional_chip?c.optional_chip.text:'';
+  if((c.accepted_with_optional||[]).some(a=>tight(a)===tight(val))){st.res[id]='ok';html=fbBox('ok','정답이에요! ‘어떻게’ 카드까지 넣어서 문장이 더 풍부해졌어요. 👏','Richtig! Mit der „wie“-Karte ist dein Satz noch lebendiger.')}
+  else if(c.accepted.some(a=>tight(a)===tight(val))){st.res[id]='ok';html=fbBox('ok',FL.correct.ko+(opt?` 다음에는 ‘${opt}’ 카드도 넣어 보세요.`:''),FL.correct.de+(opt?` Probier auch die Karte „${opt}“.`:''))}
+  else{attempt(id);
+    const miss=c.chips.map(x=>x.text).filter(t=>!tight(val).includes(tight(t)));
+    if(miss.length)html=fbBox('retry',c.feedback.missing_chip.ko.replace('{chip}',miss[0]),c.feedback.missing_chip.de.replace('{chip}',miss[0]));
+    else if(!tight(val).includes(tight(s.stage1.target_form)))html=fbBox('retry',c.feedback.missing_form.ko.replace('{form}',s.stage1.target_form),c.feedback.missing_form.de.replace('{form}',s.stage1.target_form));
+    else if(opt&&tight(val).includes(tight(opt)))html=fbBox('almost',`필수 카드는 다 넣었어요! ‘${opt}’ 카드의 위치를 다시 확인해 보세요. 보통 꾸며 주는 말(동사) 바로 앞에 와요.`,`Die Pflichtkarten sind drin! Prüfe die Position von „${opt}“ – meist direkt vor dem Verb.`);
+    else html=fbBox('almost','카드는 다 넣었어요! 카드의 위치를 다시 확인해 보세요.','Alle Karten sind drin! Prüfe noch einmal ihre Position.');html+=askBtn(2)}
+  st.inp['fb_'+id]=html; render();
+}
+
+function indent3(){const p=document.querySelector('.fix3 .pre'),ta=document.getElementById('t3');if(p&&ta)ta.style.textIndent=(p.offsetWidth+6)+'px'}
+if(document.fonts)document.fonts.ready.then(()=>indent3());window.addEventListener('resize',()=>indent3());
+function pre3(s){return s.stage3.check.must_start_with+','}
+function check3(s){
+  const id=s.id+'-3'; let val=document.getElementById('t3').value; st.inp[id]=val;
+  const base=s.stage3.check.must_start_with;
+  if(tight(val).startsWith(tight(base))){val=norm(val).slice(norm(val).indexOf('므로')+2).replace(/^[,\s]+/,'');st.inp[id]=val}
+  let html; const t=tight(val);
+  if(t.length<4)html=fbBox('retry','이유 뒤에 이어질 나의 생각을 써 보세요. (예: …고 싶어요 / …고 싶습니다)','Schreib deine Meinung, z. B. …고 싶어요.');
+  else{aiCheck3(s,pre3(s)+' '+norm(val));return}
+  st.inp['fb_'+id]=html; render();
+}
+const LV={good:['잘했어요','#2f7d5b'],almost:['거의 다 왔어요','#b07a10'],retry:['다시 생각해 봐요','#b3452c']};
+async function aiCheck3(s,val){
+  const id=s.id+'-3';
+  if(!sample){st.res[id]='form';st.inp['fb_'+id]=fbBox('almost','좋아요! 이유와 나의 생각이 자연스럽게 이어지는지 예시와 비교해 보세요.','Gut! Prüfe mit dem Beispiel, ob Grund und Meinung logisch zusammenpassen.');render();return}
+  st.inp['fb_'+id]=`<div class="aifb"><div class="who">🤖 AI 튜터 YS</div>문장을 읽고 있어요… · Ich lese deinen Satz…</div>`;render();
+  const prompt=PERSONA+`
+
+학습자의 3단계 문장을 평가하세요.
+과제: 고정으로 주어진 이유 '${s.stage3.check.must_start_with},' 뒤에 학습자가 나의 생각·의견·계획을 이어 쓰기 (이유 부분은 학습자가 쓴 것이 아니므로 평가하지 말 것). '저는'이 없어도 되고, 해요체(-아요/어요)와 합니다체(-습니다) 모두 정답입니다. 이 두 가지는 고칠 점으로 지적하지 마세요. 생각할 질문: '${s.stage3.question.ko}'.
+평가 기준:
+1) 뒤의 생각이 앞의 이유와 논리적으로 자연스럽게 이어지는가? (가장 중요. 예: '지하철이 편리하므로 저는 매일 자고 싶습니다'는 이유와 생각이 이어지지 않으므로 retry)
+2) 한국어 문법과 어휘가 맞는가?
+생각의 내용(취향, 계획)이 무엇인지는 평가하지 말고, 이유와 자연스럽게 연결되는지만 보세요.
+verdict: good = 이유와 자연스럽게 연결되고 문법이 맞음 / almost = 연결은 되지만 작은 문법·표현 문제 / retry = 이유와 생각이 이어지지 않거나 큰 오류.
+학습자 문장 (JSON 문자열): ${JSON.stringify(val)}
+JSON만 출력: {"verdict":"good|almost|retry","praise":{"ko":"칭찬 1문장","de":"독일어 번역"},"fix":{"ko":"고칠 점 1문장 (없으면 빈 문자열)","de":"독일어 번역"},"better":{"ko":"학습자 생각을 살린 더 자연스러운 문장 1개","de":"독일어 번역"}}`;
+  try{
+    const r=await sample.json(prompt);
+    const lv=LV[r&&r.verdict]?r.verdict:'almost';
+    if(lv==='good')st.res[id]='ok';else if(st.res[id]!=='ok')delete st.res[id];
+    const P=(o,icon)=>o&&o.ko?`<p>${icon}${esc(o.ko)}<span class="de">${esc(o.de||'')}</span></p>`:'';
+    st.inp['fb_'+id]=`<div class="aifb"><div class="who">🤖 AI 튜터 YS<span class="lv" style="background:${LV[lv][1]}">${LV[lv][0]}</span></div>${P(r.praise,'')}${P(r.fix,'✏️ ')}${P(r.better,'💡 ')}</div>${lv!=='good'?askBtn(3):''}`;
+  }catch(e){
+    const rl=e&&e.code==='rate_limited';
+    st.inp['fb_'+id]=fbBox('almost',rl?'AI 튜터가 잠시 바빠요. 조금 뒤에 다시 확인해 주세요.':'좋아요! 지금은 AI 피드백을 받을 수 없으니 예시와 비교해 보세요.',rl?'Der KI-Tutor ist gerade ausgelastet. Bitte später erneut prüfen.':'Die Form stimmt! KI-Feedback ist gerade nicht verfügbar – vergleiche mit dem Beispiel.');
+  }
+  render();
+}
+let chat=[];let busy=false;
+const tlog=()=>document.getElementById('tlog');
+function addMsg(role,text){const d=document.createElement('div');d.className='m '+(role==='user'?'u':'a');d.textContent=text;tlog().appendChild(d);tlog().scrollTop=1e9;return d}
+async function askTutor(q){
+  if(!sample||busy||!q.trim())return;
+  busy=true;addMsg('user',q);const out=addMsg('assistant','…');
+  const head=PERSONA+'\n\n[현재 화면] '+ctx()+'\n\n학습자 질문: ';
+  const msgs=chat.length?[{role:'user',content:head+chat[0].content},...chat.slice(1),{role:'user',content:'[현재 화면] '+ctx()+'\n'+q}]:[{role:'user',content:head+q}];
+  try{const r=await sample(msgs,{cache:false,onText:({text})=>{out.textContent=text;tlog().scrollTop=1e9}});
+    out.textContent=r.text;chat.push({role:'user',content:q},{role:'assistant',content:r.text});
+    while(chat.length>16)chat=chat.slice(2);
+  }catch(e){out.textContent=e&&e.code==='rate_limited'?'잠시 후 다시 물어봐 주세요. (Bitte versuche es gleich noch einmal.)':'지금은 답할 수 없어요. (Gerade keine Antwort möglich.)'}
+  busy=false;
+}
+function openTutor(q){document.getElementById('tpanel').classList.add('open');if(q)askTutor(q);else document.getElementById('tin').focus()}
+document.getElementById('tbtn').addEventListener('click',()=>openTutor());
+document.getElementById('tclose').addEventListener('click',()=>document.getElementById('tpanel').classList.remove('open'));
+document.getElementById('tform').addEventListener('submit',e=>{e.preventDefault();const i=document.getElementById('tin');const q=i.value;i.value='';askTutor(q)});
+document.querySelector('#tpanel .quick').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(b)askTutor(b.dataset.q)});
+
+document.addEventListener('click',e=>{
+  const g=e.target.closest('[data-go]');
+  if(g){st.view=Math.max(0,Math.min(views.length-1,+g.dataset.go));render();window.scrollTo({top:0});return}
+  const rt=e.target.closest('[data-rate]');
+  if(rt){st.fbTxt=(document.getElementById('fbtxt')||{}).value||st.fbTxt;st.fbRate=+rt.dataset.rate;st.fbErr='';render();return}
+  const ch=e.target.closest('[data-chip]');
+  if(ch){const s=S[st.view-1], ta=document.getElementById('t2'), txt=[...s.stage2.chips,...(s.stage2.optional_chip?[s.stage2.optional_chip]:[])][+ch.dataset.chip].text;
+    const p=document.activeElement===ta||ta.dataset.pos?(+ta.dataset.pos||ta.selectionStart):0;
+    const v=ta.value, before=v.slice(0,p), after=v.slice(p);
+    const ins=(before&&!/\s$/.test(before)?' ':'')+txt+(after&&!/^\s/.test(after)?' ':'');
+    st.inp[s.id+'-2']=before+ins+after; render();
+    const t2=document.getElementById('t2'); const np=(before+ins).length; t2.focus(); t2.setSelectionRange(np,np); t2.dataset.pos=np; return}
+  const tl=e.target.closest('[data-tile]');
+  if(tl){const s=S[st.view-1],[p,pl]=pool(s),k=+tl.dataset.tile;if(!pl.includes(k)){pl.push(k);st.inp[s.id+'-1']=pl.map(x=>p[x]).join(' ');delete st.inp['fb_'+s.id+'-1']}render();return}
+  if(dragJustEnded){dragJustEnded=false;return}
+  const rm=e.target.closest('[data-rm]');
+  if(rm){const s=S[st.view-1],[p,pl]=pool(s);pl.splice(+rm.dataset.rm,1);st.inp[s.id+'-1']=pl.map(x=>p[x]).join(' ');delete st.inp['fb_'+s.id+'-1'];render();return}
+  const a=e.target.closest('[data-act]'); if(!a)return; const act=a.dataset.act, s=S[st.view-1];
+  if(act==='vcheck')checkVocab();
+  else if(act==='vshow'){const v=V[st.vi];st.res[v.id]='shown';st.inp[v.id]=v.answer;st.inp['fb_'+v.id]=fbBox('almost','정답: '+v.answer,R[v.rule].de);render()}
+  else if(act==='vprev'){st.vi=Math.max(0,st.vi-1);render()}
+  else if(act==='vnext'){if(st.vi<V.length-1)st.vi++;else st.view=1;render();window.scrollTo({top:0})}
+  else if(act==='c1')check1(s);
+  else if(act==='clr1'){if(!st.res[s.id+'-1']){st.placed[s.id+'-1']=[];delete st.inp['fb_'+s.id+'-1'];render()}}
+  else if(act==='c2')check2(s);
+  else if(act==='c3')check3(s);
+  else if(act==='s1'){const [p]=pool(s),used=[];st.placed[s.id+'-1']=s.stage1.tiles.tokens.map(t=>{const k=p.findIndex((w,i)=>w===t&&!used.includes(i));used.push(k);return k});st.res[s.id+'-1']='shown';st.inp[s.id+'-1']=s.stage1.answer;st.inp['fb_'+s.id+'-1']=fbBox('almost','정답: '+s.stage1.answer,'Lösung – jetzt geht es mit Schritt 2 weiter.');render()}
+  else if(act==='s2'){st.res[s.id+'-2']='shown';st.inp[s.id+'-2']=s.stage2.answer;st.inp['fb_'+s.id+'-2']=fbBox('almost','정답: '+s.stage2.answer+((s.stage2.accepted_with_optional||[])[0]?' / 어떻게 카드까지: '+s.stage2.accepted_with_optional[0]:''),'Lösung – weiter mit Schritt 3.');render()}
+  else if(act==='ask'){const n=a.dataset.st;const mine=s?st.inp[s.id+'-'+n]||'':'';openTutor(`${n}단계 제 답은 '${mine}'이에요. 어디를 고치면 좋을까요? 정답은 말하지 말고 힌트를 주세요.`)}
+  else if(act==='fbsend')sendFeedback();
+  else if(act==='ex3'){st.inp['ex_'+s.id]=1;render()}
+  else if(act==='reset'){st={view:0,vi:0,res:{},inp:{},att:{},pool:{},placed:{}};render()}
+});
+document.addEventListener('input',e=>{
+  if(e.target.id==='fbtxt'){st.fbTxt=e.target.value;save();return}
+  const s=S[st.view-1];
+  if(e.target.id==='vin')st.inp[V[st.vi].id]=e.target.value;
+  if(s&&/^t[123]$/.test(e.target.id)){st.inp[s.id+'-'+e.target.id[1]]=e.target.value;if(e.target.id==='t2')e.target.dataset.pos=e.target.selectionStart}
+  save();
+});
+document.addEventListener('keyup',e=>{if(e.target.id==='t2')e.target.dataset.pos=e.target.selectionStart});
+document.addEventListener('mouseup',e=>{if(e.target.id==='t2')e.target.dataset.pos=e.target.selectionStart});
+document.addEventListener('keydown',e=>{if(e.target.id==='vin'&&e.key==='Enter'&&!e.isComposing){e.preventDefault();checkVocab()}});
+render();
+}
+</script>
+</body>
+</html>
