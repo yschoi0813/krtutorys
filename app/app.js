@@ -148,7 +148,7 @@ function doneView(){
   <li>□ ${esc(D.meta.selfcheck_form_ko||'받침에 맞게 '+G+' 형태를 쓸 수 있다')}</li><li>□ 두 문장을 한 문장으로 이을 수 있다</li><li>□ 단어 카드로 언제·어디·얼마나를 더할 수 있다</li><li>□ ${esc(PART)} 뒤에 나의 생각을 쓸 수 있다</li></ul></div>
   ${fbCard()}
   <div class="card"><h3 class="title" style="font-size:20px">이어서 읽기 · ${esc(T('further'))}</h3>
-  <p><a href="${esc(D.meta.links.grammar_post)}" target="_blank" rel="noopener">${esc(D.meta.blog_label||('블로그 문법 글: '+G))}</a><br>
+  <p>${/^https:/.test(D.meta.links.grammar_post||'')?`<a href="${esc(D.meta.links.grammar_post)}" target="_blank" rel="noopener">${esc(D.meta.blog_label||('블로그 문법 글: '+G))}</a><br>`:''}
   <a href="${esc(D.meta.links.culture_post)}" target="_blank" rel="noopener">${esc(D.meta.culture_label||'한국문화 읽기')}</a></p>
   <div class="row"><button class="btn ghost" data-act="reset">처음부터 다시 · ${esc(T('restart'))}</button></div></div>`;
 }

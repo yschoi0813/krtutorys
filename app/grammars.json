@@ -46,5 +46,21 @@
    "ky": "…са да / болот"
   },
   "blog": "https://blog.naver.com/kr-tutor-ys/224518848626"
+ },
+ {
+  "slug": "aya",
+  "grammar": "-아/어야",
+  "level": "초급 · TOPIK 2 · A2",
+  "desc": {
+   "ko": "꼭 필요한 조건 말하기",
+   "de": "nur wenn … / müssen",
+   "en": "only if … / have to",
+   "uz": "faqat …sa / kerak",
+   "ru": "только если … / нужно",
+   "vi": "phải … thì mới / phải",
+   "zh": "只有……才 / 必须",
+   "ky": "…са гана / керек"
+  },
+  "blog": ""
  }
 ]

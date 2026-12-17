@@ -1,0 +1,1709 @@
+{
+ "meta": {
+  "title": "-아/어야 워크북 · 초급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "초급 · TOPIK 2급",
+   "cefr": "A2"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-17",
+  "links": {
+   "grammar_post": "",
+   "culture_post": "https://blog.naver.com/kr-tutor-ys/224517064723"
+  },
+  "slug": "aya",
+  "grammar": "-아/어야",
+  "title_ko": "-아/어야 연습",
+  "level_ko": "초급 · TOPIK 2급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "초급, TOPIK 2급, A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-aya-basis-v1",
+  "quick": [
+   {
+    "label": "-아야 vs -(으)면?",
+    "q": "-아/어야와 -(으)면은 어떻게 달라요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: -아/어야",
+  "part_ko": "조건",
+  "s3_title_ko": "꼭 필요한 조건 + 나의 생각",
+  "s3_rule_ko": "(-아/어야: 앞은 꼭 필요한 조건, 뒤는 그 조건이 있어야 생기는 결과나 할 수 있는 일이어야 자연스러움. 뒤에 -(으)세요, -(으)ㅂ시다는 어색함)",
+  "s3_bad_example": "날씨가 좋아야 비가 많이 와요",
+  "selfcheck_form_ko": "모음에 맞게 -아야 / -어야 / -해야를 쓸 수 있다 (과거형 ✗)",
+  "culture_label": "한국문화 읽기 · 한국의 분리수거"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "꼭 필요한 조건(~해야만)을 말해요. -아/어야 하다는 의무예요.",
+   "de": "„nur wenn … / erst wenn …“ – notwendige Bedingung. -아/어야 하다 = müssen."
+  },
+  "rules": {
+   "a_o": {
+    "label": "ㅏ, ㅗ + -아야",
+    "ko": "어간 끝 모음이 ㅏ, ㅗ이면 -아야를 붙여요. (사다 → 사야, 오다 → 와야, 좋다 → 좋아야)",
+    "de": "Endet der Stamm auf ㅏ/ㅗ: -아야 (사다 → 사야, 오다 → 와야, 좋다 → 좋아야)."
+   },
+   "eo": {
+    "label": "그 밖의 모음 + -어야",
+    "ko": "그 밖의 모음이면 -어야를 붙여요. (먹다 → 먹어야, 쉬다 → 쉬어야, 떼다 → 떼어야)",
+    "de": "Bei anderen Vokalen: -어야 (먹다 → 먹어야, 쉬다 → 쉬어야, 떼다 → 떼어야)."
+   },
+   "hada": {
+    "label": "-하다 → -해야",
+    "ko": "-하다는 -해야가 돼요. (공부하다 → 공부해야)",
+    "de": "-하다 wird zu -해야 (공부하다 → 공부해야)."
+   },
+   "b_irreg": {
+    "label": "ㅂ 불규칙",
+    "ko": "ㅂ이 ‘우’로 바뀌어 -워야가 돼요. (어렵다 → 어려워야) 돕다는 도와야예요.",
+    "de": "ㅂ wird zu 우 → -워야 (어렵다 → 어려워야). Ausnahme: 돕다 → 도와야."
+   },
+   "eu_drop": {
+    "label": "ㅡ 탈락",
+    "ko": "ㅡ가 빠지고 -아야/-어야를 붙여요. (바쁘다 → 바빠야, 고프다 → 고파야)",
+    "de": "ㅡ fällt weg, dann -아야/-어야 (바쁘다 → 바빠야, 고프다 → 고파야)."
+   },
+   "d_irreg": {
+    "label": "ㄷ 불규칙",
+    "ko": "ㄷ이 ㄹ로 바뀌어요. (듣다 → 들어야)",
+    "de": "ㄷ wird zu ㄹ (듣다 → 들어야)."
+   },
+   "rieul": {
+    "label": "ㄹ 받침",
+    "ko": "ㄹ 받침은 그대로 두고 -어야를 붙여요. (만들다 → 만들어야)",
+    "de": "ㄹ bleibt, dann -어야 (만들다 → 만들어야)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "[갔갰걌걨겄겠겼곘곴괐괬굈굤궀궜궸귔귰긌긨깄깠깼꺘꺴껐껬꼈꼤꽀꽜꽸꾔꾰꿌꿨뀄뀠뀼끘끴낐났냈냤넀넜넸녔녰놌놨뇄뇠뇼눘눴뉐뉬늈늤닀닜닸댔댰덌덨뎄뎠뎼돘돴됐됬둈둤뒀뒜뒸듔듰딌딨땄땠땼떘떴뗐뗬똈똤뙀뙜뙸뚔뚰뛌뛨뜄뜠뜼띘띴랐랬럈럤렀렜렸롔롰뢌뢨룄룠룼뤘뤴륐륬릈릤맀맜맸먔먰멌멨몄몠몼뫘뫴묐묬뭈뭤뮀뮜뮸믔믰밌밨뱄뱠뱼벘벴볐볬봈봤뵀뵜뵸붔붰뷌뷨븄븠븼빘빴뺐뺬뻈뻤뼀뼜뼸뽔뽰뾌뾨뿄뿠뿼쀘쀴쁐쁬삈삤샀샜샸섔섰셌셨솄솠솼쇘쇴숐숬쉈쉤슀슜슸싔싰쌌쌨썄썠썼쎘쎴쏐쏬쐈쐤쑀쑜쑸쒔쒰쓌쓨씄씠씼았앴얐얬었엤였옜옸왔왰욌욨웄웠웼윘윴읐읬있잤쟀쟜쟸젔젰졌졨좄좠좼죘죴줐줬쥈쥤즀즜즸짔짰쨌쨨쩄쩠쩼쪘쪴쫐쫬쬈쬤쭀쭜쭸쮔쮰쯌쯨찄찠찼챘챴첐첬쳈쳤촀촜촸쵔쵰춌춨췄췠췼츘츴칐칬캈캤컀컜컸켔켰콌콨쾄쾠쾼쿘쿴퀐퀬큈큤킀킜킸탔탰턌턨텄텠텼톘톴퇐퇬툈툤퉀퉜퉸튔튰틌틨팄팠팼퍘퍴펐펬폈폤퐀퐜퐸푔푰풌풨퓄퓠퓼픘픴핐핬했햤헀헜헸혔혰홌홨횄횠횼훘훴휐휬흈흤힀힜]어야$",
+   "ko": "조건을 말할 때 ‘-아/어야’ 앞에는 과거형(-았/었-)을 쓰지 않아요. (출발했어야 ✗ → 출발해야 ✓) ‘-았/었어야 했어요’는 아쉬움(hätte … sollen)을 말할 때만 써요.",
+   "de": "Vor dem Bedingungs-아/어야 steht keine Vergangenheit (-았/었-): 출발했어야 ✗ → 출발해야 ✓. „-았/었어야 했어요“ bedeutet „hätte … sollen“."
+  },
+  {
+   "pattern": "도$",
+   "ko": "‘-아/어도’는 ‘~해도(auch wenn)’ 뜻이에요. 꼭 필요한 조건은 ‘-아/어야’로 말해요.",
+   "de": "-아/어도 heißt „auch wenn“. Für eine notwendige Bedingung („nur wenn“) brauchst du -아/어야."
+  },
+  {
+   "pattern": "서$",
+   "ko": "‘-아/어서’는 이유나 순서예요. ‘이것이 꼭 있어야 결과가 생긴다’는 조건은 ‘-아/어야’로 말해요.",
+   "de": "-아/어서 nennt Grund oder Reihenfolge. Für „nur wenn …, dann …“ brauchst du -아/어야."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "가다",
+   "de": "gehen",
+   "answer": "가야",
+   "rule": "a_o",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "사다",
+   "de": "kaufen",
+   "answer": "사야",
+   "rule": "a_o",
+   "accepted": [
+    "사야"
+   ],
+   "common_errors": [
+    {
+     "input": "사아야",
+     "rule": "a_o"
+    },
+    {
+     "input": "샀어야",
+     "rule": "a_o"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "오다",
+   "de": "kommen",
+   "answer": "와야",
+   "rule": "a_o",
+   "accepted": [
+    "와야"
+   ],
+   "common_errors": [
+    {
+     "input": "오아야",
+     "rule": "a_o"
+    },
+    {
+     "input": "왔어야",
+     "rule": "a_o"
+    },
+    {
+     "input": "와어야",
+     "rule": "a_o"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "먹다",
+   "de": "essen",
+   "answer": "먹어야",
+   "rule": "eo",
+   "accepted": [
+    "먹어야"
+   ],
+   "common_errors": [
+    {
+     "input": "먹아야",
+     "rule": "eo"
+    },
+    {
+     "input": "먹었어야",
+     "rule": "eo"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "읽다",
+   "de": "lesen",
+   "answer": "읽어야",
+   "rule": "eo",
+   "accepted": [
+    "읽어야"
+   ],
+   "common_errors": [
+    {
+     "input": "읽아야",
+     "rule": "eo"
+    },
+    {
+     "input": "읽었어야",
+     "rule": "eo"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "공부하다",
+   "de": "lernen",
+   "answer": "공부해야",
+   "rule": "hada",
+   "accepted": [
+    "공부해야",
+    "공부하여야"
+   ],
+   "common_errors": [
+    {
+     "input": "공부하어야",
+     "rule": "hada"
+    },
+    {
+     "input": "공부했어야",
+     "rule": "hada"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "어렵다",
+   "de": "schwierig sein",
+   "answer": "어려워야",
+   "rule": "b_irreg",
+   "accepted": [
+    "어려워야"
+   ],
+   "common_errors": [
+    {
+     "input": "어렵어야",
+     "rule": "b_irreg"
+    },
+    {
+     "input": "어려와야",
+     "rule": "b_irreg"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "돕다",
+   "de": "helfen",
+   "answer": "도와야",
+   "rule": "b_irreg",
+   "accepted": [
+    "도와야"
+   ],
+   "common_errors": [
+    {
+     "input": "돕아야",
+     "rule": "b_irreg"
+    },
+    {
+     "input": "도워야",
+     "rule": "b_irreg"
+    },
+    {
+     "input": "돕어야",
+     "rule": "b_irreg"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "바쁘다",
+   "de": "beschäftigt sein",
+   "answer": "바빠야",
+   "rule": "eu_drop",
+   "accepted": [
+    "바빠야"
+   ],
+   "common_errors": [
+    {
+     "input": "바쁘어야",
+     "rule": "eu_drop"
+    },
+    {
+     "input": "바뻐야",
+     "rule": "eu_drop"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "듣다",
+   "de": "hören",
+   "answer": "들어야",
+   "rule": "d_irreg",
+   "accepted": [
+    "들어야"
+   ],
+   "common_errors": [
+    {
+     "input": "듣어야",
+     "rule": "d_irreg"
+    },
+    {
+     "input": "듣아야",
+     "rule": "d_irreg"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "만들다",
+   "de": "machen, herstellen",
+   "answer": "만들어야",
+   "rule": "rieul",
+   "accepted": [
+    "만들어야"
+   ],
+   "common_errors": [
+    {
+     "input": "만드어야",
+     "rule": "rieul"
+    },
+    {
+     "input": "만들아야",
+     "rule": "rieul"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "B-S1",
+   "source": [
+    "날씨가 좋아요.",
+    "한강에서 자전거를 탈 수 있어요."
+   ],
+   "de": "Das Wetter ist gut. + Man kann am Hangang Fahrrad fahren.",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어야 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "날씨가 좋아야 한강에서 자전거를 탈 수 있어요.",
+    "accepted": [
+     "날씨가 좋아야 한강에서 자전거를 탈 수 있어요."
+    ],
+    "target_form": "좋아야",
+    "rule": "a_o",
+    "tiles": {
+     "tokens": [
+      "날씨가",
+      "좋아야",
+      "한강에서",
+      "자전거를",
+      "탈",
+      "수",
+      "있어요."
+     ],
+     "distractors": [
+      "좋았어야",
+      "좋아도"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "좋아야"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "주말에"
+     },
+     {
+      "type_ko": "누가",
+      "type_de": "wer",
+      "text": "친구와"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "얼마나",
+     "type_de": "wie lange",
+     "text": "오래",
+     "optional": true
+    },
+    "answer": "주말에 날씨가 좋아야 친구와 한강에서 자전거를 탈 수 있어요.",
+    "accepted": [
+     "주말에 날씨가 좋아야 친구와 한강에서 자전거를 탈 수 있어요.",
+     "주말에 날씨가 좋아야 한강에서 친구와 자전거를 탈 수 있어요."
+    ],
+    "accepted_with_optional": [
+     "주말에 날씨가 좋아야 친구와 한강에서 자전거를 오래 탈 수 있어요.",
+     "주말에 날씨가 좋아야 한강에서 친구와 자전거를 오래 탈 수 있어요.",
+     "주말에 날씨가 좋아야 친구와 한강에서 오래 자전거를 탈 수 있어요."
+    ],
+    "check": {
+     "must_contain": [
+      "주말에",
+      "친구와",
+      "좋아야"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "조건은 그대로, 뒤에 나의 생각이나 그 조건이 있어야 할 수 있는 일을 쓰세요.",
+     "de": "Die Bedingung bleibt – ergänze, was du denkst oder was dann möglich ist."
+    },
+    "base": "날씨가 좋다",
+    "question": {
+     "ko": "날씨가 좋으면 무엇을 하고 싶어요?",
+     "de": "Was möchtest du machen, wenn das Wetter gut ist?"
+    },
+    "frame": "날씨가 좋다 ➜ ______아/어야, ______.",
+    "open_answer": true,
+    "samples": [
+     "날씨가 좋아야, 공원에서 사진을 예쁘게 찍을 수 있어요.",
+     "날씨가 좋아야, 저는 밖에서 운동을 해요."
+    ],
+    "check": {
+     "must_start_with": "날씨가 좋아야",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "따릉이: 서울의 공공자전거예요. 앱으로 쉽게 빌려서 한강에서 탈 수 있어요.",
+     "de": "Ttareungi: Seouls Leihfahrräder. Man leiht sie einfach per App und fährt damit am Hangang."
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "푹 쉬어요.",
+    "감기가 나아요."
+   ],
+   "de": "Ich ruhe mich gut aus. + Die Erkältung wird besser.",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어야 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "푹 쉬어야 감기가 나아요.",
+    "accepted": [
+     "푹 쉬어야 감기가 나아요."
+    ],
+    "target_form": "쉬어야",
+    "rule": "eo",
+    "tiles": {
+     "tokens": [
+      "푹",
+      "쉬어야",
+      "감기가",
+      "나아요."
+     ],
+     "distractors": [
+      "쉬었어야",
+      "쉬어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "쉬어야"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "집에서"
+     },
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie lange",
+      "text": "며칠 동안"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "빨리",
+     "optional": true
+    },
+    "answer": "집에서 며칠 동안 푹 쉬어야 감기가 나아요.",
+    "accepted": [
+     "집에서 며칠 동안 푹 쉬어야 감기가 나아요.",
+     "며칠 동안 집에서 푹 쉬어야 감기가 나아요."
+    ],
+    "accepted_with_optional": [
+     "집에서 며칠 동안 푹 쉬어야 감기가 빨리 나아요.",
+     "며칠 동안 집에서 푹 쉬어야 감기가 빨리 나아요."
+    ],
+    "check": {
+     "must_contain": [
+      "집에서",
+      "며칠 동안",
+      "쉬어야"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "조건은 그대로, 뒤에 나의 생각이나 그 조건이 있어야 할 수 있는 일을 쓰세요.",
+     "de": "Die Bedingung bleibt – ergänze, was du denkst oder was dann möglich ist."
+    },
+    "base": "푹 쉬다",
+    "question": {
+     "ko": "감기에 걸리면 여러분은 무엇을 해요?",
+     "de": "Was machst du, wenn du erkältet bist?"
+    },
+    "frame": "푹 쉬다 ➜ ______아/어야, ______.",
+    "open_answer": true,
+    "samples": [
+     "푹 쉬어야, 다음 주에 다시 학교에 갈 수 있어요.",
+     "푹 쉬어야, 저는 기분도 좋아져요."
+    ],
+    "check": {
+     "must_start_with": "푹 쉬어야",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "일찍 출발해요.",
+    "약속 시간에 늦지 않아요."
+   ],
+   "de": "Ich fahre früh los. + Ich komme nicht zu spät zur Verabredung.",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어야 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "일찍 출발해야 약속 시간에 늦지 않아요.",
+    "accepted": [
+     "일찍 출발해야 약속 시간에 늦지 않아요."
+    ],
+    "target_form": "출발해야",
+    "rule": "hada",
+    "tiles": {
+     "tokens": [
+      "일찍",
+      "출발해야",
+      "약속",
+      "시간에",
+      "늦지",
+      "않아요."
+     ],
+     "distractors": [
+      "출발했어야",
+      "출발해도"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "출발해야"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "내일"
+     },
+     {
+      "type_ko": "누가",
+      "type_de": "wer",
+      "text": "우리는"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "얼마나",
+     "type_de": "wie viel",
+     "text": "10분",
+     "optional": true
+    },
+    "answer": "내일 우리는 일찍 출발해야 약속 시간에 늦지 않아요.",
+    "accepted": [
+     "내일 우리는 일찍 출발해야 약속 시간에 늦지 않아요.",
+     "우리는 내일 일찍 출발해야 약속 시간에 늦지 않아요."
+    ],
+    "accepted_with_optional": [
+     "내일 우리는 10분 일찍 출발해야 약속 시간에 늦지 않아요.",
+     "우리는 내일 10분 일찍 출발해야 약속 시간에 늦지 않아요."
+    ],
+    "check": {
+     "must_contain": [
+      "내일",
+      "우리는",
+      "출발해야"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "조건은 그대로, 뒤에 나의 생각이나 그 조건이 있어야 할 수 있는 일을 쓰세요.",
+     "de": "Die Bedingung bleibt – ergänze, was du denkst oder was dann möglich ist."
+    },
+    "base": "일찍 출발하다",
+    "question": {
+     "ko": "약속에 늦지 않으려면 또 무엇을 해야 해요?",
+     "de": "Was muss man noch tun, um nicht zu spät zu kommen?"
+    },
+    "frame": "일찍 출발하다 ➜ ______아/어야, ______.",
+    "open_answer": true,
+    "samples": [
+     "일찍 출발해야, 친구를 오래 기다리게 하지 않아요.",
+     "일찍 출발해야, 저는 마음이 편해요."
+    ],
+    "check": {
+     "must_start_with": "일찍 출발해야",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "표를 사요.",
+    "콘서트에 갈 수 있어요."
+   ],
+   "de": "Ich kaufe eine Karte. + Ich kann zum Konzert gehen.",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어야 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "표를 사야 콘서트에 갈 수 있어요.",
+    "accepted": [
+     "표를 사야 콘서트에 갈 수 있어요."
+    ],
+    "target_form": "사야",
+    "rule": "a_o",
+    "tiles": {
+     "tokens": [
+      "표를",
+      "사야",
+      "콘서트에",
+      "갈",
+      "수",
+      "있어요."
+     ],
+     "distractors": [
+      "샀어야",
+      "사서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "사야"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "오늘"
+     },
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "앱에서"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "빨리",
+     "optional": true
+    },
+    "answer": "오늘 앱에서 표를 사야 콘서트에 갈 수 있어요.",
+    "accepted": [
+     "오늘 앱에서 표를 사야 콘서트에 갈 수 있어요.",
+     "앱에서 오늘 표를 사야 콘서트에 갈 수 있어요."
+    ],
+    "accepted_with_optional": [
+     "오늘 앱에서 표를 빨리 사야 콘서트에 갈 수 있어요.",
+     "오늘 앱에서 빨리 표를 사야 콘서트에 갈 수 있어요.",
+     "앱에서 오늘 표를 빨리 사야 콘서트에 갈 수 있어요."
+    ],
+    "check": {
+     "must_contain": [
+      "오늘",
+      "앱에서",
+      "사야"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "조건은 그대로, 뒤에 나의 생각이나 그 조건이 있어야 할 수 있는 일을 쓰세요.",
+     "de": "Die Bedingung bleibt – ergänze, was du denkst oder was dann möglich ist."
+    },
+    "base": "표를 사다",
+    "question": {
+     "ko": "가고 싶은 콘서트나 공연이 있어요?",
+     "de": "Gibt es ein Konzert oder eine Show, die du sehen möchtest?"
+    },
+    "frame": "표를 사다 ➜ ______아/어야, ______.",
+    "open_answer": true,
+    "samples": [
+     "표를 사야, 좋아하는 가수를 직접 볼 수 있어요.",
+     "표를 사야, 친구와 같이 공연을 볼 거예요."
+    ],
+    "check": {
+     "must_start_with": "표를 사야",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "피켓팅: ‘피(Blut) + 티켓팅’. 인기 콘서트 표는 몇 분 만에 다 팔려서 이렇게 말해요.",
+     "de": "Piketting = „Blut“ (피) + Ticketing: Karten für beliebte Konzerte sind in wenigen Minuten weg – ein harter Kampf!"
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "배가 고파요.",
+    "밥이 맛있어요."
+   ],
+   "de": "Ich habe Hunger. + Das Essen schmeckt gut.",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어야 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "배가 고파야 밥이 맛있어요.",
+    "accepted": [
+     "배가 고파야 밥이 맛있어요."
+    ],
+    "target_form": "고파야",
+    "rule": "eu_drop",
+    "tiles": {
+     "tokens": [
+      "배가",
+      "고파야",
+      "밥이",
+      "맛있어요."
+     ],
+     "distractors": [
+      "고팠어야",
+      "고프어야"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "고파야"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "운동 후에"
+     },
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie viel",
+      "text": "조금"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "더",
+     "optional": true
+    },
+    "answer": "운동 후에 배가 조금 고파야 밥이 맛있어요.",
+    "accepted": [
+     "운동 후에 배가 조금 고파야 밥이 맛있어요."
+    ],
+    "accepted_with_optional": [
+     "운동 후에 배가 조금 고파야 밥이 더 맛있어요."
+    ],
+    "check": {
+     "must_contain": [
+      "운동 후에",
+      "조금",
+      "고파야"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "조건은 그대로, 뒤에 나의 생각이나 그 조건이 있어야 할 수 있는 일을 쓰세요.",
+     "de": "Die Bedingung bleibt – ergänze, was du denkst oder was dann möglich ist."
+    },
+    "base": "배가 고프다",
+    "question": {
+     "ko": "여러분은 언제 밥이 제일 맛있어요?",
+     "de": "Wann schmeckt dir das Essen am besten?"
+    },
+    "frame": "배가 고프다 ➜ ______아/어야, ______.",
+    "open_answer": true,
+    "samples": [
+     "배가 고파야, 라면도 더 맛있게 먹을 수 있어요.",
+     "배가 고파야, 저는 밥을 많이 먹어요."
+    ],
+    "check": {
+     "must_start_with": "배가 고파야",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "페트병 라벨을 떼요.",
+    "분리수거를 할 수 있어요."
+   ],
+   "de": "Ich ziehe das Etikett von der PET-Flasche ab. + Ich kann sie richtig trennen (recyceln).",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어야 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "페트병 라벨을 떼어야 분리수거를 할 수 있어요.",
+    "accepted": [
+     "페트병 라벨을 떼어야 분리수거를 할 수 있어요."
+    ],
+    "target_form": "떼어야",
+    "rule": "eo",
+    "tiles": {
+     "tokens": [
+      "페트병",
+      "라벨을",
+      "떼어야",
+      "분리수거를",
+      "할",
+      "수",
+      "있어요."
+     ],
+     "distractors": [
+      "뗐어야",
+      "떼어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "떼어야"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "한국에서는"
+     },
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "버리기 전에"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "깨끗하게",
+     "optional": true
+    },
+    "answer": "한국에서는 버리기 전에 페트병 라벨을 떼어야 분리수거를 할 수 있어요.",
+    "accepted": [
+     "한국에서는 버리기 전에 페트병 라벨을 떼어야 분리수거를 할 수 있어요.",
+     "버리기 전에 한국에서는 페트병 라벨을 떼어야 분리수거를 할 수 있어요."
+    ],
+    "accepted_with_optional": [
+     "한국에서는 버리기 전에 페트병 라벨을 깨끗하게 떼어야 분리수거를 할 수 있어요.",
+     "버리기 전에 한국에서는 페트병 라벨을 깨끗하게 떼어야 분리수거를 할 수 있어요."
+    ],
+    "check": {
+     "must_contain": [
+      "한국에서는",
+      "버리기 전에",
+      "떼어야"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "조건은 그대로, 뒤에 나의 생각이나 그 조건이 있어야 할 수 있는 일을 쓰세요.",
+     "de": "Die Bedingung bleibt – ergänze, was du denkst oder was dann möglich ist."
+    },
+    "base": "페트병 라벨을 떼다",
+    "question": {
+     "ko": "여러분 나라에서는 쓰레기를 어떻게 버려요?",
+     "de": "Wie wirft man in deinem Land Müll weg?"
+    },
+    "frame": "페트병 라벨을 떼다 ➜ ______아/어야, ______.",
+    "open_answer": true,
+    "samples": [
+     "페트병 라벨을 떼어야, 페트병을 다시 쓸 수 있어요.",
+     "페트병 라벨을 떼어야, 환경을 지킬 수 있다고 생각해요."
+    ],
+    "check": {
+     "must_start_with": "페트병 라벨을 떼어야",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "분리수거: 한국에서는 페트병, 캔, 종이를 따로 버려요. 정해진 요일과 시간에 내놓아야 해요.",
+     "de": "Mülltrennung in Korea: PET-Flaschen, Dosen und Papier kommen getrennt raus – nur an festen Tagen und Uhrzeiten."
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "한국어 뉴스를 매일 들어요.",
+    "듣기 실력이 늘어요."
+   ],
+   "de": "Ich höre jeden Tag koreanische Nachrichten. + Mein Hörverstehen wird besser.",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어야 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "한국어 뉴스를 매일 들어야 듣기 실력이 늘어요.",
+    "accepted": [
+     "한국어 뉴스를 매일 들어야 듣기 실력이 늘어요."
+    ],
+    "target_form": "들어야",
+    "rule": "d_irreg",
+    "tiles": {
+     "tokens": [
+      "한국어",
+      "뉴스를",
+      "매일",
+      "들어야",
+      "듣기",
+      "실력이",
+      "늘어요."
+     ],
+     "distractors": [
+      "듣어야",
+      "들었어야"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "들어야"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "지하철에서"
+     },
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie lange",
+      "text": "10분씩"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "꾸준히",
+     "optional": true
+    },
+    "answer": "지하철에서 한국어 뉴스를 매일 10분씩 들어야 듣기 실력이 늘어요.",
+    "accepted": [
+     "지하철에서 한국어 뉴스를 매일 10분씩 들어야 듣기 실력이 늘어요.",
+     "한국어 뉴스를 지하철에서 매일 10분씩 들어야 듣기 실력이 늘어요."
+    ],
+    "accepted_with_optional": [
+     "지하철에서 한국어 뉴스를 매일 10분씩 꾸준히 들어야 듣기 실력이 늘어요.",
+     "한국어 뉴스를 지하철에서 매일 10분씩 꾸준히 들어야 듣기 실력이 늘어요.",
+     "지하철에서 한국어 뉴스를 꾸준히 매일 10분씩 들어야 듣기 실력이 늘어요."
+    ],
+    "check": {
+     "must_contain": [
+      "지하철에서",
+      "10분씩",
+      "들어야"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "조건은 그대로, 뒤에 나의 생각이나 그 조건이 있어야 할 수 있는 일을 쓰세요.",
+     "de": "Die Bedingung bleibt – ergänze, was du denkst oder was dann möglich ist."
+    },
+    "base": "한국어 뉴스를 매일 듣다",
+    "question": {
+     "ko": "한국어 듣기 연습을 위해 무엇을 들어요?",
+     "de": "Was hörst du, um dein Koreanisch-Hörverstehen zu üben?"
+    },
+    "frame": "한국어 뉴스를 매일 듣다 ➜ ______아/어야, ______.",
+    "open_answer": true,
+    "samples": [
+     "한국어 뉴스를 매일 들어야, 드라마도 자막 없이 볼 수 있을 거예요.",
+     "한국어 뉴스를 매일 들어야, 한국 소식을 빨리 알 수 있어요."
+    ],
+    "check": {
+     "must_start_with": "한국어 뉴스를 매일 들어야",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "이력서를 준비해요.",
+    "그 회사에 지원할 수 있어요."
+   ],
+   "de": "Ich bereite meinen Lebenslauf vor. + Ich kann mich bei der Firma bewerben.",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어야 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "이력서를 준비해야 그 회사에 지원할 수 있어요.",
+    "accepted": [
+     "이력서를 준비해야 그 회사에 지원할 수 있어요."
+    ],
+    "target_form": "준비해야",
+    "rule": "hada",
+    "tiles": {
+     "tokens": [
+      "이력서를",
+      "준비해야",
+      "그",
+      "회사에",
+      "지원할",
+      "수",
+      "있어요."
+     ],
+     "distractors": [
+      "준비했어야",
+      "준비해서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "준비해야"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "누가",
+      "type_de": "wer",
+      "text": "저는"
+     },
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "이번 주까지"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "한국어로",
+     "optional": true
+    },
+    "answer": "저는 이번 주까지 이력서를 준비해야 그 회사에 지원할 수 있어요.",
+    "accepted": [
+     "저는 이번 주까지 이력서를 준비해야 그 회사에 지원할 수 있어요.",
+     "이번 주까지 저는 이력서를 준비해야 그 회사에 지원할 수 있어요."
+    ],
+    "accepted_with_optional": [
+     "저는 이번 주까지 이력서를 한국어로 준비해야 그 회사에 지원할 수 있어요.",
+     "저는 이번 주까지 한국어로 이력서를 준비해야 그 회사에 지원할 수 있어요.",
+     "이번 주까지 저는 이력서를 한국어로 준비해야 그 회사에 지원할 수 있어요.",
+     "이번 주까지 저는 한국어로 이력서를 준비해야 그 회사에 지원할 수 있어요."
+    ],
+    "check": {
+     "must_contain": [
+      "저는",
+      "이번 주까지",
+      "준비해야"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "조건은 그대로, 뒤에 나의 생각이나 그 조건이 있어야 할 수 있는 일을 쓰세요.",
+     "de": "Die Bedingung bleibt – ergänze, was du denkst oder was dann möglich ist."
+    },
+    "base": "이력서를 준비하다",
+    "question": {
+     "ko": "일하고 싶은 회사가 있어요? 무엇을 준비해야 해요?",
+     "de": "Gibt es eine Firma, bei der du arbeiten möchtest? Was musst du vorbereiten?"
+    },
+    "frame": "이력서를 준비하다 ➜ ______아/어야, ______.",
+    "open_answer": true,
+    "samples": [
+     "이력서를 준비해야, 다음 달에 면접을 볼 수 있어요.",
+     "이력서를 준비해야, 원하는 일을 시작할 수 있어요."
+    ],
+    "check": {
+     "must_start_with": "이력서를 준비해야",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.a_o": "Endet der Stamm auf ㅏ/ㅗ: -아야 (사다 → 사야, 오다 → 와야, 좋다 → 좋아야).",
+   "r.eo": "Bei anderen Vokalen: -어야 (먹다 → 먹어야, 쉬다 → 쉬어야, 떼다 → 떼어야).",
+   "r.hada": "-하다 wird zu -해야 (공부하다 → 공부해야).",
+   "r.b_irreg": "ㅂ wird zu 우 → -워야 (어렵다 → 어려워야). Ausnahme: 돕다 → 도와야.",
+   "r.eu_drop": "ㅡ fällt weg, dann -아야/-어야 (바쁘다 → 바빠야, 고프다 → 고파야).",
+   "r.d_irreg": "ㄷ wird zu ㄹ (듣다 → 들어야).",
+   "r.rieul": "ㄹ bleibt, dann -어야 (만들다 → 만들어야).",
+   "ce.0": "Vor dem Bedingungs-아/어야 steht keine Vergangenheit (-았/었-): 출발했어야 ✗ → 출발해야 ✓. „-았/었어야 했어요“ bedeutet „hätte … sollen“.",
+   "ce.1": "-아/어도 heißt „auch wenn“. Für eine notwendige Bedingung („nur wenn“) brauchst du -아/어야.",
+   "ce.2": "-아/어서 nennt Grund oder Reihenfolge. Für „nur wenn …, dann …“ brauchst du -아/어야.",
+   "v.B-V1": "kaufen",
+   "v.B-V2": "kommen",
+   "v.B-V3": "essen",
+   "v.B-V4": "lesen",
+   "v.B-V5": "lernen",
+   "v.B-V6": "schwierig sein",
+   "v.B-V7": "helfen",
+   "v.B-V8": "beschäftigt sein",
+   "v.B-V9": "hören",
+   "v.B-V10": "machen, herstellen",
+   "s.B-S1": "Das Wetter ist gut. + Man kann am Hangang Fahrrad fahren.",
+   "q.B-S1": "Was möchtest du machen, wenn das Wetter gut ist?",
+   "c.B-S1": "Ttareungi: Seouls Leihfahrräder. Man leiht sie einfach per App und fährt damit am Hangang.",
+   "s.B-S2": "Ich ruhe mich gut aus. + Die Erkältung wird besser.",
+   "q.B-S2": "Was machst du, wenn du erkältet bist?",
+   "s.B-S3": "Ich fahre früh los. + Ich komme nicht zu spät zur Verabredung.",
+   "q.B-S3": "Was muss man noch tun, um nicht zu spät zu kommen?",
+   "s.B-S4": "Ich kaufe eine Karte. + Ich kann zum Konzert gehen.",
+   "q.B-S4": "Gibt es ein Konzert oder eine Show, die du sehen möchtest?",
+   "c.B-S4": "Piketting = „Blut“ (피) + Ticketing: Karten für beliebte Konzerte sind in wenigen Minuten weg – ein harter Kampf!",
+   "s.B-S5": "Ich habe Hunger. + Das Essen schmeckt gut.",
+   "q.B-S5": "Wann schmeckt dir das Essen am besten?",
+   "s.B-S6": "Ich ziehe das Etikett von der PET-Flasche ab. + Ich kann sie richtig trennen (recyceln).",
+   "q.B-S6": "Wie wirft man in deinem Land Müll weg?",
+   "c.B-S6": "Mülltrennung in Korea: PET-Flaschen, Dosen und Papier kommen getrennt raus – nur an festen Tagen und Uhrzeiten.",
+   "s.B-S7": "Ich höre jeden Tag koreanische Nachrichten. + Mein Hörverstehen wird besser.",
+   "q.B-S7": "Was hörst du, um dein Koreanisch-Hörverstehen zu üben?",
+   "s.B-S8": "Ich bereite meinen Lebenslauf vor. + Ich kann mich bei der Firma bewerben.",
+   "q.B-S8": "Gibt es eine Firma, bei der du arbeiten möchtest? Was musst du vorbereiten?",
+   "q_rule": "Warum kann man nicht „출발했어야“ sagen? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "Warum nicht 출발했어야?",
+   "s3_ins": "Die Bedingung bleibt – ergänze, was du denkst oder was dann möglich ist."
+  },
+  "en": {
+   "r.a_o": "If the stem’s last vowel is ㅏ or ㅗ: -아야 (사다 → 사야, 오다 → 와야, 좋다 → 좋아야).",
+   "r.eo": "With other vowels: -어야 (먹다 → 먹어야, 쉬다 → 쉬어야, 떼다 → 떼어야).",
+   "r.hada": "-하다 becomes -해야 (공부하다 → 공부해야).",
+   "r.b_irreg": "ㅂ changes to 우 → -워야 (어렵다 → 어려워야). Exception: 돕다 → 도와야.",
+   "r.eu_drop": "ㅡ drops, then -아야/-어야 (바쁘다 → 바빠야, 고프다 → 고파야).",
+   "r.d_irreg": "ㄷ changes to ㄹ (듣다 → 들어야).",
+   "r.rieul": "Keep the ㄹ, then add -어야 (만들다 → 만들어야).",
+   "ce.0": "Don’t use the past tense (-았/었-) before conditional -아/어야: 출발했어야 ✗ → 출발해야 ✓. “-았/었어야 했어요” means “should have …”.",
+   "ce.1": "-아/어도 means “even if”. For a necessary condition (“only if”), use -아/어야.",
+   "ce.2": "-아/어서 shows a reason or sequence. For “only if …, then …”, use -아/어야.",
+   "v.B-V1": "to buy",
+   "v.B-V2": "to come",
+   "v.B-V3": "to eat",
+   "v.B-V4": "to read",
+   "v.B-V5": "to study",
+   "v.B-V6": "to be difficult",
+   "v.B-V7": "to help",
+   "v.B-V8": "to be busy",
+   "v.B-V9": "to listen",
+   "v.B-V10": "to make",
+   "s.B-S1": "The weather is nice. + You can ride a bike at the Han River.",
+   "q.B-S1": "What would you like to do when the weather is nice?",
+   "c.B-S1": "Ttareungi: Seoul’s public bikes. You rent one easily with an app and ride along the Han River.",
+   "s.B-S2": "I get plenty of rest. + My cold gets better.",
+   "q.B-S2": "What do you do when you have a cold?",
+   "s.B-S3": "I leave early. + I’m not late for the appointment.",
+   "q.B-S3": "What else should you do so you’re not late?",
+   "s.B-S4": "I buy a ticket. + I can go to the concert.",
+   "q.B-S4": "Is there a concert or show you want to go to?",
+   "c.B-S4": "Piketting = “blood” (피) + ticketing: tickets for popular concerts sell out in minutes – a bloody battle!",
+   "s.B-S5": "I’m hungry. + The food tastes good.",
+   "q.B-S5": "When does food taste best to you?",
+   "s.B-S6": "I peel the label off the PET bottle. + I can recycle it.",
+   "q.B-S6": "How do people throw away trash in your country?",
+   "c.B-S6": "Recycling in Korea: PET bottles, cans and paper go out separately – only on set days and at set times.",
+   "s.B-S7": "I listen to Korean news every day. + My listening improves.",
+   "q.B-S7": "What do you listen to for Korean listening practice?",
+   "s.B-S8": "I prepare my résumé. + I can apply to that company.",
+   "q.B-S8": "Is there a company you want to work for? What do you need to prepare?",
+   "q_rule": "Why can’t I say “출발했어야” here? Please explain in English.",
+   "q_rule_label": "Why not 출발했어야?",
+   "s3_ins": "Keep the condition and add what you think or what becomes possible."
+  },
+  "uz": {
+   "r.a_o": "O‘zakning oxirgi unlisi ㅏ yoki ㅗ bo‘lsa: -아야 (사다 → 사야, 오다 → 와야, 좋다 → 좋아야).",
+   "r.eo": "Boshqa unlilarda: -어야 (먹다 → 먹어야, 쉬다 → 쉬어야, 떼다 → 떼어야).",
+   "r.hada": "-하다 → -해야 bo‘ladi (공부하다 → 공부해야).",
+   "r.b_irreg": "ㅂ 우 ga aylanadi → -워야 (어렵다 → 어려워야). Istisno: 돕다 → 도와야.",
+   "r.eu_drop": "ㅡ tushib qoladi, keyin -아야/-어야 (바쁘다 → 바빠야, 고프다 → 고파야).",
+   "r.d_irreg": "ㄷ ㄹ ga aylanadi (듣다 → 들어야).",
+   "r.rieul": "ㄹ saqlanadi, keyin -어야 (만들다 → 만들어야).",
+   "ce.0": "Shart ma’nosidagi -아/어야 dan oldin o‘tgan zamon (-았/었-) ishlatilmaydi: 출발했어야 ✗ → 출발해야 ✓. “-았/었어야 했어요” – “... qilish kerak edi” degani.",
+   "ce.1": "-아/어도 “...sa ham” degani. Zarur shart (“faqat ...sa”) uchun -아/어야 kerak.",
+   "ce.2": "-아/어서 sabab yoki ketma-ketlikni bildiradi. “Faqat ...sa, ...” uchun -아/어야 kerak.",
+   "v.B-V1": "sotib olmoq",
+   "v.B-V2": "kelmoq",
+   "v.B-V3": "yemoq",
+   "v.B-V4": "o‘qimoq",
+   "v.B-V5": "o‘qimoq, o‘rganmoq",
+   "v.B-V6": "qiyin bo‘lmoq",
+   "v.B-V7": "yordam bermoq",
+   "v.B-V8": "band bo‘lmoq",
+   "v.B-V9": "eshitmoq",
+   "v.B-V10": "yasamoq, tayyorlamoq",
+   "s.B-S1": "Havo yaxshi. + Xangang daryosi bo‘yida velosiped minish mumkin.",
+   "q.B-S1": "Havo yaxshi bo‘lsa, nima qilmoqchisiz?",
+   "c.B-S1": "Ttareungi: Seulning jamoat velosipedlari. Ilova orqali oson ijaraga olib, Xangang bo‘yida minish mumkin.",
+   "s.B-S2": "Yaxshilab dam olaman. + Shamollash o‘tadi.",
+   "q.B-S2": "Shamollaganingizda nima qilasiz?",
+   "s.B-S3": "Erta yo‘lga chiqaman. + Uchrashuvga kechikmayman.",
+   "q.B-S3": "Kechikmaslik uchun yana nima qilish kerak?",
+   "s.B-S4": "Chipta sotib olaman. + Konsertga bora olaman.",
+   "q.B-S4": "Borishni xohlagan konsert yoki shou bormi?",
+   "c.B-S4": "Piketting = “qon” (피) + ticketing: mashhur konsert chiptalari bir necha daqiqada tugaydi – qattiq kurash!",
+   "s.B-S5": "Qornim och. + Ovqat mazali bo‘ladi.",
+   "q.B-S5": "Sizga ovqat qachon eng mazali bo‘ladi?",
+   "s.B-S6": "PET butilkaning yorlig‘ini olib tashlayman. + Chiqindini saralab tashlay olaman.",
+   "q.B-S6": "Sizning mamlakatingizda chiqindi qanday tashlanadi?",
+   "c.B-S6": "Koreyada chiqindilarni saralash: PET butilkalar, bankalar va qog‘oz alohida, faqat belgilangan kun va vaqtda chiqariladi.",
+   "s.B-S7": "Har kuni koreyscha yangiliklarni eshitaman. + Tinglash qobiliyatim oshadi.",
+   "q.B-S7": "Koreys tilida tinglashni mashq qilish uchun nima eshitasiz?",
+   "s.B-S8": "Rezyumeni tayyorlayman. + O‘sha kompaniyaga ariza bera olaman.",
+   "q.B-S8": "Ishlashni xohlagan kompaniyangiz bormi? Nimani tayyorlashingiz kerak?",
+   "q_rule": "Nega bu yerda “출발했어야” deb bo‘lmaydi? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "Nega 출발했어야 emas?",
+   "s3_ins": "Shartni qoldiring va o‘ylaganingizni yoki nima mumkin bo‘lishini qo‘shing."
+  },
+  "ru": {
+   "r.a_o": "Если последняя гласная основы ㅏ или ㅗ: -아야 (사다 → 사야, 오다 → 와야, 좋다 → 좋아야).",
+   "r.eo": "При других гласных: -어야 (먹다 → 먹어야, 쉬다 → 쉬어야, 떼다 → 떼어야).",
+   "r.hada": "-하다 превращается в -해야 (공부하다 → 공부해야).",
+   "r.b_irreg": "ㅂ → 우 → -워야 (어렵다 → 어려워야). Исключение: 돕다 → 도와야.",
+   "r.eu_drop": "ㅡ выпадает, затем -아야/-어야 (바쁘다 → 바빠야, 고프다 → 고파야).",
+   "r.d_irreg": "ㄷ меняется на ㄹ (듣다 → 들어야).",
+   "r.rieul": "ㄹ сохраняется, затем -어야 (만들다 → 만들어야).",
+   "ce.0": "Перед условным -아/어야 не ставят прошедшее время (-았/었-): 출발했어야 ✗ → 출발해야 ✓. «-았/었어야 했어요» значит «надо было …».",
+   "ce.1": "-아/어도 значит «даже если». Для обязательного условия («только если») нужно -아/어야.",
+   "ce.2": "-아/어서 выражает причину или последовательность. Для «только если …, то …» нужно -아/어야.",
+   "v.B-V1": "покупать",
+   "v.B-V2": "приходить",
+   "v.B-V3": "есть",
+   "v.B-V4": "читать",
+   "v.B-V5": "учиться",
+   "v.B-V6": "быть трудным",
+   "v.B-V7": "помогать",
+   "v.B-V8": "быть занятым",
+   "v.B-V9": "слушать",
+   "v.B-V10": "делать, готовить",
+   "s.B-S1": "Хорошая погода. + Можно кататься на велосипеде у реки Ханган.",
+   "q.B-S1": "Что ты хочешь делать, когда хорошая погода?",
+   "c.B-S1": "Тталыни: городские прокатные велосипеды Сеула. Их легко взять через приложение и кататься у реки Ханган.",
+   "s.B-S2": "Я хорошо отдыхаю. + Простуда проходит.",
+   "q.B-S2": "Что ты делаешь, когда простужаешься?",
+   "s.B-S3": "Я выхожу рано. + Я не опаздываю на встречу.",
+   "q.B-S3": "Что ещё нужно делать, чтобы не опоздать?",
+   "s.B-S4": "Я покупаю билет. + Я могу пойти на концерт.",
+   "q.B-S4": "Есть концерт или шоу, куда ты хочешь пойти?",
+   "c.B-S4": "Пикеттинг = «кровь» (피) + тикетинг: билеты на популярные концерты раскупают за минуты – настоящая битва!",
+   "s.B-S5": "Я голоден (голодна). + Еда вкусная.",
+   "q.B-S5": "Когда тебе еда кажется самой вкусной?",
+   "s.B-S6": "Я снимаю этикетку с ПЭТ-бутылки. + Я могу сдать её на переработку.",
+   "q.B-S6": "Как выбрасывают мусор в твоей стране?",
+   "c.B-S6": "Сортировка мусора в Корее: ПЭТ-бутылки, банки и бумагу выносят отдельно – только в определённые дни и часы.",
+   "s.B-S7": "Я каждый день слушаю новости на корейском. + Моё аудирование улучшается.",
+   "q.B-S7": "Что ты слушаешь, чтобы тренировать аудирование на корейском?",
+   "s.B-S8": "Я готовлю резюме. + Я могу подать заявку в эту компанию.",
+   "q.B-S8": "Есть компания, где ты хочешь работать? Что нужно подготовить?",
+   "q_rule": "Почему здесь нельзя сказать «출발했어야»? Объясни по-русски.",
+   "q_rule_label": "Почему не 출발했어야?",
+   "s3_ins": "Оставь условие и добавь, что ты думаешь или что тогда станет возможным."
+  },
+  "vi": {
+   "r.a_o": "Nếu nguyên âm cuối là ㅏ, ㅗ: -아야 (사다 → 사야, 오다 → 와야, 좋다 → 좋아야).",
+   "r.eo": "Với các nguyên âm khác: -어야 (먹다 → 먹어야, 쉬다 → 쉬어야, 떼다 → 떼어야).",
+   "r.hada": "-하다 thành -해야 (공부하다 → 공부해야).",
+   "r.b_irreg": "ㅂ đổi thành 우 → -워야 (어렵다 → 어려워야). Ngoại lệ: 돕다 → 도와야.",
+   "r.eu_drop": "ㅡ bị lược bỏ rồi thêm -아야/-어야 (바쁘다 → 바빠야, 고프다 → 고파야).",
+   "r.d_irreg": "ㄷ đổi thành ㄹ (듣다 → 들어야).",
+   "r.rieul": "Giữ nguyên ㄹ rồi thêm -어야 (만들다 → 만들어야).",
+   "ce.0": "Không dùng thì quá khứ (-았/었-) trước -아/어야 chỉ điều kiện: 출발했어야 ✗ → 출발해야 ✓. “-았/었어야 했어요” nghĩa là “lẽ ra phải …”.",
+   "ce.1": "-아/어도 nghĩa là “dù”. Để nói điều kiện cần (“phải … thì mới”), dùng -아/어야.",
+   "ce.2": "-아/어서 chỉ lý do hoặc trình tự. Để nói “phải … thì mới …”, dùng -아/어야.",
+   "v.B-V1": "mua",
+   "v.B-V2": "đến",
+   "v.B-V3": "ăn",
+   "v.B-V4": "đọc",
+   "v.B-V5": "học",
+   "v.B-V6": "khó",
+   "v.B-V7": "giúp",
+   "v.B-V8": "bận",
+   "v.B-V9": "nghe",
+   "v.B-V10": "làm",
+   "s.B-S1": "Thời tiết đẹp. + Có thể đạp xe ở sông Hàn.",
+   "q.B-S1": "Khi thời tiết đẹp, bạn muốn làm gì?",
+   "c.B-S1": "Ttareungi: xe đạp công cộng của Seoul. Thuê dễ dàng qua ứng dụng và đạp xe dọc sông Hàn.",
+   "s.B-S2": "Tôi nghỉ ngơi thật kỹ. + Cảm sẽ khỏi.",
+   "q.B-S2": "Khi bị cảm, bạn làm gì?",
+   "s.B-S3": "Tôi xuất phát sớm. + Tôi không bị muộn hẹn.",
+   "q.B-S3": "Để không bị muộn, còn phải làm gì nữa?",
+   "s.B-S4": "Tôi mua vé. + Tôi có thể đi xem concert.",
+   "q.B-S4": "Có concert hay buổi biểu diễn nào bạn muốn đi không?",
+   "c.B-S4": "Piketting = “máu” (피) + ticketing: vé concert nổi tiếng hết sạch trong vài phút – cuộc chiến căng thẳng!",
+   "s.B-S5": "Tôi đói. + Cơm ngon.",
+   "q.B-S5": "Khi nào bạn thấy cơm ngon nhất?",
+   "s.B-S6": "Tôi bóc nhãn chai nhựa. + Tôi có thể phân loại rác.",
+   "q.B-S6": "Ở nước bạn, người ta bỏ rác thế nào?",
+   "c.B-S6": "Phân loại rác ở Hàn Quốc: chai nhựa, lon và giấy bỏ riêng – chỉ vào ngày và giờ quy định.",
+   "s.B-S7": "Tôi nghe tin tức tiếng Hàn mỗi ngày. + Kỹ năng nghe tiến bộ.",
+   "q.B-S7": "Bạn nghe gì để luyện nghe tiếng Hàn?",
+   "s.B-S8": "Tôi chuẩn bị sơ yếu lý lịch. + Tôi có thể ứng tuyển vào công ty đó.",
+   "q.B-S8": "Có công ty nào bạn muốn làm việc không? Bạn cần chuẩn bị gì?",
+   "q_rule": "Tại sao ở đây không nói “출발했어야” được? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "Sao không 출발했어야?",
+   "s3_ins": "Giữ nguyên điều kiện và thêm suy nghĩ của bạn hoặc điều có thể xảy ra."
+  },
+  "zh": {
+   "r.a_o": "词干最后的元音是 ㅏ、ㅗ：加 -아야（사다 → 사야，오다 → 와야，좋다 → 좋아야）。",
+   "r.eo": "其他元音：加 -어야（먹다 → 먹어야，쉬다 → 쉬어야，떼다 → 떼어야）。",
+   "r.hada": "-하다 变成 -해야（공부하다 → 공부해야）。",
+   "r.b_irreg": "ㅂ 变成 우 → -워야（어렵다 → 어려워야）。例外：돕다 → 도와야。",
+   "r.eu_drop": "ㅡ 脱落，再加 -아야/-어야（바쁘다 → 바빠야，고프다 → 고파야）。",
+   "r.d_irreg": "ㄷ 变成 ㄹ（듣다 → 들어야）。",
+   "r.rieul": "ㄹ 保留，再加 -어야（만들다 → 만들어야）。",
+   "ce.0": "表示条件的 -아/어야 前面不用过去式（-았/었-）：출발했어야 ✗ → 출발해야 ✓。“-았/었어야 했어요”是“本来应该……”的意思。",
+   "ce.1": "-아/어도 是“即使”的意思。表示必要条件（“只有……才”）要用 -아/어야。",
+   "ce.2": "-아/어서 表示原因或先后顺序。表示“只有……才……”要用 -아/어야。",
+   "v.B-V1": "买",
+   "v.B-V2": "来",
+   "v.B-V3": "吃",
+   "v.B-V4": "读",
+   "v.B-V5": "学习",
+   "v.B-V6": "难",
+   "v.B-V7": "帮助",
+   "v.B-V8": "忙",
+   "v.B-V9": "听",
+   "v.B-V10": "做",
+   "s.B-S1": "天气好。+ 可以在汉江骑自行车。",
+   "q.B-S1": "天气好的时候，你想做什么？",
+   "c.B-S1": "따릉이：首尔的公共自行车，用软件就能轻松租借，在汉江边骑。",
+   "s.B-S2": "好好休息。+ 感冒就好了。",
+   "q.B-S2": "感冒的时候你做什么？",
+   "s.B-S3": "我早点出发。+ 约会不会迟到。",
+   "q.B-S3": "为了不迟到，还要做什么？",
+   "s.B-S4": "我买票。+ 我可以去演唱会。",
+   "q.B-S4": "有你想去的演唱会或演出吗？",
+   "c.B-S4": "피켓팅 =“血”（피）+ 抢票：热门演唱会的票几分钟就卖光，像一场血战！",
+   "s.B-S5": "我饿了。+ 饭很好吃。",
+   "q.B-S5": "你什么时候觉得饭最好吃？",
+   "s.B-S6": "我把塑料瓶的标签撕下来。+ 就可以垃圾分类了。",
+   "q.B-S6": "在你的国家，垃圾怎么扔？",
+   "c.B-S6": "韩国的垃圾分类：塑料瓶、易拉罐和纸要分开扔，而且要在规定的日子和时间拿出去。",
+   "s.B-S7": "我每天听韩语新闻。+ 听力会提高。",
+   "q.B-S7": "为了练习韩语听力，你听什么？",
+   "s.B-S8": "我准备简历。+ 就可以申请那家公司。",
+   "q.B-S8": "有你想去工作的公司吗？需要准备什么？",
+   "q_rule": "为什么这里不能说“출발했어야”？请用中文解释。",
+   "q_rule_label": "为什么不是 출발했어야？",
+   "s3_ins": "保留条件，补充你的想法或之后能做到的事。"
+  },
+  "ky": {
+   "r.a_o": "Уңгунун акыркы үндүүсү ㅏ же ㅗ болсо: -아야 (사다 → 사야, 오다 → 와야, 좋다 → 좋아야).",
+   "r.eo": "Башка үндүүлөрдө: -어야 (먹다 → 먹어야, 쉬다 → 쉬어야, 떼다 → 떼어야).",
+   "r.hada": "-하다 → -해야 болот (공부하다 → 공부해야).",
+   "r.b_irreg": "ㅂ 우 га айланат → -워야 (어렵다 → 어려워야). Өзгөчө: 돕다 → 도와야.",
+   "r.eu_drop": "ㅡ түшүп калат, анан -아야/-어야 (바쁘다 → 바빠야, 고프다 → 고파야).",
+   "r.d_irreg": "ㄷ ㄹ га айланат (듣다 → 들어야).",
+   "r.rieul": "ㄹ сакталып, -어야 кошулат (만들다 → 만들어야).",
+   "ce.0": "Шарт маанидеги -아/어야 дан мурун өткөн чак (-았/었-) колдонулбайт: 출발했어야 ✗ → 출발해야 ✓. «-았/었어야 했어요» – «... керек эле» дегенди билдирет.",
+   "ce.1": "-아/어도 «...са да» дегенди билдирет. Зарыл шарт («...са гана») үчүн -아/어야 керек.",
+   "ce.2": "-아/어서 себепти же иретти билдирет. «...са гана, ...» үчүн -아/어야 керек.",
+   "v.B-V1": "сатып алуу",
+   "v.B-V2": "келүү",
+   "v.B-V3": "жеш",
+   "v.B-V4": "окуу",
+   "v.B-V5": "окуу, үйрөнүү",
+   "v.B-V6": "кыйын болуу",
+   "v.B-V7": "жардам берүү",
+   "v.B-V8": "бош эмес болуу",
+   "v.B-V9": "угуу",
+   "v.B-V10": "жасоо",
+   "s.B-S1": "Аба ырайы жакшы. + Хан дарыясынын жээгинде велосипед тебүүгө болот.",
+   "q.B-S1": "Аба ырайы жакшы болгондо эмне кылгыңыз келет?",
+   "c.B-S1": "Ттарыни: Сеулдун коомдук велосипеддери. Тиркеме аркылуу оңой ижарага алып, Хангандын жээгинде тебүүгө болот.",
+   "s.B-S2": "Жакшылап эс алам. + Суук тийгени айыгат.",
+   "q.B-S2": "Суук тийгенде эмне кыласыз?",
+   "s.B-S3": "Эрте чыгам. + Жолугушууга кечикпейм.",
+   "q.B-S3": "Кечикпөө үчүн дагы эмне кылуу керек?",
+   "s.B-S4": "Билет сатып алам. + Концертке бара алам.",
+   "q.B-S4": "Баргыңыз келген концерт же шоу барбы?",
+   "c.B-S4": "Пикеттинг = «кан» (피) + тикетинг: белгилүү концерттердин билеттери бир нече мүнөттө бүтөт – катуу күрөш!",
+   "s.B-S5": "Ачка болдум. + Тамак даамдуу болот.",
+   "q.B-S5": "Сизге тамак качан эң даамдуу болот?",
+   "s.B-S6": "ПЭТ бөтөлкөнүн этикеткасын алып салам. + Таштандыны бөлүп таштай алам.",
+   "q.B-S6": "Сиздин өлкөдө таштандыны кантип ыргытышат?",
+   "c.B-S6": "Кореяда таштандыны бөлүү: ПЭТ бөтөлкөлөр, банкалар жана кагаз өзүнчө, белгиленген күн жана саатта гана чыгарылат.",
+   "s.B-S7": "Күн сайын корейче жаңылыктарды угам. + Угуу жөндөмүм жакшырат.",
+   "q.B-S7": "Корейче угууну машыктыруу үчүн эмне угасыз?",
+   "s.B-S8": "Резюмени даярдайм. + Ал компанияга арыз бере алам.",
+   "q.B-S8": "Иштегиңиз келген компания барбы? Эмнени даярдашыңыз керек?",
+   "q_rule": "Эмне үчүн бул жерде “출발했어야” деп айтууга болбойт? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "Эмне үчүн 출발했어야 эмес?",
+   "s3_ins": "Шартты калтырып, ойлогонуңузду же анан эмне мүмкүн болорун кошуңуз."
+  }
+ }
+}
