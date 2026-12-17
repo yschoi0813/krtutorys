@@ -1,0 +1,1716 @@
+{
+ "meta": {
+  "title": "-아/어도 워크북 · 기초",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "TOPIK 2~3급",
+   "cefr": "A2~B1"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-17",
+  "links": {
+   "grammar_post": "https://blog.naver.com/kr-tutor-ys/224518848626",
+   "culture_post": "https://blog.naver.com/kr-tutor-ys/224517098628"
+  },
+  "slug": "aado",
+  "grammar": "-아/어도",
+  "title_ko": "-아/어도 연습",
+  "level_ko": "기초 · TOPIK 2~3급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "TOPIK 2~3급, A2~B1",
+  "storage_key": "ys-aado-basis-v1",
+  "quick": [
+   {
+    "label": "-아도 vs -지만?",
+    "q": "-아/어도와 -지만은 어떻게 달라요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: -아/어도",
+  "part_ko": "조건",
+  "s3_title_ko": "조건 + 나의 생각",
+  "s3_rule_ko": "(-아/어도: 앞의 조건이 있어도 뒤의 생각·행동이 바뀌지 않거나, 예상과 다른 내용이 와야 자연스러움)",
+  "s3_bad_example": "오늘 피곤해도 저는 일찍 자고 싶어요",
+  "selfcheck_form_ko": "모음에 맞게 -아도 / -어도 / -해도를 쓸 수 있다",
+  "culture_label": "한국문화 읽기 · 한강 치맥"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "앞의 조건이 있어도 뒤의 결과가 바뀌지 않아요. -아/어도 되다는 허용이에요.",
+   "de": "„auch wenn …“ – die Bedingung ändert das Ergebnis nicht. -아/어도 되다 = dürfen."
+  },
+  "rules": {
+   "a_o": {
+    "label": "ㅏ, ㅗ + -아도",
+    "ko": "어간 끝 모음이 ㅏ, ㅗ이면 -아도를 붙여요. (가다 → 가도, 오다 → 와도)",
+    "de": "Endet der Stamm auf ㅏ/ㅗ: -아도 (가다 → 가도, 오다 → 와도)."
+   },
+   "eo": {
+    "label": "그 밖의 모음 + -어도",
+    "ko": "그 밖의 모음이면 -어도를 붙여요. (먹다 → 먹어도)",
+    "de": "Bei allen anderen Vokalen: -어도 (먹다 → 먹어도)."
+   },
+   "hada": {
+    "label": "-하다 → -해도",
+    "ko": "-하다는 -해도가 돼요. (공부하다 → 공부해도)",
+    "de": "-하다 wird zu -해도 (공부하다 → 공부해도)."
+   },
+   "b_irreg": {
+    "label": "ㅂ 불규칙",
+    "ko": "ㅂ이 ‘우’로 바뀌어 -워도가 돼요. (춥다 → 추워도)",
+    "de": "ㅂ-unregelmäßig: ㅂ wird zu 우 → -워도 (춥다 → 추워도)."
+   },
+   "eu_drop": {
+    "label": "ㅡ 탈락",
+    "ko": "ㅡ가 빠지고 앞 모음에 맞춰 -아도/-어도를 붙여요. (바쁘다 → 바빠도, 쓰다 → 써도)",
+    "de": "ㅡ fällt weg, dann -아도/-어도 je nach Vokal davor (바쁘다 → 바빠도, 쓰다 → 써도)."
+   },
+   "d_irreg": {
+    "label": "ㄷ 불규칙",
+    "ko": "ㄷ이 ㄹ로 바뀌어요. (듣다 → 들어도)",
+    "de": "ㄷ wird zu ㄹ (듣다 → 들어도)."
+   },
+   "rieul": {
+    "label": "ㄹ 받침",
+    "ko": "ㄹ 받침은 그대로 두고 -어도를 붙여요. (만들다 → 만들어도)",
+    "de": "ㄹ bleibt, dann -어도 (만들다 → 만들어도)."
+   },
+   "ida": {
+    "label": "명사 + 이다",
+    "ko": "받침 있으면 -이어도, 없으면 -여도예요. (학생이어도, 의사여도)",
+    "de": "Nomen + 이다: mit Schlusskonsonant -이어도, ohne -여도 (학생이어도, 의사여도)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "(아서|어서|해서|와서|워서|빠서)",
+   "ko": "‘-아서/어서’는 이유(weil)를 말해요. 여기에서는 ‘~해도(auch wenn)’ 뜻이 필요해요.",
+   "de": "-아서/어서 nennt einen Grund („weil“). Hier brauchst du „auch wenn“ (-아/어도)."
+  },
+  {
+   "pattern": "지만",
+   "ko": "‘-지만’은 단순한 대조(aber)예요. 오늘은 ‘-아/어도(auch wenn)’를 연습해요.",
+   "de": "-지만 ist ein einfacher Gegensatz („aber“). Heute üben wir -아/어도 („auch wenn“)."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "가다",
+   "de": "gehen",
+   "answer": "가도",
+   "rule": "a_o",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "비싸다",
+   "de": "teuer sein",
+   "answer": "비싸도",
+   "rule": "a_o",
+   "accepted": [
+    "비싸도"
+   ],
+   "common_errors": [
+    {
+     "input": "비싸아도",
+     "rule": "a_o"
+    },
+    {
+     "input": "비쌔도",
+     "rule": "a_o"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "오다",
+   "de": "kommen",
+   "answer": "와도",
+   "rule": "a_o",
+   "accepted": [
+    "와도"
+   ],
+   "common_errors": [
+    {
+     "input": "오아도",
+     "rule": "a_o"
+    },
+    {
+     "input": "오도",
+     "rule": "a_o"
+    },
+    {
+     "input": "와어도",
+     "rule": "a_o"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "먹다",
+   "de": "essen",
+   "answer": "먹어도",
+   "rule": "eo",
+   "accepted": [
+    "먹어도"
+   ],
+   "common_errors": [
+    {
+     "input": "먹아도",
+     "rule": "eo"
+    },
+    {
+     "input": "먹도",
+     "rule": "eo"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "늦다",
+   "de": "spät sein",
+   "answer": "늦어도",
+   "rule": "eo",
+   "accepted": [
+    "늦어도"
+   ],
+   "common_errors": [
+    {
+     "input": "늦아도",
+     "rule": "eo"
+    },
+    {
+     "input": "늦도",
+     "rule": "eo"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "공부하다",
+   "de": "lernen",
+   "answer": "공부해도",
+   "rule": "hada",
+   "accepted": [
+    "공부해도",
+    "공부하여도"
+   ],
+   "common_errors": [
+    {
+     "input": "공부하어도",
+     "rule": "hada"
+    },
+    {
+     "input": "공부하아도",
+     "rule": "hada"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "춥다",
+   "de": "kalt sein",
+   "answer": "추워도",
+   "rule": "b_irreg",
+   "accepted": [
+    "추워도"
+   ],
+   "common_errors": [
+    {
+     "input": "춥어도",
+     "rule": "b_irreg"
+    },
+    {
+     "input": "추어도",
+     "rule": "b_irreg"
+    },
+    {
+     "input": "춥아도",
+     "rule": "b_irreg"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "바쁘다",
+   "de": "beschäftigt sein",
+   "answer": "바빠도",
+   "rule": "eu_drop",
+   "accepted": [
+    "바빠도"
+   ],
+   "common_errors": [
+    {
+     "input": "바쁘어도",
+     "rule": "eu_drop"
+    },
+    {
+     "input": "바뻐도",
+     "rule": "eu_drop"
+    },
+    {
+     "input": "바쁘아도",
+     "rule": "eu_drop"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "듣다",
+   "de": "hören",
+   "answer": "들어도",
+   "rule": "d_irreg",
+   "accepted": [
+    "들어도"
+   ],
+   "common_errors": [
+    {
+     "input": "듣어도",
+     "rule": "d_irreg"
+    },
+    {
+     "input": "듣아도",
+     "rule": "d_irreg"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "만들다",
+   "de": "machen, kochen",
+   "answer": "만들어도",
+   "rule": "rieul",
+   "accepted": [
+    "만들어도"
+   ],
+   "common_errors": [
+    {
+     "input": "만드어도",
+     "rule": "rieul"
+    },
+    {
+     "input": "만들아도",
+     "rule": "rieul"
+    },
+    {
+     "input": "만더도",
+     "rule": "rieul"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "학생이다",
+   "de": "Student sein",
+   "answer": "학생이어도",
+   "rule": "ida",
+   "accepted": [
+    "학생이어도"
+   ],
+   "common_errors": [
+    {
+     "input": "학생여도",
+     "rule": "ida"
+    },
+    {
+     "input": "학생이도",
+     "rule": "ida"
+    },
+    {
+     "input": "학생어도",
+     "rule": "ida"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "B-S1",
+   "source": [
+    "오늘 피곤해요.",
+    "저는 한국어 공부를 할 거예요."
+   ],
+   "de": "Ich bin heute müde. + Ich werde Koreanisch lernen.",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어도 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "오늘 피곤해도 저는 한국어 공부를 할 거예요.",
+    "accepted": [
+     "오늘 피곤해도 저는 한국어 공부를 할 거예요."
+    ],
+    "target_form": "피곤해도",
+    "rule": "hada",
+    "tiles": {
+     "tokens": [
+      "오늘",
+      "피곤해도",
+      "저는",
+      "한국어",
+      "공부를",
+      "할",
+      "거예요."
+     ],
+     "distractors": [
+      "피곤해서",
+      "피곤하어도"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "피곤해도"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "퇴근 후에"
+     },
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "카페에서"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "꼭",
+     "optional": true
+    },
+    "answer": "오늘 피곤해도 저는 퇴근 후에 카페에서 한국어 공부를 할 거예요.",
+    "accepted": [
+     "오늘 피곤해도 저는 퇴근 후에 카페에서 한국어 공부를 할 거예요."
+    ],
+    "accepted_with_optional": [
+     "오늘 피곤해도 저는 퇴근 후에 카페에서 꼭 한국어 공부를 할 거예요.",
+     "오늘 피곤해도 저는 퇴근 후에 카페에서 한국어 공부를 꼭 할 거예요.",
+     "오늘 피곤해도 저는 꼭 퇴근 후에 카페에서 한국어 공부를 할 거예요."
+    ],
+    "check": {
+     "must_contain": [
+      "퇴근 후에",
+      "카페에서",
+      "피곤해도"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "조건 부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "조건은 그대로, 뒤에 나의 생각을 쓰세요.",
+     "de": "Die Bedingung bleibt – ergänze deine eigene Meinung."
+    },
+    "base": "오늘 피곤하다",
+    "question": {
+     "ko": "피곤해도 매일 하는 일이 있어요?",
+     "de": "Gibt es etwas, das du jeden Tag machst, auch wenn du müde bist?"
+    },
+    "frame": "오늘 피곤하다 ➜ ______아/어도, ______.",
+    "open_answer": true,
+    "samples": [
+     "오늘 피곤해도, 저는 짧게라도 매일 공부하는 것이 중요하다고 생각해요.",
+     "오늘 피곤해도, 친구와 약속이 있어서 저녁을 먹으러 갈 거예요."
+    ],
+    "check": {
+     "must_start_with": "오늘 피곤해도",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "날씨가 추워요.",
+    "매일 산책해요."
+   ],
+   "de": "Es ist kalt. + Ich gehe jeden Tag spazieren.",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어도 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "날씨가 추워도 매일 산책해요.",
+    "accepted": [
+     "날씨가 추워도 매일 산책해요."
+    ],
+    "target_form": "추워도",
+    "rule": "b_irreg",
+    "tiles": {
+     "tokens": [
+      "날씨가",
+      "추워도",
+      "매일",
+      "산책해요."
+     ],
+     "distractors": [
+      "추워서",
+      "춥어도"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "추워도"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "누가",
+      "type_de": "wer",
+      "text": "강아지와 같이"
+     },
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "공원에서"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "얼마나",
+     "type_de": "wie lange",
+     "text": "30분씩",
+     "optional": true
+    },
+    "answer": "날씨가 추워도 매일 강아지와 같이 공원에서 산책해요.",
+    "accepted": [
+     "날씨가 추워도 매일 강아지와 같이 공원에서 산책해요.",
+     "날씨가 추워도 매일 공원에서 강아지와 같이 산책해요.",
+     "날씨가 추워도 강아지와 같이 매일 공원에서 산책해요."
+    ],
+    "accepted_with_optional": [
+     "날씨가 추워도 매일 강아지와 같이 공원에서 30분씩 산책해요.",
+     "날씨가 추워도 매일 공원에서 강아지와 같이 30분씩 산책해요.",
+     "날씨가 추워도 강아지와 같이 매일 공원에서 30분씩 산책해요."
+    ],
+    "check": {
+     "must_contain": [
+      "강아지와 같이",
+      "공원에서",
+      "추워도"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "조건 부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "조건은 그대로, 뒤에 나의 생각을 쓰세요.",
+     "de": "Die Bedingung bleibt – ergänze deine eigene Meinung."
+    },
+    "base": "날씨가 춥다",
+    "question": {
+     "ko": "추운 날에도 꼭 하는 일이 있어요? (얼죽아 = 얼어 죽어도 아이스 아메리카노, 겨울에도 아이스 커피!)",
+     "de": "Gibt es etwas, das du auch an kalten Tagen immer machst? (Eoljuka = Eiskaffee auch im Winter)"
+    },
+    "frame": "날씨가 춥다 ➜ ______아/어도, ______.",
+    "open_answer": true,
+    "samples": [
+     "날씨가 추워도, 저는 아이스 아메리카노를 마시고 싶어요.",
+     "날씨가 추워도, 밖에서 운동하는 것이 건강에 좋다고 생각해요."
+    ],
+    "check": {
+     "must_start_with": "날씨가 추워도",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "얼죽아: ‘얼어 죽어도 아이스 아메리카노’의 줄임말이에요. 한국에서는 겨울에도 아이스 커피를 마시는 사람이 많아요.",
+     "de": "Eoljuka = „Auch wenn ich erfriere: Iced Americano!“ – viele Koreaner trinken auch im Winter Eiskaffee."
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "이 가방은 조금 비싸요.",
+    "사고 싶어요."
+   ],
+   "de": "Diese Tasche ist etwas teuer. + Ich möchte sie kaufen.",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어도 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "이 가방은 조금 비싸도 사고 싶어요.",
+    "accepted": [
+     "이 가방은 조금 비싸도 사고 싶어요."
+    ],
+    "target_form": "비싸도",
+    "rule": "a_o",
+    "tiles": {
+     "tokens": [
+      "이",
+      "가방은",
+      "조금",
+      "비싸도",
+      "사고",
+      "싶어요."
+     ],
+     "distractors": [
+      "비싸서",
+      "비싸아도"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "비싸도"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "무엇",
+      "type_de": "was",
+      "text": "엄마 선물로"
+     },
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "이번 주말에"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "꼭",
+     "optional": true
+    },
+    "answer": "이 가방은 조금 비싸도 엄마 선물로 이번 주말에 사고 싶어요.",
+    "accepted": [
+     "이 가방은 조금 비싸도 엄마 선물로 이번 주말에 사고 싶어요.",
+     "이 가방은 조금 비싸도 이번 주말에 엄마 선물로 사고 싶어요."
+    ],
+    "accepted_with_optional": [
+     "이 가방은 조금 비싸도 엄마 선물로 이번 주말에 꼭 사고 싶어요.",
+     "이 가방은 조금 비싸도 이번 주말에 엄마 선물로 꼭 사고 싶어요.",
+     "이 가방은 조금 비싸도 꼭 엄마 선물로 이번 주말에 사고 싶어요."
+    ],
+    "check": {
+     "must_contain": [
+      "엄마 선물로",
+      "이번 주말에",
+      "비싸도"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "조건 부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "조건은 그대로, 뒤에 나의 생각을 쓰세요.",
+     "de": "Die Bedingung bleibt – ergänze deine eigene Meinung."
+    },
+    "base": "이 가방은 조금 비싸다",
+    "question": {
+     "ko": "비싸도 사고 싶은 물건이 있어요? 왜요?",
+     "de": "Gibt es etwas, das du kaufen möchtest, auch wenn es teuer ist? Warum?"
+    },
+    "frame": "이 가방은 조금 비싸다 ➜ ______아/어도, ______.",
+    "open_answer": true,
+    "samples": [
+     "이 가방은 조금 비싸도, 오래 쓸 수 있어서 좋다고 생각해요.",
+     "이 가방은 조금 비싸도, 저는 디자인이 마음에 들어서 사고 싶어요."
+    ],
+    "check": {
+     "must_start_with": "이 가방은 조금 비싸도",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "모르는 단어가 나와요.",
+    "끝까지 읽어 보세요."
+   ],
+   "de": "Ein unbekanntes Wort kommt vor. + Lies bis zum Ende.",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어도 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "모르는 단어가 나와도 끝까지 읽어 보세요.",
+    "accepted": [
+     "모르는 단어가 나와도 끝까지 읽어 보세요."
+    ],
+    "target_form": "나와도",
+    "rule": "a_o",
+    "tiles": {
+     "tokens": [
+      "모르는",
+      "단어가",
+      "나와도",
+      "끝까지",
+      "읽어",
+      "보세요."
+     ],
+     "distractors": [
+      "나와서",
+      "나오아도"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "나와도"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "처음에는"
+     },
+     {
+      "type_ko": "무엇",
+      "type_de": "was",
+      "text": "한국어 책을"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "천천히",
+     "optional": true
+    },
+    "answer": "처음에는 모르는 단어가 나와도 한국어 책을 끝까지 읽어 보세요.",
+    "accepted": [
+     "처음에는 모르는 단어가 나와도 한국어 책을 끝까지 읽어 보세요."
+    ],
+    "accepted_with_optional": [
+     "처음에는 모르는 단어가 나와도 한국어 책을 끝까지 천천히 읽어 보세요.",
+     "처음에는 모르는 단어가 나와도 한국어 책을 천천히 끝까지 읽어 보세요."
+    ],
+    "check": {
+     "must_contain": [
+      "처음에는",
+      "한국어 책을",
+      "나와도"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "조건 부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "조건은 그대로, 뒤에 나의 생각을 쓰세요.",
+     "de": "Die Bedingung bleibt – ergänze deine eigene Meinung."
+    },
+    "base": "모르는 단어가 나오다",
+    "question": {
+     "ko": "모르는 단어가 나오면 여러분은 어떻게 해요?",
+     "de": "Was machst du, wenn ein unbekanntes Wort vorkommt?"
+    },
+    "frame": "모르는 단어가 나오다 ➜ ______아/어도, ______.",
+    "open_answer": true,
+    "samples": [
+     "모르는 단어가 나와도, 저는 먼저 앞뒤 문장을 보고 뜻을 생각해 봐요.",
+     "모르는 단어가 나와도, 사전을 너무 자주 찾지 않는 것이 좋다고 생각해요."
+    ],
+    "check": {
+     "must_start_with": "모르는 단어가 나와도",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "조금 늦어요.",
+    "괜찮아요."
+   ],
+   "de": "Du kommst etwas zu spät. + Das ist okay.",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어도 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "조금 늦어도 괜찮아요.",
+    "accepted": [
+     "조금 늦어도 괜찮아요."
+    ],
+    "target_form": "늦어도",
+    "rule": "eo",
+    "tiles": {
+     "tokens": [
+      "조금",
+      "늦어도",
+      "괜찮아요."
+     ],
+     "distractors": [
+      "늦어서",
+      "늦아도"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "늦어도"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "누가",
+      "type_de": "wer",
+      "text": "민수 씨는"
+     },
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "내일 모임에"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "정말",
+     "optional": true
+    },
+    "answer": "민수 씨는 내일 모임에 조금 늦어도 괜찮아요.",
+    "accepted": [
+     "민수 씨는 내일 모임에 조금 늦어도 괜찮아요."
+    ],
+    "accepted_with_optional": [
+     "민수 씨는 내일 모임에 조금 늦어도 정말 괜찮아요."
+    ],
+    "check": {
+     "must_contain": [
+      "민수 씨는",
+      "내일 모임에",
+      "늦어도"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "조건 부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "조건은 그대로, 뒤에 나의 생각을 쓰세요.",
+     "de": "Die Bedingung bleibt – ergänze deine eigene Meinung."
+    },
+    "base": "조금 늦다",
+    "question": {
+     "ko": "친구가 약속에 조금 늦으면 어떻게 생각해요? 독일은요?",
+     "de": "Was denkst du, wenn ein Freund etwas zu spät kommt? Und in Deutschland?"
+    },
+    "frame": "조금 늦다 ➜ ______아/어도, ______.",
+    "open_answer": true,
+    "samples": [
+     "조금 늦어도, 미리 연락하면 괜찮다고 생각해요.",
+     "조금 늦어도, 저는 친구를 기다릴 거예요."
+    ],
+    "check": {
+     "must_start_with": "조금 늦어도",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "저는 바빠요.",
+    "가족에게 전화해요."
+   ],
+   "de": "Ich bin beschäftigt. + Ich rufe meine Familie an.",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어도 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "저는 바빠도 가족에게 전화해요.",
+    "accepted": [
+     "저는 바빠도 가족에게 전화해요."
+    ],
+    "target_form": "바빠도",
+    "rule": "eu_drop",
+    "tiles": {
+     "tokens": [
+      "저는",
+      "바빠도",
+      "가족에게",
+      "전화해요."
+     ],
+     "distractors": [
+      "바빠서",
+      "바쁘어도"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "바빠도"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "주말마다"
+     },
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "기숙사에서"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "영상으로",
+     "optional": true
+    },
+    "answer": "저는 바빠도 주말마다 기숙사에서 가족에게 전화해요.",
+    "accepted": [
+     "저는 바빠도 주말마다 기숙사에서 가족에게 전화해요.",
+     "저는 바빠도 기숙사에서 주말마다 가족에게 전화해요."
+    ],
+    "accepted_with_optional": [
+     "저는 바빠도 주말마다 기숙사에서 가족에게 영상으로 전화해요.",
+     "저는 바빠도 기숙사에서 주말마다 가족에게 영상으로 전화해요."
+    ],
+    "check": {
+     "must_contain": [
+      "주말마다",
+      "기숙사에서",
+      "바빠도"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "조건 부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "조건은 그대로, 뒤에 나의 생각을 쓰세요.",
+     "de": "Die Bedingung bleibt – ergänze deine eigene Meinung."
+    },
+    "base": "저는 바쁘다",
+    "question": {
+     "ko": "바빠도 꼭 연락하는 사람이 있어요?",
+     "de": "Gibt es jemanden, den du immer kontaktierst, auch wenn du beschäftigt bist?"
+    },
+    "frame": "저는 바쁘다 ➜ ______아/어도, ______.",
+    "open_answer": true,
+    "samples": [
+     "저는 바빠도, 부모님께 일주일에 한 번은 꼭 전화하고 싶어요.",
+     "저는 바빠도, 친한 친구에게는 자주 메시지를 보내요."
+    ],
+    "check": {
+     "must_start_with": "저는 바빠도",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "음식을 안 가져와요.",
+    "한강에서 치킨을 먹을 수 있어요."
+   ],
+   "de": "Man bringt kein Essen mit. + Man kann am Han-Fluss Hähnchen essen.",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어도 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "음식을 안 가져와도 한강에서 치킨을 먹을 수 있어요.",
+    "accepted": [
+     "음식을 안 가져와도 한강에서 치킨을 먹을 수 있어요."
+    ],
+    "target_form": "가져와도",
+    "rule": "a_o",
+    "tiles": {
+     "tokens": [
+      "음식을",
+      "안",
+      "가져와도",
+      "한강에서",
+      "치킨을",
+      "먹을",
+      "수",
+      "있어요."
+     ],
+     "distractors": [
+      "가져와서",
+      "가져오아도"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "가져와도"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "저녁에"
+     },
+     {
+      "type_ko": "누가",
+      "type_de": "wer",
+      "text": "친구들과"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "편하게",
+     "optional": true
+    },
+    "answer": "음식을 안 가져와도 저녁에 친구들과 한강에서 치킨을 먹을 수 있어요.",
+    "accepted": [
+     "음식을 안 가져와도 저녁에 친구들과 한강에서 치킨을 먹을 수 있어요.",
+     "음식을 안 가져와도 친구들과 저녁에 한강에서 치킨을 먹을 수 있어요.",
+     "음식을 안 가져와도 저녁에 한강에서 친구들과 치킨을 먹을 수 있어요."
+    ],
+    "accepted_with_optional": [
+     "음식을 안 가져와도 저녁에 친구들과 한강에서 편하게 치킨을 먹을 수 있어요.",
+     "음식을 안 가져와도 친구들과 저녁에 한강에서 편하게 치킨을 먹을 수 있어요.",
+     "음식을 안 가져와도 저녁에 한강에서 친구들과 편하게 치킨을 먹을 수 있어요."
+    ],
+    "check": {
+     "must_contain": [
+      "저녁에",
+      "친구들과",
+      "가져와도"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "조건 부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "조건은 그대로, 뒤에 나의 생각을 쓰세요.",
+     "de": "Die Bedingung bleibt – ergänze deine eigene Meinung."
+    },
+    "base": "음식을 안 가져오다",
+    "question": {
+     "ko": "한강에서 무엇을 해 보고 싶어요?",
+     "de": "Was möchtest du am Han-Fluss ausprobieren?"
+    },
+    "frame": "음식을 안 가져오다 ➜ ______아/어도, ______.",
+    "open_answer": true,
+    "samples": [
+     "음식을 안 가져와도, 저는 한강에서 친구들과 치맥을 꼭 해 보고 싶어요.",
+     "음식을 안 가져와도, 배달이 빨라서 정말 편하다고 생각해요."
+    ],
+    "check": {
+     "must_start_with": "음식을 안 가져와도",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "치맥: 치킨 + 맥주. 한강 공원에는 ‘배달존’이 있어서 음식을 시켜 먹을 수 있어요.",
+     "de": "Chimaek = Chicken + Maekju (Bier). In den Parks am Han-Fluss gibt es „Lieferzonen“, wo man Essen bestellen kann."
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "숙제를 오늘 내지 않아요.",
+    "돼요."
+   ],
+   "de": "Du gibst die Hausaufgabe heute nicht ab. + Das ist erlaubt.",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어도 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "숙제를 오늘 내지 않아도 돼요.",
+    "accepted": [
+     "숙제를 오늘 내지 않아도 돼요."
+    ],
+    "target_form": "않아도",
+    "rule": "a_o",
+    "tiles": {
+     "tokens": [
+      "숙제를",
+      "오늘",
+      "내지",
+      "않아도",
+      "돼요."
+     ],
+     "distractors": [
+      "않아서",
+      "않어도"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "않아도"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. ‘어떻게’ 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "누가",
+      "type_de": "wer",
+      "text": "아픈 학생은"
+     },
+     {
+      "type_ko": "무엇",
+      "type_de": "was",
+      "text": "수학"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "꼭",
+     "optional": true
+    },
+    "answer": "아픈 학생은 수학 숙제를 오늘 내지 않아도 돼요.",
+    "accepted": [
+     "아픈 학생은 수학 숙제를 오늘 내지 않아도 돼요."
+    ],
+    "accepted_with_optional": [
+     "아픈 학생은 수학 숙제를 꼭 오늘 내지 않아도 돼요."
+    ],
+    "check": {
+     "must_contain": [
+      "아픈 학생은",
+      "수학",
+      "않아도"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "조건 부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "조건은 그대로, 뒤에 나의 생각을 쓰세요.",
+     "de": "Die Bedingung bleibt – ergänze deine eigene Meinung."
+    },
+    "base": "숙제를 오늘 내지 않다",
+    "question": {
+     "ko": "마감이 여유 있으면 여러분은 언제 숙제를 해요?",
+     "de": "Wann machst du deine Hausaufgaben, wenn die Frist noch weit weg ist?"
+    },
+    "frame": "숙제를 오늘 내지 않다 ➜ ______아/어도, ______.",
+    "open_answer": true,
+    "samples": [
+     "숙제를 오늘 내지 않아도, 저는 미리 끝내는 것이 마음이 편하다고 생각해요.",
+     "숙제를 오늘 내지 않아도, 오늘 저녁에 다 하려고 해요."
+    ],
+    "check": {
+     "must_start_with": "숙제를 오늘 내지 않아도",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.a_o": "Endet der Stamm auf ㅏ/ㅗ: -아도 (가다 → 가도, 오다 → 와도).",
+   "r.eo": "Bei allen anderen Vokalen: -어도 (먹다 → 먹어도).",
+   "r.hada": "-하다 wird zu -해도 (공부하다 → 공부해도).",
+   "r.b_irreg": "ㅂ-unregelmäßig: ㅂ wird zu 우 → -워도 (춥다 → 추워도).",
+   "r.eu_drop": "ㅡ fällt weg, dann -아도/-어도 je nach Vokal davor (바쁘다 → 바빠도, 쓰다 → 써도).",
+   "r.d_irreg": "ㄷ wird zu ㄹ (듣다 → 들어도).",
+   "r.rieul": "ㄹ bleibt, dann -어도 (만들다 → 만들어도).",
+   "r.ida": "Nomen + 이다: mit Schlusskonsonant -이어도, ohne -여도 (학생이어도, 의사여도).",
+   "ce.0": "-아서/어서 nennt einen Grund („weil“). Hier brauchst du „auch wenn“ (-아/어도).",
+   "ce.1": "-지만 ist ein einfacher Gegensatz („aber“). Heute üben wir -아/어도 („auch wenn“).",
+   "v.B-V1": "teuer sein",
+   "v.B-V2": "kommen",
+   "v.B-V3": "essen",
+   "v.B-V4": "spät sein",
+   "v.B-V5": "lernen",
+   "v.B-V6": "kalt sein",
+   "v.B-V7": "beschäftigt sein",
+   "v.B-V8": "hören",
+   "v.B-V9": "machen, kochen",
+   "v.B-V10": "Student sein",
+   "s.B-S1": "Ich bin heute müde. + Ich werde Koreanisch lernen.",
+   "q.B-S1": "Gibt es etwas, das du jeden Tag machst, auch wenn du müde bist?",
+   "s.B-S2": "Es ist kalt. + Ich gehe jeden Tag spazieren.",
+   "q.B-S2": "Gibt es etwas, das du auch an kalten Tagen immer machst? (Eoljuka = Eiskaffee auch im Winter)",
+   "c.B-S2": "Eoljuka = „Auch wenn ich erfriere: Iced Americano!“ – viele Koreaner trinken auch im Winter Eiskaffee.",
+   "s.B-S3": "Diese Tasche ist etwas teuer. + Ich möchte sie kaufen.",
+   "q.B-S3": "Gibt es etwas, das du kaufen möchtest, auch wenn es teuer ist? Warum?",
+   "s.B-S4": "Ein unbekanntes Wort kommt vor. + Lies bis zum Ende.",
+   "q.B-S4": "Was machst du, wenn ein unbekanntes Wort vorkommt?",
+   "s.B-S5": "Du kommst etwas zu spät. + Das ist okay.",
+   "q.B-S5": "Was denkst du, wenn ein Freund etwas zu spät kommt? Und in Deutschland?",
+   "s.B-S6": "Ich bin beschäftigt. + Ich rufe meine Familie an.",
+   "q.B-S6": "Gibt es jemanden, den du immer kontaktierst, auch wenn du beschäftigt bist?",
+   "s.B-S7": "Man bringt kein Essen mit. + Man kann am Han-Fluss Hähnchen essen.",
+   "q.B-S7": "Was möchtest du am Han-Fluss ausprobieren?",
+   "c.B-S7": "Chimaek = Chicken + Maekju (Bier). In den Parks am Han-Fluss gibt es „Lieferzonen“, wo man Essen bestellen kann.",
+   "s.B-S8": "Du gibst die Hausaufgabe heute nicht ab. + Das ist erlaubt.",
+   "q.B-S8": "Wann machst du deine Hausaufgaben, wenn die Frist noch weit weg ist?",
+   "q_rule": "Was ist der Unterschied zwischen -아/어도 되다 und -지 않아도 되다? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "dürfen vs. nicht müssen",
+   "s3_ins": "Die Bedingung bleibt – ergänze deine eigene Meinung.",
+   "s3_noai": "Gut! Prüfe mit dem Beispiel, ob Bedingung und Meinung gut zusammenpassen.",
+   "s2_missing_form": "Prüfe die Form „{x}“ im Bedingungsteil."
+  },
+  "en": {
+   "r.a_o": "If the stem’s last vowel is ㅏ or ㅗ: add -아도 (가다 → 가도, 오다 → 와도).",
+   "r.eo": "With any other vowel: add -어도 (먹다 → 먹어도).",
+   "r.hada": "-하다 becomes -해도 (공부하다 → 공부해도).",
+   "r.b_irreg": "ㅂ irregular: ㅂ changes to 우 → -워도 (춥다 → 추워도).",
+   "r.eu_drop": "ㅡ drops, then -아도/-어도 depending on the vowel before it (바쁘다 → 바빠도, 쓰다 → 써도).",
+   "r.d_irreg": "ㄷ changes to ㄹ (듣다 → 들어도).",
+   "r.rieul": "Keep the ㄹ, then add -어도 (만들다 → 만들어도).",
+   "r.ida": "Noun + 이다: -이어도 after a consonant, -여도 after a vowel (학생이어도, 의사여도).",
+   "ce.0": "-아서/어서 gives a reason (“because”). Here you need “even if” (-아/어도).",
+   "ce.1": "-지만 is a simple contrast (“but”). Today we practice -아/어도 (“even if”).",
+   "v.B-V1": "to be expensive",
+   "v.B-V2": "to come",
+   "v.B-V3": "to eat",
+   "v.B-V4": "to be late",
+   "v.B-V5": "to study",
+   "v.B-V6": "to be cold",
+   "v.B-V7": "to be busy",
+   "v.B-V8": "to listen",
+   "v.B-V9": "to make, to cook",
+   "v.B-V10": "to be a student",
+   "s.B-S1": "I’m tired today. + I’m going to study Korean.",
+   "q.B-S1": "Is there something you do every day, even when you’re tired?",
+   "s.B-S2": "It’s cold. + I take a walk every day.",
+   "q.B-S2": "Is there something you always do, even on cold days? (Eoljuka = iced coffee even in winter)",
+   "c.B-S2": "Eoljuka = “Iced Americano, even if I freeze to death!” Many Koreans drink iced coffee even in winter.",
+   "s.B-S3": "This bag is a little expensive. + I want to buy it.",
+   "q.B-S3": "Is there something you want to buy even if it’s expensive? Why?",
+   "s.B-S4": "An unknown word comes up. + Read to the end.",
+   "q.B-S4": "What do you do when an unknown word comes up?",
+   "s.B-S5": "You’re a little late. + That’s okay.",
+   "q.B-S5": "What do you think when a friend is a little late? What about in your country?",
+   "s.B-S6": "I’m busy. + I call my family.",
+   "q.B-S6": "Is there someone you always contact, even when you’re busy?",
+   "s.B-S7": "You don’t bring any food. + You can eat chicken by the Han River.",
+   "q.B-S7": "What would you like to try by the Han River?",
+   "c.B-S7": "Chimaek = chicken + maekju (beer). Han River parks have “delivery zones” where you can order food.",
+   "s.B-S8": "You don’t hand in the homework today. + That’s allowed.",
+   "q.B-S8": "When do you do your homework if the deadline is still far away?",
+   "q_rule": "What’s the difference between -아/어도 되다 and -지 않아도 되다? Please explain in English.",
+   "q_rule_label": "may vs. don’t have to",
+   "s3_ins": "Keep the condition and add your own opinion.",
+   "s3_noai": "Good! Compare with the example to see if the condition and your opinion fit together.",
+   "s2_missing_form": "Check the form “{x}” in the condition part."
+  },
+  "uz": {
+   "r.a_o": "O‘zakning oxirgi unlisi ㅏ yoki ㅗ bo‘lsa: -아도 (가다 → 가도, 오다 → 와도).",
+   "r.eo": "Boshqa unlilarda: -어도 (먹다 → 먹어도).",
+   "r.hada": "-하다 → -해도 bo‘ladi (공부하다 → 공부해도).",
+   "r.b_irreg": "ㅂ noto‘g‘ri fe’l: ㅂ 우 ga aylanadi → -워도 (춥다 → 추워도).",
+   "r.eu_drop": "ㅡ tushib qoladi, keyin oldingi unliga qarab -아도/-어도 (바쁘다 → 바빠도, 쓰다 → 써도).",
+   "r.d_irreg": "ㄷ ㄹ ga aylanadi (듣다 → 들어도).",
+   "r.rieul": "ㄹ saqlanadi, keyin -어도 (만들다 → 만들어도).",
+   "r.ida": "Ot + 이다: patchim bo‘lsa -이어도, bo‘lmasa -여도 (학생이어도, 의사여도).",
+   "ce.0": "-아서/어서 sababni bildiradi (“chunki”). Bu yerda “...sa ham” (-아/어도) kerak.",
+   "ce.1": "-지만 oddiy qarama-qarshilik (“lekin”). Bugun -아/어도 ni mashq qilamiz.",
+   "v.B-V1": "qimmat bo‘lmoq",
+   "v.B-V2": "kelmoq",
+   "v.B-V3": "yemoq",
+   "v.B-V4": "kechikmoq",
+   "v.B-V5": "o‘qimoq",
+   "v.B-V6": "sovuq bo‘lmoq",
+   "v.B-V7": "band bo‘lmoq",
+   "v.B-V8": "eshitmoq",
+   "v.B-V9": "yasamoq, tayyorlamoq",
+   "v.B-V10": "talaba bo‘lmoq",
+   "s.B-S1": "Bugun charchadim. + Koreys tilini o‘rganaman.",
+   "q.B-S1": "Charchagan bo‘lsangiz ham har kuni qiladigan ishingiz bormi?",
+   "s.B-S2": "Havo sovuq. + Har kuni sayr qilaman.",
+   "q.B-S2": "Sovuq kunlarda ham albatta qiladigan ishingiz bormi? (Eoljuka = qishda ham muzli qahva)",
+   "c.B-S2": "Eoljuka = “Muzlab qolsam ham, muzli amerikano!” Ko‘p koreyslar qishda ham muzli qahva ichishadi.",
+   "s.B-S3": "Bu sumka biroz qimmat. + Uni sotib olmoqchiman.",
+   "q.B-S3": "Qimmat bo‘lsa ham sotib olmoqchi bo‘lgan narsangiz bormi? Nega?",
+   "s.B-S4": "Notanish so‘z chiqadi. + Oxirigacha o‘qing.",
+   "q.B-S4": "Notanish so‘z chiqsa, nima qilasiz?",
+   "s.B-S5": "Biroz kechikasiz. + Hechqisi yo‘q.",
+   "q.B-S5": "Do‘stingiz uchrashuvga biroz kechiksa, nima deb o‘ylaysiz? O‘zbekistonda-chi?",
+   "s.B-S6": "Men bandman. + Oilamga qo‘ng‘iroq qilaman.",
+   "q.B-S6": "Band bo‘lsangiz ham albatta bog‘lanadigan odamingiz bormi?",
+   "s.B-S7": "Ovqat olib kelmaysiz. + Xan daryosi bo‘yida tovuq yeyish mumkin.",
+   "q.B-S7": "Xan daryosi bo‘yida nima qilib ko‘rmoqchisiz?",
+   "c.B-S7": "Chimaek = tovuq + maekju (pivo). Xan daryosi bog‘larida ovqat buyurtma qilish mumkin bo‘lgan “yetkazib berish zonalari” bor.",
+   "s.B-S8": "Uy vazifasini bugun topshirmaysiz. + Bunga ruxsat bor.",
+   "q.B-S8": "Muddat hali uzoq bo‘lsa, uy vazifasini qachon qilasiz?",
+   "q_rule": "-아/어도 되다 va -지 않아도 되다 farqi nima? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "mumkin vs. shart emas",
+   "s3_ins": "Shartni qoldiring va o‘z fikringizni qo‘shing.",
+   "s3_noai": "Yaxshi! Shart va fikr mos kelishini namuna bilan solishtiring.",
+   "s2_missing_form": "Shart qismidagi “{x}” shaklini tekshiring."
+  },
+  "ru": {
+   "r.a_o": "Если последняя гласная основы ㅏ или ㅗ: -아도 (가다 → 가도, 오다 → 와도).",
+   "r.eo": "При других гласных: -어도 (먹다 → 먹어도).",
+   "r.hada": "-하다 превращается в -해도 (공부하다 → 공부해도).",
+   "r.b_irreg": "Неправильные на ㅂ: ㅂ → 우 → -워도 (춥다 → 추워도).",
+   "r.eu_drop": "ㅡ выпадает, затем -아도/-어도 по предыдущей гласной (바쁘다 → 바빠도, 쓰다 → 써도).",
+   "r.d_irreg": "ㄷ меняется на ㄹ (듣다 → 들어도).",
+   "r.rieul": "ㄹ сохраняется, затем -어도 (만들다 → 만들어도).",
+   "r.ida": "Сущ. + 이다: после согласной -이어도, после гласной -여도 (학생이어도, 의사여도).",
+   "ce.0": "-아서/어서 выражает причину («потому что»). Здесь нужно «даже если» (-아/어도).",
+   "ce.1": "-지만 – простое противопоставление («но»). Сегодня тренируем -아/어도 («даже если»).",
+   "v.B-V1": "быть дорогим",
+   "v.B-V2": "приходить",
+   "v.B-V3": "есть",
+   "v.B-V4": "опаздывать",
+   "v.B-V5": "учиться",
+   "v.B-V6": "быть холодным (холодно)",
+   "v.B-V7": "быть занятым",
+   "v.B-V8": "слушать",
+   "v.B-V9": "делать, готовить",
+   "v.B-V10": "быть студентом",
+   "s.B-S1": "Сегодня я устал(а). + Я буду учить корейский.",
+   "q.B-S1": "Есть ли что-то, что ты делаешь каждый день, даже если устал(а)?",
+   "s.B-S2": "Холодно. + Я гуляю каждый день.",
+   "q.B-S2": "Есть ли что-то, что ты обязательно делаешь даже в холод? (Ольджука = холодный кофе даже зимой)",
+   "c.B-S2": "Ольджука = «Даже если замёрзну – ледяной американо!» Многие корейцы пьют холодный кофе даже зимой.",
+   "s.B-S3": "Эта сумка немного дорогая. + Я хочу её купить.",
+   "q.B-S3": "Есть ли вещь, которую ты хочешь купить, даже если она дорогая? Почему?",
+   "s.B-S4": "Встречается незнакомое слово. + Дочитай до конца.",
+   "q.B-S4": "Что ты делаешь, когда встречаешь незнакомое слово?",
+   "s.B-S5": "Ты немного опаздываешь. + Ничего страшного.",
+   "q.B-S5": "Что ты думаешь, если друг немного опаздывает? А как в твоей стране?",
+   "s.B-S6": "Я занят(а). + Я звоню семье.",
+   "q.B-S6": "Есть ли человек, с которым ты обязательно связываешься, даже когда занят(а)?",
+   "s.B-S7": "Ты не берёшь с собой еду. + У реки Ханган можно поесть курицу.",
+   "q.B-S7": "Что бы ты хотел(а) попробовать у реки Ханган?",
+   "c.B-S7": "Чимэк = курица + мэкчу (пиво). В парках у реки Ханган есть «зоны доставки», куда можно заказать еду.",
+   "s.B-S8": "Ты не сдаёшь домашнее задание сегодня. + Так можно.",
+   "q.B-S8": "Когда ты делаешь домашнее задание, если до срока ещё далеко?",
+   "q_rule": "В чём разница между -아/어도 되다 и -지 않아도 되다? Объясни по-русски.",
+   "q_rule_label": "можно vs. не обязательно",
+   "s3_ins": "Оставь условие и добавь своё мнение.",
+   "s3_noai": "Хорошо! Сравни с примером: подходят ли условие и мнение друг к другу.",
+   "s2_missing_form": "Проверь форму «{x}» в части с условием."
+  },
+  "vi": {
+   "r.a_o": "Nếu nguyên âm cuối của gốc là ㅏ, ㅗ: thêm -아도 (가다 → 가도, 오다 → 와도).",
+   "r.eo": "Với các nguyên âm khác: thêm -어도 (먹다 → 먹어도).",
+   "r.hada": "-하다 thành -해도 (공부하다 → 공부해도).",
+   "r.b_irreg": "Bất quy tắc ㅂ: ㅂ đổi thành 우 → -워도 (춥다 → 추워도).",
+   "r.eu_drop": "ㅡ bị lược bỏ, rồi thêm -아도/-어도 theo nguyên âm phía trước (바쁘다 → 바빠도, 쓰다 → 써도).",
+   "r.d_irreg": "ㄷ đổi thành ㄹ (듣다 → 들어도).",
+   "r.rieul": "Giữ nguyên ㄹ rồi thêm -어도 (만들다 → 만들어도).",
+   "r.ida": "Danh từ + 이다: có patchim dùng -이어도, không có dùng -여도 (학생이어도, 의사여도).",
+   "ce.0": "-아서/어서 nêu lý do (“vì”). Ở đây cần “dù” (-아/어도).",
+   "ce.1": "-지만 là đối lập đơn giản (“nhưng”). Hôm nay ta luyện -아/어도 (“dù”).",
+   "v.B-V1": "đắt",
+   "v.B-V2": "đến",
+   "v.B-V3": "ăn",
+   "v.B-V4": "muộn",
+   "v.B-V5": "học",
+   "v.B-V6": "lạnh",
+   "v.B-V7": "bận",
+   "v.B-V8": "nghe",
+   "v.B-V9": "làm, nấu",
+   "v.B-V10": "là học sinh",
+   "s.B-S1": "Hôm nay tôi mệt. + Tôi sẽ học tiếng Hàn.",
+   "q.B-S1": "Có việc gì bạn làm mỗi ngày dù mệt không?",
+   "s.B-S2": "Trời lạnh. + Tôi đi dạo mỗi ngày.",
+   "q.B-S2": "Có việc gì bạn nhất định làm kể cả ngày lạnh không? (Eoljuka = cà phê đá cả mùa đông)",
+   "c.B-S2": "Eoljuka = “Chết cóng cũng phải uống Americano đá!” Nhiều người Hàn uống cà phê đá cả vào mùa đông.",
+   "s.B-S3": "Cái túi này hơi đắt. + Tôi muốn mua.",
+   "q.B-S3": "Có món đồ nào bạn muốn mua dù đắt không? Vì sao?",
+   "s.B-S4": "Gặp từ không biết. + Hãy đọc đến cuối.",
+   "q.B-S4": "Khi gặp từ không biết, bạn làm gì?",
+   "s.B-S5": "Bạn đến muộn một chút. + Không sao.",
+   "q.B-S5": "Bạn nghĩ gì khi bạn bè đến muộn một chút? Ở Việt Nam thì sao?",
+   "s.B-S6": "Tôi bận. + Tôi gọi điện cho gia đình.",
+   "q.B-S6": "Có ai mà dù bận bạn vẫn luôn liên lạc không?",
+   "s.B-S7": "Bạn không mang đồ ăn theo. + Vẫn có thể ăn gà rán ở sông Hàn.",
+   "q.B-S7": "Bạn muốn thử làm gì ở sông Hàn?",
+   "c.B-S7": "Chimaek = gà rán + maekju (bia). Công viên sông Hàn có “khu nhận giao hàng” để gọi đồ ăn.",
+   "s.B-S8": "Hôm nay bạn không nộp bài tập. + Như vậy cũng được.",
+   "q.B-S8": "Nếu còn lâu mới đến hạn, bạn làm bài tập khi nào?",
+   "q_rule": "-아/어도 되다 và -지 않아도 되다 khác nhau thế nào? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "được vs. không cần",
+   "s3_ins": "Giữ nguyên điều kiện và thêm ý kiến của bạn.",
+   "s3_noai": "Tốt! Hãy so với ví dụ xem điều kiện và ý kiến có khớp nhau không.",
+   "s2_missing_form": "Kiểm tra dạng “{x}” ở phần điều kiện."
+  },
+  "zh": {
+   "r.a_o": "词干最后的元音是 ㅏ、ㅗ 时：加 -아도（가다 → 가도，오다 → 와도）。",
+   "r.eo": "其他元音：加 -어도（먹다 → 먹어도）。",
+   "r.hada": "-하다 变成 -해도（공부하다 → 공부해도）。",
+   "r.b_irreg": "ㅂ 不规则：ㅂ 变成 우 → -워도（춥다 → 추워도）。",
+   "r.eu_drop": "ㅡ 脱落，再根据前面的元音加 -아도/-어도（바쁘다 → 바빠도，쓰다 → 써도）。",
+   "r.d_irreg": "ㄷ 变成 ㄹ（듣다 → 들어도）。",
+   "r.rieul": "ㄹ 保留，再加 -어도（만들다 → 만들어도）。",
+   "r.ida": "名词 + 이다：有收音用 -이어도，没有用 -여도（학생이어도，의사여도）。",
+   "ce.0": "-아서/어서 表示原因（“因为”）。这里需要“即使”（-아/어도）。",
+   "ce.1": "-지만 是简单的对比（“但是”）。今天练习 -아/어도（“即使”）。",
+   "v.B-V1": "贵",
+   "v.B-V2": "来",
+   "v.B-V3": "吃",
+   "v.B-V4": "晚；迟到",
+   "v.B-V5": "学习",
+   "v.B-V6": "冷",
+   "v.B-V7": "忙",
+   "v.B-V8": "听",
+   "v.B-V9": "做；制作",
+   "v.B-V10": "是学生",
+   "s.B-S1": "今天我很累。+ 我要学韩语。",
+   "q.B-S1": "有没有即使累也每天都做的事？",
+   "s.B-S2": "天气冷。+ 我每天散步。",
+   "q.B-S2": "有没有冷天也一定要做的事？（얼죽아 = 冬天也喝冰咖啡）",
+   "c.B-S2": "얼죽아 =“冻死也要喝冰美式！”很多韩国人冬天也喝冰咖啡。",
+   "s.B-S3": "这个包有点贵。+ 我想买。",
+   "q.B-S3": "有没有即使贵也想买的东西？为什么？",
+   "s.B-S4": "出现不认识的词。+ 请读到最后。",
+   "q.B-S4": "遇到不认识的词，你会怎么做？",
+   "s.B-S5": "你会晚一点。+ 没关系。",
+   "q.B-S5": "朋友约会晚到一点，你怎么看？在中国呢？",
+   "s.B-S6": "我很忙。+ 我给家人打电话。",
+   "q.B-S6": "有没有即使忙也一定会联系的人？",
+   "s.B-S7": "不带食物。+ 也可以在汉江吃炸鸡。",
+   "q.B-S7": "你想在汉江做什么？",
+   "c.B-S7": "치맥 = 炸鸡 + 啤酒。汉江公园有“外卖区”，可以点外卖。",
+   "s.B-S8": "今天不交作业。+ 可以。",
+   "q.B-S8": "如果截止日期还早，你什么时候做作业？",
+   "q_rule": "-아/어도 되다 和 -지 않아도 되다 有什么区别？请用中文解释。",
+   "q_rule_label": "可以 vs. 不必",
+   "s3_ins": "保留条件部分，补充你自己的想法。",
+   "s3_noai": "很好！对照例句看看条件和想法是否连贯。",
+   "s2_missing_form": "检查条件部分的“{x}”。"
+  },
+  "ky": {
+   "r.a_o": "Уңгунун акыркы үндүүсү ㅏ же ㅗ болсо: -아도 (가다 → 가도, 오다 → 와도).",
+   "r.eo": "Башка үндүүлөрдө: -어도 (먹다 → 먹어도).",
+   "r.hada": "-하다 → -해도 болот (공부하다 → 공부해도).",
+   "r.b_irreg": "ㅂ туура эмес: ㅂ 우 га айланат → -워도 (춥다 → 추워도).",
+   "r.eu_drop": "ㅡ түшүп калат, андан кийин алдыңкы үндүүгө жараша -아도/-어도 (바쁘다 → 바빠도, 쓰다 → 써도).",
+   "r.d_irreg": "ㄷ ㄹ га айланат (듣다 → 들어도).",
+   "r.rieul": "ㄹ сакталып, -어도 кошулат (만들다 → 만들어도).",
+   "r.ida": "Зат атооч + 이다: патчим болсо -이어도, жок болсо -여도 (학생이어도, 의사여도).",
+   "ce.0": "-아서/어서 себепти билдирет («анткени»). Бул жерде «...са да» (-아/어도) керек.",
+   "ce.1": "-지만 жөнөкөй карама-каршылык («бирок»). Бүгүн -아/어도 машыгабыз.",
+   "v.B-V1": "кымбат болуу",
+   "v.B-V2": "келүү",
+   "v.B-V3": "жеш",
+   "v.B-V4": "кечигүү",
+   "v.B-V5": "окуу",
+   "v.B-V6": "суук болуу",
+   "v.B-V7": "бош эмес болуу",
+   "v.B-V8": "угуу",
+   "v.B-V9": "жасоо, бышыруу",
+   "v.B-V10": "студент болуу",
+   "s.B-S1": "Бүгүн чарчадым. + Мен корей тилин окуйм.",
+   "q.B-S1": "Чарчасаңыз да күн сайын кыла турган ишиңиз барбы?",
+   "s.B-S2": "Аба ырайы суук. + Күн сайын сейилдейм.",
+   "q.B-S2": "Суук күндөрү да сөзсүз кыла турган ишиңиз барбы? (Ольджука = кышында да муздак кофе)",
+   "c.B-S2": "Ольджука = «Тоңуп калсам да, муздак американо!» Көп корейлер кышында да муздак кофе ичишет.",
+   "s.B-S3": "Бул сумка бир аз кымбат. + Аны сатып алгым келет.",
+   "q.B-S3": "Кымбат болсо да сатып алгыңыз келген нерсе барбы? Эмне үчүн?",
+   "s.B-S4": "Тааныш эмес сөз чыгат. + Аягына чейин окуңуз.",
+   "q.B-S4": "Тааныш эмес сөз чыкса, эмне кыласыз?",
+   "s.B-S5": "Бир аз кечигесиз. + Эч нерсе эмес.",
+   "q.B-S5": "Досуңуз жолугушууга бир аз кечиксе, эмне деп ойлойсуз? Кыргызстанда кандай?",
+   "s.B-S6": "Мен бош эмесмин. + Үй-бүлөмө телефон чалам.",
+   "q.B-S6": "Бош эмес болсоңуз да сөзсүз байланышкан адамыңыз барбы?",
+   "s.B-S7": "Тамак алып келбейсиз. + Хан дарыясынын жээгинде тоок жесе болот.",
+   "q.B-S7": "Хан дарыясынын жээгинде эмне кылып көргүңүз келет?",
+   "c.B-S7": "Чимэк = тоок + мэкчу (сыра). Хан дарыясынын сейил бактарында тамак заказ кыла турган «жеткирүү аймактары» бар.",
+   "s.B-S8": "Үй тапшырмасын бүгүн тапшырбайсыз. + Ага уруксат бар.",
+   "q.B-S8": "Мөөнөтү али алыс болсо, үй тапшырмасын качан аткарасыз?",
+   "q_rule": "-아/어도 되다 менен -지 않아도 되다 айырмасы эмне? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "болот vs. милдеттүү эмес",
+   "s3_ins": "Шартты калтырып, өз оюңузду кошуңуз.",
+   "s3_noai": "Жакшы! Шарт менен оюңуз шайкеш келерин мисал менен салыштырыңыз.",
+   "s2_missing_form": "Шарт бөлүгүндөгү “{x}” формасын текшериңиз."
+  }
+ }
+}

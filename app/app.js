@@ -6,7 +6,7 @@ const ME=document.currentScript, ROOT=new URL('../',ME.src), SLUG=ME.dataset.gra
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 Promise.all([fetch(new URL(SLUG+'/data.json',ROOT)).then(r=>r.json()),fetch(new URL('app/ui.json',ROOT)).then(r=>r.json())]).then(([D,UI])=>{
 const I18N={langs:UI.langs,t:Object.fromEntries(UI.langs.map(l=>[l,Object.assign({},UI.t[l],(D.tr||{})[l])]))};
-const G=D.meta.grammar;
+const G=D.meta.grammar, PART=D.meta.part_ko||'이유';
 document.title=(D.meta.title_ko||G+' 연습')+' · 차곡차곡 한국어 노트';
 document.body.insertAdjacentHTML('afterbegin',`<header><div class="in">
 <a class="home" href="${HOME}">← 차곡차곡 연습실 · <span id="hhome"></span></a>
@@ -66,7 +66,7 @@ const persona=()=>`당신은 "AI 튜터 YS"입니다. "차곡차곡 한국어 �
 function ctx(){
   const v=st.view;
   if(v===0){const w=V[st.vi];return `어휘 바꾸기. 단어 '${w.word}'를 ${G} 형태로 바꾸기 (정답: ${w.answer}). 학습자 입력: '${st.inp[w.id]||''}'.`}
-  if(v<=S.length){const s=S[v-1];return `문장 확장 ${v}번. 원래 문장: '${s.source.join(' + ')}'. 1단계(단어 타일 배열) 정답: '${s.stage1.answer}', 틀린 형태 타일: ${s.stage1.tiles.distractors.join(', ')}. 2단계 단어 카드: ${s.stage2.chips.map(c=>c.text).join(', ')}, 2단계 정답: '${s.stage2.answer}' (선택 카드 '${s.stage2.optional_chip?s.stage2.optional_chip.text:''}' 포함 예: '${(s.stage2.accepted_with_optional||[''])[0]}'). 3단계 질문: '${qko(s)}' (이유 '${s.stage3.base}' + 나의 생각, 정답 없음). 학습자 입력 - 1단계: '${st.inp[s.id+'-1']||''}', 2단계: '${st.inp[s.id+'-2']||''}', 3단계: '${st.inp[s.id+'-3']||''}'.`}
+  if(v<=S.length){const s=S[v-1];return `문장 확장 ${v}번. 원래 문장: '${s.source.join(' + ')}'. 1단계(단어 타일 배열) 정답: '${s.stage1.answer}', 틀린 형태 타일: ${s.stage1.tiles.distractors.join(', ')}. 2단계 단어 카드: ${s.stage2.chips.map(c=>c.text).join(', ')}, 2단계 정답: '${s.stage2.answer}' (선택 카드 '${s.stage2.optional_chip?s.stage2.optional_chip.text:''}' 포함 예: '${(s.stage2.accepted_with_optional||[''])[0]}'). 3단계 질문: '${qko(s)}' (${PART} '${s.stage3.base}' + 나의 생각, 정답 없음). 학습자 입력 - 1단계: '${st.inp[s.id+'-1']||''}', 2단계: '${st.inp[s.id+'-2']||''}', 3단계: '${st.inp[s.id+'-3']||''}'.`}
   return '결과 페이지.'}
 
 
@@ -123,7 +123,7 @@ function sentView(i){
   <div class="row"><button class="btn" data-act="c2" ${u1?'':'disabled'}>${D.ui.check.ko}</button>${(st.att[id+'-2']||0)>=2&&!r2?`<button class="btn ghost" data-act="s2">정답 보기</button>`:''}</div>
   ${st.inp['fb_'+id+'-2']||''}</div>
 
-  <div class="card stage s3 ${u2?'':'lock'}"><div><span class="tag">3단계</span><b>이유 + 나의 생각</b></div>
+  <div class="card stage s3 ${u2?'':'lock'}"><div><span class="tag">3단계</span><b>${esc(D.meta.s3_title_ko||PART+' + 나의 생각')}</b></div>
   <p class="ins">${esc(st3.instruction.ko)} <span class="de">${esc(T('s3_ins'))}</span></p>
   <div class="q">💭 ${esc(qko(s))}</div><div class="de">${esc(T('q.'+s.id))}</div>
   ${st3.culture_note?`<div class="cult">🇰🇷 ${esc(st3.culture_note.ko)}<br><span class="de">${esc(T('c.'+s.id))}</span></div>`:''}
@@ -145,11 +145,11 @@ function doneView(){
   <p class="tip">‘정답 보기’로 확인한 문제는 점수에 들어가지 않아요. · ${esc(T('shown_note'))}</p>
   <div class="bars">${rows.map(r=>`<div><div class="lab"><span>${r[0]} <span class="de">${esc(r[1])}</span></span><b>${r[2]} / ${r[3]}</b></div><div class="prog"><i style="width:${r[2]/r[3]*100}%"></i></div></div>`).join('')}</div></div>
   <div class="card"><h3 class="title" style="font-size:20px">스스로 점검 · ${esc(T('selfcheck'))}</h3><ul class="check">
-  <li>□ 받침에 맞게 -므로 / -으므로 / 이므로를 쓸 수 있다</li><li>□ 두 문장을 한 문장으로 이을 수 있다</li><li>□ 단어 카드로 언제·어디·얼마나를 더할 수 있다</li><li>□ 이유 뒤에 나의 생각을 쓸 수 있다</li></ul></div>
+  <li>□ ${esc(D.meta.selfcheck_form_ko||'받침에 맞게 '+G+' 형태를 쓸 수 있다')}</li><li>□ 두 문장을 한 문장으로 이을 수 있다</li><li>□ 단어 카드로 언제·어디·얼마나를 더할 수 있다</li><li>□ ${esc(PART)} 뒤에 나의 생각을 쓸 수 있다</li></ul></div>
   ${fbCard()}
   <div class="card"><h3 class="title" style="font-size:20px">이어서 읽기 · ${esc(T('further'))}</h3>
   <p><a href="${esc(D.meta.links.grammar_post)}" target="_blank" rel="noopener">${esc(D.meta.blog_label||('블로그 문법 글: '+G))}</a><br>
-  <a href="${esc(D.meta.links.culture_post)}" target="_blank" rel="noopener">한국문화 읽기 #23 · 버스에서 내릴 때 카드를 한 번 더 찍는 이유</a></p>
+  <a href="${esc(D.meta.links.culture_post)}" target="_blank" rel="noopener">${esc(D.meta.culture_label||'한국문화 읽기')}</a></p>
   <div class="row"><button class="btn ghost" data-act="reset">처음부터 다시 · ${esc(T('restart'))}</button></div></div>`;
 }
 
@@ -271,24 +271,24 @@ function check3(s){
   const base=s.stage3.check.must_start_with;
   if(tight(val).startsWith(tight(base))){val=norm(val).slice(norm(val).indexOf('므로')+2).replace(/^[,\s]+/,'');st.inp[id]=val}
   let html; const t=tight(val);
-  if(t.length<4)html=fbBox('retry','이유 뒤에 이어질 나의 생각을 써 보세요. (예: …고 싶어요 / …고 싶습니다)',T('s3_empty'));
+  if(t.length<4)html=fbBox('retry',PART+' 뒤에 이어질 나의 생각을 써 보세요. (예: …고 싶어요 / …고 싶습니다)',T('s3_empty'));
   else{aiCheck3(s,pre3(s)+' '+norm(val));return}
   st.inp['fb_'+id]=html; render();
 }
 const LV={good:['잘했어요','#2f7d5b'],almost:['거의 다 왔어요','#b07a10'],retry:['다시 생각해 봐요','#b3452c']};
 async function aiCheck3(s,val){
   const id=s.id+'-3';
-  if(!sample){st.res[id]='form';st.inp['fb_'+id]=fbBox('almost','좋아요! 이유와 나의 생각이 자연스럽게 이어지는지 예시와 비교해 보세요.',T('s3_noai'));render();return}
+  if(!sample){st.res[id]='form';st.inp['fb_'+id]=fbBox('almost','좋아요! '+PART+'와 나의 생각이 자연스럽게 이어지는지 예시와 비교해 보세요.',T('s3_noai'));render();return}
   st.inp['fb_'+id]=`<div class="aifb"><div class="who">🤖 AI 튜터 YS</div>문장을 읽고 있어요… · ${esc(T('ai_reading'))}</div>`;render();
   const prompt=persona()+`
 
 학습자의 3단계 문장을 평가하세요.
-과제: 고정으로 주어진 이유 '${s.stage3.check.must_start_with},' 뒤에 학습자가 나의 생각·의견·계획을 이어 쓰기 (이유 부분은 학습자가 쓴 것이 아니므로 평가하지 말 것). '저는'이 없어도 되고, 해요체(-아요/어요)와 합니다체(-습니다) 모두 정답입니다. 이 두 가지는 고칠 점으로 지적하지 마세요. 생각할 질문: '${qko(s)}'.
+과제: 고정으로 주어진 ${PART} '${s.stage3.check.must_start_with},' 뒤에 학습자가 나의 생각·의견·계획을 이어 쓰기 (${PART} 부분은 학습자가 쓴 것이 아니므로 평가하지 말 것). '저는'이 없어도 되고, 해요체(-아요/어요)와 합니다체(-습니다) 모두 정답입니다. 이 두 가지는 고칠 점으로 지적하지 마세요. 생각할 질문: '${qko(s)}'.
 평가 기준:
-1) 뒤의 생각이 앞의 이유와 논리적으로 자연스럽게 이어지는가? (가장 중요. 예: '지하철이 편리하므로 저는 매일 자고 싶습니다'는 이유와 생각이 이어지지 않으므로 retry)
+1) 뒤의 생각이 앞의 ${PART}와 논리적으로 자연스럽게 이어지는가? ${D.meta.s3_rule_ko||''} (가장 중요. 예: '${D.meta.s3_bad_example||'지하철이 편리하므로 저는 매일 자고 싶습니다'}'는 ${PART}와 생각이 이어지지 않으므로 retry)
 2) 한국어 문법과 어휘가 맞는가?
-생각의 내용(취향, 계획)이 무엇인지는 평가하지 말고, 이유와 자연스럽게 연결되는지만 보세요.
-verdict: good = 이유와 자연스럽게 연결되고 문법이 맞음 / almost = 연결은 되지만 작은 문법·표현 문제 / retry = 이유와 생각이 이어지지 않거나 큰 오류.
+생각의 내용(취향, 계획)이 무엇인지는 평가하지 말고, ${PART}와 자연스럽게 연결되는지만 보세요.
+verdict: good = ${PART}와 자연스럽게 연결되고 문법이 맞음 / almost = 연결은 되지만 작은 문법·표현 문제 / retry = ${PART}와 생각이 이어지지 않거나 큰 오류.
 학습자 문장 (JSON 문자열): ${JSON.stringify(val)}
 JSON만 출력: {"verdict":"good|almost|retry","praise":{"ko":"칭찬 1문장","de":"${T('_langko')} 번역"},"fix":{"ko":"고칠 점 1문장 (없으면 빈 문자열)","de":"${T('_langko')} 번역"},"better":{"ko":"학습자 생각을 살린 더 자연스러운 문장 1개","de":"${T('_langko')} 번역"}}`;
   try{
