@@ -1,6 +1,6 @@
 # 차곡차곡 한국어 노트 · 연습실
 
-학습자 주소: https://krtutorys-practice.vercel.app (홈) · /eumeuro/ (-(으)므로) · /aseo/ (-아/어서) · /aado/ (-아/어도) · /aya/ (-아/어야)
+학습자 주소: https://krtutorys-practice.vercel.app (홈) · /eumeuro/ (-(으)므로) · /aseo/ (-아/어서) · /aado/ (-아/어도) · /aya/ (-아/어야) · /neungeot/ (-(으)ㄴ/는 것) · /jiman/ (-지만) · /ppunman/ (-(으)ㄹ 뿐만 아니라)
 언어 링크: 주소 끝에 `#de` `#en` `#uz` `#ru` `#vi` `#zh` `#ky`
 
 ## 폴더 구조

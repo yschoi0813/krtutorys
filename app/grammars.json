@@ -62,5 +62,53 @@
    "ky": "…са гана / керек"
   },
   "blog": ""
+ },
+ {
+  "slug": "neungeot",
+  "grammar": "-(으)ㄴ/는 것",
+  "level": "초급 · TOPIK 2 · A2",
+  "desc": {
+   "ko": "행동·상태를 명사처럼 말하기",
+   "de": "das Schreiben, zu schreiben",
+   "en": "writing, to write (nouns from verbs)",
+   "uz": "fe’lni otga aylantirish",
+   "ru": "превращаем глагол в существительное",
+   "vi": "danh từ hoá động từ, tính từ",
+   "zh": "把动作、状态变成名词",
+   "ky": "этишти зат атоочко айлантуу"
+  },
+  "blog": "https://blog.naver.com/kr-tutor-ys/224515703362"
+ },
+ {
+  "slug": "jiman",
+  "grammar": "-지만",
+  "level": "초급 · TOPIK 2 · A2",
+  "desc": {
+   "ko": "서로 다른 두 내용 연결하기",
+   "de": "…, aber …",
+   "en": "…, but …",
+   "uz": "…, lekin …",
+   "ru": "…, но …",
+   "vi": "…, nhưng …",
+   "zh": "……，但是……",
+   "ky": "…, бирок …"
+  },
+  "blog": "https://blog.naver.com/kr-tutor-ys/224515686007"
+ },
+ {
+  "slug": "ppunman",
+  "grammar": "-(으)ㄹ 뿐만 아니라",
+  "level": "초급 · TOPIK 2 · A2",
+  "desc": {
+   "ko": "앞의 내용에 다른 것까지 덧붙이기",
+   "de": "nicht nur …, sondern auch …",
+   "en": "not only … but also …",
+   "uz": "nafaqat …, balki … ham",
+   "ru": "не только …, но и …",
+   "vi": "không chỉ … mà còn …",
+   "zh": "不仅……而且……",
+   "ky": "… гана эмес, … да"
+  },
+  "blog": "https://blog.naver.com/kr-tutor-ys/224515667365"
  }
 ]

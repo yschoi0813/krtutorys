@@ -1,0 +1,1717 @@
+{
+ "meta": {
+  "title": "-(으)ㄴ/는 것 워크북 · 초급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "초급 · TOPIK 2급",
+   "cefr": "A2"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-17",
+  "links": {
+   "grammar_post": "https://blog.naver.com/kr-tutor-ys/224515703362",
+   "culture_post": "https://blog.naver.com/kr-tutor-ys/224515714466"
+  },
+  "slug": "neungeot",
+  "grammar": "-(으)ㄴ/는 것",
+  "title_ko": "-(으)ㄴ/는 것 연습",
+  "level_ko": "초급 · TOPIK 2급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "초급, TOPIK 2급, A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-neungeot-basis-v1",
+  "quick": [
+   {
+    "label": "-는 것 vs -기?",
+    "q": "-는 것과 -기는 어떻게 달라요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: -(으)ㄴ/는 것",
+  "part_ko": "‘-는 것’ 부분",
+  "s3_title_ko": "‘-는 것’ 덩어리 + 나의 생각",
+  "s3_rule_ko": "(-는 것은 / -(으)ㄴ 것은: 뒤에는 그 행동이나 상태에 대한 나의 생각·평가(좋다, 어렵다, 중요하다, 재미있다, 도움이 되다 등)나 설명이 와야 자연스러움. 4·7번처럼 \"가장 어려운 것은\", \"제일 맛있는 것은\" 뒤에는 그것이 무엇인지 말하면 됨)",
+  "s3_bad_example": "한국어로 글을 쓰는 것은 어제 비가 왔어요",
+  "selfcheck_form_ko": "동사는 -는 것, 형용사는 -(으)ㄴ 것으로 바꿀 수 있다",
+  "culture_label": "한국문화 읽기 #18 · 한국 대학생들의 취업 준비"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "행동(동사)과 상태(형용사)를 명사처럼 묶어 주어나 목적어 자리에 써요.",
+   "de": "Macht aus Verben und Adjektiven Nomen: „das Schreiben“, „zu schreiben“, „das Schwierige“."
+  },
+  "rules": {
+   "verb": {
+    "label": "동사 + -는 것",
+    "ko": "동사는 받침이 있어도 없어도 -는 것을 붙여요. (먹다 → 먹는 것, 쓰다 → 쓰는 것)",
+    "de": "Verben: immer -는 것, mit oder ohne Schlusskonsonant (먹다 → 먹는 것, 쓰다 → 쓰는 것)."
+   },
+   "verb_r": {
+    "label": "동사 ㄹ 받침",
+    "ko": "ㄹ 받침 동사는 ㄹ이 빠지고 -는 것을 붙여요. (만들다 → 만드는 것, 살다 → 사는 것)",
+    "de": "Verben auf ㄹ: ㄹ fällt weg, dann -는 것 (만들다 → 만드는 것, 살다 → 사는 것)."
+   },
+   "adj_v": {
+    "label": "형용사 받침 없음 + -ㄴ 것",
+    "ko": "받침이 없는 형용사는 -ㄴ 것을 붙여요. (크다 → 큰 것, 싸다 → 싼 것)",
+    "de": "Adjektive ohne Schlusskonsonant: -ㄴ 것 (크다 → 큰 것, 싸다 → 싼 것)."
+   },
+   "adj_c": {
+    "label": "형용사 받침 있음 + -은 것",
+    "ko": "받침이 있는 형용사는 -은 것을 붙여요. (많다 → 많은 것, 작다 → 작은 것)",
+    "de": "Adjektive mit Schlusskonsonant: -은 것 (많다 → 많은 것, 작다 → 작은 것)."
+   },
+   "adj_r": {
+    "label": "형용사 ㄹ 받침",
+    "ko": "ㄹ 받침 형용사는 ㄹ이 빠지고 -ㄴ 것을 붙여요. (길다 → 긴 것, 멀다 → 먼 것)",
+    "de": "Adjektive auf ㄹ: ㄹ fällt weg, dann -ㄴ 것 (길다 → 긴 것, 멀다 → 먼 것)."
+   },
+   "b_irreg": {
+    "label": "ㅂ 불규칙",
+    "ko": "ㅂ이 ‘우’로 바뀌고 -ㄴ 것을 붙여요. (어렵다 → 어려운 것, 쉽다 → 쉬운 것)",
+    "de": "ㅂ wird zu 우, dann -ㄴ 것 (어렵다 → 어려운 것, 쉽다 → 쉬운 것)."
+   },
+   "issda": {
+    "label": "있다 / 없다 + -는 것",
+    "ko": "있다, 없다는 형용사여도 -는 것을 붙여요. (재미있다 → 재미있는 것, 맛없다 → 맛없는 것)",
+    "de": "있다/없다 nehmen -는 것, auch als Adjektiv (재미있다 → 재미있는 것, 맛없다 → 맛없는 것)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "^(먹은|쓴|딴|산책한|만든|쌓은|산)( ?것| ?거)?$",
+   "ko": "동사 + -(으)ㄴ 것은 과거예요. (먹은 것 = was ich gegessen habe) 지금이나 보통 하는 일은 -는 것을 써요.",
+   "de": "Verb + -(으)ㄴ 것 ist Vergangenheit (먹은 것 = was ich gegessen habe). Für Allgemeines/Jetzt: -는 것."
+  },
+  {
+   "pattern": "^(어렵는|크는|싸는|많는|길는|쉽는)( ?것| ?거)?$",
+   "ko": "형용사에는 -는을 쓰지 않아요. 형용사는 -(으)ㄴ 것이에요. (어렵다 → 어려운 것)",
+   "de": "Adjektive nehmen kein -는, sondern -(으)ㄴ 것 (어렵다 → 어려운 것)."
+  },
+  {
+   "pattern": "있은|없은",
+   "ko": "있다, 없다는 형용사여도 -는 것을 붙여요. (재미있다 → 재미있는 것, 맛있다 → 맛있는 것)",
+   "de": "있다/없다 nehmen -는 것: 재미있는 것, 맛있는 것."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "가다",
+   "de": "gehen",
+   "answer": "가는 것",
+   "accepted": [
+    "가는 것",
+    "가는 거"
+   ],
+   "rule": "verb",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "먹다",
+   "de": "essen",
+   "answer": "먹는 것",
+   "rule": "verb",
+   "accepted": [
+    "먹는 것",
+    "먹는 거"
+   ],
+   "common_errors": [
+    {
+     "input": "먹은 것",
+     "rule": "verb"
+    },
+    {
+     "input": "먹은것",
+     "rule": "verb"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "쓰다",
+   "de": "schreiben",
+   "answer": "쓰는 것",
+   "rule": "verb",
+   "accepted": [
+    "쓰는 것",
+    "쓰는 거"
+   ],
+   "common_errors": [
+    {
+     "input": "쓴 것",
+     "rule": "verb"
+    },
+    {
+     "input": "쓰은 것",
+     "rule": "verb"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "만들다",
+   "de": "machen, kochen",
+   "answer": "만드는 것",
+   "rule": "verb_r",
+   "accepted": [
+    "만드는 것",
+    "만드는 거"
+   ],
+   "common_errors": [
+    {
+     "input": "만들는 것",
+     "rule": "verb_r"
+    },
+    {
+     "input": "만든 것",
+     "rule": "verb_r"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "살다",
+   "de": "leben, wohnen",
+   "answer": "사는 것",
+   "rule": "verb_r",
+   "accepted": [
+    "사는 것",
+    "사는 거"
+   ],
+   "common_errors": [
+    {
+     "input": "살는 것",
+     "rule": "verb_r"
+    },
+    {
+     "input": "산 것",
+     "rule": "verb_r"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "크다",
+   "de": "groß sein",
+   "answer": "큰 것",
+   "rule": "adj_v",
+   "accepted": [
+    "큰 것",
+    "큰 거"
+   ],
+   "common_errors": [
+    {
+     "input": "크는 것",
+     "rule": "adj_v"
+    },
+    {
+     "input": "크은 것",
+     "rule": "adj_v"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "싸다",
+   "de": "billig sein",
+   "answer": "싼 것",
+   "rule": "adj_v",
+   "accepted": [
+    "싼 것",
+    "싼 거"
+   ],
+   "common_errors": [
+    {
+     "input": "싸는 것",
+     "rule": "adj_v"
+    },
+    {
+     "input": "싸은 것",
+     "rule": "adj_v"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "많다",
+   "de": "viel sein",
+   "answer": "많은 것",
+   "rule": "adj_c",
+   "accepted": [
+    "많은 것",
+    "많은 거"
+   ],
+   "common_errors": [
+    {
+     "input": "많는 것",
+     "rule": "adj_c"
+    },
+    {
+     "input": "많ㄴ 것",
+     "rule": "adj_c"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "길다",
+   "de": "lang sein",
+   "answer": "긴 것",
+   "rule": "adj_r",
+   "accepted": [
+    "긴 것",
+    "긴 거"
+   ],
+   "common_errors": [
+    {
+     "input": "길은 것",
+     "rule": "adj_r"
+    },
+    {
+     "input": "길는 것",
+     "rule": "adj_r"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "어렵다",
+   "de": "schwierig sein",
+   "answer": "어려운 것",
+   "rule": "b_irreg",
+   "accepted": [
+    "어려운 것",
+    "어려운 거"
+   ],
+   "common_errors": [
+    {
+     "input": "어렵은 것",
+     "rule": "b_irreg"
+    },
+    {
+     "input": "어렵는 것",
+     "rule": "b_irreg"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "재미있다",
+   "de": "Spaß machen, interessant sein",
+   "answer": "재미있는 것",
+   "rule": "issda",
+   "accepted": [
+    "재미있는 것",
+    "재미있는 거"
+   ],
+   "common_errors": [
+    {
+     "input": "재미있은 것",
+     "rule": "issda"
+    },
+    {
+     "input": "재미있ㄴ 것",
+     "rule": "issda"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "B-S1",
+   "source": [
+    "저는 한국어로 짧은 글을 써요.",
+    "그것을 좋아해요."
+   ],
+   "de": "Ich schreibe kurze Texte auf Koreanisch. + Das mag ich.",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄴ/는 것 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "저는 한국어로 짧은 글을 쓰는 것을 좋아해요.",
+    "accepted": [
+     "저는 한국어로 짧은 글을 쓰는 것을 좋아해요."
+    ],
+    "target_form": "쓰는",
+    "rule": "verb",
+    "tiles": {
+     "tokens": [
+      "저는",
+      "한국어로",
+      "짧은",
+      "글을",
+      "쓰는",
+      "것을",
+      "좋아해요."
+     ],
+     "distractors": [
+      "쓴",
+      "쓰은"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "쓰는"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie oft",
+      "text": "매일"
+     },
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "자기 전에"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "천천히",
+     "optional": true
+    },
+    "answer": "저는 매일 자기 전에 한국어로 짧은 글을 쓰는 것을 좋아해요.",
+    "accepted": [
+     "저는 매일 자기 전에 한국어로 짧은 글을 쓰는 것을 좋아해요.",
+     "저는 자기 전에 매일 한국어로 짧은 글을 쓰는 것을 좋아해요."
+    ],
+    "accepted_with_optional": [
+     "저는 매일 자기 전에 한국어로 짧은 글을 천천히 쓰는 것을 좋아해요.",
+     "저는 자기 전에 매일 한국어로 짧은 글을 천천히 쓰는 것을 좋아해요."
+    ],
+    "check": {
+     "must_contain": [
+      "매일",
+      "자기 전에",
+      "쓰는"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "‘-는 것’ 부분은 그대로, 뒤에 그것에 대한 나의 생각을 쓰세요.",
+     "de": "Der „-는 것“-Teil bleibt – sag, was du darüber denkst."
+    },
+    "base": "한국어로 글을 쓰다",
+    "question": {
+     "ko": "한국어로 글을 쓰는 것은 어때요?",
+     "de": "Wie findest du es, auf Koreanisch zu schreiben?"
+    },
+    "frame": "한국어로 글을 쓰다 ➜ 한국어로 글을 쓰는 것은 ______.",
+    "open_answer": true,
+    "samples": [
+     "한국어로 글을 쓰는 것은 어렵지만 재미있어요.",
+     "한국어로 글을 쓰는 것은 단어 공부에 도움이 돼요."
+    ],
+    "check": {
+     "must_start_with": "한국어로 글을 쓰는 것은",
+     "sep": "",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "자격증을 따요.",
+    "그것이 쉽지 않아요."
+   ],
+   "de": "Ich mache ein Zertifikat. + Das ist nicht leicht.",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄴ/는 것 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "자격증을 따는 것이 쉽지 않아요.",
+    "accepted": [
+     "자격증을 따는 것이 쉽지 않아요."
+    ],
+    "target_form": "따는",
+    "rule": "verb",
+    "tiles": {
+     "tokens": [
+      "자격증을",
+      "따는",
+      "것이",
+      "쉽지",
+      "않아요."
+     ],
+     "distractors": [
+      "딴",
+      "따은"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "따는"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "한국에서"
+     },
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie oft",
+      "text": "한 번에"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "혼자",
+     "optional": true
+    },
+    "answer": "한국에서 자격증을 한 번에 따는 것이 쉽지 않아요.",
+    "accepted": [
+     "한국에서 자격증을 한 번에 따는 것이 쉽지 않아요.",
+     "한국에서 한 번에 자격증을 따는 것이 쉽지 않아요."
+    ],
+    "accepted_with_optional": [
+     "한국에서 혼자 자격증을 한 번에 따는 것이 쉽지 않아요.",
+     "한국에서 혼자 한 번에 자격증을 따는 것이 쉽지 않아요.",
+     "한국에서 자격증을 혼자 한 번에 따는 것이 쉽지 않아요."
+    ],
+    "check": {
+     "must_contain": [
+      "한국에서",
+      "한 번에",
+      "따는"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "‘-는 것’ 부분은 그대로, 뒤에 그것에 대한 나의 생각을 쓰세요.",
+     "de": "Der „-는 것“-Teil bleibt – sag, was du darüber denkst."
+    },
+    "base": "자격증을 따다",
+    "question": {
+     "ko": "자격증을 따는 것에 대해 어떻게 생각해요?",
+     "de": "Was denkst du darüber, Zertifikate zu machen?"
+    },
+    "frame": "자격증을 따다 ➜ 자격증을 따는 것은 ______.",
+    "open_answer": true,
+    "samples": [
+     "자격증을 따는 것은 힘들지만 취업에 도움이 돼요.",
+     "자격증을 따는 것은 저에게 아주 중요해요."
+    ],
+    "check": {
+     "must_start_with": "자격증을 따는 것은",
+     "sep": "",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "자격증: 한국 대학생들은 컴퓨터, 한국사, 영어 점수 같은 자격증을 많이 준비해요.",
+     "de": "Zertifikate: Koreanische Studierende sammeln viele Zertifikate – z. B. Computer, koreanische Geschichte oder Englisch-Testergebnisse."
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "저는 주말에 산책해요.",
+    "그것을 좋아해요."
+   ],
+   "de": "Am Wochenende gehe ich spazieren. + Das mag ich.",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄴ/는 것 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "저는 주말에 산책하는 것을 좋아해요.",
+    "accepted": [
+     "저는 주말에 산책하는 것을 좋아해요."
+    ],
+    "target_form": "산책하는",
+    "rule": "verb",
+    "tiles": {
+     "tokens": [
+      "저는",
+      "주말에",
+      "산책하는",
+      "것을",
+      "좋아해요."
+     ],
+     "distractors": [
+      "산책한",
+      "산책해는"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "산책하는"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "누가",
+      "type_de": "wer",
+      "text": "강아지와"
+     },
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "한강 공원에서"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "천천히",
+     "optional": true
+    },
+    "answer": "저는 주말에 강아지와 한강 공원에서 산책하는 것을 좋아해요.",
+    "accepted": [
+     "저는 주말에 강아지와 한강 공원에서 산책하는 것을 좋아해요.",
+     "저는 주말에 한강 공원에서 강아지와 산책하는 것을 좋아해요."
+    ],
+    "accepted_with_optional": [
+     "저는 주말에 강아지와 한강 공원에서 천천히 산책하는 것을 좋아해요.",
+     "저는 주말에 한강 공원에서 강아지와 천천히 산책하는 것을 좋아해요."
+    ],
+    "check": {
+     "must_contain": [
+      "강아지와",
+      "한강 공원에서",
+      "산책하는"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "‘-는 것’ 부분은 그대로, 뒤에 그것에 대한 나의 생각을 쓰세요.",
+     "de": "Der „-는 것“-Teil bleibt – sag, was du darüber denkst."
+    },
+    "base": "주말에 산책하다",
+    "question": {
+     "ko": "주말에 산책하는 것은 왜 좋아요?",
+     "de": "Warum ist ein Spaziergang am Wochenende gut?"
+    },
+    "frame": "주말에 산책하다 ➜ 주말에 산책하는 것은 ______.",
+    "open_answer": true,
+    "samples": [
+     "주말에 산책하는 것은 건강에 좋아요.",
+     "주말에 산책하는 것은 저의 작은 행복이에요."
+    ],
+    "check": {
+     "must_start_with": "주말에 산책하는 것은",
+     "sep": "",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "한국 생활에서 무엇이 가장 어려워요?",
+    "한국어 시험이에요."
+   ],
+   "de": "Was ist das Schwierigste am Leben in Korea? + Die Koreanischprüfung.",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄴ/는 것 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "한국 생활에서 가장 어려운 것은 한국어 시험이에요.",
+    "accepted": [
+     "한국 생활에서 가장 어려운 것은 한국어 시험이에요."
+    ],
+    "target_form": "어려운",
+    "rule": "b_irreg",
+    "tiles": {
+     "tokens": [
+      "한국",
+      "생활에서",
+      "가장",
+      "어려운",
+      "것은",
+      "한국어",
+      "시험이에요."
+     ],
+     "distractors": [
+      "어렵는",
+      "어렵은"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "어려운"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "요즘"
+     },
+     {
+      "type_ko": "누가",
+      "type_de": "wer",
+      "text": "저에게"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "무엇",
+     "type_de": "was",
+     "text": "듣기",
+     "optional": true
+    },
+    "answer": "요즘 한국 생활에서 저에게 가장 어려운 것은 한국어 시험이에요.",
+    "accepted": [
+     "요즘 한국 생활에서 저에게 가장 어려운 것은 한국어 시험이에요.",
+     "요즘 저에게 한국 생활에서 가장 어려운 것은 한국어 시험이에요."
+    ],
+    "accepted_with_optional": [
+     "요즘 한국 생활에서 저에게 가장 어려운 것은 한국어 듣기 시험이에요.",
+     "요즘 저에게 한국 생활에서 가장 어려운 것은 한국어 듣기 시험이에요."
+    ],
+    "check": {
+     "must_contain": [
+      "요즘",
+      "저에게",
+      "어려운"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "‘-는 것’ 부분은 그대로, 뒤에 그것에 대한 나의 생각을 쓰세요.",
+     "de": "Der „-는 것“-Teil bleibt – sag, was du darüber denkst."
+    },
+    "base": "한국 생활에서 가장 어렵다",
+    "question": {
+     "ko": "여러분에게 한국 생활에서 가장 어려운 것은 무엇이에요?",
+     "de": "Was ist für dich das Schwierigste am Leben in Korea?"
+    },
+    "frame": "한국 생활에서 가장 어렵다 ➜ 한국 생활에서 가장 어려운 것은 ______.",
+    "open_answer": true,
+    "samples": [
+     "한국 생활에서 가장 어려운 것은 존댓말을 쓰는 것이에요.",
+     "한국 생활에서 가장 어려운 것은 매운 음식이에요."
+    ],
+    "check": {
+     "must_start_with": "한국 생활에서 가장 어려운 것은",
+     "sep": "",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "아침을 먹어요.",
+    "그것이 중요해요."
+   ],
+   "de": "Ich frühstücke. + Das ist wichtig.",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄴ/는 것 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "아침을 먹는 것이 중요해요.",
+    "accepted": [
+     "아침을 먹는 것이 중요해요."
+    ],
+    "target_form": "먹는",
+    "rule": "verb",
+    "tiles": {
+     "tokens": [
+      "아침을",
+      "먹는",
+      "것이",
+      "중요해요."
+     ],
+     "distractors": [
+      "먹은",
+      "먹을"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "먹는"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "시험 날에는"
+     },
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "집에서"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "꼭",
+     "optional": true
+    },
+    "answer": "시험 날에는 집에서 아침을 먹는 것이 중요해요.",
+    "accepted": [
+     "시험 날에는 집에서 아침을 먹는 것이 중요해요."
+    ],
+    "accepted_with_optional": [
+     "시험 날에는 집에서 아침을 꼭 먹는 것이 중요해요.",
+     "시험 날에는 집에서 꼭 아침을 먹는 것이 중요해요."
+    ],
+    "check": {
+     "must_contain": [
+      "시험 날에는",
+      "집에서",
+      "먹는"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "‘-는 것’ 부분은 그대로, 뒤에 그것에 대한 나의 생각을 쓰세요.",
+     "de": "Der „-는 것“-Teil bleibt – sag, was du darüber denkst."
+    },
+    "base": "아침을 먹다",
+    "question": {
+     "ko": "아침을 먹는 것에 대해 어떻게 생각해요?",
+     "de": "Was denkst du übers Frühstücken?"
+    },
+    "frame": "아침을 먹다 ➜ 아침을 먹는 것은 ______.",
+    "open_answer": true,
+    "samples": [
+     "아침을 먹는 것은 건강에 좋아요.",
+     "아침을 먹는 것은 저에게 조금 힘들어요."
+    ],
+    "check": {
+     "must_start_with": "아침을 먹는 것은",
+     "sep": "",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "한국 음식을 만들어요.",
+    "그것이 재미있어요."
+   ],
+   "de": "Ich koche koreanisches Essen. + Das macht Spaß.",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄴ/는 것 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "한국 음식을 만드는 것이 재미있어요.",
+    "accepted": [
+     "한국 음식을 만드는 것이 재미있어요."
+    ],
+    "target_form": "만드는",
+    "rule": "verb_r",
+    "tiles": {
+     "tokens": [
+      "한국",
+      "음식을",
+      "만드는",
+      "것이",
+      "재미있어요."
+     ],
+     "distractors": [
+      "만들는",
+      "만든"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "만드는"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "누가",
+      "type_de": "wer",
+      "text": "친구와"
+     },
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "집에서"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "같이",
+     "optional": true
+    },
+    "answer": "집에서 친구와 한국 음식을 만드는 것이 재미있어요.",
+    "accepted": [
+     "집에서 친구와 한국 음식을 만드는 것이 재미있어요.",
+     "친구와 집에서 한국 음식을 만드는 것이 재미있어요."
+    ],
+    "accepted_with_optional": [
+     "집에서 친구와 같이 한국 음식을 만드는 것이 재미있어요.",
+     "친구와 같이 집에서 한국 음식을 만드는 것이 재미있어요."
+    ],
+    "check": {
+     "must_contain": [
+      "친구와",
+      "집에서",
+      "만드는"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "‘-는 것’ 부분은 그대로, 뒤에 그것에 대한 나의 생각을 쓰세요.",
+     "de": "Der „-는 것“-Teil bleibt – sag, was du darüber denkst."
+    },
+    "base": "한국 음식을 만들다",
+    "question": {
+     "ko": "한국 음식을 만들어 봤어요? 어땠어요?",
+     "de": "Hast du schon einmal koreanisch gekocht? Wie war es?"
+    },
+    "frame": "한국 음식을 만들다 ➜ 한국 음식을 만드는 것은 ______.",
+    "open_answer": true,
+    "samples": [
+     "한국 음식을 만드는 것은 생각보다 쉬워요.",
+     "한국 음식을 만드는 것은 재미있지만 시간이 많이 걸려요."
+    ],
+    "check": {
+     "must_start_with": "한국 음식을 만드는 것은",
+     "sep": "",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "무엇이 제일 맛있어요?",
+    "떡볶이예요."
+   ],
+   "de": "Was schmeckt am besten? + Tteokbokki.",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄴ/는 것 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "제일 맛있는 것은 떡볶이예요.",
+    "accepted": [
+     "제일 맛있는 것은 떡볶이예요."
+    ],
+    "target_form": "맛있는",
+    "rule": "issda",
+    "tiles": {
+     "tokens": [
+      "제일",
+      "맛있는",
+      "것은",
+      "떡볶이예요."
+     ],
+     "distractors": [
+      "맛있은",
+      "맛있다는"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "맛있는"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "겨울에"
+     },
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "시장에서"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떤",
+     "type_de": "welche",
+     "text": "따뜻한",
+     "optional": true
+    },
+    "answer": "겨울에 시장에서 제일 맛있는 것은 떡볶이예요.",
+    "accepted": [
+     "겨울에 시장에서 제일 맛있는 것은 떡볶이예요.",
+     "시장에서 겨울에 제일 맛있는 것은 떡볶이예요."
+    ],
+    "accepted_with_optional": [
+     "겨울에 시장에서 제일 맛있는 것은 따뜻한 떡볶이예요.",
+     "시장에서 겨울에 제일 맛있는 것은 따뜻한 떡볶이예요."
+    ],
+    "check": {
+     "must_contain": [
+      "겨울에",
+      "시장에서",
+      "맛있는"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "‘-는 것’ 부분은 그대로, 뒤에 그것에 대한 나의 생각을 쓰세요.",
+     "de": "Der „-는 것“-Teil bleibt – sag, was du darüber denkst."
+    },
+    "base": "제일 맛있다",
+    "question": {
+     "ko": "여러분에게 제일 맛있는 것은 뭐예요?",
+     "de": "Was schmeckt dir am besten?"
+    },
+    "frame": "제일 맛있다 ➜ 제일 맛있는 것은 ______.",
+    "open_answer": true,
+    "samples": [
+     "제일 맛있는 것은 엄마가 만든 음식이에요.",
+     "제일 맛있는 것은 겨울에 친구와 같이 먹는 호떡이에요."
+    ],
+    "check": {
+     "must_start_with": "제일 맛있는 것은",
+     "sep": "",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "호떡: 겨울에 시장에서 파는 따뜻하고 달콤한 빵이에요. 안에 꿀과 설탕이 들어 있어요.",
+     "de": "Hotteok: ein warmer, süßer Pfannkuchen vom Markt im Winter, gefüllt mit Honig und Zucker."
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "스펙을 많이 쌓아요.",
+    "그것보다 일을 잘하는 능력이 더 중요해요."
+   ],
+   "de": "Ich sammle viele Qualifikationen (Specs). + Die Arbeit gut machen zu können ist wichtiger.",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄴ/는 것 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "스펙을 많이 쌓는 것보다 일을 잘하는 능력이 더 중요해요.",
+    "accepted": [
+     "스펙을 많이 쌓는 것보다 일을 잘하는 능력이 더 중요해요."
+    ],
+    "target_form": "쌓는",
+    "rule": "verb",
+    "tiles": {
+     "tokens": [
+      "스펙을",
+      "많이",
+      "쌓는",
+      "것보다",
+      "일을",
+      "잘하는",
+      "능력이",
+      "더",
+      "중요해요."
+     ],
+     "distractors": [
+      "쌓은",
+      "쌓을"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "쌓는"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "요즘"
+     },
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "회사에서는"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "실제로",
+     "optional": true
+    },
+    "answer": "요즘 회사에서는 스펙을 많이 쌓는 것보다 일을 잘하는 능력이 더 중요해요.",
+    "accepted": [
+     "요즘 회사에서는 스펙을 많이 쌓는 것보다 일을 잘하는 능력이 더 중요해요.",
+     "회사에서는 요즘 스펙을 많이 쌓는 것보다 일을 잘하는 능력이 더 중요해요."
+    ],
+    "accepted_with_optional": [
+     "요즘 회사에서는 스펙을 많이 쌓는 것보다 실제로 일을 잘하는 능력이 더 중요해요.",
+     "회사에서는 요즘 스펙을 많이 쌓는 것보다 실제로 일을 잘하는 능력이 더 중요해요."
+    ],
+    "check": {
+     "must_contain": [
+      "요즘",
+      "회사에서는",
+      "쌓는"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "‘-는 것’ 부분은 그대로, 뒤에 그것에 대한 나의 생각을 쓰세요.",
+     "de": "Der „-는 것“-Teil bleibt – sag, was du darüber denkst."
+    },
+    "base": "스펙을 많이 쌓다",
+    "question": {
+     "ko": "취업을 위해 스펙을 쌓는 것에 대해 어떻게 생각해요?",
+     "de": "Was denkst du darüber, für die Jobsuche Specs zu sammeln?"
+    },
+    "frame": "스펙을 많이 쌓다 ➜ 스펙을 많이 쌓는 것은 ______.",
+    "open_answer": true,
+    "samples": [
+     "스펙을 많이 쌓는 것은 중요하지만, 경험도 필요하다고 생각해요.",
+     "스펙을 많이 쌓는 것은 시간과 돈이 많이 들어요."
+    ],
+    "check": {
+     "must_start_with": "스펙을 많이 쌓는 것은",
+     "sep": "",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "스펙: 영어 specification에서 온 말이에요. 학점, 자격증, 어학 점수처럼 취업에 필요한 조건을 말해요.",
+     "de": "„Spec“ (von engl. specification): Noten, Zertifikate, Sprachtests – alles, was man für die Jobsuche vorweisen kann."
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.verb": "Verben: immer -는 것, mit oder ohne Schlusskonsonant (먹다 → 먹는 것, 쓰다 → 쓰는 것).",
+   "r.verb_r": "Verben auf ㄹ: ㄹ fällt weg, dann -는 것 (만들다 → 만드는 것, 살다 → 사는 것).",
+   "r.adj_v": "Adjektive ohne Schlusskonsonant: -ㄴ 것 (크다 → 큰 것, 싸다 → 싼 것).",
+   "r.adj_c": "Adjektive mit Schlusskonsonant: -은 것 (많다 → 많은 것, 작다 → 작은 것).",
+   "r.adj_r": "Adjektive auf ㄹ: ㄹ fällt weg, dann -ㄴ 것 (길다 → 긴 것, 멀다 → 먼 것).",
+   "r.b_irreg": "ㅂ wird zu 우, dann -ㄴ 것 (어렵다 → 어려운 것, 쉽다 → 쉬운 것).",
+   "r.issda": "있다/없다 nehmen -는 것, auch als Adjektiv (재미있다 → 재미있는 것, 맛없다 → 맛없는 것).",
+   "ce.0": "Verb + -(으)ㄴ 것 ist Vergangenheit (먹은 것 = was ich gegessen habe). Für Allgemeines/Jetzt: -는 것.",
+   "ce.1": "Adjektive nehmen kein -는, sondern -(으)ㄴ 것 (어렵다 → 어려운 것).",
+   "ce.2": "있다/없다 nehmen -는 것: 재미있는 것, 맛있는 것.",
+   "v.B-V1": "essen",
+   "v.B-V2": "schreiben",
+   "v.B-V3": "machen, kochen",
+   "v.B-V4": "leben, wohnen",
+   "v.B-V5": "groß sein",
+   "v.B-V6": "billig sein",
+   "v.B-V7": "viel sein",
+   "v.B-V8": "lang sein",
+   "v.B-V9": "schwierig sein",
+   "v.B-V10": "Spaß machen, interessant sein",
+   "s.B-S1": "Ich schreibe kurze Texte auf Koreanisch. + Das mag ich.",
+   "q.B-S1": "Wie findest du es, auf Koreanisch zu schreiben?",
+   "s.B-S2": "Ich mache ein Zertifikat. + Das ist nicht leicht.",
+   "q.B-S2": "Was denkst du darüber, Zertifikate zu machen?",
+   "c.B-S2": "Zertifikate: Koreanische Studierende sammeln viele Zertifikate – z. B. Computer, koreanische Geschichte oder Englisch-Testergebnisse.",
+   "s.B-S3": "Am Wochenende gehe ich spazieren. + Das mag ich.",
+   "q.B-S3": "Warum ist ein Spaziergang am Wochenende gut?",
+   "s.B-S4": "Was ist das Schwierigste am Leben in Korea? + Die Koreanischprüfung.",
+   "q.B-S4": "Was ist für dich das Schwierigste am Leben in Korea?",
+   "s.B-S5": "Ich frühstücke. + Das ist wichtig.",
+   "q.B-S5": "Was denkst du übers Frühstücken?",
+   "s.B-S6": "Ich koche koreanisches Essen. + Das macht Spaß.",
+   "q.B-S6": "Hast du schon einmal koreanisch gekocht? Wie war es?",
+   "s.B-S7": "Was schmeckt am besten? + Tteokbokki.",
+   "q.B-S7": "Was schmeckt dir am besten?",
+   "c.B-S7": "Hotteok: ein warmer, süßer Pfannkuchen vom Markt im Winter, gefüllt mit Honig und Zucker.",
+   "s.B-S8": "Ich sammle viele Qualifikationen (Specs). + Die Arbeit gut machen zu können ist wichtiger.",
+   "q.B-S8": "Was denkst du darüber, für die Jobsuche Specs zu sammeln?",
+   "c.B-S8": "„Spec“ (von engl. specification): Noten, Zertifikate, Sprachtests – alles, was man für die Jobsuche vorweisen kann.",
+   "q_rule": "Warum heißt es „재미있는 것“ und nicht „재미있은 것“? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "재미있는 것 oder 재미있은 것?",
+   "s3_ins": "Der „-는 것“-Teil bleibt – sag, was du darüber denkst."
+  },
+  "en": {
+   "r.verb": "Verbs: always -는 것, with or without a final consonant (먹다 → 먹는 것, 쓰다 → 쓰는 것).",
+   "r.verb_r": "Verbs ending in ㄹ: drop ㄹ, then -는 것 (만들다 → 만드는 것, 살다 → 사는 것).",
+   "r.adj_v": "Adjectives without a final consonant: -ㄴ 것 (크다 → 큰 것, 싸다 → 싼 것).",
+   "r.adj_c": "Adjectives with a final consonant: -은 것 (많다 → 많은 것, 작다 → 작은 것).",
+   "r.adj_r": "Adjectives ending in ㄹ: drop ㄹ, then -ㄴ 것 (길다 → 긴 것, 멀다 → 먼 것).",
+   "r.b_irreg": "ㅂ changes to 우, then -ㄴ 것 (어렵다 → 어려운 것, 쉽다 → 쉬운 것).",
+   "r.issda": "있다/없다 take -는 것, even as adjectives (재미있다 → 재미있는 것, 맛없다 → 맛없는 것).",
+   "ce.0": "Verb + -(으)ㄴ 것 is past (먹은 것 = what I ate). For general or present actions use -는 것.",
+   "ce.1": "Adjectives don’t take -는 – use -(으)ㄴ 것 (어렵다 → 어려운 것).",
+   "ce.2": "있다/없다 take -는 것: 재미있는 것, 맛있는 것.",
+   "v.B-V1": "to eat",
+   "v.B-V2": "to write",
+   "v.B-V3": "to make",
+   "v.B-V4": "to live",
+   "v.B-V5": "to be big",
+   "v.B-V6": "to be cheap",
+   "v.B-V7": "to be many / much",
+   "v.B-V8": "to be long",
+   "v.B-V9": "to be difficult",
+   "v.B-V10": "to be fun",
+   "s.B-S1": "I write short texts in Korean. + I like that.",
+   "q.B-S1": "How do you find writing in Korean?",
+   "s.B-S2": "I get a certificate. + It’s not easy.",
+   "q.B-S2": "What do you think about getting certificates?",
+   "c.B-S2": "Certificates: Korean students prepare many certificates – computer skills, Korean history, English test scores and more.",
+   "s.B-S3": "I go for walks on weekends. + I like that.",
+   "q.B-S3": "Why are weekend walks good?",
+   "s.B-S4": "What’s the hardest thing about life in Korea? + The Korean exam.",
+   "q.B-S4": "What is the hardest thing for you about life in Korea?",
+   "s.B-S5": "I eat breakfast. + That’s important.",
+   "q.B-S5": "What do you think about eating breakfast?",
+   "s.B-S6": "I make Korean food. + It’s fun.",
+   "q.B-S6": "Have you ever made Korean food? How was it?",
+   "s.B-S7": "What tastes best? + Tteokbokki.",
+   "q.B-S7": "What tastes best to you?",
+   "c.B-S7": "Hotteok: a warm, sweet pancake sold at markets in winter, filled with honey and sugar.",
+   "s.B-S8": "I build up lots of qualifications (specs). + Being able to do the job well is more important.",
+   "q.B-S8": "What do you think about building specs to get a job?",
+   "c.B-S8": "“Spec” (from specification): grades, certificates, language scores – everything you show when job hunting.",
+   "q_rule": "Why is it “재미있는 것” and not “재미있은 것”? Please explain in English.",
+   "q_rule_label": "재미있는 것 or 재미있은 것?",
+   "s3_ins": "Keep the “-는 것” part and say what you think about it."
+  },
+  "uz": {
+   "r.verb": "Fe’llarda doim -는 것 (먹다 → 먹는 것, 쓰다 → 쓰는 것).",
+   "r.verb_r": "ㄹ bilan tugagan fe’llarda ㄹ tushadi, keyin -는 것 (만들다 → 만드는 것, 살다 → 사는 것).",
+   "r.adj_v": "Oxiri unli bilan tugagan sifatlarda -ㄴ 것 (크다 → 큰 것, 싸다 → 싼 것).",
+   "r.adj_c": "Oxiri undosh bilan tugagan sifatlarda -은 것 (많다 → 많은 것, 작다 → 작은 것).",
+   "r.adj_r": "ㄹ bilan tugagan sifatlarda ㄹ tushadi, keyin -ㄴ 것 (길다 → 긴 것, 멀다 → 먼 것).",
+   "r.b_irreg": "ㅂ 우 ga aylanadi, keyin -ㄴ 것 (어렵다 → 어려운 것, 쉽다 → 쉬운 것).",
+   "r.issda": "있다/없다 sifat bo‘lsa ham -는 것 oladi (재미있다 → 재미있는 것, 맛없다 → 맛없는 것).",
+   "ce.0": "Fe’l + -(으)ㄴ 것 – o‘tgan zamon (먹은 것 = yegan narsam). Umumiy/hozirgi ish uchun -는 것.",
+   "ce.1": "Sifatlarga -는 qo‘shilmaydi, -(으)ㄴ 것 bo‘ladi (어렵다 → 어려운 것).",
+   "ce.2": "있다/없다 -는 것 oladi: 재미있는 것, 맛있는 것.",
+   "v.B-V1": "yemoq",
+   "v.B-V2": "yozmoq",
+   "v.B-V3": "yasamoq, tayyorlamoq",
+   "v.B-V4": "yashamoq",
+   "v.B-V5": "katta bo‘lmoq",
+   "v.B-V6": "arzon bo‘lmoq",
+   "v.B-V7": "ko‘p bo‘lmoq",
+   "v.B-V8": "uzun bo‘lmoq",
+   "v.B-V9": "qiyin bo‘lmoq",
+   "v.B-V10": "qiziqarli bo‘lmoq",
+   "s.B-S1": "Koreys tilida qisqa matnlar yozaman. + Buni yaxshi ko‘raman.",
+   "q.B-S1": "Koreys tilida yozish sizga qanday?",
+   "s.B-S2": "Sertifikat olaman. + Bu oson emas.",
+   "q.B-S2": "Sertifikat olish haqida nima deb o‘ylaysiz?",
+   "c.B-S2": "Sertifikatlar: koreys talabalari kompyuter, Koreya tarixi, ingliz tili ballari kabi ko‘p sertifikatlar tayyorlashadi.",
+   "s.B-S3": "Dam olish kunlari sayr qilaman. + Buni yaxshi ko‘raman.",
+   "q.B-S3": "Dam olish kunlari sayr qilish nega yaxshi?",
+   "s.B-S4": "Koreyadagi hayotda eng qiyini nima? + Koreys tili imtihoni.",
+   "q.B-S4": "Siz uchun Koreyadagi hayotda eng qiyini nima?",
+   "s.B-S5": "Nonushta qilaman. + Bu muhim.",
+   "q.B-S5": "Nonushta qilish haqida nima deb o‘ylaysiz?",
+   "s.B-S6": "Koreys taomlarini tayyorlayman. + Bu qiziqarli.",
+   "q.B-S6": "Koreys taomini tayyorlab ko‘rganmisiz? Qanday bo‘ldi?",
+   "s.B-S7": "Eng mazali narsa nima? + Tteokbokki.",
+   "q.B-S7": "Siz uchun eng mazali narsa nima?",
+   "c.B-S7": "Hotteok: qishda bozorda sotiladigan iliq, shirin quymoq; ichida asal va shakar bor.",
+   "s.B-S8": "Ko‘p spek (malaka) to‘playman. + Ishni yaxshi bajarish qobiliyati muhimroq.",
+   "q.B-S8": "Ish topish uchun spek to‘plash haqida nima deb o‘ylaysiz?",
+   "c.B-S8": "“Spek” (ingl. specification): baholar, sertifikatlar, til ballari – ish qidirishda kerakli shartlar.",
+   "q_rule": "Nega “재미있은 것” emas, “재미있는 것”? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "재미있는 것 yoki 재미있은 것?",
+   "s3_ins": "“-는 것” qismi qoladi – bu haqda fikringizni yozing."
+  },
+  "ru": {
+   "r.verb": "Глаголы: всегда -는 것, с конечной согласной или без (먹다 → 먹는 것, 쓰다 → 쓰는 것).",
+   "r.verb_r": "Глаголы на ㄹ: ㄹ выпадает, затем -는 것 (만들다 → 만드는 것, 살다 → 사는 것).",
+   "r.adj_v": "Прилагательные без конечной согласной: -ㄴ 것 (크다 → 큰 것, 싸다 → 싼 것).",
+   "r.adj_c": "Прилагательные с конечной согласной: -은 것 (많다 → 많은 것, 작다 → 작은 것).",
+   "r.adj_r": "Прилагательные на ㄹ: ㄹ выпадает, затем -ㄴ 것 (길다 → 긴 것, 멀다 → 먼 것).",
+   "r.b_irreg": "ㅂ → 우, затем -ㄴ 것 (어렵다 → 어려운 것, 쉽다 → 쉬운 것).",
+   "r.issda": "있다/없다 берут -는 것, даже как прилагательные (재미있다 → 재미있는 것, 맛없다 → 맛없는 것).",
+   "ce.0": "Глагол + -(으)ㄴ 것 – прошедшее время (먹은 것 = то, что я съел). Для общего/настоящего – -는 것.",
+   "ce.1": "К прилагательным не добавляют -는, нужно -(으)ㄴ 것 (어렵다 → 어려운 것).",
+   "ce.2": "있다/없다 берут -는 것: 재미있는 것, 맛있는 것.",
+   "v.B-V1": "есть",
+   "v.B-V2": "писать",
+   "v.B-V3": "делать, готовить",
+   "v.B-V4": "жить",
+   "v.B-V5": "быть большим",
+   "v.B-V6": "быть дешёвым",
+   "v.B-V7": "быть многочисленным (много)",
+   "v.B-V8": "быть длинным",
+   "v.B-V9": "быть трудным",
+   "v.B-V10": "быть интересным",
+   "s.B-S1": "Я пишу короткие тексты на корейском. + Мне это нравится.",
+   "q.B-S1": "Как тебе писать на корейском?",
+   "s.B-S2": "Я получаю сертификат. + Это непросто.",
+   "q.B-S2": "Что ты думаешь о получении сертификатов?",
+   "c.B-S2": "Сертификаты: корейские студенты собирают много сертификатов – по компьютеру, истории Кореи, баллы по английскому и т. д.",
+   "s.B-S3": "По выходным я гуляю. + Мне это нравится.",
+   "q.B-S3": "Почему гулять по выходным – это хорошо?",
+   "s.B-S4": "Что самое трудное в жизни в Корее? + Экзамен по корейскому.",
+   "q.B-S4": "Что для тебя самое трудное в жизни в Корее?",
+   "s.B-S5": "Я завтракаю. + Это важно.",
+   "q.B-S5": "Что ты думаешь о завтраке?",
+   "s.B-S6": "Я готовлю корейскую еду. + Это интересно.",
+   "q.B-S6": "Ты когда-нибудь готовил(а) корейскую еду? Как было?",
+   "s.B-S7": "Что самое вкусное? + Ттокпокки.",
+   "q.B-S7": "Что для тебя самое вкусное?",
+   "c.B-S7": "Хоттокк: тёплый сладкий блин с рынка зимой, внутри мёд и сахар.",
+   "s.B-S8": "Я набираю много «спеков». + Умение хорошо работать важнее.",
+   "q.B-S8": "Что ты думаешь о том, чтобы набирать «спеки» для работы?",
+   "c.B-S8": "«Спек» (от англ. specification): оценки, сертификаты, баллы языковых тестов – всё, что нужно для поиска работы.",
+   "q_rule": "Почему «재미있는 것», а не «재미있은 것»? Объясни по-русски.",
+   "q_rule_label": "재미있는 것 или 재미있은 것?",
+   "s3_ins": "Часть «-는 것» остаётся – напиши, что ты об этом думаешь."
+  },
+  "vi": {
+   "r.verb": "Động từ: luôn thêm -는 것, có hay không có patchim (먹다 → 먹는 것, 쓰다 → 쓰는 것).",
+   "r.verb_r": "Động từ có patchim ㄹ: bỏ ㄹ rồi thêm -는 것 (만들다 → 만드는 것, 살다 → 사는 것).",
+   "r.adj_v": "Tính từ không có patchim: -ㄴ 것 (크다 → 큰 것, 싸다 → 싼 것).",
+   "r.adj_c": "Tính từ có patchim: -은 것 (많다 → 많은 것, 작다 → 작은 것).",
+   "r.adj_r": "Tính từ có patchim ㄹ: bỏ ㄹ rồi thêm -ㄴ 것 (길다 → 긴 것, 멀다 → 먼 것).",
+   "r.b_irreg": "ㅂ đổi thành 우 rồi thêm -ㄴ 것 (어렵다 → 어려운 것, 쉽다 → 쉬운 것).",
+   "r.issda": "있다/없다 dù là tính từ vẫn dùng -는 것 (재미있다 → 재미있는 것, 맛없다 → 맛없는 것).",
+   "ce.0": "Động từ + -(으)ㄴ 것 là quá khứ (먹은 것 = cái tôi đã ăn). Việc chung/hiện tại dùng -는 것.",
+   "ce.1": "Tính từ không dùng -는 mà dùng -(으)ㄴ 것 (어렵다 → 어려운 것).",
+   "ce.2": "있다/없다 dùng -는 것: 재미있는 것, 맛있는 것.",
+   "v.B-V1": "ăn",
+   "v.B-V2": "viết",
+   "v.B-V3": "làm, nấu",
+   "v.B-V4": "sống",
+   "v.B-V5": "to",
+   "v.B-V6": "rẻ",
+   "v.B-V7": "nhiều",
+   "v.B-V8": "dài",
+   "v.B-V9": "khó",
+   "v.B-V10": "thú vị",
+   "s.B-S1": "Tôi viết những đoạn văn ngắn bằng tiếng Hàn. + Tôi thích việc đó.",
+   "q.B-S1": "Bạn thấy viết bằng tiếng Hàn thế nào?",
+   "s.B-S2": "Tôi lấy chứng chỉ. + Việc đó không dễ.",
+   "q.B-S2": "Bạn nghĩ gì về việc lấy chứng chỉ?",
+   "c.B-S2": "Chứng chỉ: sinh viên Hàn Quốc chuẩn bị nhiều chứng chỉ như tin học, lịch sử Hàn Quốc, điểm tiếng Anh.",
+   "s.B-S3": "Cuối tuần tôi đi dạo. + Tôi thích việc đó.",
+   "q.B-S3": "Tại sao đi dạo cuối tuần lại tốt?",
+   "s.B-S4": "Điều khó nhất trong cuộc sống ở Hàn Quốc là gì? + Là kỳ thi tiếng Hàn.",
+   "q.B-S4": "Với bạn, điều khó nhất trong cuộc sống ở Hàn Quốc là gì?",
+   "s.B-S5": "Tôi ăn sáng. + Việc đó quan trọng.",
+   "q.B-S5": "Bạn nghĩ gì về việc ăn sáng?",
+   "s.B-S6": "Tôi nấu món ăn Hàn Quốc. + Việc đó rất vui.",
+   "q.B-S6": "Bạn đã từng nấu món Hàn chưa? Thấy thế nào?",
+   "s.B-S7": "Món gì ngon nhất? + Tteokbokki.",
+   "q.B-S7": "Với bạn, món gì ngon nhất?",
+   "c.B-S7": "Hotteok: bánh nóng ngọt bán ở chợ vào mùa đông, nhân mật ong và đường.",
+   "s.B-S8": "Tôi tích lũy nhiều spec. + Năng lực làm việc tốt quan trọng hơn.",
+   "q.B-S8": "Bạn nghĩ gì về việc tích lũy spec để xin việc?",
+   "c.B-S8": "“Spec” (từ specification): điểm học tập, chứng chỉ, điểm ngoại ngữ – những điều kiện cần khi xin việc.",
+   "q_rule": "Tại sao là “재미있는 것” mà không phải “재미있은 것”? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "재미있는 것 hay 재미있은 것?",
+   "s3_ins": "Giữ phần “-는 것” và nói suy nghĩ của bạn về điều đó."
+  },
+  "zh": {
+   "r.verb": "动词：不管有没有收音，都加 -는 것（먹다 → 먹는 것，쓰다 → 쓰는 것）。",
+   "r.verb_r": "ㄹ 收音动词：去掉 ㄹ 再加 -는 것（만들다 → 만드는 것，살다 → 사는 것）。",
+   "r.adj_v": "没有收音的形容词：加 -ㄴ 것（크다 → 큰 것，싸다 → 싼 것）。",
+   "r.adj_c": "有收音的形容词：加 -은 것（많다 → 많은 것，작다 → 작은 것）。",
+   "r.adj_r": "ㄹ 收音形容词：去掉 ㄹ 再加 -ㄴ 것（길다 → 긴 것，멀다 → 먼 것）。",
+   "r.b_irreg": "ㅂ 变成 우，再加 -ㄴ 것（어렵다 → 어려운 것，쉽다 → 쉬운 것）。",
+   "r.issda": "있다/없다 即使是形容词也加 -는 것（재미있다 → 재미있는 것，맛없다 → 맛없는 것）。",
+   "ce.0": "动词 + -(으)ㄴ 것 是过去（먹은 것 = 吃过的东西）。一般或现在的动作用 -는 것。",
+   "ce.1": "形容词不加 -는，要用 -(으)ㄴ 것（어렵다 → 어려운 것）。",
+   "ce.2": "있다/없다 要加 -는 것：재미있는 것，맛있는 것。",
+   "v.B-V1": "吃",
+   "v.B-V2": "写",
+   "v.B-V3": "做",
+   "v.B-V4": "生活，住",
+   "v.B-V5": "大",
+   "v.B-V6": "便宜",
+   "v.B-V7": "多",
+   "v.B-V8": "长",
+   "v.B-V9": "难",
+   "v.B-V10": "有意思",
+   "s.B-S1": "我用韩语写短文。+ 我喜欢这件事。",
+   "q.B-S1": "你觉得用韩语写作怎么样？",
+   "s.B-S2": "我考证书。+ 这不容易。",
+   "q.B-S2": "你怎么看考证书这件事？",
+   "c.B-S2": "资格证：韩国大学生会准备很多证书，比如电脑、韩国史、英语成绩等。",
+   "s.B-S3": "我周末去散步。+ 我喜欢这件事。",
+   "q.B-S3": "为什么周末散步很好？",
+   "s.B-S4": "在韩国生活中最难的是什么？+ 是韩语考试。",
+   "q.B-S4": "对你来说，在韩国生活中最难的是什么？",
+   "s.B-S5": "我吃早饭。+ 这很重要。",
+   "q.B-S5": "你怎么看吃早饭这件事？",
+   "s.B-S6": "我做韩国菜。+ 很有意思。",
+   "q.B-S6": "你做过韩国菜吗？怎么样？",
+   "s.B-S7": "什么最好吃？+ 是炒年糕。",
+   "q.B-S7": "对你来说，什么最好吃？",
+   "c.B-S7": "糖饼（호떡）：冬天市场上卖的热乎乎的甜饼，里面有蜂蜜和糖。",
+   "s.B-S8": "我积累很多“스펙”。+ 把工作做好的能力更重要。",
+   "q.B-S8": "你怎么看为了找工作积累“스펙”这件事？",
+   "c.B-S8": "스펙（来自英语 specification）：成绩、证书、语言分数等找工作需要的条件。",
+   "q_rule": "为什么是“재미있는 것”而不是“재미있은 것”？请用中文解释。",
+   "q_rule_label": "재미있는 것 还是 재미있은 것？",
+   "s3_ins": "保留“-는 것”部分，说说你的看法。"
+  },
+  "ky": {
+   "r.verb": "Этиштерде дайыма -는 것 (먹다 → 먹는 것, 쓰다 → 쓰는 것).",
+   "r.verb_r": "ㄹ менен бүткөн этиштерде ㄹ түшөт, анан -는 것 (만들다 → 만드는 것, 살다 → 사는 것).",
+   "r.adj_v": "Аягы үндүү менен бүткөн сын атоочтордо -ㄴ 것 (크다 → 큰 것, 싸다 → 싼 것).",
+   "r.adj_c": "Аягы үнсүз менен бүткөн сын атоочтордо -은 것 (많다 → 많은 것, 작다 → 작은 것).",
+   "r.adj_r": "ㄹ менен бүткөн сын атоочтордо ㄹ түшөт, анан -ㄴ 것 (길다 → 긴 것, 멀다 → 먼 것).",
+   "r.b_irreg": "ㅂ 우 га айланат, анан -ㄴ 것 (어렵다 → 어려운 것, 쉽다 → 쉬운 것).",
+   "r.issda": "있다/없다 сын атооч болсо да -는 것 алат (재미있다 → 재미있는 것, 맛없다 → 맛없는 것).",
+   "ce.0": "Этиш + -(으)ㄴ 것 – өткөн чак (먹은 것 = жеген нерсем). Жалпы/азыркы иш үчүн -는 것.",
+   "ce.1": "Сын атоочко -는 кошулбайт, -(으)ㄴ 것 болот (어렵다 → 어려운 것).",
+   "ce.2": "있다/없다 -는 것 алат: 재미있는 것, 맛있는 것.",
+   "v.B-V1": "жеш",
+   "v.B-V2": "жазуу",
+   "v.B-V3": "жасоо",
+   "v.B-V4": "жашоо",
+   "v.B-V5": "чоң болуу",
+   "v.B-V6": "арзан болуу",
+   "v.B-V7": "көп болуу",
+   "v.B-V8": "узун болуу",
+   "v.B-V9": "кыйын болуу",
+   "v.B-V10": "кызыктуу болуу",
+   "s.B-S1": "Корейче кыска тексттерди жазам. + Мага бул жагат.",
+   "q.B-S1": "Корейче жазуу сизге кандай?",
+   "s.B-S2": "Сертификат алам. + Бул оңой эмес.",
+   "q.B-S2": "Сертификат алуу жөнүндө эмне ойлойсуз?",
+   "c.B-S2": "Сертификаттар: корей студенттери компьютер, Корея тарыхы, англис тили упайлары сыяктуу көп сертификат даярдашат.",
+   "s.B-S3": "Дем алыш күндөрү сейилдейм. + Мага бул жагат.",
+   "q.B-S3": "Эмне үчүн дем алыш күндөрү сейилдөө жакшы?",
+   "s.B-S4": "Кореядагы жашоодо эң кыйыны эмне? + Корей тили сынагы.",
+   "q.B-S4": "Сиз үчүн Кореядагы жашоодо эң кыйыны эмне?",
+   "s.B-S5": "Эртең мененки тамакты жейм. + Бул маанилүү.",
+   "q.B-S5": "Эртең мененки тамак жөнүндө эмне ойлойсуз?",
+   "s.B-S6": "Корей тамагын жасайм. + Бул кызыктуу.",
+   "q.B-S6": "Корей тамагын жасап көрдүңүзбү? Кандай болду?",
+   "s.B-S7": "Эмне эң даамдуу? + Ттокпокки.",
+   "q.B-S7": "Сиз үчүн эң даамдуу нерсе эмне?",
+   "c.B-S7": "Хотток: кышында базарда сатылган жылуу, таттуу куймак; ичинде бал жана шекер бар.",
+   "s.B-S8": "Көп спек топтойм. + Жумушту жакшы аткаруу жөндөмү маанилүүрөөк.",
+   "q.B-S8": "Жумуш табуу үчүн спек топтоо жөнүндө эмне ойлойсуз?",
+   "c.B-S8": "«Спек» (англ. specification): баалар, сертификаттар, тил упайлары – жумуш издөөдө керектүү шарттар.",
+   "q_rule": "Эмне үчүн “재미있은 것” эмес, “재미있는 것”? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "재미있는 것 же 재미있은 것?",
+   "s3_ins": "“-는 것” бөлүгү калат – бул жөнүндө оюңузду жазыңыз."
+  }
+ }
+}

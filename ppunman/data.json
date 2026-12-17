@@ -1,0 +1,1741 @@
+{
+ "meta": {
+  "title": "-(으)ㄹ 뿐만 아니라 워크북 · 초급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "초급 · TOPIK 2급",
+   "cefr": "A2"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-17",
+  "links": {
+   "grammar_post": "https://blog.naver.com/kr-tutor-ys/224515667365",
+   "culture_post": ""
+  },
+  "slug": "ppunman",
+  "grammar": "-(으)ㄹ 뿐만 아니라",
+  "title_ko": "-(으)ㄹ 뿐만 아니라 연습",
+  "level_ko": "초급 · TOPIK 2급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "초급, TOPIK 2급, A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-ppunman-basis-v1",
+  "quick": [
+   {
+    "label": "N뿐만 vs N만?",
+    "q": "N뿐만 아니라와 N만은 어떻게 달라요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: -(으)ㄹ 뿐만 아니라",
+  "part_ko": "‘뿐만 아니라’ 부분",
+  "s3_title_ko": "‘뿐만 아니라’ + 덧붙이는 내용",
+  "s3_rule_ko": "(-(으)ㄹ 뿐만 아니라 / N뿐만 아니라: 뒤에는 앞과 같은 방향으로 덧붙이는 내용(장점 + 또 다른 장점, 좋아하는 것 + 또 좋아하는 것)이 와야 자연스러움. 뒤에 -도를 쓰면 더 자연스럽지만 없어도 틀린 것은 아님. 앞과 반대되는 내용은 어색함)",
+  "s3_bad_example": "이 식당은 음식이 맛있을 뿐만 아니라 가격이 너무 비싸요",
+  "selfcheck_form_ko": "N뿐만 아니라, V·A-(으)ㄹ 뿐만 아니라를 쓸 수 있다",
+  "culture_label": "한국문화 읽기 · 한류의 시작과 발전"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "앞의 내용에 다른 것까지 덧붙여 말해요. 뒤에는 보통 -도가 와요.",
+   "de": "„nicht nur …, sondern auch …“ – fügt etwas hinzu; im zweiten Teil steht meist 도 (auch)."
+  },
+  "rules": {
+   "noun": {
+    "label": "명사 + 뿐만 아니라",
+    "ko": "명사는 받침이 있어도 없어도 바로 뿐만 아니라를 붙여요. (음식 → 음식뿐만 아니라, 친구 → 친구뿐만 아니라)",
+    "de": "Nomen: direkt 뿐만 아니라, mit oder ohne Schlusskonsonant (음식 → 음식뿐만 아니라, 친구 → 친구뿐만 아니라)."
+   },
+   "v": {
+    "label": "받침 X + -ㄹ 뿐만 아니라",
+    "ko": "받침이 없으면 -ㄹ 뿐만 아니라를 붙여요. (예쁘다 → 예쁠, 잘하다 → 잘할, 싸다 → 쌀)",
+    "de": "Ohne Schlusskonsonant: -ㄹ 뿐만 아니라 (예쁘다 → 예쁠, 잘하다 → 잘할, 싸다 → 쌀)."
+   },
+   "r": {
+    "label": "ㄹ 받침",
+    "ko": "ㄹ 받침은 그대로 두고 뿐만 아니라를 붙여요. (만들다 → 만들 뿐만 아니라)",
+    "de": "Stamm auf ㄹ: bleibt so, dann 뿐만 아니라 (만들다 → 만들 뿐만 아니라)."
+   },
+   "c": {
+    "label": "받침 O + -을 뿐만 아니라",
+    "ko": "받침이 있으면 -을 뿐만 아니라를 붙여요. (맛있다 → 맛있을, 많다 → 많을)",
+    "de": "Mit Schlusskonsonant: -을 뿐만 아니라 (맛있다 → 맛있을, 많다 → 많을)."
+   },
+   "b": {
+    "label": "ㅂ 불규칙",
+    "ko": "ㅂ이 ‘우’로 바뀌고 -ㄹ을 붙여요. (맵다 → 매울, 춥다 → 추울)",
+    "de": "ㅂ wird zu 우, dann -ㄹ (맵다 → 매울, 춥다 → 추울)."
+   },
+   "d": {
+    "label": "ㄷ 불규칙",
+    "ko": "ㄷ이 ㄹ로 바뀌고 -을을 붙여요. (듣다 → 들을)",
+    "de": "ㄷ wird zu ㄹ, dann -을 (듣다 → 들을)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "는( ?뿐만( ?아니라)?)?$",
+   "ko": "뿐만 아니라 앞에는 -는이 아니라 -(으)ㄹ을 써요. (맛있다 → 맛있을 뿐만 아니라, 잘하다 → 잘할 뿐만 아니라)",
+   "de": "Vor 뿐만 아니라 steht -(으)ㄹ, nicht -는 (맛있다 → 맛있을 뿐만 아니라, 잘하다 → 잘할 뿐만 아니라)."
+  },
+  {
+   "pattern": "서$",
+   "ko": "‘-아/어서’는 이유나 순서예요. 앞의 내용에 다른 것을 덧붙일 때는 ‘-(으)ㄹ 뿐만 아니라’를 써요.",
+   "de": "-아/어서 nennt Grund oder Reihenfolge. Zum Hinzufügen („nicht nur …, sondern auch …“) brauchst du -(으)ㄹ 뿐만 아니라."
+  },
+  {
+   "pattern": "(맵|춥|어렵|덥|쉽|듣)을( ?뿐만( ?아니라)?)?$",
+   "ko": "불규칙을 확인하세요. ㅂ은 ‘우’로 바뀌고(맵다 → 매울), ㄷ은 ㄹ로 바뀌어요(듣다 → 들을).",
+   "de": "Achte auf unregelmäßige Formen: ㅂ wird zu 우 (맵다 → 매울), ㄷ wird zu ㄹ (듣다 → 들을)."
+  },
+  {
+   "pattern": "[^뿐]만( ?아니라)?$",
+   "ko": "‘N만’은 ‘nur’라는 뜻이에요. ‘nicht nur’는 ‘N뿐만 아니라’예요.",
+   "de": "„N만“ heißt „nur“. „Nicht nur …“ heißt „N뿐만 아니라“."
+  },
+  {
+   "pattern": "도$",
+   "ko": "‘도’는 뒤에 오는 내용에 붙어요. 앞 내용에는 ‘뿐만 아니라’를 써요. (K-pop뿐만 아니라 드라마도)",
+   "de": "„도“ (auch) gehört zum zweiten Teil. Vorne steht „뿐만 아니라“ (K-pop뿐만 아니라 드라마도)."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "크다",
+   "de": "groß sein",
+   "answer": "클 뿐만 아니라",
+   "accepted": [
+    "클 뿐만 아니라",
+    "클"
+   ],
+   "rule": "v",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "한국 음식",
+   "de": "koreanisches Essen",
+   "answer": "한국 음식뿐만 아니라",
+   "rule": "noun",
+   "accepted": [
+    "한국 음식뿐만 아니라",
+    "한국 음식뿐만"
+   ],
+   "common_errors": [
+    {
+     "input": "한국 음식만 아니라",
+     "rule": "noun"
+    },
+    {
+     "input": "한국 음식을 뿐만 아니라",
+     "rule": "noun"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "친구",
+   "de": "Freund(in)",
+   "answer": "친구뿐만 아니라",
+   "rule": "noun",
+   "accepted": [
+    "친구뿐만 아니라",
+    "친구뿐만"
+   ],
+   "common_errors": [
+    {
+     "input": "친구만 아니라",
+     "rule": "noun"
+    },
+    {
+     "input": "친구를 뿐만 아니라",
+     "rule": "noun"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "예쁘다",
+   "de": "hübsch sein",
+   "answer": "예쁠 뿐만 아니라",
+   "rule": "v",
+   "accepted": [
+    "예쁠 뿐만 아니라",
+    "예쁠"
+   ],
+   "common_errors": [
+    {
+     "input": "예쁜 뿐만 아니라",
+     "rule": "v"
+    },
+    {
+     "input": "예쁘을 뿐만 아니라",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "잘하다",
+   "de": "gut können",
+   "answer": "잘할 뿐만 아니라",
+   "rule": "v",
+   "accepted": [
+    "잘할 뿐만 아니라",
+    "잘할"
+   ],
+   "common_errors": [
+    {
+     "input": "잘하는 뿐만 아니라",
+     "rule": "v"
+    },
+    {
+     "input": "잘하을 뿐만 아니라",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "싸다",
+   "de": "billig sein",
+   "answer": "쌀 뿐만 아니라",
+   "rule": "v",
+   "accepted": [
+    "쌀 뿐만 아니라",
+    "쌀"
+   ],
+   "common_errors": [
+    {
+     "input": "싸을 뿐만 아니라",
+     "rule": "v"
+    },
+    {
+     "input": "싼 뿐만 아니라",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "만들다",
+   "de": "machen, kochen",
+   "answer": "만들 뿐만 아니라",
+   "rule": "r",
+   "accepted": [
+    "만들 뿐만 아니라",
+    "만들"
+   ],
+   "common_errors": [
+    {
+     "input": "만들을 뿐만 아니라",
+     "rule": "r"
+    },
+    {
+     "input": "만드는 뿐만 아니라",
+     "rule": "r"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "맛있다",
+   "de": "lecker sein",
+   "answer": "맛있을 뿐만 아니라",
+   "rule": "c",
+   "accepted": [
+    "맛있을 뿐만 아니라",
+    "맛있을"
+   ],
+   "common_errors": [
+    {
+     "input": "맛있는 뿐만 아니라",
+     "rule": "c"
+    },
+    {
+     "input": "맛있ㄹ 뿐만 아니라",
+     "rule": "c"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "많다",
+   "de": "viel sein",
+   "answer": "많을 뿐만 아니라",
+   "rule": "c",
+   "accepted": [
+    "많을 뿐만 아니라",
+    "많을"
+   ],
+   "common_errors": [
+    {
+     "input": "많는 뿐만 아니라",
+     "rule": "c"
+    },
+    {
+     "input": "많ㄹ 뿐만 아니라",
+     "rule": "c"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "맵다",
+   "de": "scharf sein",
+   "answer": "매울 뿐만 아니라",
+   "rule": "b",
+   "accepted": [
+    "매울 뿐만 아니라",
+    "매울"
+   ],
+   "common_errors": [
+    {
+     "input": "맵을 뿐만 아니라",
+     "rule": "b"
+    },
+    {
+     "input": "매운 뿐만 아니라",
+     "rule": "b"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "듣다",
+   "de": "hören, zuhören",
+   "answer": "들을 뿐만 아니라",
+   "rule": "d",
+   "accepted": [
+    "들을 뿐만 아니라",
+    "들을"
+   ],
+   "common_errors": [
+    {
+     "input": "듣을 뿐만 아니라",
+     "rule": "d"
+    },
+    {
+     "input": "듣는 뿐만 아니라",
+     "rule": "d"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "B-S1",
+   "source": [
+    "요즘은 K-pop이 인기가 많아요.",
+    "한국 드라마도 인기가 많아요."
+   ],
+   "de": "K-Pop ist heute sehr beliebt. + Koreanische Serien sind auch sehr beliebt.",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 뿐만 아니라 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "요즘은 K-pop뿐만 아니라 한국 드라마도 인기가 많아요.",
+    "accepted": [
+     "요즘은 K-pop뿐만 아니라 한국 드라마도 인기가 많아요."
+    ],
+    "target_form": "K-pop뿐만",
+    "rule": "noun",
+    "tiles": {
+     "tokens": [
+      "요즘은",
+      "K-pop뿐만",
+      "아니라",
+      "한국",
+      "드라마도",
+      "인기가",
+      "많아요."
+     ],
+     "distractors": [
+      "K-pop만",
+      "K-pop도"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "K-pop뿐만"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "외국에서"
+     },
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie sehr",
+      "text": "아주"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "누가",
+     "type_de": "wer",
+     "text": "젊은 사람들에게",
+     "optional": true
+    },
+    "answer": "요즘은 외국에서 K-pop뿐만 아니라 한국 드라마도 인기가 아주 많아요.",
+    "accepted": [
+     "요즘은 외국에서 K-pop뿐만 아니라 한국 드라마도 인기가 아주 많아요."
+    ],
+    "accepted_with_optional": [
+     "요즘은 외국에서 젊은 사람들에게 K-pop뿐만 아니라 한국 드라마도 인기가 아주 많아요."
+    ],
+    "check": {
+     "must_contain": [
+      "외국에서",
+      "아주",
+      "K-pop뿐만"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "‘뿐만 아니라’ 부분은 그대로, 뒤에 덧붙이는 내용을 쓰세요. (…도 …)",
+     "de": "Der „뿐만 아니라“-Teil bleibt – füge noch etwas hinzu (am besten mit 도)."
+    },
+    "base": "요즘은 K-pop",
+    "question": {
+     "ko": "K-pop 말고 또 무엇이 인기가 많아요?",
+     "de": "Was ist außer K-Pop noch beliebt?"
+    },
+    "frame": "요즘은 K-pop뿐만 아니라 ______도 ______.",
+    "open_answer": true,
+    "samples": [
+     "요즘은 K-pop뿐만 아니라 한국 라면도 외국에서 정말 인기가 많아요.",
+     "요즘은 K-pop뿐만 아니라 한국어를 배우는 사람도 많아요."
+    ],
+    "check": {
+     "must_start_with": "요즘은 K-pop뿐만 아니라",
+     "sep": "",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "한류: 1990년대 중반 아시아에서 시작된 한국 대중문화의 인기예요. 지금은 노래, 드라마, 음식, 화장품까지 전 세계에서 사랑받아요.",
+     "de": "Hallyu (Koreanische Welle): Die Beliebtheit koreanischer Popkultur begann Mitte der 1990er in Asien. Heute lieben Menschen weltweit Musik, Serien, Essen und Kosmetik aus Korea."
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "저는 한국 음식을 좋아해요.",
+    "한국 화장품도 좋아해요."
+   ],
+   "de": "Ich mag koreanisches Essen. + Ich mag auch koreanische Kosmetik.",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 뿐만 아니라 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "저는 한국 음식뿐만 아니라 한국 화장품도 좋아해요.",
+    "accepted": [
+     "저는 한국 음식뿐만 아니라 한국 화장품도 좋아해요."
+    ],
+    "target_form": "음식뿐만",
+    "rule": "noun",
+    "tiles": {
+     "tokens": [
+      "저는",
+      "한국",
+      "음식뿐만",
+      "아니라",
+      "한국",
+      "화장품도",
+      "좋아해요."
+     ],
+     "distractors": [
+      "음식만",
+      "음식을"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "음식뿐만"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "요즘"
+     },
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie sehr",
+      "text": "정말"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떤",
+     "type_de": "welche",
+     "text": "매운",
+     "optional": true
+    },
+    "answer": "저는 요즘 한국 음식뿐만 아니라 한국 화장품도 정말 좋아해요.",
+    "accepted": [
+     "저는 요즘 한국 음식뿐만 아니라 한국 화장품도 정말 좋아해요.",
+     "요즘 저는 한국 음식뿐만 아니라 한국 화장품도 정말 좋아해요."
+    ],
+    "accepted_with_optional": [
+     "저는 요즘 매운 한국 음식뿐만 아니라 한국 화장품도 정말 좋아해요.",
+     "요즘 저는 매운 한국 음식뿐만 아니라 한국 화장품도 정말 좋아해요."
+    ],
+    "check": {
+     "must_contain": [
+      "요즘",
+      "정말",
+      "음식뿐만"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "‘뿐만 아니라’ 부분은 그대로, 뒤에 덧붙이는 내용을 쓰세요. (…도 …)",
+     "de": "Der „뿐만 아니라“-Teil bleibt – füge noch etwas hinzu (am besten mit 도)."
+    },
+    "base": "저는 한국 음식",
+    "question": {
+     "ko": "한국 음식 말고 또 무엇을 좋아해요?",
+     "de": "Was magst du außer koreanischem Essen noch?"
+    },
+    "frame": "저는 한국 음식뿐만 아니라 ______도 ______.",
+    "open_answer": true,
+    "samples": [
+     "저는 한국 음식뿐만 아니라 한국 노래도 좋아해요.",
+     "저는 한국 음식뿐만 아니라 한국의 카페 문화도 좋아해요."
+    ],
+    "check": {
+     "must_start_with": "저는 한국 음식뿐만 아니라",
+     "sep": "",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "제 친구는 노래를 잘해요.",
+    "춤도 아주 잘 춰요."
+   ],
+   "de": "Mein Freund singt gut. + Er tanzt auch sehr gut.",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 뿐만 아니라 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "제 친구는 노래를 잘할 뿐만 아니라 춤도 아주 잘 춰요.",
+    "accepted": [
+     "제 친구는 노래를 잘할 뿐만 아니라 춤도 아주 잘 춰요."
+    ],
+    "target_form": "잘할",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "제",
+      "친구는",
+      "노래를",
+      "잘할",
+      "뿐만",
+      "아니라",
+      "춤도",
+      "아주",
+      "잘",
+      "춰요."
+     ],
+     "distractors": [
+      "잘하는",
+      "잘해서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "잘할"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "노래방에서"
+     },
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie sehr",
+      "text": "정말"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "K-pop 가수처럼",
+     "optional": true
+    },
+    "answer": "제 친구는 노래방에서 노래를 정말 잘할 뿐만 아니라 춤도 아주 잘 춰요.",
+    "accepted": [
+     "제 친구는 노래방에서 노래를 정말 잘할 뿐만 아니라 춤도 아주 잘 춰요."
+    ],
+    "accepted_with_optional": [
+     "제 친구는 노래방에서 노래를 정말 잘할 뿐만 아니라 춤도 K-pop 가수처럼 아주 잘 춰요."
+    ],
+    "check": {
+     "must_contain": [
+      "노래방에서",
+      "정말",
+      "잘할"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "‘뿐만 아니라’ 부분은 그대로, 뒤에 덧붙이는 내용을 쓰세요. (…도 …)",
+     "de": "Der „뿐만 아니라“-Teil bleibt – füge noch etwas hinzu (am besten mit 도)."
+    },
+    "base": "제 친구는 노래를 잘하다",
+    "question": {
+     "ko": "여러분 친구는 무엇을 잘해요?",
+     "de": "Was kann dein Freund / deine Freundin gut?"
+    },
+    "frame": "제 친구는 노래를 잘할 뿐만 아니라 ______도 ______.",
+    "open_answer": true,
+    "samples": [
+     "제 친구는 노래를 잘할 뿐만 아니라 요리도 잘해요.",
+     "제 친구는 노래를 잘할 뿐만 아니라 성격도 아주 좋아요."
+    ],
+    "check": {
+     "must_start_with": "제 친구는 노래를 잘할 뿐만 아니라",
+     "sep": "",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "이 식당은 음식이 맛있어요.",
+    "가격도 싸요."
+   ],
+   "de": "In diesem Restaurant ist das Essen lecker. + Es ist auch günstig.",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 뿐만 아니라 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "이 식당은 음식이 맛있을 뿐만 아니라 가격도 싸요.",
+    "accepted": [
+     "이 식당은 음식이 맛있을 뿐만 아니라 가격도 싸요."
+    ],
+    "target_form": "맛있을",
+    "rule": "c",
+    "tiles": {
+     "tokens": [
+      "이",
+      "식당은",
+      "음식이",
+      "맛있을",
+      "뿐만",
+      "아니라",
+      "가격도",
+      "싸요."
+     ],
+     "distractors": [
+      "맛있는",
+      "맛있어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "맛있을"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "학교 앞에 있는"
+     },
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie sehr",
+      "text": "정말"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "얼마나",
+     "type_de": "wie sehr",
+     "text": "아주",
+     "optional": true
+    },
+    "answer": "학교 앞에 있는 이 식당은 음식이 정말 맛있을 뿐만 아니라 가격도 싸요.",
+    "accepted": [
+     "학교 앞에 있는 이 식당은 음식이 정말 맛있을 뿐만 아니라 가격도 싸요."
+    ],
+    "accepted_with_optional": [
+     "학교 앞에 있는 이 식당은 음식이 정말 맛있을 뿐만 아니라 가격도 아주 싸요."
+    ],
+    "check": {
+     "must_contain": [
+      "학교 앞에 있는",
+      "정말",
+      "맛있을"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "‘뿐만 아니라’ 부분은 그대로, 뒤에 덧붙이는 내용을 쓰세요. (…도 …)",
+     "de": "Der „뿐만 아니라“-Teil bleibt – füge noch etwas hinzu (am besten mit 도)."
+    },
+    "base": "이 식당은 음식이 맛있다",
+    "question": {
+     "ko": "이 식당의 좋은 점을 하나 더 말해 보세요.",
+     "de": "Nenne noch einen Vorteil dieses Restaurants."
+    },
+    "frame": "이 식당은 음식이 맛있을 뿐만 아니라 ______도 ______.",
+    "open_answer": true,
+    "samples": [
+     "이 식당은 음식이 맛있을 뿐만 아니라 사장님도 친절해요.",
+     "이 식당은 음식이 맛있을 뿐만 아니라 분위기도 좋아서 자주 가요."
+    ],
+    "check": {
+     "must_start_with": "이 식당은 음식이 맛있을 뿐만 아니라",
+     "sep": "",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "단골: 자주 가는 가게를 ‘단골 가게’, 자주 오는 손님을 ‘단골손님’이라고 해요. 단골이 되면 서비스를 받기도 해요!",
+     "de": "Dangol: Ein Lokal, in das man oft geht, ist ein „Dangol-Laden“; ein Stammgast ist ein „Dangol-Gast“. Stammgäste bekommen manchmal etwas gratis!"
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "한국 화장품은 포장이 예뻐요.",
+    "품질도 좋아요."
+   ],
+   "de": "Koreanische Kosmetik ist hübsch verpackt. + Die Qualität ist auch gut.",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 뿐만 아니라 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "한국 화장품은 포장이 예쁠 뿐만 아니라 품질도 좋아요.",
+    "accepted": [
+     "한국 화장품은 포장이 예쁠 뿐만 아니라 품질도 좋아요."
+    ],
+    "target_form": "예쁠",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "한국",
+      "화장품은",
+      "포장이",
+      "예쁠",
+      "뿐만",
+      "아니라",
+      "품질도",
+      "좋아요."
+     ],
+     "distractors": [
+      "예쁜",
+      "예뻐서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "예쁠"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie sehr",
+      "text": "정말"
+     },
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie sehr",
+      "text": "아주"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어디",
+     "type_de": "wo",
+     "text": "외국에서 산",
+     "optional": true
+    },
+    "answer": "한국 화장품은 포장이 정말 예쁠 뿐만 아니라 품질도 아주 좋아요.",
+    "accepted": [
+     "한국 화장품은 포장이 정말 예쁠 뿐만 아니라 품질도 아주 좋아요."
+    ],
+    "accepted_with_optional": [
+     "외국에서 산 한국 화장품은 포장이 정말 예쁠 뿐만 아니라 품질도 아주 좋아요."
+    ],
+    "check": {
+     "must_contain": [
+      "정말",
+      "아주",
+      "예쁠"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "‘뿐만 아니라’ 부분은 그대로, 뒤에 덧붙이는 내용을 쓰세요. (…도 …)",
+     "de": "Der „뿐만 아니라“-Teil bleibt – füge noch etwas hinzu (am besten mit 도)."
+    },
+    "base": "한국 화장품은 포장이 예쁘다",
+    "question": {
+     "ko": "한국 화장품을 써 봤어요? 어땠어요?",
+     "de": "Hast du schon koreanische Kosmetik benutzt? Wie war sie?"
+    },
+    "frame": "한국 화장품은 포장이 예쁠 뿐만 아니라 ______도 ______.",
+    "open_answer": true,
+    "samples": [
+     "한국 화장품은 포장이 예쁠 뿐만 아니라 가격도 적당해요.",
+     "한국 화장품은 포장이 예쁠 뿐만 아니라 종류도 아주 많아요."
+    ],
+    "check": {
+     "must_start_with": "한국 화장품은 포장이 예쁠 뿐만 아니라",
+     "sep": "",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "제 룸메이트는 한국 음식을 잘 만들어요.",
+    "디저트도 잘 만들어요."
+   ],
+   "de": "Mein Mitbewohner kocht gut koreanisch. + Er macht auch gute Desserts.",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 뿐만 아니라 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "제 룸메이트는 한국 음식을 잘 만들 뿐만 아니라 디저트도 잘 만들어요.",
+    "accepted": [
+     "제 룸메이트는 한국 음식을 잘 만들 뿐만 아니라 디저트도 잘 만들어요."
+    ],
+    "target_form": "만들",
+    "rule": "r",
+    "tiles": {
+     "tokens": [
+      "제",
+      "룸메이트는",
+      "한국",
+      "음식을",
+      "잘",
+      "만들",
+      "뿐만",
+      "아니라",
+      "디저트도",
+      "잘",
+      "만들어요."
+     ],
+     "distractors": [
+      "만들을",
+      "만드는"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "만들"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "주말마다"
+     },
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "집에서"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "예쁘게",
+     "optional": true
+    },
+    "answer": "제 룸메이트는 주말마다 집에서 한국 음식을 잘 만들 뿐만 아니라 디저트도 잘 만들어요.",
+    "accepted": [
+     "제 룸메이트는 주말마다 집에서 한국 음식을 잘 만들 뿐만 아니라 디저트도 잘 만들어요.",
+     "제 룸메이트는 집에서 주말마다 한국 음식을 잘 만들 뿐만 아니라 디저트도 잘 만들어요."
+    ],
+    "accepted_with_optional": [
+     "제 룸메이트는 주말마다 집에서 한국 음식을 잘 만들 뿐만 아니라 디저트도 예쁘게 잘 만들어요.",
+     "제 룸메이트는 집에서 주말마다 한국 음식을 잘 만들 뿐만 아니라 디저트도 예쁘게 잘 만들어요."
+    ],
+    "check": {
+     "must_contain": [
+      "주말마다",
+      "집에서",
+      "만들"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "‘뿐만 아니라’ 부분은 그대로, 뒤에 덧붙이는 내용을 쓰세요. (…도 …)",
+     "de": "Der „뿐만 아니라“-Teil bleibt – füge noch etwas hinzu (am besten mit 도)."
+    },
+    "base": "제 룸메이트는 한국 음식을 잘 만들다",
+    "question": {
+     "ko": "여러분 주변에 요리를 잘하는 사람이 있어요?",
+     "de": "Kennst du jemanden, der gut kocht?"
+    },
+    "frame": "제 룸메이트는 한국 음식을 잘 만들 뿐만 아니라 ______도 ______.",
+    "open_answer": true,
+    "samples": [
+     "제 룸메이트는 한국 음식을 잘 만들 뿐만 아니라 청소도 잘해요.",
+     "제 룸메이트는 한국 음식을 잘 만들 뿐만 아니라 저에게 요리도 가르쳐 줘요."
+    ],
+    "check": {
+     "must_start_with": "제 룸메이트는 한국 음식을 잘 만들 뿐만 아니라",
+     "sep": "",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "이 라면은 매워요.",
+    "양도 많아요."
+   ],
+   "de": "Diese Ramyeon sind scharf. + Die Portion ist auch groß.",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 뿐만 아니라 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "이 라면은 매울 뿐만 아니라 양도 많아요.",
+    "accepted": [
+     "이 라면은 매울 뿐만 아니라 양도 많아요."
+    ],
+    "target_form": "매울",
+    "rule": "b",
+    "tiles": {
+     "tokens": [
+      "이",
+      "라면은",
+      "매울",
+      "뿐만",
+      "아니라",
+      "양도",
+      "많아요."
+     ],
+     "distractors": [
+      "맵을",
+      "매워서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "매울"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "편의점"
+     },
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie sehr",
+      "text": "아주"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "얼마나",
+     "type_de": "wie sehr",
+     "text": "정말",
+     "optional": true
+    },
+    "answer": "이 편의점 라면은 아주 매울 뿐만 아니라 양도 많아요.",
+    "accepted": [
+     "이 편의점 라면은 아주 매울 뿐만 아니라 양도 많아요."
+    ],
+    "accepted_with_optional": [
+     "이 편의점 라면은 아주 매울 뿐만 아니라 양도 정말 많아요."
+    ],
+    "check": {
+     "must_contain": [
+      "편의점",
+      "아주",
+      "매울"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "‘뿐만 아니라’ 부분은 그대로, 뒤에 덧붙이는 내용을 쓰세요. (…도 …)",
+     "de": "Der „뿐만 아니라“-Teil bleibt – füge noch etwas hinzu (am besten mit 도)."
+    },
+    "base": "이 라면은 맵다",
+    "question": {
+     "ko": "이 라면은 또 어때요? 더 말해 보세요.",
+     "de": "Was ist noch an diesen Ramyeon? Erzähl mehr."
+    },
+    "frame": "이 라면은 매울 뿐만 아니라 ______도 ______.",
+    "open_answer": true,
+    "samples": [
+     "이 라면은 매울 뿐만 아니라 국물도 아주 맛있어요.",
+     "이 라면은 매울 뿐만 아니라 값도 싸요."
+    ],
+    "check": {
+     "must_start_with": "이 라면은 매울 뿐만 아니라",
+     "sep": "",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "한강 라면: 한강 공원 편의점에서는 기계로 라면을 직접 끓여 먹을 수 있어요. 외국인 관광객에게도 인기가 많아요.",
+     "de": "Hangang-Ramyeon: In Kiosken an den Hangang-Parks kocht man Ramyeon selbst an einer Maschine – auch bei Touristen sehr beliebt."
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "우리 팀장님은 직원들의 이야기를 잘 들어요.",
+    "일도 잘 가르쳐 줘요."
+   ],
+   "de": "Unsere Teamleiterin hört den Mitarbeitern gut zu. + Sie erklärt die Arbeit auch gut.",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 뿐만 아니라 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "우리 팀장님은 직원들의 이야기를 잘 들을 뿐만 아니라 일도 잘 가르쳐 줘요.",
+    "accepted": [
+     "우리 팀장님은 직원들의 이야기를 잘 들을 뿐만 아니라 일도 잘 가르쳐 줘요."
+    ],
+    "target_form": "들을",
+    "rule": "d",
+    "tiles": {
+     "tokens": [
+      "우리",
+      "팀장님은",
+      "직원들의",
+      "이야기를",
+      "잘",
+      "들을",
+      "뿐만",
+      "아니라",
+      "일도",
+      "잘",
+      "가르쳐",
+      "줘요."
+     ],
+     "distractors": [
+      "듣을",
+      "들어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "들을"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "항상"
+     },
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie lange",
+      "text": "끝까지"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "친절하게",
+     "optional": true
+    },
+    "answer": "우리 팀장님은 항상 직원들의 이야기를 끝까지 잘 들을 뿐만 아니라 일도 잘 가르쳐 줘요.",
+    "accepted": [
+     "우리 팀장님은 항상 직원들의 이야기를 끝까지 잘 들을 뿐만 아니라 일도 잘 가르쳐 줘요."
+    ],
+    "accepted_with_optional": [
+     "우리 팀장님은 항상 직원들의 이야기를 끝까지 잘 들을 뿐만 아니라 일도 친절하게 잘 가르쳐 줘요."
+    ],
+    "check": {
+     "must_contain": [
+      "항상",
+      "끝까지",
+      "들을"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "‘뿐만 아니라’ 부분은 그대로, 뒤에 덧붙이는 내용을 쓰세요. (…도 …)",
+     "de": "Der „뿐만 아니라“-Teil bleibt – füge noch etwas hinzu (am besten mit 도)."
+    },
+    "base": "우리 팀장님은 직원들의 이야기를 잘 듣다",
+    "question": {
+     "ko": "좋은 팀장님이나 선생님은 어떤 사람이에요?",
+     "de": "Wie ist eine gute Teamleitung oder ein guter Lehrer?"
+    },
+    "frame": "우리 팀장님은 직원들의 이야기를 잘 들을 뿐만 아니라 ______도 ______.",
+    "open_answer": true,
+    "samples": [
+     "우리 팀장님은 직원들의 이야기를 잘 들을 뿐만 아니라 칭찬도 많이 해 줘요.",
+     "우리 팀장님은 직원들의 이야기를 잘 들을 뿐만 아니라 회의도 짧게 해요."
+    ],
+    "check": {
+     "must_start_with": "우리 팀장님은 직원들의 이야기를 잘 들을 뿐만 아니라",
+     "sep": "",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.noun": "Nomen: direkt 뿐만 아니라, mit oder ohne Schlusskonsonant (음식 → 음식뿐만 아니라, 친구 → 친구뿐만 아니라).",
+   "r.v": "Ohne Schlusskonsonant: -ㄹ 뿐만 아니라 (예쁘다 → 예쁠, 잘하다 → 잘할, 싸다 → 쌀).",
+   "r.r": "Stamm auf ㄹ: bleibt so, dann 뿐만 아니라 (만들다 → 만들 뿐만 아니라).",
+   "r.c": "Mit Schlusskonsonant: -을 뿐만 아니라 (맛있다 → 맛있을, 많다 → 많을).",
+   "r.b": "ㅂ wird zu 우, dann -ㄹ (맵다 → 매울, 춥다 → 추울).",
+   "r.d": "ㄷ wird zu ㄹ, dann -을 (듣다 → 들을).",
+   "ce.0": "Vor 뿐만 아니라 steht -(으)ㄹ, nicht -는 (맛있다 → 맛있을 뿐만 아니라, 잘하다 → 잘할 뿐만 아니라).",
+   "ce.1": "-아/어서 nennt Grund oder Reihenfolge. Zum Hinzufügen („nicht nur …, sondern auch …“) brauchst du -(으)ㄹ 뿐만 아니라.",
+   "ce.2": "Achte auf unregelmäßige Formen: ㅂ wird zu 우 (맵다 → 매울), ㄷ wird zu ㄹ (듣다 → 들을).",
+   "ce.3": "„N만“ heißt „nur“. „Nicht nur …“ heißt „N뿐만 아니라“.",
+   "ce.4": "„도“ (auch) gehört zum zweiten Teil. Vorne steht „뿐만 아니라“ (K-pop뿐만 아니라 드라마도).",
+   "v.B-V1": "koreanisches Essen",
+   "v.B-V2": "Freund(in)",
+   "v.B-V3": "hübsch sein",
+   "v.B-V4": "gut können",
+   "v.B-V5": "billig sein",
+   "v.B-V6": "machen, kochen",
+   "v.B-V7": "lecker sein",
+   "v.B-V8": "viel sein",
+   "v.B-V9": "scharf sein",
+   "v.B-V10": "hören, zuhören",
+   "s.B-S1": "K-Pop ist heute sehr beliebt. + Koreanische Serien sind auch sehr beliebt.",
+   "q.B-S1": "Was ist außer K-Pop noch beliebt?",
+   "c.B-S1": "Hallyu (Koreanische Welle): Die Beliebtheit koreanischer Popkultur begann Mitte der 1990er in Asien. Heute lieben Menschen weltweit Musik, Serien, Essen und Kosmetik aus Korea.",
+   "s.B-S2": "Ich mag koreanisches Essen. + Ich mag auch koreanische Kosmetik.",
+   "q.B-S2": "Was magst du außer koreanischem Essen noch?",
+   "s.B-S3": "Mein Freund singt gut. + Er tanzt auch sehr gut.",
+   "q.B-S3": "Was kann dein Freund / deine Freundin gut?",
+   "s.B-S4": "In diesem Restaurant ist das Essen lecker. + Es ist auch günstig.",
+   "q.B-S4": "Nenne noch einen Vorteil dieses Restaurants.",
+   "c.B-S4": "Dangol: Ein Lokal, in das man oft geht, ist ein „Dangol-Laden“; ein Stammgast ist ein „Dangol-Gast“. Stammgäste bekommen manchmal etwas gratis!",
+   "s.B-S5": "Koreanische Kosmetik ist hübsch verpackt. + Die Qualität ist auch gut.",
+   "q.B-S5": "Hast du schon koreanische Kosmetik benutzt? Wie war sie?",
+   "s.B-S6": "Mein Mitbewohner kocht gut koreanisch. + Er macht auch gute Desserts.",
+   "q.B-S6": "Kennst du jemanden, der gut kocht?",
+   "s.B-S7": "Diese Ramyeon sind scharf. + Die Portion ist auch groß.",
+   "q.B-S7": "Was ist noch an diesen Ramyeon? Erzähl mehr.",
+   "c.B-S7": "Hangang-Ramyeon: In Kiosken an den Hangang-Parks kocht man Ramyeon selbst an einer Maschine – auch bei Touristen sehr beliebt.",
+   "s.B-S8": "Unsere Teamleiterin hört den Mitarbeitern gut zu. + Sie erklärt die Arbeit auch gut.",
+   "q.B-S8": "Wie ist eine gute Teamleitung oder ein guter Lehrer?",
+   "q_rule": "Warum heißt es „맛있을 뿐만 아니라“ und nicht „맛있는 뿐만 아니라“? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "맛있을 oder 맛있는?",
+   "s3_ins": "Der „뿐만 아니라“-Teil bleibt – füge noch etwas hinzu (am besten mit 도)."
+  },
+  "en": {
+   "r.noun": "Nouns: add 뿐만 아니라 directly, with or without a final consonant (음식 → 음식뿐만 아니라, 친구 → 친구뿐만 아니라).",
+   "r.v": "No final consonant: -ㄹ 뿐만 아니라 (예쁘다 → 예쁠, 잘하다 → 잘할, 싸다 → 쌀).",
+   "r.r": "Stem ending in ㄹ: keep it, then 뿐만 아니라 (만들다 → 만들 뿐만 아니라).",
+   "r.c": "With a final consonant: -을 뿐만 아니라 (맛있다 → 맛있을, 많다 → 많을).",
+   "r.b": "ㅂ changes to 우, then -ㄹ (맵다 → 매울, 춥다 → 추울).",
+   "r.d": "ㄷ changes to ㄹ, then -을 (듣다 → 들을).",
+   "ce.0": "Before 뿐만 아니라 use -(으)ㄹ, not -는 (맛있다 → 맛있을 뿐만 아니라, 잘하다 → 잘할 뿐만 아니라).",
+   "ce.1": "-아/어서 shows a reason or sequence. To add something (“not only … but also …”), use -(으)ㄹ 뿐만 아니라.",
+   "ce.2": "Check the irregulars: ㅂ becomes 우 (맵다 → 매울), ㄷ becomes ㄹ (듣다 → 들을).",
+   "ce.3": "“N만” means “only”. “Not only …” is “N뿐만 아니라”.",
+   "ce.4": "“도” (also) goes on the second part. The first part takes “뿐만 아니라” (K-pop뿐만 아니라 드라마도).",
+   "v.B-V1": "Korean food",
+   "v.B-V2": "friend",
+   "v.B-V3": "to be pretty",
+   "v.B-V4": "to be good at",
+   "v.B-V5": "to be cheap",
+   "v.B-V6": "to make",
+   "v.B-V7": "to be delicious",
+   "v.B-V8": "to be many / much",
+   "v.B-V9": "to be spicy",
+   "v.B-V10": "to listen",
+   "s.B-S1": "K-pop is very popular these days. + Korean dramas are also very popular.",
+   "q.B-S1": "What else is popular besides K-pop?",
+   "c.B-S1": "Hallyu (Korean Wave): the popularity of Korean pop culture began in Asia in the mid-1990s. Today music, dramas, food and cosmetics are loved worldwide.",
+   "s.B-S2": "I like Korean food. + I also like Korean cosmetics.",
+   "q.B-S2": "What else do you like besides Korean food?",
+   "s.B-S3": "My friend sings well. + He also dances very well.",
+   "q.B-S3": "What is your friend good at?",
+   "s.B-S4": "The food at this restaurant is delicious. + It’s also cheap.",
+   "q.B-S4": "Name one more good point about this restaurant.",
+   "c.B-S4": "Dangol: a shop you visit often is your “dangol” shop; a regular customer is a “dangol” customer. Regulars sometimes get something free!",
+   "s.B-S5": "Korean cosmetics have pretty packaging. + The quality is also good.",
+   "q.B-S5": "Have you used Korean cosmetics? How were they?",
+   "s.B-S6": "My roommate makes Korean food well. + She also makes good desserts.",
+   "q.B-S6": "Do you know someone who cooks well?",
+   "s.B-S7": "This ramyeon is spicy. + The portion is also big.",
+   "q.B-S7": "What else is this ramyeon like? Tell me more.",
+   "c.B-S7": "Hangang ramyeon: at convenience stores in the Han River parks you cook ramyeon yourself with a machine – popular with tourists too.",
+   "s.B-S8": "Our team leader listens well to the staff. + She also teaches the work well.",
+   "q.B-S8": "What makes a good team leader or teacher?",
+   "q_rule": "Why is it “맛있을 뿐만 아니라” and not “맛있는 뿐만 아니라”? Please explain in English.",
+   "q_rule_label": "맛있을 or 맛있는?",
+   "s3_ins": "Keep the “뿐만 아니라” part and add one more thing (ideally with 도)."
+  },
+  "uz": {
+   "r.noun": "Otlarga to‘g‘ridan-to‘g‘ri 뿐만 아니라 qo‘shiladi (음식 → 음식뿐만 아니라, 친구 → 친구뿐만 아니라).",
+   "r.v": "Unli bilan tugasa: -ㄹ 뿐만 아니라 (예쁘다 → 예쁠, 잘하다 → 잘할, 싸다 → 쌀).",
+   "r.r": "ㄹ bilan tugasa: o‘zgarmaydi, keyin 뿐만 아니라 (만들다 → 만들 뿐만 아니라).",
+   "r.c": "Undosh bilan tugasa: -을 뿐만 아니라 (맛있다 → 맛있을, 많다 → 많을).",
+   "r.b": "ㅂ 우 ga aylanadi, keyin -ㄹ (맵다 → 매울, 춥다 → 추울).",
+   "r.d": "ㄷ ㄹ ga aylanadi, keyin -을 (듣다 → 들을).",
+   "ce.0": "뿐만 아니라 dan oldin -는 emas, -(으)ㄹ bo‘ladi (맛있다 → 맛있을, 잘하다 → 잘할).",
+   "ce.1": "-아/어서 sabab yoki ketma-ketlik. Qo‘shimcha qilish („nafaqat …, balki …“) uchun -(으)ㄹ 뿐만 아니라 kerak.",
+   "ce.2": "Noto‘g‘ri fe’llarni tekshiring: ㅂ → 우 (맵다 → 매울), ㄷ → ㄹ (듣다 → 들을).",
+   "ce.3": "„N만“ – „faqat“. „Nafaqat …“ – „N뿐만 아니라“.",
+   "ce.4": "„도“ (ham) ikkinchi qismga qo‘shiladi. Birinchi qismda „뿐만 아니라“ (K-pop뿐만 아니라 드라마도).",
+   "v.B-V1": "koreys taomi",
+   "v.B-V2": "do‘st",
+   "v.B-V3": "chiroyli bo‘lmoq",
+   "v.B-V4": "yaxshi qila olmoq",
+   "v.B-V5": "arzon bo‘lmoq",
+   "v.B-V6": "yasamoq, tayyorlamoq",
+   "v.B-V7": "mazali bo‘lmoq",
+   "v.B-V8": "ko‘p bo‘lmoq",
+   "v.B-V9": "achchiq bo‘lmoq",
+   "v.B-V10": "eshitmoq",
+   "s.B-S1": "Hozir K-pop juda mashhur. + Koreys dramalari ham juda mashhur.",
+   "q.B-S1": "K-popdan tashqari yana nima mashhur?",
+   "c.B-S1": "Hallyu (Koreys to‘lqini): koreys ommaviy madaniyatining mashhurligi 1990-yillar o‘rtasida Osiyoda boshlangan. Hozir musiqa, dramalar, taom va kosmetika butun dunyoda sevilmoqda.",
+   "s.B-S2": "Men koreys taomlarini yaxshi ko‘raman. + Koreys kosmetikasini ham yaxshi ko‘raman.",
+   "q.B-S2": "Koreys taomidan tashqari yana nimani yoqtirasiz?",
+   "s.B-S3": "Do‘stim yaxshi qo‘shiq aytadi. + Raqsni ham juda yaxshi tushadi.",
+   "q.B-S3": "Do‘stingiz nimani yaxshi qiladi?",
+   "s.B-S4": "Bu restoranning taomlari mazali. + Narxi ham arzon.",
+   "q.B-S4": "Bu restoranning yana bir yaxshi tomonini ayting.",
+   "c.B-S4": "Dangol: tez-tez boradigan do‘kon – “dangol do‘kon”, doimiy mijoz – “dangol mijoz”. Doimiy mijozlarga ba’zan bepul narsa berishadi!",
+   "s.B-S5": "Koreys kosmetikasining qadoqlari chiroyli. + Sifati ham yaxshi.",
+   "q.B-S5": "Koreys kosmetikasini ishlatib ko‘rganmisiz? Qanday ekan?",
+   "s.B-S6": "Xonadoshim koreys taomlarini yaxshi tayyorlaydi. + Shirinliklarni ham yaxshi tayyorlaydi.",
+   "q.B-S6": "Atrofingizda yaxshi ovqat pishiradigan odam bormi?",
+   "s.B-S7": "Bu ramyon achchiq. + Miqdori ham ko‘p.",
+   "q.B-S7": "Bu ramyon yana qanday? Ko‘proq ayting.",
+   "c.B-S7": "Xangang ramyoni: Xangang bog‘laridagi do‘konlarda ramyonni mashinada o‘zingiz qaynatasiz – sayyohlar orasida ham mashhur.",
+   "s.B-S8": "Jamoa rahbarimiz xodimlarni yaxshi tinglaydi. + Ishni ham yaxshi o‘rgatadi.",
+   "q.B-S8": "Yaxshi rahbar yoki o‘qituvchi qanday odam?",
+   "q_rule": "Nega “맛있는 뿐만 아니라” emas, “맛있을 뿐만 아니라”? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "맛있을 yoki 맛있는?",
+   "s3_ins": "„뿐만 아니라“ qismi qoladi – yana bir narsa qo‘shing (도 bilan yaxshi)."
+  },
+  "ru": {
+   "r.noun": "Существительные: сразу 뿐만 아니라 (음식 → 음식뿐만 아니라, 친구 → 친구뿐만 아니라).",
+   "r.v": "Без конечной согласной: -ㄹ 뿐만 아니라 (예쁘다 → 예쁠, 잘하다 → 잘할, 싸다 → 쌀).",
+   "r.r": "Основа на ㄹ: без изменений, затем 뿐만 아니라 (만들다 → 만들 뿐만 아니라).",
+   "r.c": "С конечной согласной: -을 뿐만 아니라 (맛있다 → 맛있을, 많다 → 많을).",
+   "r.b": "ㅂ → 우, затем -ㄹ (맵다 → 매울, 춥다 → 추울).",
+   "r.d": "ㄷ → ㄹ, затем -을 (듣다 → 들을).",
+   "ce.0": "Перед 뿐만 아니라 ставится -(으)ㄹ, а не -는 (맛있다 → 맛있을, 잘하다 → 잘할).",
+   "ce.1": "-아/어서 – причина или последовательность. Чтобы добавить («не только …, но и …»), нужно -(으)ㄹ 뿐만 아니라.",
+   "ce.2": "Проверь неправильные формы: ㅂ → 우 (맵다 → 매울), ㄷ → ㄹ (듣다 → 들을).",
+   "ce.3": "«N만» значит «только». «Не только …» – это «N뿐만 아니라».",
+   "ce.4": "«도» (тоже) ставится во второй части. В первой – «뿐만 아니라» (K-pop뿐만 아니라 드라마도).",
+   "v.B-V1": "корейская еда",
+   "v.B-V2": "друг",
+   "v.B-V3": "быть красивым",
+   "v.B-V4": "хорошо уметь",
+   "v.B-V5": "быть дешёвым",
+   "v.B-V6": "делать, готовить",
+   "v.B-V7": "быть вкусным",
+   "v.B-V8": "быть многочисленным (много)",
+   "v.B-V9": "быть острым",
+   "v.B-V10": "слушать",
+   "s.B-S1": "Сейчас K-pop очень популярен. + Корейские дорамы тоже очень популярны.",
+   "q.B-S1": "Что ещё популярно, кроме K-pop?",
+   "c.B-S1": "Халлю (корейская волна): популярность корейской поп-культуры началась в Азии в середине 1990-х. Сегодня музыку, дорамы, еду и косметику любят во всём мире.",
+   "s.B-S2": "Я люблю корейскую еду. + Я также люблю корейскую косметику.",
+   "q.B-S2": "Что ты ещё любишь, кроме корейской еды?",
+   "s.B-S3": "Мой друг хорошо поёт. + Он ещё и очень хорошо танцует.",
+   "q.B-S3": "Что хорошо умеет твой друг?",
+   "s.B-S4": "В этом ресторане вкусная еда. + И цены тоже низкие.",
+   "q.B-S4": "Назови ещё одно преимущество этого ресторана.",
+   "c.B-S4": "Тангол: место, куда часто ходишь, – «тангол»-заведение, постоянный клиент – «тангол»-гость. Постоянным иногда дают что-то бесплатно!",
+   "s.B-S5": "У корейской косметики красивая упаковка. + И качество тоже хорошее.",
+   "q.B-S5": "Ты пользовался (пользовалась) корейской косметикой? Как она?",
+   "s.B-S6": "Мой сосед по комнате хорошо готовит корейскую еду. + Он ещё и хорошо делает десерты.",
+   "q.B-S6": "Есть ли рядом с тобой кто-то, кто хорошо готовит?",
+   "s.B-S7": "Этот рамён острый. + И порция большая.",
+   "q.B-S7": "Какой ещё этот рамён? Расскажи подробнее.",
+   "c.B-S7": "Рамён на Хангане: в магазинах у парков реки Ханган рамён варят сами на специальном аппарате – это популярно и у туристов.",
+   "s.B-S8": "Наш руководитель хорошо слушает сотрудников. + И хорошо объясняет работу.",
+   "q.B-S8": "Каким должен быть хороший руководитель или учитель?",
+   "q_rule": "Почему «맛있을 뿐만 아니라», а не «맛있는 뿐만 아니라»? Объясни по-русски.",
+   "q_rule_label": "맛있을 или 맛있는?",
+   "s3_ins": "Часть «뿐만 아니라» остаётся – добавь ещё что-то (лучше с 도)."
+  },
+  "vi": {
+   "r.noun": "Danh từ: thêm trực tiếp 뿐만 아니라 (음식 → 음식뿐만 아니라, 친구 → 친구뿐만 아니라).",
+   "r.v": "Không có patchim: -ㄹ 뿐만 아니라 (예쁘다 → 예쁠, 잘하다 → 잘할, 싸다 → 쌀).",
+   "r.r": "Gốc có ㄹ: giữ nguyên rồi thêm 뿐만 아니라 (만들다 → 만들 뿐만 아니라).",
+   "r.c": "Có patchim: -을 뿐만 아니라 (맛있다 → 맛있을, 많다 → 많을).",
+   "r.b": "ㅂ đổi thành 우 rồi thêm -ㄹ (맵다 → 매울, 춥다 → 추울).",
+   "r.d": "ㄷ đổi thành ㄹ rồi thêm -을 (듣다 → 들을).",
+   "ce.0": "Trước 뿐만 아니라 dùng -(으)ㄹ chứ không dùng -는 (맛있다 → 맛있을, 잘하다 → 잘할).",
+   "ce.1": "-아/어서 chỉ lý do hoặc trình tự. Để thêm ý (“không chỉ … mà còn …”), dùng -(으)ㄹ 뿐만 아니라.",
+   "ce.2": "Kiểm tra bất quy tắc: ㅂ → 우 (맵다 → 매울), ㄷ → ㄹ (듣다 → 들을).",
+   "ce.3": "“N만” nghĩa là “chỉ”. “Không chỉ …” là “N뿐만 아니라”.",
+   "ce.4": "“도” (cũng) gắn vào vế sau. Vế trước dùng “뿐만 아니라” (K-pop뿐만 아니라 드라마도).",
+   "v.B-V1": "món ăn Hàn Quốc",
+   "v.B-V2": "bạn",
+   "v.B-V3": "đẹp",
+   "v.B-V4": "giỏi",
+   "v.B-V5": "rẻ",
+   "v.B-V6": "làm, nấu",
+   "v.B-V7": "ngon",
+   "v.B-V8": "nhiều",
+   "v.B-V9": "cay",
+   "v.B-V10": "nghe",
+   "s.B-S1": "Dạo này K-pop rất được yêu thích. + Phim Hàn cũng rất được yêu thích.",
+   "q.B-S1": "Ngoài K-pop, còn gì được yêu thích nữa?",
+   "c.B-S1": "Hallyu (Làn sóng Hàn Quốc): sự yêu thích văn hoá đại chúng Hàn bắt đầu ở châu Á giữa thập niên 1990. Nay âm nhạc, phim, món ăn và mỹ phẩm Hàn được yêu thích khắp thế giới.",
+   "s.B-S2": "Tôi thích món ăn Hàn. + Tôi cũng thích mỹ phẩm Hàn.",
+   "q.B-S2": "Ngoài món ăn Hàn, bạn còn thích gì?",
+   "s.B-S3": "Bạn tôi hát hay. + Bạn ấy cũng nhảy rất giỏi.",
+   "q.B-S3": "Bạn của bạn giỏi gì?",
+   "s.B-S4": "Nhà hàng này đồ ăn ngon. + Giá cũng rẻ.",
+   "q.B-S4": "Hãy nói thêm một điểm tốt của nhà hàng này.",
+   "c.B-S4": "Dangol: quán hay đến gọi là “quán quen”, khách hay đến là “khách quen”. Khách quen đôi khi được tặng thêm!",
+   "s.B-S5": "Mỹ phẩm Hàn có bao bì đẹp. + Chất lượng cũng tốt.",
+   "q.B-S5": "Bạn đã dùng mỹ phẩm Hàn chưa? Thấy thế nào?",
+   "s.B-S6": "Bạn cùng phòng tôi nấu món Hàn giỏi. + Bạn ấy cũng làm món tráng miệng giỏi.",
+   "q.B-S6": "Quanh bạn có ai nấu ăn giỏi không?",
+   "s.B-S7": "Mì này cay. + Lượng cũng nhiều.",
+   "q.B-S7": "Mì này còn thế nào nữa? Hãy nói thêm.",
+   "c.B-S7": "Mì Hangang: ở cửa hàng tiện lợi công viên sông Hàn, bạn tự nấu mì bằng máy – rất được du khách yêu thích.",
+   "s.B-S8": "Trưởng nhóm của chúng tôi biết lắng nghe nhân viên. + Cũng dạy việc rất tốt.",
+   "q.B-S8": "Trưởng nhóm hay giáo viên tốt là người thế nào?",
+   "q_rule": "Tại sao là “맛있을 뿐만 아니라” mà không phải “맛있는 뿐만 아니라”? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "맛있을 hay 맛있는?",
+   "s3_ins": "Giữ phần “뿐만 아니라” và thêm một điều nữa (tốt nhất dùng 도)."
+  },
+  "zh": {
+   "r.noun": "名词：直接加 뿐만 아니라（음식 → 음식뿐만 아니라，친구 → 친구뿐만 아니라）。",
+   "r.v": "没有收音：加 -ㄹ 뿐만 아니라（예쁘다 → 예쁠，잘하다 → 잘할，싸다 → 쌀）。",
+   "r.r": "ㄹ 收音：不变，直接加 뿐만 아니라（만들다 → 만들 뿐만 아니라）。",
+   "r.c": "有收音：加 -을 뿐만 아니라（맛있다 → 맛있을，많다 → 많을）。",
+   "r.b": "ㅂ 变成 우，再加 -ㄹ（맵다 → 매울，춥다 → 추울）。",
+   "r.d": "ㄷ 变成 ㄹ，再加 -을（듣다 → 들을）。",
+   "ce.0": "뿐만 아니라 前面用 -(으)ㄹ，不用 -는（맛있다 → 맛있을，잘하다 → 잘할）。",
+   "ce.1": "-아/어서 表示原因或顺序。表示“不仅……而且……”要用 -(으)ㄹ 뿐만 아니라。",
+   "ce.2": "注意不规则：ㅂ 变 우（맵다 → 매울），ㄷ 变 ㄹ（듣다 → 들을）。",
+   "ce.3": "“N만”是“只”的意思。“不仅……”是“N뿐만 아니라”。",
+   "ce.4": "“도”（也）放在后半句。前半句用“뿐만 아니라”（K-pop뿐만 아니라 드라마도）。",
+   "v.B-V1": "韩国菜",
+   "v.B-V2": "朋友",
+   "v.B-V3": "漂亮",
+   "v.B-V4": "擅长",
+   "v.B-V5": "便宜",
+   "v.B-V6": "做",
+   "v.B-V7": "好吃",
+   "v.B-V8": "多",
+   "v.B-V9": "辣",
+   "v.B-V10": "听",
+   "s.B-S1": "最近K-pop很受欢迎。+ 韩剧也很受欢迎。",
+   "q.B-S1": "除了K-pop，还有什么很受欢迎？",
+   "c.B-S1": "韩流：韩国大众文化的人气从1990年代中期在亚洲开始。现在韩国的音乐、电视剧、美食和化妆品受到全世界的喜爱。",
+   "s.B-S2": "我喜欢韩国菜。+ 我也喜欢韩国化妆品。",
+   "q.B-S2": "除了韩国菜，你还喜欢什么？",
+   "s.B-S3": "我朋友唱歌很好。+ 跳舞也跳得很好。",
+   "q.B-S3": "你的朋友擅长什么？",
+   "s.B-S4": "这家餐厅的菜很好吃。+ 价格也很便宜。",
+   "q.B-S4": "再说一个这家餐厅的优点。",
+   "c.B-S4": "단골：常去的店叫“단골 가게”，常来的客人叫“단골손님”。老顾客有时还会得到赠品！",
+   "s.B-S5": "韩国化妆品的包装很漂亮。+ 质量也很好。",
+   "q.B-S5": "你用过韩国化妆品吗？怎么样？",
+   "s.B-S6": "我的室友很会做韩国菜。+ 甜点也做得很好。",
+   "q.B-S6": "你身边有很会做饭的人吗？",
+   "s.B-S7": "这个拉面很辣。+ 量也很多。",
+   "q.B-S7": "这个拉面还怎么样？再说说。",
+   "c.B-S7": "汉江拉面：在汉江公园的便利店可以用机器自己煮拉面，很受游客欢迎。",
+   "s.B-S8": "我们组长很会听员工说话。+ 工作也教得很好。",
+   "q.B-S8": "好的组长或老师是什么样的人？",
+   "q_rule": "为什么是“맛있을 뿐만 아니라”而不是“맛있는 뿐만 아니라”？请用中文解释。",
+   "q_rule_label": "맛있을 还是 맛있는？",
+   "s3_ins": "保留“뿐만 아니라”部分，再补充一点（最好用 도）。"
+  },
+  "ky": {
+   "r.noun": "Зат атоочторго түз 뿐만 아니라 кошулат (음식 → 음식뿐만 아니라, 친구 → 친구뿐만 아니라).",
+   "r.v": "Үндүү менен бүтсө: -ㄹ 뿐만 아니라 (예쁘다 → 예쁠, 잘하다 → 잘할, 싸다 → 쌀).",
+   "r.r": "ㄹ менен бүтсө: өзгөрбөйт, анан 뿐만 아니라 (만들다 → 만들 뿐만 아니라).",
+   "r.c": "Үнсүз менен бүтсө: -을 뿐만 아니라 (맛있다 → 맛있을, 많다 → 많을).",
+   "r.b": "ㅂ 우 га айланат, анан -ㄹ (맵다 → 매울, 춥다 → 추울).",
+   "r.d": "ㄷ ㄹ га айланат, анан -을 (듣다 → 들을).",
+   "ce.0": "뿐만 아니라 дан мурун -는 эмес, -(으)ㄹ болот (맛있다 → 맛있을, 잘하다 → 잘할).",
+   "ce.1": "-아/어서 себепти же иретти билдирет. Кошуу үчүн («гана эмес, … да») -(으)ㄹ 뿐만 아니라 керек.",
+   "ce.2": "Эрежесиз формаларды текшериңиз: ㅂ → 우 (맵다 → 매울), ㄷ → ㄹ (듣다 → 들을).",
+   "ce.3": "«N만» – «гана». «… гана эмес» – «N뿐만 아니라».",
+   "ce.4": "«도» (да) экинчи бөлүккө кошулат. Биринчи бөлүктө «뿐만 아니라» (K-pop뿐만 아니라 드라마도).",
+   "v.B-V1": "корей тамагы",
+   "v.B-V2": "дос",
+   "v.B-V3": "кооз болуу",
+   "v.B-V4": "жакшы жасоо",
+   "v.B-V5": "арзан болуу",
+   "v.B-V6": "жасоо",
+   "v.B-V7": "даамдуу болуу",
+   "v.B-V8": "көп болуу",
+   "v.B-V9": "ачуу болуу",
+   "v.B-V10": "угуу",
+   "s.B-S1": "Азыр K-pop абдан популярдуу. + Корей драмалары да абдан популярдуу.",
+   "q.B-S1": "K-popтон башка дагы эмне популярдуу?",
+   "c.B-S1": "Халлю (корей толкуну): корей поп-маданиятынын популярдуулугу 1990-жылдардын ортосунда Азияда башталган. Азыр музыка, драмалар, тамак жана косметика бүт дүйнөдө сүйүлөт.",
+   "s.B-S2": "Мен корей тамагын жакшы көрөм. + Корей косметикасын да жакшы көрөм.",
+   "q.B-S2": "Корей тамагынан башка дагы эмнени жакшы көрөсүз?",
+   "s.B-S3": "Досум жакшы ырдайт. + Бийди да абдан жакшы бийлейт.",
+   "q.B-S3": "Досуңуз эмнени жакшы жасайт?",
+   "s.B-S4": "Бул ресторандын тамагы даамдуу. + Баасы да арзан.",
+   "q.B-S4": "Бул ресторандын дагы бир жакшы жагын айтыңыз.",
+   "c.B-S4": "Данғол: көп барган дүкөн – «данғол дүкөн», туруктуу кардар – «данғол кардар». Туруктуу кардарларга кээде бир нерсе бекер беришет!",
+   "s.B-S5": "Корей косметикасынын таңгагы кооз. + Сапаты да жакшы.",
+   "q.B-S5": "Корей косметикасын колдонуп көрдүңүзбү? Кандай экен?",
+   "s.B-S6": "Бөлмөлөшүм корей тамагын жакшы жасайт. + Десертти да жакшы жасайт.",
+   "q.B-S6": "Айланаңызда жакшы тамак жасаган адам барбы?",
+   "s.B-S7": "Бул рамён ачуу. + Көлөмү да көп.",
+   "q.B-S7": "Бул рамён дагы кандай? Көбүрөөк айтыңыз.",
+   "c.B-S7": "Хан дарыясынын рамёну: Хан паркындагы дүкөндөрдө рамёнду машина менен өзүңүз кайнатасыз – туристтерге да популярдуу.",
+   "s.B-S8": "Биздин топ жетекчибиз кызматкерлерди жакшы угат. + Ишти да жакшы үйрөтөт.",
+   "q.B-S8": "Жакшы жетекчи же мугалим кандай адам?",
+   "q_rule": "Эмне үчүн “맛있는 뿐만 아니라” эмес, “맛있을 뿐만 아니라”? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "맛있을 же 맛있는?",
+   "s3_ins": "«뿐만 아니라» бөлүгү калат – дагы бир нерсе кошуңуз (도 менен жакшы)."
+  }
+ }
+}

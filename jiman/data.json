@@ -1,0 +1,1666 @@
+{
+ "meta": {
+  "title": "-지만 워크북 · 초급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "초급 · TOPIK 2급",
+   "cefr": "A2"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-17",
+  "links": {
+   "grammar_post": "https://blog.naver.com/kr-tutor-ys/224515686007",
+   "culture_post": "https://blog.naver.com/kr-tutor-ys/224515690585"
+  },
+  "slug": "jiman",
+  "grammar": "-지만",
+  "title_ko": "-지만 연습",
+  "level_ko": "초급 · TOPIK 2급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "초급, TOPIK 2급, A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-jiman-basis-v1",
+  "quick": [
+   {
+    "label": "-지만 vs -는데?",
+    "q": "-지만과 -(으)ㄴ/는데는 어떻게 달라요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: -지만",
+  "part_ko": "앞 내용",
+  "s3_title_ko": "앞 내용 + 다른 내용·나의 생각",
+  "s3_rule_ko": "(-지만: 뒤의 내용은 앞의 내용과 다르거나 반대되는 내용이어야 자연스러움. 앞이 단점이면 뒤는 장점이나 그래도 하는 일, 앞이 한쪽이면 뒤는 다른 쪽. 앞과 같은 방향의 내용은 어색함)",
+  "s3_bad_example": "운동은 조금 힘들지만 너무 피곤하고 힘들어요",
+  "selfcheck_form_ko": "어간에 바로 -지만, 명사에 (이)지만을 쓸 수 있다",
+  "culture_label": "한국문화 읽기 #18 · 성균관 학생들의 공부와 생활"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "앞의 내용과 뒤의 내용이 서로 다르거나 반대될 때 이어 줘요.",
+   "de": "„…, aber …“ – verbindet zwei unterschiedliche oder gegensätzliche Inhalte."
+  },
+  "rules": {
+   "plain": {
+    "label": "어간 + -지만",
+    "ko": "받침이 있어도 없어도 어간에 바로 -지만을 붙여요. (가다 → 가지만, 먹다 → 먹지만, 힘들다 → 힘들지만)",
+    "de": "Mit oder ohne Schlusskonsonant: -지만 direkt an den Stamm (가다 → 가지만, 먹다 → 먹지만, 힘들다 → 힘들지만)."
+   },
+   "b_keep": {
+    "label": "ㅂ 받침도 그대로",
+    "ko": "-지만은 ㅂ이 바뀌지 않아요. (어렵다 → 어렵지만, 맵다 → 맵지만)",
+    "de": "Bei -지만 bleibt ㅂ unverändert (어렵다 → 어렵지만, 맵다 → 맵지만)."
+   },
+   "issda": {
+    "label": "있다 / 없다",
+    "ko": "있다, 없다도 바로 -지만을 붙여요. (있다 → 있지만, 재미없다 → 재미없지만)",
+    "de": "Auch 있다/없다: direkt -지만 (있다 → 있지만, 재미없다 → 재미없지만)."
+   },
+   "noun_c": {
+    "label": "명사 받침 O + 이지만",
+    "ko": "받침이 있는 명사는 -이지만을 붙여요. (학생 → 학생이지만, 외국인 → 외국인이지만)",
+    "de": "Nomen mit Schlusskonsonant: -이지만 (학생 → 학생이지만, 외국인 → 외국인이지만)."
+   },
+   "noun_v": {
+    "label": "명사 받침 X + 지만",
+    "ko": "받침이 없는 명사는 -지만을 붙여요. (의사 → 의사지만, 아이디어 → 아이디어지만)",
+    "de": "Nomen ohne Schlusskonsonant: -지만 (의사 → 의사지만, 아이디어 → 아이디어지만)."
+   },
+   "past": {
+    "label": "과거 + -지만",
+    "ko": "과거는 -았/었지만이에요. -지만 앞에는 과거형을 쓸 수 있어요. (오다 → 왔지만, 무료였다 → 무료였지만)",
+    "de": "Vergangenheit: -았/었지만 – vor -지만 darf die Vergangenheit stehen (오다 → 왔지만, 무료였다 → 무료였지만)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "서$",
+   "ko": "‘-아/어서’는 이유나 순서예요. 서로 다르거나 반대되는 두 내용은 ‘-지만’으로 이어요.",
+   "de": "-아/어서 nennt Grund oder Reihenfolge. Für zwei gegensätzliche Inhalte („aber“) brauchst du -지만."
+  },
+  {
+   "pattern": "(워|와|우)지만$",
+   "ko": "‘-지만’은 ㅂ이 바뀌지 않아요. (어렵다 → 어렵지만, 맵다 → 맵지만)",
+   "de": "Bei -지만 bleibt ㅂ: 어렵다 → 어렵지만 (nicht 어려워지만)."
+  },
+  {
+   "pattern": "도$",
+   "ko": "‘-아/어도’는 ‘~해도(auch wenn)’ 뜻이에요. 서로 다른 두 내용은 ‘-지만(aber)’으로 이어요.",
+   "de": "-아/어도 heißt „auch wenn“. Für „aber“ brauchst du -지만."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "크다",
+   "de": "groß sein",
+   "answer": "크지만",
+   "rule": "plain",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "가다",
+   "de": "gehen",
+   "answer": "가지만",
+   "rule": "plain",
+   "accepted": [
+    "가지만"
+   ],
+   "common_errors": [
+    {
+     "input": "가아지만",
+     "rule": "plain"
+    },
+    {
+     "input": "가서지만",
+     "rule": "plain"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "먹다",
+   "de": "essen",
+   "answer": "먹지만",
+   "rule": "plain",
+   "accepted": [
+    "먹지만"
+   ],
+   "common_errors": [
+    {
+     "input": "먹으지만",
+     "rule": "plain"
+    },
+    {
+     "input": "먹어지만",
+     "rule": "plain"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "힘들다",
+   "de": "anstrengend sein",
+   "answer": "힘들지만",
+   "rule": "plain",
+   "accepted": [
+    "힘들지만"
+   ],
+   "common_errors": [
+    {
+     "input": "힘드지만",
+     "rule": "plain"
+    },
+    {
+     "input": "힘들어지만",
+     "rule": "plain"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "어렵다",
+   "de": "schwierig sein",
+   "answer": "어렵지만",
+   "rule": "b_keep",
+   "accepted": [
+    "어렵지만"
+   ],
+   "common_errors": [
+    {
+     "input": "어려워지만",
+     "rule": "b_keep"
+    },
+    {
+     "input": "어려우지만",
+     "rule": "b_keep"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "맵다",
+   "de": "scharf sein",
+   "answer": "맵지만",
+   "rule": "b_keep",
+   "accepted": [
+    "맵지만"
+   ],
+   "common_errors": [
+    {
+     "input": "매워지만",
+     "rule": "b_keep"
+    },
+    {
+     "input": "매우지만",
+     "rule": "b_keep"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "재미없다",
+   "de": "langweilig sein",
+   "answer": "재미없지만",
+   "rule": "issda",
+   "accepted": [
+    "재미없지만"
+   ],
+   "common_errors": [
+    {
+     "input": "재미없으지만",
+     "rule": "issda"
+    },
+    {
+     "input": "재미없는지만",
+     "rule": "issda"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "학생이다",
+   "de": "Student(in) sein",
+   "answer": "학생이지만",
+   "rule": "noun_c",
+   "accepted": [
+    "학생이지만"
+   ],
+   "common_errors": [
+    {
+     "input": "학생지만",
+     "rule": "noun_c"
+    },
+    {
+     "input": "학생이이지만",
+     "rule": "noun_c"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "의사이다",
+   "de": "Arzt/Ärztin sein",
+   "answer": "의사지만",
+   "rule": "noun_v",
+   "accepted": [
+    "의사지만",
+    "의사이지만"
+   ],
+   "common_errors": [
+    {
+     "input": "의사이이지만",
+     "rule": "noun_v"
+    },
+    {
+     "input": "의살지만",
+     "rule": "noun_v"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "오다 (과거)",
+   "de": "kommen (Vergangenheit: kam)",
+   "answer": "왔지만",
+   "rule": "past",
+   "accepted": [
+    "왔지만"
+   ],
+   "common_errors": [
+    {
+     "input": "와서지만",
+     "rule": "past"
+    },
+    {
+     "input": "오았지만",
+     "rule": "past"
+    },
+    {
+     "input": "왔어지만",
+     "rule": "past"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "아니다",
+   "de": "nicht sein",
+   "answer": "아니지만",
+   "rule": "plain",
+   "accepted": [
+    "아니지만"
+   ],
+   "common_errors": [
+    {
+     "input": "아니이지만",
+     "rule": "plain"
+    },
+    {
+     "input": "안이지만",
+     "rule": "plain"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "B-S1",
+   "source": [
+    "운동은 조금 힘들어요.",
+    "건강에 좋아요."
+   ],
+   "de": "Sport ist etwas anstrengend. + Er ist gut für die Gesundheit.",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -지만 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "운동은 조금 힘들지만 건강에 좋아요.",
+    "accepted": [
+     "운동은 조금 힘들지만 건강에 좋아요."
+    ],
+    "target_form": "힘들지만",
+    "rule": "plain",
+    "tiles": {
+     "tokens": [
+      "운동은",
+      "조금",
+      "힘들지만",
+      "건강에",
+      "좋아요."
+     ],
+     "distractors": [
+      "힘들어서",
+      "힘들어지만"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "힘들지만"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "아침"
+     },
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie sehr",
+      "text": "정말"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "무엇",
+     "type_de": "was",
+     "text": "몸과 마음",
+     "optional": true
+    },
+    "answer": "아침 운동은 조금 힘들지만 건강에 정말 좋아요.",
+    "accepted": [
+     "아침 운동은 조금 힘들지만 건강에 정말 좋아요."
+    ],
+    "accepted_with_optional": [
+     "아침 운동은 조금 힘들지만 몸과 마음 건강에 정말 좋아요."
+    ],
+    "check": {
+     "must_contain": [
+      "아침",
+      "정말",
+      "힘들지만"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "앞 내용은 그대로, 뒤에 다르거나 반대되는 내용, 또는 나의 생각을 쓰세요.",
+     "de": "Der erste Teil bleibt – ergänze etwas Gegensätzliches oder deine eigene Meinung."
+    },
+    "base": "운동은 조금 힘들다",
+    "question": {
+     "ko": "운동에 대해 어떻게 생각해요? 무엇이 좋아요?",
+     "de": "Was denkst du über Sport? Was ist gut daran?"
+    },
+    "frame": "운동은 조금 힘들다 ➜ ______지만, ______.",
+    "open_answer": true,
+    "samples": [
+     "운동은 조금 힘들지만, 끝나면 기분이 정말 좋아요.",
+     "운동은 조금 힘들지만, 저는 매일 30분씩 걸으려고 해요."
+    ],
+    "check": {
+     "must_start_with": "운동은 조금 힘들지만",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "시험이 어려워요.",
+    "열심히 공부해요."
+   ],
+   "de": "Die Prüfung ist schwer. + Ich lerne fleißig.",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -지만 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "시험이 어렵지만 열심히 공부해요.",
+    "accepted": [
+     "시험이 어렵지만 열심히 공부해요."
+    ],
+    "target_form": "어렵지만",
+    "rule": "b_keep",
+    "tiles": {
+     "tokens": [
+      "시험이",
+      "어렵지만",
+      "열심히",
+      "공부해요."
+     ],
+     "distractors": [
+      "어려워지만",
+      "어려워서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "어렵지만"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "누가",
+      "type_de": "wer",
+      "text": "저는"
+     },
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "도서관에서"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "얼마나",
+     "type_de": "wie oft",
+     "text": "매일",
+     "optional": true
+    },
+    "answer": "시험이 어렵지만 저는 도서관에서 열심히 공부해요.",
+    "accepted": [
+     "시험이 어렵지만 저는 도서관에서 열심히 공부해요."
+    ],
+    "accepted_with_optional": [
+     "시험이 어렵지만 저는 도서관에서 매일 열심히 공부해요.",
+     "시험이 어렵지만 저는 매일 도서관에서 열심히 공부해요."
+    ],
+    "check": {
+     "must_contain": [
+      "저는",
+      "도서관에서",
+      "어렵지만"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "앞 내용은 그대로, 뒤에 다르거나 반대되는 내용, 또는 나의 생각을 쓰세요.",
+     "de": "Der erste Teil bleibt – ergänze etwas Gegensätzliches oder deine eigene Meinung."
+    },
+    "base": "시험이 어렵다",
+    "question": {
+     "ko": "시험이 어려울 때 여러분은 어떻게 해요?",
+     "de": "Was machst du, wenn eine Prüfung schwer ist?"
+    },
+    "frame": "시험이 어렵다 ➜ ______지만, ______.",
+    "open_answer": true,
+    "samples": [
+     "시험이 어렵지만, 친구들과 같이 공부하면 재미있어요.",
+     "시험이 어렵지만, 이번에는 꼭 합격하고 싶어요."
+    ],
+    "check": {
+     "must_start_with": "시험이 어렵지만",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "성균관 기숙사는 무료였어요.",
+    "지금은 기숙사비를 내요."
+   ],
+   "de": "Das Wohnheim des Seonggyungwan war kostenlos. + Heute zahlt man Wohnheimgebühren.",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -지만 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "성균관 기숙사는 무료였지만 지금은 기숙사비를 내요.",
+    "accepted": [
+     "성균관 기숙사는 무료였지만 지금은 기숙사비를 내요."
+    ],
+    "target_form": "무료였지만",
+    "rule": "past",
+    "tiles": {
+     "tokens": [
+      "성균관",
+      "기숙사는",
+      "무료였지만",
+      "지금은",
+      "기숙사비를",
+      "내요."
+     ],
+     "distractors": [
+      "무료였어서",
+      "무료여서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "무료였지만"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "조선 시대에"
+     },
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie oft",
+      "text": "매달"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "누가",
+     "type_de": "wer",
+     "text": "대학생들이",
+     "optional": true
+    },
+    "answer": "조선 시대에 성균관 기숙사는 무료였지만 지금은 매달 기숙사비를 내요.",
+    "accepted": [
+     "조선 시대에 성균관 기숙사는 무료였지만 지금은 매달 기숙사비를 내요.",
+     "성균관 기숙사는 조선 시대에 무료였지만 지금은 매달 기숙사비를 내요."
+    ],
+    "accepted_with_optional": [
+     "조선 시대에 성균관 기숙사는 무료였지만 지금은 대학생들이 매달 기숙사비를 내요.",
+     "성균관 기숙사는 조선 시대에 무료였지만 지금은 대학생들이 매달 기숙사비를 내요."
+    ],
+    "check": {
+     "must_contain": [
+      "조선 시대에",
+      "매달",
+      "무료였지만"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "앞 내용은 그대로, 뒤에 다르거나 반대되는 내용, 또는 나의 생각을 쓰세요.",
+     "de": "Der erste Teil bleibt – ergänze etwas Gegensätzliches oder deine eigene Meinung."
+    },
+    "base": "성균관 기숙사는 무료였다",
+    "question": {
+     "ko": "성균관 학생들의 생활은 어땠을까요?",
+     "de": "Wie war wohl das Leben der Seonggyungwan-Studenten?"
+    },
+    "frame": "성균관 기숙사는 무료였다 ➜ ______지만, ______.",
+    "open_answer": true,
+    "samples": [
+     "성균관 기숙사는 무료였지만, 시험을 아주 많이 봤어요.",
+     "성균관 기숙사는 무료였지만, 생활은 쉽지 않았을 거예요."
+    ],
+    "check": {
+     "must_start_with": "성균관 기숙사는 무료였지만",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "성균관: 조선 시대의 국립 대학교예요. 학생(유생)들은 등록금과 기숙사비를 내지 않았지만, 한 달에 30번 넘게 시험을 봤어요.",
+     "de": "Seonggyungwan: die staatliche Universität der Joseon-Zeit. Die Studenten zahlten weder Studien- noch Wohnheimgebühren – schrieben aber über 30 Prüfungen im Monat."
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "한국 사람들은 밥을 많이 먹어요.",
+    "독일 사람들은 빵을 많이 먹어요."
+   ],
+   "de": "Koreaner essen viel Reis. + Deutsche essen viel Brot.",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -지만 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "한국 사람들은 밥을 많이 먹지만 독일 사람들은 빵을 많이 먹어요.",
+    "accepted": [
+     "한국 사람들은 밥을 많이 먹지만 독일 사람들은 빵을 많이 먹어요."
+    ],
+    "target_form": "먹지만",
+    "rule": "plain",
+    "tiles": {
+     "tokens": [
+      "한국",
+      "사람들은",
+      "밥을",
+      "많이",
+      "먹지만",
+      "독일",
+      "사람들은",
+      "빵을",
+      "많이",
+      "먹어요."
+     ],
+     "distractors": [
+      "먹어지만",
+      "먹어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "먹지만"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "아침에"
+     },
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "집에서"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어떻게",
+     "type_de": "wie",
+     "text": "보통",
+     "optional": true
+    },
+    "answer": "한국 사람들은 아침에 집에서 밥을 많이 먹지만 독일 사람들은 빵을 많이 먹어요.",
+    "accepted": [
+     "한국 사람들은 아침에 집에서 밥을 많이 먹지만 독일 사람들은 빵을 많이 먹어요.",
+     "한국 사람들은 집에서 아침에 밥을 많이 먹지만 독일 사람들은 빵을 많이 먹어요."
+    ],
+    "accepted_with_optional": [
+     "한국 사람들은 아침에 집에서 밥을 많이 먹지만 독일 사람들은 보통 빵을 많이 먹어요.",
+     "한국 사람들은 집에서 아침에 밥을 많이 먹지만 독일 사람들은 보통 빵을 많이 먹어요."
+    ],
+    "check": {
+     "must_contain": [
+      "아침에",
+      "집에서",
+      "먹지만"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "앞 내용은 그대로, 뒤에 다르거나 반대되는 내용, 또는 나의 생각을 쓰세요.",
+     "de": "Der erste Teil bleibt – ergänze etwas Gegensätzliches oder deine eigene Meinung."
+    },
+    "base": "한국 사람들은 밥을 많이 먹다",
+    "question": {
+     "ko": "독일 사람들은 아침에 무엇을 먹어요?",
+     "de": "Was essen die Menschen in Deutschland zum Frühstück?"
+    },
+    "frame": "한국 사람들은 밥을 많이 먹다 ➜ ______지만, ______.",
+    "open_answer": true,
+    "samples": [
+     "한국 사람들은 밥을 많이 먹지만, 독일 사람들은 아침에 빵과 치즈를 먹어요.",
+     "한국 사람들은 밥을 많이 먹지만, 저는 아침에 과일만 먹어요."
+    ],
+    "check": {
+     "must_start_with": "한국 사람들은 밥을 많이 먹지만",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "저는 외국인이에요.",
+    "김치를 잘 먹어요."
+   ],
+   "de": "Ich bin Ausländer(in). + Ich esse gern Kimchi.",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -지만 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "저는 외국인이지만 김치를 잘 먹어요.",
+    "accepted": [
+     "저는 외국인이지만 김치를 잘 먹어요."
+    ],
+    "target_form": "외국인이지만",
+    "rule": "noun_c",
+    "tiles": {
+     "tokens": [
+      "저는",
+      "외국인이지만",
+      "김치를",
+      "잘",
+      "먹어요."
+     ],
+     "distractors": [
+      "외국인지만",
+      "외국인이어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "외국인이지만"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어떤",
+      "type_de": "welche",
+      "text": "매운"
+     },
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie",
+      "text": "아주"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어디",
+     "type_de": "wo",
+     "text": "식당에서",
+     "optional": true
+    },
+    "answer": "저는 외국인이지만 매운 김치를 아주 잘 먹어요.",
+    "accepted": [
+     "저는 외국인이지만 매운 김치를 아주 잘 먹어요."
+    ],
+    "accepted_with_optional": [
+     "저는 외국인이지만 식당에서 매운 김치를 아주 잘 먹어요."
+    ],
+    "check": {
+     "must_contain": [
+      "매운",
+      "아주",
+      "외국인이지만"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "앞 내용은 그대로, 뒤에 다르거나 반대되는 내용, 또는 나의 생각을 쓰세요.",
+     "de": "Der erste Teil bleibt – ergänze etwas Gegensätzliches oder deine eigene Meinung."
+    },
+    "base": "저는 외국인이다",
+    "question": {
+     "ko": "외국인이지만 잘하는 한국의 것이 있어요?",
+     "de": "Gibt es etwas Koreanisches, das du als Ausländer(in) gut kannst?"
+    },
+    "frame": "저는 외국인이다 ➜ ______지만, ______.",
+    "open_answer": true,
+    "samples": [
+     "저는 외국인이지만, 한국 노래를 잘 불러요.",
+     "저는 외국인이지만, 젓가락을 잘 써요."
+    ],
+    "check": {
+     "must_start_with": "저는 외국인이지만",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "이 식당은 비싸요.",
+    "음식이 정말 맛있어요."
+   ],
+   "de": "Dieses Restaurant ist teuer. + Das Essen ist wirklich lecker.",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -지만 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "이 식당은 비싸지만 음식이 정말 맛있어요.",
+    "accepted": [
+     "이 식당은 비싸지만 음식이 정말 맛있어요."
+    ],
+    "target_form": "비싸지만",
+    "rule": "plain",
+    "tiles": {
+     "tokens": [
+      "이",
+      "식당은",
+      "비싸지만",
+      "음식이",
+      "정말",
+      "맛있어요."
+     ],
+     "distractors": [
+      "비싸서",
+      "비싸아지만"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "비싸지만"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie sehr",
+      "text": "조금"
+     },
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "항상"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어디",
+     "type_de": "wo",
+     "text": "명동에 있는",
+     "optional": true
+    },
+    "answer": "이 식당은 조금 비싸지만 음식이 항상 정말 맛있어요.",
+    "accepted": [
+     "이 식당은 조금 비싸지만 음식이 항상 정말 맛있어요."
+    ],
+    "accepted_with_optional": [
+     "명동에 있는 이 식당은 조금 비싸지만 음식이 항상 정말 맛있어요."
+    ],
+    "check": {
+     "must_contain": [
+      "조금",
+      "항상",
+      "비싸지만"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "앞 내용은 그대로, 뒤에 다르거나 반대되는 내용, 또는 나의 생각을 쓰세요.",
+     "de": "Der erste Teil bleibt – ergänze etwas Gegensätzliches oder deine eigene Meinung."
+    },
+    "base": "이 식당은 비싸다",
+    "question": {
+     "ko": "비싸지만 자주 가는 곳이 있어요?",
+     "de": "Gibt es einen Ort, der teuer ist, an den du aber oft gehst?"
+    },
+    "frame": "이 식당은 비싸다 ➜ ______지만, ______.",
+    "open_answer": true,
+    "samples": [
+     "이 식당은 비싸지만, 특별한 날에 가족과 같이 가고 싶어요.",
+     "이 식당은 비싸지만, 저는 한 달에 한 번 가요."
+    ],
+    "check": {
+     "must_start_with": "이 식당은 비싸지만",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "비가 왔어요.",
+    "산책했어요."
+   ],
+   "de": "Es hat geregnet. + Ich bin spazieren gegangen.",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -지만 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "비가 왔지만 산책했어요.",
+    "accepted": [
+     "비가 왔지만 산책했어요."
+    ],
+    "target_form": "왔지만",
+    "rule": "past",
+    "tiles": {
+     "tokens": [
+      "비가",
+      "왔지만",
+      "산책했어요."
+     ],
+     "distractors": [
+      "왔어서",
+      "와서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "왔지만"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "어제"
+     },
+     {
+      "type_ko": "누가",
+      "type_de": "wer",
+      "text": "친구와"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "어디",
+     "type_de": "wo",
+     "text": "공원에서",
+     "optional": true
+    },
+    "answer": "어제 비가 왔지만 친구와 산책했어요.",
+    "accepted": [
+     "어제 비가 왔지만 친구와 산책했어요."
+    ],
+    "accepted_with_optional": [
+     "어제 비가 왔지만 친구와 공원에서 산책했어요.",
+     "어제 비가 왔지만 공원에서 친구와 산책했어요."
+    ],
+    "check": {
+     "must_contain": [
+      "어제",
+      "친구와",
+      "왔지만"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "앞 내용은 그대로, 뒤에 다르거나 반대되는 내용, 또는 나의 생각을 쓰세요.",
+     "de": "Der erste Teil bleibt – ergänze etwas Gegensätzliches oder deine eigene Meinung."
+    },
+    "base": "비가 왔다",
+    "question": {
+     "ko": "비가 오는 날 무엇을 해요?",
+     "de": "Was machst du an Regentagen?"
+    },
+    "frame": "비가 왔다 ➜ ______지만, ______.",
+    "open_answer": true,
+    "samples": [
+     "비가 왔지만, 기분이 아주 좋았어요.",
+     "비가 왔지만, 우산을 쓰고 걷는 것이 재미있었어요."
+    ],
+    "check": {
+     "must_start_with": "비가 왔지만",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "좋은 아이디어예요.",
+    "이번 주는 일정이 바빠요."
+   ],
+   "de": "Das ist eine gute Idee. + Diese Woche ist der Zeitplan voll.",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -지만 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "좋은 아이디어지만 이번 주는 일정이 바빠요.",
+    "accepted": [
+     "좋은 아이디어지만 이번 주는 일정이 바빠요."
+    ],
+    "target_form": "아이디어지만",
+    "rule": "noun_v",
+    "tiles": {
+     "tokens": [
+      "좋은",
+      "아이디어지만",
+      "이번",
+      "주는",
+      "일정이",
+      "바빠요."
+     ],
+     "distractors": [
+      "아이디어라서",
+      "아이디어여서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "아이디어지만"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요. 점선 카드는 넣어도, 안 넣어도 돼요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie sehr",
+      "text": "정말"
+     },
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie sehr",
+      "text": "너무"
+     }
+    ],
+    "optional_chip": {
+     "type_ko": "누가",
+     "type_de": "wer",
+     "text": "저희 팀",
+     "optional": true
+    },
+    "answer": "정말 좋은 아이디어지만 이번 주는 일정이 너무 바빠요.",
+    "accepted": [
+     "정말 좋은 아이디어지만 이번 주는 일정이 너무 바빠요."
+    ],
+    "accepted_with_optional": [
+     "정말 좋은 아이디어지만 이번 주는 저희 팀 일정이 너무 바빠요."
+    ],
+    "check": {
+     "must_contain": [
+      "정말",
+      "너무",
+      "아이디어지만"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "앞 내용은 그대로, 뒤에 다르거나 반대되는 내용, 또는 나의 생각을 쓰세요.",
+     "de": "Der erste Teil bleibt – ergänze etwas Gegensätzliches oder deine eigene Meinung."
+    },
+    "base": "좋은 아이디어이다",
+    "question": {
+     "ko": "회의에서 동료의 아이디어에 다른 의견을 부드럽게 말해 보세요.",
+     "de": "Sag in einem Meeting höflich eine andere Meinung zur Idee eines Kollegen."
+    },
+    "frame": "좋은 아이디어이다 ➜ ______지만, ______.",
+    "open_answer": true,
+    "samples": [
+     "좋은 아이디어지만, 다음 주에 하면 어떨까요?",
+     "좋은 아이디어지만, 비용을 한 번 더 확인해 보면 좋겠어요."
+    ],
+    "check": {
+     "must_start_with": "좋은 아이디어지만",
+     "must_contain_any": [
+      "저는",
+      "제가"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "대화의 쿠션: 한국 회사에서는 ‘좋은 아이디어지만, …’처럼 먼저 상대의 의견을 인정하고, 그다음에 내 생각을 부드럽게 말해요.",
+     "de": "Gesprächspolster: In koreanischen Firmen erkennt man zuerst die Idee des anderen an („Eine gute Idee, aber …“) und sagt dann sanft die eigene Meinung."
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.plain": "Mit oder ohne Schlusskonsonant: -지만 direkt an den Stamm (가다 → 가지만, 먹다 → 먹지만, 힘들다 → 힘들지만).",
+   "r.b_keep": "Bei -지만 bleibt ㅂ unverändert (어렵다 → 어렵지만, 맵다 → 맵지만).",
+   "r.issda": "Auch 있다/없다: direkt -지만 (있다 → 있지만, 재미없다 → 재미없지만).",
+   "r.noun_c": "Nomen mit Schlusskonsonant: -이지만 (학생 → 학생이지만, 외국인 → 외국인이지만).",
+   "r.noun_v": "Nomen ohne Schlusskonsonant: -지만 (의사 → 의사지만, 아이디어 → 아이디어지만).",
+   "r.past": "Vergangenheit: -았/었지만 – vor -지만 darf die Vergangenheit stehen (오다 → 왔지만, 무료였다 → 무료였지만).",
+   "ce.0": "-아/어서 nennt Grund oder Reihenfolge. Für zwei gegensätzliche Inhalte („aber“) brauchst du -지만.",
+   "ce.1": "Bei -지만 bleibt ㅂ: 어렵다 → 어렵지만 (nicht 어려워지만).",
+   "ce.2": "-아/어도 heißt „auch wenn“. Für „aber“ brauchst du -지만.",
+   "v.B-V1": "gehen",
+   "v.B-V2": "essen",
+   "v.B-V3": "anstrengend sein",
+   "v.B-V4": "schwierig sein",
+   "v.B-V5": "scharf sein",
+   "v.B-V6": "langweilig sein",
+   "v.B-V7": "Student(in) sein",
+   "v.B-V8": "Arzt/Ärztin sein",
+   "v.B-V9": "kommen (Vergangenheit: kam)",
+   "v.B-V10": "nicht sein",
+   "s.B-S1": "Sport ist etwas anstrengend. + Er ist gut für die Gesundheit.",
+   "q.B-S1": "Was denkst du über Sport? Was ist gut daran?",
+   "s.B-S2": "Die Prüfung ist schwer. + Ich lerne fleißig.",
+   "q.B-S2": "Was machst du, wenn eine Prüfung schwer ist?",
+   "s.B-S3": "Das Wohnheim des Seonggyungwan war kostenlos. + Heute zahlt man Wohnheimgebühren.",
+   "q.B-S3": "Wie war wohl das Leben der Seonggyungwan-Studenten?",
+   "c.B-S3": "Seonggyungwan: die staatliche Universität der Joseon-Zeit. Die Studenten zahlten weder Studien- noch Wohnheimgebühren – schrieben aber über 30 Prüfungen im Monat.",
+   "s.B-S4": "Koreaner essen viel Reis. + Deutsche essen viel Brot.",
+   "q.B-S4": "Was essen die Menschen in Deutschland zum Frühstück?",
+   "s.B-S5": "Ich bin Ausländer(in). + Ich esse gern Kimchi.",
+   "q.B-S5": "Gibt es etwas Koreanisches, das du als Ausländer(in) gut kannst?",
+   "s.B-S6": "Dieses Restaurant ist teuer. + Das Essen ist wirklich lecker.",
+   "q.B-S6": "Gibt es einen Ort, der teuer ist, an den du aber oft gehst?",
+   "s.B-S7": "Es hat geregnet. + Ich bin spazieren gegangen.",
+   "q.B-S7": "Was machst du an Regentagen?",
+   "s.B-S8": "Das ist eine gute Idee. + Diese Woche ist der Zeitplan voll.",
+   "q.B-S8": "Sag in einem Meeting höflich eine andere Meinung zur Idee eines Kollegen.",
+   "c.B-S8": "Gesprächspolster: In koreanischen Firmen erkennt man zuerst die Idee des anderen an („Eine gute Idee, aber …“) und sagt dann sanft die eigene Meinung.",
+   "q_rule": "Warum heißt es „어렵지만“ und nicht „어려워지만“? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "어렵지만 oder 어려워지만?",
+   "s3_ins": "Der erste Teil bleibt – ergänze etwas Gegensätzliches oder deine eigene Meinung."
+  },
+  "en": {
+   "r.plain": "With or without a final consonant, add -지만 directly to the stem (가다 → 가지만, 먹다 → 먹지만, 힘들다 → 힘들지만).",
+   "r.b_keep": "With -지만, ㅂ does not change (어렵다 → 어렵지만, 맵다 → 맵지만).",
+   "r.issda": "있다/없다 also take -지만 directly (있다 → 있지만, 재미없다 → 재미없지만).",
+   "r.noun_c": "Nouns ending in a consonant: -이지만 (학생 → 학생이지만, 외국인 → 외국인이지만).",
+   "r.noun_v": "Nouns ending in a vowel: -지만 (의사 → 의사지만, 아이디어 → 아이디어지만).",
+   "r.past": "Past: -았/었지만 – the past tense can come before -지만 (오다 → 왔지만, 무료였다 → 무료였지만).",
+   "ce.0": "-아/어서 shows a reason or sequence. For two contrasting ideas (“but”), use -지만.",
+   "ce.1": "With -지만, ㅂ stays: 어렵다 → 어렵지만 (not 어려워지만).",
+   "ce.2": "-아/어도 means “even if”. For “but”, use -지만.",
+   "v.B-V1": "to go",
+   "v.B-V2": "to eat",
+   "v.B-V3": "to be hard, tiring",
+   "v.B-V4": "to be difficult",
+   "v.B-V5": "to be spicy",
+   "v.B-V6": "to be boring",
+   "v.B-V7": "to be a student",
+   "v.B-V8": "to be a doctor",
+   "v.B-V9": "to come (past: came)",
+   "v.B-V10": "to not be",
+   "s.B-S1": "Exercise is a bit hard. + It’s good for your health.",
+   "q.B-S1": "What do you think about exercise? What’s good about it?",
+   "s.B-S2": "The exam is difficult. + I study hard.",
+   "q.B-S2": "What do you do when an exam is difficult?",
+   "s.B-S3": "The Seonggyungwan dorm was free. + Now students pay dorm fees.",
+   "q.B-S3": "What do you think life was like for Seonggyungwan students?",
+   "c.B-S3": "Seonggyungwan: the national university of the Joseon era. Students paid no tuition or dorm fees – but took over 30 exams a month.",
+   "s.B-S4": "Koreans eat a lot of rice. + Germans eat a lot of bread.",
+   "q.B-S4": "What do people in your country eat for breakfast?",
+   "s.B-S5": "I’m a foreigner. + I eat kimchi well.",
+   "q.B-S5": "Is there something Korean you’re good at, even as a foreigner?",
+   "s.B-S6": "This restaurant is expensive. + The food is really delicious.",
+   "q.B-S6": "Is there a place that’s expensive but you still go often?",
+   "s.B-S7": "It rained. + I went for a walk.",
+   "q.B-S7": "What do you do on rainy days?",
+   "s.B-S8": "That’s a good idea. + This week the schedule is busy.",
+   "q.B-S8": "In a meeting, politely give a different opinion on a colleague’s idea.",
+   "c.B-S8": "Conversation cushion: in Korean offices you first acknowledge the other person’s idea (“A good idea, but …”) and then gently give your own view.",
+   "q_rule": "Why is it “어렵지만” and not “어려워지만”? Please explain in English.",
+   "q_rule_label": "어렵지만 or 어려워지만?",
+   "s3_ins": "Keep the first part and add something contrasting or your own view."
+  },
+  "uz": {
+   "r.plain": "Undosh bo‘lsa ham, bo‘lmasa ham -지만 to‘g‘ridan-to‘g‘ri o‘zakka qo‘shiladi (가다 → 가지만, 먹다 → 먹지만, 힘들다 → 힘들지만).",
+   "r.b_keep": "-지만 bilan ㅂ o‘zgarmaydi (어렵다 → 어렵지만, 맵다 → 맵지만).",
+   "r.issda": "있다/없다 ham to‘g‘ridan-to‘g‘ri -지만 oladi (있다 → 있지만, 재미없다 → 재미없지만).",
+   "r.noun_c": "Undosh bilan tugagan otlarga -이지만 (학생 → 학생이지만, 외국인 → 외국인이지만).",
+   "r.noun_v": "Unli bilan tugagan otlarga -지만 (의사 → 의사지만, 아이디어 → 아이디어지만).",
+   "r.past": "O‘tgan zamon: -았/었지만 – -지만 dan oldin o‘tgan zamon bo‘lishi mumkin (오다 → 왔지만, 무료였다 → 무료였지만).",
+   "ce.0": "-아/어서 sabab yoki ketma-ketlikni bildiradi. Ikki qarama-qarshi fikr („lekin“) uchun -지만 kerak.",
+   "ce.1": "-지만 bilan ㅂ o‘zgarmaydi: 어렵다 → 어렵지만 (어려워지만 emas).",
+   "ce.2": "-아/어도 “...sa ham” degani. „Lekin“ uchun -지만 kerak.",
+   "v.B-V1": "bormoq",
+   "v.B-V2": "yemoq",
+   "v.B-V3": "qiyin, charchatadigan bo‘lmoq",
+   "v.B-V4": "qiyin bo‘lmoq",
+   "v.B-V5": "achchiq bo‘lmoq",
+   "v.B-V6": "zerikarli bo‘lmoq",
+   "v.B-V7": "talaba bo‘lmoq",
+   "v.B-V8": "shifokor bo‘lmoq",
+   "v.B-V9": "kelmoq (o‘tgan zamon)",
+   "v.B-V10": "emas",
+   "s.B-S1": "Sport biroz qiyin. + Sog‘liq uchun foydali.",
+   "q.B-S1": "Sport haqida nima deb o‘ylaysiz? Uning nimasi yaxshi?",
+   "s.B-S2": "Imtihon qiyin. + Tirishib o‘qiyman.",
+   "q.B-S2": "Imtihon qiyin bo‘lsa, nima qilasiz?",
+   "s.B-S3": "Seonggyungvan yotoqxonasi bepul edi. + Hozir yotoqxona uchun pul to‘lanadi.",
+   "q.B-S3": "Seonggyungvan talabalarining hayoti qanday bo‘lgan deb o‘ylaysiz?",
+   "c.B-S3": "Seonggyungvan: Joseon davrining davlat universiteti. Talabalar o‘qish va yotoqxona uchun pul to‘lamagan, lekin oyiga 30 dan ortiq imtihon topshirgan.",
+   "s.B-S4": "Koreyslar ko‘p guruch yeydi. + Nemislar ko‘p non yeydi.",
+   "q.B-S4": "Sizning mamlakatingizda odamlar nonushtaga nima yeydi?",
+   "s.B-S5": "Men chet ellikman. + Kimchini yaxshi yeyman.",
+   "q.B-S5": "Chet ellik bo‘lsangiz ham, yaxshi qila oladigan koreyscha narsa bormi?",
+   "s.B-S6": "Bu restoran qimmat. + Taomlari juda mazali.",
+   "q.B-S6": "Qimmat bo‘lsa ham tez-tez boradigan joyingiz bormi?",
+   "s.B-S7": "Yomg‘ir yog‘di. + Sayr qildim.",
+   "q.B-S7": "Yomg‘irli kunlarda nima qilasiz?",
+   "s.B-S8": "Bu yaxshi g‘oya. + Bu hafta jadval band.",
+   "q.B-S8": "Yig‘ilishda hamkasbingizning g‘oyasiga boshqa fikringizni muloyim ayting.",
+   "c.B-S8": "Suhbat yostiqchasi: Koreya kompaniyalarida avval boshqaning fikrini tan olishadi („Yaxshi g‘oya, lekin …“), keyin o‘z fikrini yumshoq aytishadi.",
+   "q_rule": "Nega “어려워지만” emas, “어렵지만”? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "어렵지만 yoki 어려워지만?",
+   "s3_ins": "Birinchi qism qoladi – qarama-qarshi fikr yoki o‘z fikringizni qo‘shing."
+  },
+  "ru": {
+   "r.plain": "С конечной согласной или без – -지만 сразу к основе (가다 → 가지만, 먹다 → 먹지만, 힘들다 → 힘들지만).",
+   "r.b_keep": "С -지만 ㅂ не меняется (어렵다 → 어렵지만, 맵다 → 맵지만).",
+   "r.issda": "있다/없다 тоже сразу с -지만 (있다 → 있지만, 재미없다 → 재미없지만).",
+   "r.noun_c": "Существительные на согласную: -이지만 (학생 → 학생이지만, 외국인 → 외국인이지만).",
+   "r.noun_v": "Существительные на гласную: -지만 (의사 → 의사지만, 아이디어 → 아이디어지만).",
+   "r.past": "Прошедшее: -았/었지만 – перед -지만 можно ставить прошедшее время (오다 → 왔지만, 무료였다 → 무료였지만).",
+   "ce.0": "-아/어서 выражает причину или последовательность. Для противопоставления («но») нужно -지만.",
+   "ce.1": "С -지만 ㅂ сохраняется: 어렵다 → 어렵지만 (не 어려워지만).",
+   "ce.2": "-아/어도 значит «даже если». Для «но» нужно -지만.",
+   "v.B-V1": "идти",
+   "v.B-V2": "есть",
+   "v.B-V3": "быть тяжёлым",
+   "v.B-V4": "быть трудным",
+   "v.B-V5": "быть острым",
+   "v.B-V6": "быть скучным",
+   "v.B-V7": "быть студентом",
+   "v.B-V8": "быть врачом",
+   "v.B-V9": "прийти (прош. вр.)",
+   "v.B-V10": "не являться",
+   "s.B-S1": "Спорт немного тяжёлый. + Он полезен для здоровья.",
+   "q.B-S1": "Что ты думаешь о спорте? Что в нём хорошего?",
+   "s.B-S2": "Экзамен трудный. + Я усердно учусь.",
+   "q.B-S2": "Что ты делаешь, когда экзамен трудный?",
+   "s.B-S3": "Общежитие Сонгюнгвана было бесплатным. + Сейчас за общежитие платят.",
+   "q.B-S3": "Как, по-твоему, жили студенты Сонгюнгвана?",
+   "c.B-S3": "Сонгюнгван: государственный университет эпохи Чосон. Студенты не платили за учёбу и общежитие, но сдавали больше 30 экзаменов в месяц.",
+   "s.B-S4": "Корейцы едят много риса. + Немцы едят много хлеба.",
+   "q.B-S4": "Что едят на завтрак в твоей стране?",
+   "s.B-S5": "Я иностранец (иностранка). + Я хорошо ем кимчи.",
+   "q.B-S5": "Есть что-то корейское, что у тебя хорошо получается, хоть ты и иностранец?",
+   "s.B-S6": "Этот ресторан дорогой. + Еда очень вкусная.",
+   "q.B-S6": "Есть место, которое дорогое, но ты часто туда ходишь?",
+   "s.B-S7": "Шёл дождь. + Я гулял(а).",
+   "q.B-S7": "Что ты делаешь в дождливые дни?",
+   "s.B-S8": "Это хорошая идея. + На этой неделе график плотный.",
+   "q.B-S8": "На совещании вежливо выскажи другое мнение об идее коллеги.",
+   "c.B-S8": "«Подушка» в разговоре: в корейских компаниях сначала признают идею собеседника («Хорошая идея, но …»), а потом мягко говорят своё мнение.",
+   "q_rule": "Почему «어렵지만», а не «어려워지만»? Объясни по-русски.",
+   "q_rule_label": "어렵지만 или 어려워지만?",
+   "s3_ins": "Первая часть остаётся – добавь что-то противоположное или своё мнение."
+  },
+  "vi": {
+   "r.plain": "Có hay không có patchim đều thêm -지만 trực tiếp vào gốc (가다 → 가지만, 먹다 → 먹지만, 힘들다 → 힘들지만).",
+   "r.b_keep": "Với -지만, ㅂ không biến đổi (어렵다 → 어렵지만, 맵다 → 맵지만).",
+   "r.issda": "있다/없다 cũng thêm -지만 trực tiếp (있다 → 있지만, 재미없다 → 재미없지만).",
+   "r.noun_c": "Danh từ có patchim: -이지만 (학생 → 학생이지만, 외국인 → 외국인이지만).",
+   "r.noun_v": "Danh từ không có patchim: -지만 (의사 → 의사지만, 아이디어 → 아이디어지만).",
+   "r.past": "Quá khứ: -았/었지만 – trước -지만 có thể dùng thì quá khứ (오다 → 왔지만, 무료였다 → 무료였지만).",
+   "ce.0": "-아/어서 chỉ lý do hoặc trình tự. Để nối hai ý trái ngược (“nhưng”), dùng -지만.",
+   "ce.1": "Với -지만, ㅂ giữ nguyên: 어렵다 → 어렵지만 (không phải 어려워지만).",
+   "ce.2": "-아/어도 nghĩa là “dù”. Để nói “nhưng”, dùng -지만.",
+   "v.B-V1": "đi",
+   "v.B-V2": "ăn",
+   "v.B-V3": "vất vả, mệt",
+   "v.B-V4": "khó",
+   "v.B-V5": "cay",
+   "v.B-V6": "chán, không thú vị",
+   "v.B-V7": "là học sinh",
+   "v.B-V8": "là bác sĩ",
+   "v.B-V9": "đến (quá khứ)",
+   "v.B-V10": "không phải là",
+   "s.B-S1": "Tập thể dục hơi vất vả. + Tốt cho sức khoẻ.",
+   "q.B-S1": "Bạn nghĩ gì về tập thể dục? Điều gì tốt?",
+   "s.B-S2": "Kỳ thi khó. + Tôi học chăm chỉ.",
+   "q.B-S2": "Khi kỳ thi khó, bạn làm gì?",
+   "s.B-S3": "Ký túc xá Seonggyungwan từng miễn phí. + Bây giờ phải trả tiền ký túc xá.",
+   "q.B-S3": "Bạn nghĩ cuộc sống của học sinh Seonggyungwan thế nào?",
+   "c.B-S3": "Seonggyungwan: trường đại học quốc lập thời Joseon. Học sinh không phải đóng học phí và tiền ký túc xá, nhưng thi hơn 30 lần mỗi tháng.",
+   "s.B-S4": "Người Hàn ăn nhiều cơm. + Người Đức ăn nhiều bánh mì.",
+   "q.B-S4": "Người ở nước bạn ăn gì vào bữa sáng?",
+   "s.B-S5": "Tôi là người nước ngoài. + Tôi ăn kimchi giỏi.",
+   "q.B-S5": "Dù là người nước ngoài, có điều gì của Hàn Quốc mà bạn làm giỏi không?",
+   "s.B-S6": "Nhà hàng này đắt. + Đồ ăn rất ngon.",
+   "q.B-S6": "Có nơi nào đắt nhưng bạn vẫn hay đến không?",
+   "s.B-S7": "Trời đã mưa. + Tôi đã đi dạo.",
+   "q.B-S7": "Ngày mưa bạn làm gì?",
+   "s.B-S8": "Đó là ý tưởng hay. + Tuần này lịch bận.",
+   "q.B-S8": "Trong cuộc họp, hãy nói nhẹ nhàng ý kiến khác về ý tưởng của đồng nghiệp.",
+   "c.B-S8": "Lời nói “đệm”: ở công ty Hàn Quốc, người ta công nhận ý kiến của người kia trước (“Ý tưởng hay, nhưng …”) rồi mới nhẹ nhàng nói ý mình.",
+   "q_rule": "Tại sao là “어렵지만” mà không phải “어려워지만”? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "어렵지만 hay 어려워지만?",
+   "s3_ins": "Giữ nguyên vế đầu và thêm ý trái ngược hoặc ý kiến của bạn."
+  },
+  "zh": {
+   "r.plain": "不管有没有收音，词干后直接加 -지만（가다 → 가지만，먹다 → 먹지만，힘들다 → 힘들지만）。",
+   "r.b_keep": "加 -지만 时 ㅂ 不变（어렵다 → 어렵지만，맵다 → 맵지만）。",
+   "r.issda": "있다/없다 也直接加 -지만（있다 → 있지만，재미없다 → 재미없지만）。",
+   "r.noun_c": "有收音的名词：加 -이지만（학생 → 학생이지만，외국인 → 외국인이지만）。",
+   "r.noun_v": "没有收音的名词：加 -지만（의사 → 의사지만，아이디어 → 아이디어지만）。",
+   "r.past": "过去：-았/었지만，-지만 前面可以用过去式（오다 → 왔지만，무료였다 → 무료였지만）。",
+   "ce.0": "-아/어서 表示原因或先后顺序。表示两个相反的内容（“但是”）要用 -지만。",
+   "ce.1": "加 -지만 时 ㅂ 不变：어렵다 → 어렵지만（不是 어려워지만）。",
+   "ce.2": "-아/어도 是“即使”的意思。表示“但是”要用 -지만。",
+   "v.B-V1": "去",
+   "v.B-V2": "吃",
+   "v.B-V3": "累，辛苦",
+   "v.B-V4": "难",
+   "v.B-V5": "辣",
+   "v.B-V6": "没意思",
+   "v.B-V7": "是学生",
+   "v.B-V8": "是医生",
+   "v.B-V9": "来（过去时）",
+   "v.B-V10": "不是",
+   "s.B-S1": "运动有点累。+ 对健康有好处。",
+   "q.B-S1": "你怎么看运动？有什么好处？",
+   "s.B-S2": "考试很难。+ 我努力学习。",
+   "q.B-S2": "考试难的时候你怎么办？",
+   "s.B-S3": "成均馆的宿舍以前是免费的。+ 现在要交住宿费。",
+   "q.B-S3": "你觉得成均馆学生的生活是什么样的？",
+   "c.B-S3": "成均馆：朝鲜时代的国立大学。学生不交学费和住宿费，但每个月要考三十多次试。",
+   "s.B-S4": "韩国人吃很多米饭。+ 德国人吃很多面包。",
+   "q.B-S4": "你们国家的人早饭吃什么？",
+   "s.B-S5": "我是外国人。+ 我很能吃泡菜。",
+   "q.B-S5": "虽然是外国人，有没有你很擅长的韩国的东西？",
+   "s.B-S6": "这家餐厅很贵。+ 菜真的很好吃。",
+   "q.B-S6": "有没有很贵但你常去的地方？",
+   "s.B-S7": "下雨了。+ 我去散步了。",
+   "q.B-S7": "下雨天你做什么？",
+   "s.B-S8": "这是个好主意。+ 这周日程很满。",
+   "q.B-S8": "在会议上，委婉地对同事的想法提出不同意见。",
+   "c.B-S8": "说话的“缓冲”：在韩国公司，先肯定对方的意见（“是个好主意，但是……”），再委婉地说出自己的想法。",
+   "q_rule": "为什么是“어렵지만”而不是“어려워지만”？请用中文解释。",
+   "q_rule_label": "어렵지만 还是 어려워지만？",
+   "s3_ins": "保留前半句，补充相反的内容或你自己的看法。"
+  },
+  "ky": {
+   "r.plain": "Үнсүз болсо да, болбосо да -지만 түз уңгуга кошулат (가다 → 가지만, 먹다 → 먹지만, 힘들다 → 힘들지만).",
+   "r.b_keep": "-지만 менен ㅂ өзгөрбөйт (어렵다 → 어렵지만, 맵다 → 맵지만).",
+   "r.issda": "있다/없다 да түз -지만 алат (있다 → 있지만, 재미없다 → 재미없지만).",
+   "r.noun_c": "Үнсүз менен бүткөн зат атоочторго -이지만 (학생 → 학생이지만, 외국인 → 외국인이지만).",
+   "r.noun_v": "Үндүү менен бүткөн зат атоочторго -지만 (의사 → 의사지만, 아이디어 → 아이디어지만).",
+   "r.past": "Өткөн чак: -았/었지만 – -지만 дан мурун өткөн чак болушу мүмкүн (오다 → 왔지만, 무료였다 → 무료였지만).",
+   "ce.0": "-아/어서 себепти же иретти билдирет. Эки карама-каршы ой («бирок») үчүн -지만 керек.",
+   "ce.1": "-지만 менен ㅂ сакталат: 어렵다 → 어렵지만 (어려워지만 эмес).",
+   "ce.2": "-아/어도 «...са да» дегенди билдирет. «Бирок» үчүн -지만 керек.",
+   "v.B-V1": "баруу",
+   "v.B-V2": "жеш",
+   "v.B-V3": "оор болуу",
+   "v.B-V4": "кыйын болуу",
+   "v.B-V5": "ачуу болуу",
+   "v.B-V6": "кызыксыз болуу",
+   "v.B-V7": "студент болуу",
+   "v.B-V8": "дарыгер болуу",
+   "v.B-V9": "келүү (өткөн чак)",
+   "v.B-V10": "эмес",
+   "s.B-S1": "Спорт бир аз оор. + Ден соолукка пайдалуу.",
+   "q.B-S1": "Спорт жөнүндө эмне ойлойсуз? Анын эмнеси жакшы?",
+   "s.B-S2": "Сынак кыйын. + Тырышып окуйм.",
+   "q.B-S2": "Сынак кыйын болгондо эмне кыласыз?",
+   "s.B-S3": "Сонгюнгвандын жатаканасы акысыз болгон. + Азыр жатакана акысын төлөшөт.",
+   "q.B-S3": "Сонгюнгван студенттеринин жашоосу кандай болгон деп ойлойсуз?",
+   "c.B-S3": "Сонгюнгван: Чосон доорунун мамлекеттик университети. Студенттер окуу жана жатакана акысын төлөгөн эмес, бирок айына 30дан ашык сынак тапшырышкан.",
+   "s.B-S4": "Корейлер көп күрүч жешет. + Немецтер көп нан жешет.",
+   "q.B-S4": "Сиздин өлкөдө адамдар эртең менен эмне жешет?",
+   "s.B-S5": "Мен чет элдикмин. + Кимчини жакшы жейм.",
+   "q.B-S5": "Чет элдик болсоңуз да, жакшы жасай турган корей нерсеси барбы?",
+   "s.B-S6": "Бул ресторан кымбат. + Тамагы абдан даамдуу.",
+   "q.B-S6": "Кымбат болсо да көп барган жериңиз барбы?",
+   "s.B-S7": "Жамгыр жаады. + Сейилдедим.",
+   "q.B-S7": "Жамгырлуу күндөрү эмне кыласыз?",
+   "s.B-S8": "Бул жакшы идея. + Бул жумада график бош эмес.",
+   "q.B-S8": "Жыйналышта кесиптешиңиздин идеясына башка оюңузду сылык айтыңыз.",
+   "c.B-S8": "Сүйлөшүүнүн «жаздыгы»: корей компанияларында адегенде башкалардын оюн моюнга алышат («Жакшы идея, бирок …»), анан өз оюн жумшак айтышат.",
+   "q_rule": "Эмне үчүн “어려워지만” эмес, “어렵지만”? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "어렵지만 же 어려워지만?",
+   "s3_ins": "Биринчи бөлүк калат – карама-каршы ойду же өз оюңузду кошуңуз."
+  }
+ }
+}

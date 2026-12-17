@@ -7,6 +7,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 Promise.all([fetch(new URL(SLUG+'/data.json',ROOT)).then(r=>r.json()),fetch(new URL('app/ui.json',ROOT)).then(r=>r.json())]).then(([D,UI])=>{
 const I18N={langs:UI.langs,t:Object.fromEntries(UI.langs.map(l=>[l,Object.assign({},UI.t[l],(D.tr||{})[l])]))};
 const G=D.meta.grammar, PART=D.meta.part_ko||'이유';
+const WA=(()=>{const h=[...PART].reverse().find(c=>/[가-힣]/.test(c));return h&&((h.charCodeAt(0)-0xAC00)%28)?'과':'와'})();
 document.title=(D.meta.title_ko||G+' 연습')+' · 차곡차곡 한국어 노트';
 document.body.insertAdjacentHTML('afterbegin',`<header><div class="in">
 <a class="home" href="${HOME}">← 차곡차곡 연습실 · <span id="hhome"></span></a>
@@ -149,7 +150,7 @@ function doneView(){
   ${fbCard()}
   <div class="card"><h3 class="title" style="font-size:20px">이어서 읽기 · ${esc(T('further'))}</h3>
   <p>${/^https:/.test(D.meta.links.grammar_post||'')?`<a href="${esc(D.meta.links.grammar_post)}" target="_blank" rel="noopener">${esc(D.meta.blog_label||('블로그 문법 글: '+G))}</a><br>`:''}
-  <a href="${esc(D.meta.links.culture_post)}" target="_blank" rel="noopener">${esc(D.meta.culture_label||'한국문화 읽기')}</a></p>
+  ${/^https:/.test(D.meta.links.culture_post||'')?`<a href="${esc(D.meta.links.culture_post)}" target="_blank" rel="noopener">${esc(D.meta.culture_label||'한국문화 읽기')}</a>`:''}</p>
   <div class="row"><button class="btn ghost" data-act="reset">처음부터 다시 · ${esc(T('restart'))}</button></div></div>`;
 }
 
@@ -267,11 +268,12 @@ function check2(s){
 
 function indent3(){const p=document.querySelector('.fix3 .pre'),ta=document.getElementById('t3');if(p&&ta)ta.style.textIndent=(p.offsetWidth+6)+'px'}
 if(document.fonts)document.fonts.ready.then(()=>indent3());window.addEventListener('resize',()=>indent3());
-function pre3(s){return s.stage3.check.must_start_with+','}
+function pre3(s){const c=s.stage3.check;return c.must_start_with+(c.sep!=null?c.sep:',')}
+function stripPre(val,base){const b=tight(base);let n=0,i=0;const v=norm(val);if(!tight(v).startsWith(b))return v;for(;i<v.length&&n<b.length;i++){if(!/[\s,]/.test(v[i]))n++}return v.slice(i).replace(/^[,\s]+/,'')}
 function check3(s){
   const id=s.id+'-3'; let val=document.getElementById('t3').value; st.inp[id]=val;
   const base=s.stage3.check.must_start_with;
-  if(tight(val).startsWith(tight(base))){val=norm(val).slice(norm(val).indexOf('므로')+2).replace(/^[,\s]+/,'');st.inp[id]=val}
+  if(tight(val).startsWith(tight(base))){val=stripPre(val,base);st.inp[id]=val}
   let html; const t=tight(val);
   if(t.length<4)html=fbBox('retry',PART+' 뒤에 이어질 나의 생각을 써 보세요. (예: …고 싶어요 / …고 싶습니다)',T('s3_empty'));
   else{aiCheck3(s,pre3(s)+' '+norm(val));return}
@@ -280,17 +282,17 @@ function check3(s){
 const LV={good:['잘했어요','#2f7d5b'],almost:['거의 다 왔어요','#b07a10'],retry:['다시 생각해 봐요','#b3452c']};
 async function aiCheck3(s,val){
   const id=s.id+'-3';
-  if(!sample){st.res[id]='form';st.inp['fb_'+id]=fbBox('almost','좋아요! '+PART+'와 나의 생각이 자연스럽게 이어지는지 예시와 비교해 보세요.',T('s3_noai'));render();return}
+  if(!sample){st.res[id]='form';st.inp['fb_'+id]=fbBox('almost','좋아요! '+PART+WA+' 나의 생각이 자연스럽게 이어지는지 예시와 비교해 보세요.',T('s3_noai'));render();return}
   st.inp['fb_'+id]=`<div class="aifb"><div class="who">🤖 AI 튜터 YS</div>문장을 읽고 있어요… · ${esc(T('ai_reading'))}</div>`;render();
   const prompt=persona()+`
 
 학습자의 3단계 문장을 평가하세요.
-과제: 고정으로 주어진 ${PART} '${s.stage3.check.must_start_with},' 뒤에 학습자가 나의 생각·의견·계획을 이어 쓰기 (${PART} 부분은 학습자가 쓴 것이 아니므로 평가하지 말 것). '저는'이 없어도 되고, 해요체(-아요/어요)와 합니다체(-습니다) 모두 정답입니다. 이 두 가지는 고칠 점으로 지적하지 마세요. 생각할 질문: '${qko(s)}'.
+과제: 고정으로 주어진 ${PART} '${pre3(s)}' 뒤에 학습자가 나의 생각·의견·계획을 이어 쓰기 (${PART} 부분은 학습자가 쓴 것이 아니므로 평가하지 말 것). '저는'이 없어도 되고, 해요체(-아요/어요)와 합니다체(-습니다) 모두 정답입니다. 이 두 가지는 고칠 점으로 지적하지 마세요. 생각할 질문: '${qko(s)}'.
 평가 기준:
-1) 뒤의 생각이 앞의 ${PART}와 논리적으로 자연스럽게 이어지는가? ${D.meta.s3_rule_ko||''} (가장 중요. 예: '${D.meta.s3_bad_example||'지하철이 편리하므로 저는 매일 자고 싶습니다'}'는 ${PART}와 생각이 이어지지 않으므로 retry)
+1) 뒤의 생각이 앞의 ${PART}${WA} 논리적으로 자연스럽게 이어지는가? ${D.meta.s3_rule_ko||''} (가장 중요. 예: '${D.meta.s3_bad_example||'지하철이 편리하므로 저는 매일 자고 싶습니다'}'는 ${PART}${WA} 생각이 이어지지 않으므로 retry)
 2) 한국어 문법과 어휘가 맞는가?
-생각의 내용(취향, 계획)이 무엇인지는 평가하지 말고, ${PART}와 자연스럽게 연결되는지만 보세요.
-verdict: good = ${PART}와 자연스럽게 연결되고 문법이 맞음 / almost = 연결은 되지만 작은 문법·표현 문제 / retry = ${PART}와 생각이 이어지지 않거나 큰 오류.
+생각의 내용(취향, 계획)이 무엇인지는 평가하지 말고, ${PART}${WA} 자연스럽게 연결되는지만 보세요.
+verdict: good = ${PART}${WA} 자연스럽게 연결되고 문법이 맞음 / almost = 연결은 되지만 작은 문법·표현 문제 / retry = ${PART}${WA} 생각이 이어지지 않거나 큰 오류.
 학습자 문장 (JSON 문자열): ${JSON.stringify(val)}
 JSON만 출력: {"verdict":"good|almost|retry","praise":{"ko":"칭찬 1문장","de":"${T('_langko')} 번역"},"fix":{"ko":"고칠 점 1문장 (없으면 빈 문자열)","de":"${T('_langko')} 번역"},"better":{"ko":"학습자 생각을 살린 더 자연스러운 문장 1개","de":"${T('_langko')} 번역"}}`;
   try{
