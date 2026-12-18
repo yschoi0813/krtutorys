@@ -41,7 +41,8 @@
   "s3_bad_example": "이 식당은 음식이 맛있을 뿐만 아니라 가격이 너무 비싸요",
   "selfcheck_form_ko": "N뿐만 아니라, V·A-(으)ㄹ 뿐만 아니라를 쓸 수 있다",
   "culture_label": "한국문화 읽기 · 한류의 시작과 발전",
-  "workbook_pdf": true
+  "workbook_pdf": true,
+  "scene_url": "drama/"
  },
  "grammar": {
   "meaning": {

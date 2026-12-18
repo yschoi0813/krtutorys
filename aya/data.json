@@ -41,7 +41,8 @@
   "s3_bad_example": "날씨가 좋아야 비가 많이 와요",
   "selfcheck_form_ko": "모음에 맞게 -아야 / -어야 / -해야를 쓸 수 있다 (과거형 ✗)",
   "culture_label": "한국문화 읽기 · 한국의 분리수거",
-  "workbook_pdf": true
+  "workbook_pdf": true,
+  "scene_url": "drama/"
  },
  "grammar": {
   "meaning": {

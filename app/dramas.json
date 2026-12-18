@@ -1,5 +1,25 @@
 [
  {
+  "url": "aya/drama/",
+  "title": "엄마친구아들",
+  "title_en": "Love Next Door",
+  "ep": "EP.14",
+  "quote": "너여야만 해",
+  "grammar": "-아/어야",
+  "icon": "💍",
+  "level": 1
+ },
+ {
+  "url": "ppunman/drama/",
+  "title": "엄마친구아들",
+  "title_en": "Love Next Door",
+  "ep": "EP.14",
+  "quote": "우리뿐 아니라 다른 사람들도",
+  "grammar": "-(으)ㄹ 뿐만 아니라",
+  "icon": "🌻",
+  "level": 1
+ },
+ {
   "url": "jiman/drama/",
   "title": "이상한 변호사 우영우",
   "title_en": "Extraordinary Attorney Woo",
