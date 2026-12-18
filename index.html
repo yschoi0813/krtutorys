@@ -67,7 +67,7 @@ Promise.all([fetch('app/ui.json').then(r=>r.json()),fetch('app/grammars.json').t
     document.getElementById('dlist').innerHTML=DR.map(d=>`<a class="dcard" href="${esc(d.url)}#${LANG}">
       <div class="t">${esc(d.icon||'🎬')} ${esc(d.title)}</div><div class="en">${esc(d.title_en)} · ${esc(d.ep)}</div>
       <div class="q">“${esc(d.quote)}”</div><span class="lv">${esc(d.grammar)}</span><br>
-      <span class="go">${esc(T('scene_btn'))} →</span></a>`).join('');
+      <span class="go">명대사로 연습하기 · ${esc(T('scene_btn'))} →</span></a>`).join('');
     document.getElementById('list').innerHTML=GS.map(g=>`<div class="gwrap"><a class="gcard" href="${esc(g.slug)}/#${LANG}">
       <div class="g">${esc(g.grammar)}</div><div class="lv">${esc(g.level)}</div>
       <div>${esc(g.desc.ko||'')}</div><div class="de">${esc(g.desc[LANG]||g.desc.de||'')}</div>
