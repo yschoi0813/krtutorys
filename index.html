@@ -27,6 +27,8 @@
 .dcard .go{display:inline-block;margin-top:12px;min-height:40px;line-height:1.35;padding:9px 18px;box-sizing:border-box;border-radius:20px;background:var(--coral);color:#fff;font-weight:700;font-size:15px}
 .sec{font-size:22px;font-weight:800;color:var(--navy);margin:4px 0 4px}
 .sec+.de{display:block;margin:0 0 12px}
+.lvl{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#3a6ea5;border-radius:10px;padding:1px 10px}.lvl.l2{background:#7a4fb0}
+.sub3{font-size:18px;font-weight:800;color:var(--navy);margin:6px 0 10px}
 </style>
 <script>/* Vercel Web Analytics */if(/vercel\.app$/.test(location.hostname)){window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};var s=document.createElement("script");s.defer=true;s.src="/_vercel/insights/script.js";document.head.appendChild(s)}</script>
 </head>
@@ -39,7 +41,7 @@
 </div></header>
 <main>
 <h2 class="sec">🎬 K-컬처로 배우는 한국어</h2><span class="de" id="dsec"></span>
-<div class="dgrid" id="dlist"></div>
+<div id="dlist"></div>
 <h2 class="sec">✏️ 문법 연습</h2>
 <p id="intro" class="tip" style="margin:0 0 14px"></p>
 <div class="grid" id="list"></div>
@@ -64,10 +66,14 @@ Promise.all([fetch('app/ui.json').then(r=>r.json()),fetch('app/grammars.json').t
     document.getElementById('intro').textContent=T('hub_intro');
     document.getElementById('soon').textContent=T('hub_soon');
     document.getElementById('dsec').textContent=DSEC[LANG]||DSEC.de;
-    document.getElementById('dlist').innerHTML=DR.map(d=>`<a class="dcard" href="${esc(d.url)}#${LANG}">
-      <div class="t">${esc(d.icon||'🎬')} ${esc(d.title)}</div><div class="en">${esc(d.title_en)} · ${esc(d.ep)}</div>
-      <div class="q">“${esc(d.quote)}”</div><span class="lv">${esc(d.grammar)}</span><br>
-      <span class="go">${d.kind==='song'?'노래 제목으로 연습하기 · '+esc(T('song_btn')):'명대사로 연습하기 · '+esc(T('scene_btn'))} →</span></a>`).join('');
+    const LV={de:['Anfänger','Mittelstufe'],en:['Beginner','Intermediate'],uz:['Boshlang‘ich','O‘rta'],ru:['Начальный','Средний'],vi:['Sơ cấp','Trung cấp'],zh:['初级','中级'],ky:['Баштапкы','Орто']}[LANG]||['Beginner','Intermediate'];
+    const GR={de:['Kultzitate aus K-Dramen','K-Pop-Songtitel'],en:['Famous K-drama lines','K-pop song titles'],uz:['K-drama iboralari','K-pop qo‘shiq nomlari'],ru:['Фразы из дорам','Названия K-pop песен'],vi:['Câu thoại K-drama','Tên bài hát K-pop'],zh:['韩剧名台词','K-pop歌名'],ky:['K-драма сөздөрү','K-pop ыр аталыштары']}[LANG]||['Famous K-drama lines','K-pop song titles'];
+    const card=d=>`<a class="dcard" href="${esc(d.url)}#${LANG}">
+      <div class="t">${esc(d.icon||'🎬')} ${esc(d.title)}</div><div class="en">${esc(d.title_en)}${d.ep?' · '+esc(d.ep):''}</div>
+      <div class="q">“${esc(d.quote)}”</div><span class="lv">${esc(d.grammar)}</span> <span class="lvl ${d.level===2?'l2':''}">${d.level===2?'중급 · '+esc(LV[1]):'초급 · '+esc(LV[0])}</span><br>
+      <span class="go">${d.kind==='song'?'노래 제목으로 연습하기 · '+esc(T('song_btn')):'명대사로 연습하기 · '+esc(T('scene_btn'))} →</span></a>`;
+    const dramas=DR.filter(d=>d.kind!=='song'), songs=DR.filter(d=>d.kind==='song');
+    document.getElementById('dlist').innerHTML=`<h3 class="sub3">🎬 K-드라마 명대사 · ${esc(GR[0])}</h3><div class="dgrid">${dramas.map(card).join('')}</div><h3 class="sub3">🎵 K-pop 노래 제목 · ${esc(GR[1])}</h3><div class="dgrid">${songs.map(card).join('')}</div>`;
     document.getElementById('list').innerHTML=GS.map(g=>`<div class="gwrap"><a class="gcard" href="${esc(g.slug)}/#${LANG}">
       <div class="g">${esc(g.grammar)}</div><div class="lv">${esc(g.level)}</div>
       <div>${esc(g.desc.ko||'')}</div><div class="de">${esc(g.desc[LANG]||g.desc.de||'')}</div>

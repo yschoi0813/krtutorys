@@ -1,22 +1,13 @@
 [
  {
-  "url": "song/friday/",
-  "kind": "song",
-  "title": "금요일에 만나요",
-  "title_en": "IU · Friday",
-  "ep": "2013",
-  "quote": "금요일에 만나요",
-  "grammar": "-아/어요",
-  "icon": "🎵"
- },
- {
   "url": "jiman/drama/",
   "title": "이상한 변호사 우영우",
   "title_en": "Extraordinary Attorney Woo",
   "ep": "EP.16",
   "quote": "이상하고 별나지만, 가치 있고 아름답습니다",
   "grammar": "-지만",
-  "icon": "🐋"
+  "icon": "🐋",
+  "level": 1
  },
  {
   "url": "aado/drama/",
@@ -25,7 +16,8 @@
   "ep": "EP.11",
   "quote": "곁에 없어도?",
   "grammar": "-아/어도",
-  "icon": "🪂"
+  "icon": "🪂",
+  "level": 1
  },
  {
   "url": "aseo/drama/",
@@ -34,6 +26,106 @@
   "ep": "EP.6",
   "quote": "날이 좋아서… 모든 날이 좋았다",
   "grammar": "-아/어서",
-  "icon": "🕯️"
+  "icon": "🕯️",
+  "level": 1
+ },
+ {
+  "url": "song/friday/",
+  "kind": "song",
+  "title": "금요일에 만나요",
+  "title_en": "IU · Friday",
+  "ep": "",
+  "quote": "금요일에 만나요",
+  "grammar": "-아/어요",
+  "icon": "🎵",
+  "level": 1
+ },
+ {
+  "url": "song/universe/",
+  "kind": "song",
+  "title": "우주를 줄게",
+  "title_en": "BOL4 · Galaxy",
+  "ep": "",
+  "quote": "우주를 줄게",
+  "grammar": "-(으)ㄹ게요",
+  "icon": "🎵",
+  "level": 1
+ },
+ {
+  "url": "song/notcry/",
+  "kind": "song",
+  "title": "울고 싶지 않아",
+  "title_en": "SEVENTEEN · Don’t Wanna Cry",
+  "ep": "",
+  "quote": "울고 싶지 않아",
+  "grammar": "-고 싶지 않다",
+  "icon": "🎵",
+  "level": 1
+ },
+ {
+  "url": "song/letsnot/",
+  "kind": "song",
+  "title": "우리 사랑하지 말아요",
+  "title_en": "BIGBANG · Let’s Not Fall in Love",
+  "ep": "",
+  "quote": "우리 사랑하지 말아요",
+  "grammar": "-지 말아요",
+  "icon": "🎵",
+  "level": 1
+ },
+ {
+  "url": "song/aslast/",
+  "kind": "song",
+  "title": "마지막처럼",
+  "title_en": "BLACKPINK · As If It’s Your Last",
+  "ep": "",
+  "quote": "마지막처럼",
+  "grammar": "N처럼",
+  "icon": "🎵",
+  "level": 1
+ },
+ {
+  "url": "song/fire/",
+  "kind": "song",
+  "title": "불타오르네",
+  "title_en": "BTS · FIRE",
+  "ep": "",
+  "quote": "불타오르네",
+  "grammar": "-네(요)",
+  "icon": "🎵",
+  "level": 1
+ },
+ {
+  "url": "song/pretty/",
+  "kind": "song",
+  "title": "예뻤어",
+  "title_en": "DAY6 · You Were Beautiful",
+  "ep": "",
+  "quote": "예뻤어",
+  "grammar": "-았/었어(요)",
+  "icon": "🎵",
+  "level": 1
+ },
+ {
+  "url": "song/smallthings/",
+  "kind": "song",
+  "title": "작은 것들을 위한 시",
+  "title_en": "BTS · Boy With Luv",
+  "ep": "",
+  "quote": "작은 것들을 위한 시",
+  "grammar": "N을/를 위한",
+  "icon": "🎵",
+  "level": 2
+ },
+ {
+  "url": "song/onepage/",
+  "kind": "song",
+  "title": "한 페이지가 될 수 있게",
+  "title_en": "DAY6 · Time of Our Life",
+  "ep": "",
+  "quote": "한 페이지가 될 수 있게",
+  "grammar": "-(으)ㄹ 수 있게",
+  "icon": "🎵",
+  "level": 2
  }
 ]

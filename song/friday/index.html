@@ -57,7 +57,7 @@ fetch('../../app/ui.json').then(r=>r.json()).then(UI=>{
     document.getElementById('hsub').textContent=t('sub');
     const qr=st.qr;
     document.getElementById('m').innerHTML=`
-<div class="card"><h3 class="title">🎵 오늘의 노래 제목 · ${esc(t('s1'))}</h3>
+<div class="card"><h3 class="title">🎵 오늘의 노래 제목 · ${esc(t('s1'))}<span style="display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#3a6ea5;border-radius:10px;padding:2px 10px;margin-left:6px;vertical-align:middle">초급 · ${esc({de:'Anfänger',en:'Beginner',uz:'Boshlang‘ich',ru:'Начальный',vi:'Sơ cấp',zh:'初级',ky:'Баштапкы'}[L])}</span></h3>
  <p class="quote">금요일<b>에</b> 만나<b>요</b></p>
  <p class="de">${esc(t('tr'))}</p>
  <p class="src">아이유 (IU) · 「금요일에 만나요」 (Friday) · ${esc(t('fact'))}</p>

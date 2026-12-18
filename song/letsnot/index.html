@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>노래 제목으로 배우는 -지 말아요 · 우리 사랑하지 말아요 · 차곡차곡 연습실</title>
+<link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" rel="stylesheet">
+<link href="../../app/app.css" rel="stylesheet">
+<style>
+.hero h1{font-size:clamp(24px,5.2vw,38px)}
+.quote{font-size:clamp(24px,5.6vw,34px);font-weight:800;color:var(--navy);line-height:1.45;margin:6px 0}
+.quote b{color:var(--coral)}
+.lvb{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#3a6ea5;border-radius:10px;padding:2px 10px;margin-left:6px;vertical-align:middle}
+.lvb.l2{background:#7a4fb0}
+.src{font-size:13px;color:var(--mute)}
+.vwrap{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000;margin:12px 0 6px}.vwrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vbtn{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 18px;border-radius:22px;background:#c4302b;color:#fff;font-weight:700;text-decoration:none}
+.it{background:#f6f1e8;border-radius:12px;padding:12px 14px;margin-top:8px}.it .de{display:block;margin-top:4px}
+.qz{display:grid;gap:10px;margin-top:10px}.qz label{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:17px}
+.qz input,.my input{height:44px;border:1.5px solid var(--line);border-radius:10px;padding:0 12px;font-size:17px;min-width:0}
+.qz input{width:11em}.my{display:grid;gap:8px;margin-top:10px}.my .row2{display:flex;align-items:center;gap:8px}.my .row2 input{flex:1}
+.ex{display:grid;gap:8px;margin-top:8px}.ex div{font-size:18px;font-weight:700;color:var(--navy)}.ex .de{display:block;font-weight:400}
+.result{font-size:20px;font-weight:800;color:var(--navy);margin-top:12px;line-height:1.5}
+.links{display:flex;flex-wrap:wrap;gap:10px}.links a{display:inline-flex;align-items:center;height:44px;padding:0 16px;border-radius:22px;background:#1f3442;color:#fff;font-weight:700;text-decoration:none}
+.links a.c{background:var(--coral)}.links a.g2{background:transparent;color:var(--navy);border:1.5px solid var(--line)}
+html[data-lang=zh] .de{font-style:normal}
+</style>
+<script>/* Vercel Web Analytics */if(/vercel\.app$/.test(location.hostname)){window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};var s=document.createElement("script");s.defer=true;s.src="/_vercel/insights/script.js";document.head.appendChild(s)}</script>
+</head>
+<body>
+<header class="hero"><div class="in">
+<div class="brand"><a href="../../" style="color:inherit;text-decoration:none">차곡차곡 한국어 노트 · Tutor YS</a></div>
+<h1>🎵 노래 제목으로 배우는 -지 말아요</h1>
+<p><span class="de" id="hsub"></span></p>
+<label class="langsel">🌐 <select id="lang" aria-label="Language · 언어"></select></label>
+</div></header>
+<main id="m"></main>
+<script src="../../app/subscribe.js"></script>
+<script>
+{
+const BLOG='';  /* 블로그 글 주소 (올린 뒤 넣기) */
+const S={"slug": "letsnot", "vid": "9jTo6hTZmiQ", "artist": "빅뱅", "level": 1, "grammar": "-지 말아요", "title": "우리 사랑하지 말아요", "title_html": "우리 사랑하<b>지 말아요</b>", "tr": {"de": "„Lass uns nicht verlieben“", "en": "“Let’s not fall in love”", "uz": "“Keling, sevmaylik”", "ru": "«Давай не будем влюбляться»", "vi": "“Chúng ta đừng yêu nhau”", "zh": "“我们不要相爱吧”", "ky": "«Келчи, сүйбөйлү»"}, "g_ko": "-지 말아요 = ~하지 마세요 / ~하지 말자 (금지·제안)", "g": {"de": "-지 말아요 = „Tu es nicht“ oder „Lass uns nicht …“ (Verbot, Vorschlag)", "en": "-지 말아요 = “Don’t …” or “Let’s not …” (prohibition, suggestion)", "uz": "-지 말아요 = “… qilmang” yoki “… qilmaylik” (taqiq, taklif)", "ru": "-지 말아요 = «не …» или «давай не будем …» (запрет, предложение)", "vi": "-지 말아요 = “Đừng …” hoặc “Chúng ta đừng …” (cấm, rủ)", "zh": "-지 말아요 = “别……”或“我们别……吧”（禁止、提议）", "ky": "-지 말아요 = «… кылбаңыз» же «… кылбайлы» (тыюу, сунуш)"}, "quiz": [["울다", "울지 말아요"], ["가다", "가지 말아요"], ["걱정하다", "걱정하지 말아요"]], "hint_ko": "동사 어간 + 지 말아요", "hint": {"de": "Verbstamm + 지 말아요", "en": "verb stem + 지 말아요", "uz": "fe’l o‘zagi + 지 말아요", "ru": "основа глагола + 지 말아요", "vi": "gốc động từ + 지 말아요", "zh": "动词词干 + 지 말아요", "ky": "этиш уңгусу + 지 말아요"}, "ex": [["걱정하지 말아요.", {"de": "Mach dir keine Sorgen.", "en": "Don’t worry.", "uz": "Xavotir olmang.", "ru": "Не волнуйся.", "vi": "Đừng lo nhé.", "zh": "别担心。", "ky": "Кабатырланбаңыз."}], ["우리 늦지 말아요.", {"de": "Lass uns nicht zu spät kommen.", "en": "Let’s not be late.", "uz": "Kechikmaylik.", "ru": "Давай не опаздывать.", "vi": "Chúng ta đừng đến muộn nhé.", "zh": "我们别迟到。", "ky": "Кечикпейли."}]], "ph": ["예: 오늘은", "예: 울지 말아요"], "my_ins_ko": "누군가에게 하지 말라고 다정하게 말해 보세요.", "my_ins": {"de": "Sag jemandem freundlich, was er nicht tun soll.", "en": "Kindly tell someone not to do something.", "uz": "Kimgadir biror narsani qilmaslikni muloyim ayting.", "ru": "Мягко скажи кому-то, чего не делать.", "vi": "Nhẹ nhàng nói với ai đó đừng làm gì.", "zh": "温柔地叫别人不要做某事。", "ky": "Бирөөгө жумшак кылып эмне кылбоо керек экенин айтыңыз."}, "chk": {"n": 2, "re": "지 ?말아요?$", "p": "-지 말아(요)"}, "ai": "-지 말아요 형태와 금지·제안의 의미가 자연스러운지"};
+const U={"de": {"sub": "Koreanisch mit einem K-Pop-Songtitel lernen", "s1": "Der Songtitel des Tages", "video": "Offizielles Musikvideo ansehen (YouTube)", "listen": "Hör-Aufgabe: Wie oft hörst du den Titel im Musikvideo?", "s2": "Grammatik im Titel", "s3": "Bilde die Formen", "q_ins": "Bilde die Form selbst.", "check": "Prüfen", "right": "Richtig!", "s4": "So sagt man es im Alltag", "s5": "Dein eigener Satz", "e_empty": "Bitte fülle beide Felder aus.", "e_form": "Benutze im Feld {n} die Form „{p}“.", "ok": "Ein toller Satz! 🎵", "ai_wait": "KI-Tutor YS liest …", "s6": "Weiter geht’s", "more": "Mehr Kultzitate und Songtitel", "lv1": "Anfänger", "lv2": "Mittelstufe"}, "en": {"sub": "Learn Korean with a K-pop song title", "s1": "Today’s song title", "video": "Watch the official music video (YouTube)", "listen": "Listening task: How often do you hear the title in the music video?", "s2": "Grammar in the title", "s3": "Make the forms", "q_ins": "Make the form yourself.", "check": "Check", "right": "Correct!", "s4": "Use it in everyday life", "s5": "Your own sentence", "e_empty": "Please fill in both boxes.", "e_form": "Please use “{p}” in box {n}.", "ok": "A great sentence! 🎵", "ai_wait": "AI Tutor YS is reading …", "s6": "Next steps", "more": "More famous lines and song titles", "lv1": "Beginner", "lv2": "Intermediate"}, "uz": {"sub": "K-pop qo‘shiq nomi bilan koreys tili", "s1": "Bugungi qo‘shiq nomi", "video": "Rasmiy klipni ko‘rish (YouTube)", "listen": "Tinglash: Klipda nom necha marta eshitiladi?", "s2": "Nomdagi grammatika", "s3": "Shakllarni yasang", "q_ins": "Shaklni o‘zingiz yasang.", "check": "Tekshirish", "right": "To‘g‘ri!", "s4": "Kundalik hayotda", "s5": "O‘z gapingiz", "e_empty": "Ikkala katakni to‘ldiring.", "e_form": "{n}-katakda “{p}” shaklini ishlating.", "ok": "Ajoyib gap! 🎵", "ai_wait": "AI tutor YS o‘qiyapti …", "s6": "Keyingi qadam", "more": "Yana mashhur iboralar va qo‘shiq nomlari", "lv1": "Boshlang‘ich", "lv2": "O‘rta"}, "ru": {"sub": "Учим корейский по названию K-pop песни", "s1": "Название песни дня", "video": "Смотреть официальный клип (YouTube)", "listen": "Аудирование: сколько раз в клипе звучит название?", "s2": "Грамматика в названии", "s3": "Образуй формы", "q_ins": "Образуй форму сам(а).", "check": "Проверить", "right": "Верно!", "s4": "Как это говорят в жизни", "s5": "Твоё предложение", "e_empty": "Заполни оба поля.", "e_form": "В поле {n} используй форму «{p}».", "ok": "Отличное предложение! 🎵", "ai_wait": "AI-тьютор YS читает …", "s6": "Дальше", "more": "Ещё фразы из дорам и названия песен", "lv1": "Начальный", "lv2": "Средний"}, "vi": {"sub": "Học tiếng Hàn qua tên bài hát K-pop", "s1": "Tên bài hát hôm nay", "video": "Xem MV chính thức (YouTube)", "listen": "Bài nghe: Trong MV, bạn nghe tên bài hát bao nhiêu lần?", "s2": "Ngữ pháp trong tên bài", "s3": "Tạo các dạng", "q_ins": "Hãy tự tạo dạng này.", "check": "Kiểm tra", "right": "Đúng rồi!", "s4": "Dùng trong đời sống", "s5": "Câu của riêng bạn", "e_empty": "Hãy điền cả hai ô.", "e_form": "Hãy dùng “{p}” ở ô {n}.", "ok": "Câu tuyệt vời! 🎵", "ai_wait": "Gia sư AI YS đang đọc …", "s6": "Bước tiếp theo", "more": "Thêm câu thoại và tên bài hát", "lv1": "Sơ cấp", "lv2": "Trung cấp"}, "zh": {"sub": "跟着K-pop歌名学韩语", "s1": "今日歌名", "video": "观看官方MV（YouTube）", "listen": "听力任务：MV里一共听到几次歌名？", "s2": "歌名里的语法", "s3": "写出这些形式", "q_ins": "自己写出这个形式。", "check": "检查", "right": "正确！", "s4": "日常怎么用", "s5": "写出你的句子", "e_empty": "请把两个空都填上。", "e_form": "请在第{n}个空里用“{p}”。", "ok": "很棒的句子！🎵", "ai_wait": "AI 老师 YS 正在看……", "s6": "下一步", "more": "更多名台词和歌名", "lv1": "初级", "lv2": "中级"}, "ky": {"sub": "K-pop ырдын аталышы менен корей тили", "s1": "Бүгүнкү ырдын аталышы", "video": "Расмий клипти көрүү (YouTube)", "listen": "Угуу: Клипте аталыш канча жолу угулат?", "s2": "Аталыштагы грамматика", "s3": "Формаларды жасаңыз", "q_ins": "Форманы өзүңүз жасаңыз.", "check": "Текшерүү", "right": "Туура!", "s4": "Күнүмдүк жашоодо", "s5": "Өз сүйлөмүңүз", "e_empty": "Эки кутучаны тең толтуруңуз.", "e_form": "{n}-кутучада «{p}» формасын колдонуңуз.", "ok": "Сонун сүйлөм! 🎵", "ai_wait": "AI тьютор YS окуп жатат …", "s6": "Кийинки кадам", "more": "Дагы атактуу сөздөр жана ыр аталыштары", "lv1": "Баштапкы", "lv2": "Орто"}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=x=>String(x).replace(/\s/g,'').replace(/[.!?,]+$/,'').replace(/요$/,'');
+fetch('../../app/ui.json').then(r=>r.json()).then(UI=>{
+  const LANGS=UI.langs;
+  let L=(()=>{const h=location.hash.slice(1);if(LANGS.includes(h))return h;try{const s=localStorage.getItem('ys-lang');if(LANGS.includes(s))return s}catch(e){}const n=(navigator.language||'').slice(0,2);return LANGS.includes(n)?n:'de'})();
+  const t=k=>U[L][k], st={q:S.quiz.map(()=>''),qr:null,my:['',''],mr:null,busy:false};
+  let ai=null;
+  fetch('/api/ai').then(r=>r.ok?r.json():null).then(j=>{if(j&&j.ok)ai=true}).catch(()=>{});
+  const sel=document.getElementById('lang');
+  sel.innerHTML=LANGS.map(l=>`<option value="${l}">${esc(UI.t[l]._name)}</option>`).join('');
+  sel.addEventListener('change',e=>{L=e.target.value;try{localStorage.setItem('ys-lang',L)}catch(x){};history.replaceState(null,'','#'+L);draw()});
+  function draw(){
+    sel.value=L;document.documentElement.setAttribute('data-lang',L);
+    document.getElementById('hsub').textContent=t('sub');
+    const qr=st.qr, lv=S.level===2?'중급 · '+t('lv2'):'초급 · '+t('lv1');
+    document.getElementById('m').innerHTML=`
+<div class="card"><h3 class="title">🎵 오늘의 노래 제목 · ${esc(t('s1'))}<span class="lvb ${S.level===2?'l2':''}">${esc(lv)}</span></h3>
+ <p class="quote">${S.title_html}</p>
+ <p class="de">${esc(S.tr[L])}</p>
+ <p class="src">${esc(S.artist)} · 「${esc(S.title)}」 · 공식 뮤직비디오</p>
+ <div class="vwrap"><iframe src="https://www.youtube-nocookie.com/embed/${S.vid}?rel=0" title="${esc(S.artist)} ${esc(S.title)} MV" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+ <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px"><a class="vbtn" href="https://www.youtube.com/watch?v=${S.vid}" target="_blank" rel="noopener">▶ 뮤직비디오 보기 · ${esc(t('video'))}</a>${BLOG?`<a class="vbtn" style="background:#03c75a" href="${BLOG}" target="_blank" rel="noopener">📖 블로그 글 보기</a>`:''}</div>
+ <p class="tip" style="margin-top:10px">🎧 ${esc(t('listen'))}</p></div>
+
+<div class="card"><h3 class="title">🔍 제목 속 문법 · ${esc(t('s2'))}</h3>
+ <div class="it">${esc(S.g_ko)}<span class="de">${esc(S.g[L])}</span></div></div>
+
+<div class="card"><h3 class="title">✏️ ${esc(S.grammar)} 만들기 · ${esc(t('s3'))}</h3>
+ <p class="tip">직접 만들어 보세요. · ${esc(t('q_ins'))}</p>
+ <div class="qz">${S.quiz.map((a,i)=>`<label>${a[0]} → <input id="q${i}" value="${esc(st.q[i])}" autocomplete="off" aria-label="${a[0]}"> ${qr?(qr[i]?'✅':'❌ <span class="tip">'+esc(S.hint_ko)+' · '+esc(S.hint[L])+'</span>'):''}</label>`).join('')}</div>
+ <div class="row" style="margin-top:10px"><button class="btn" id="qchk">확인 · ${esc(t('check'))}</button></div>
+ ${qr&&qr.every(Boolean)?`<div class="fb ok">정답! 🎉 ${esc(t('right'))}<span class="de">${esc(S.quiz.map(a=>a[1]).join(' · '))}</span></div>`:''}</div>
+
+<div class="card"><h3 class="title">💬 이렇게 써요 · ${esc(t('s4'))}</h3>
+ <div class="ex">${S.ex.map(e=>`<div>${esc(e[0])}<span class="de">${esc(e[1][L])}</span></div>`).join('')}</div></div>
+
+<div class="card"><h3 class="title">✍️ 나만의 문장 · ${esc(t('s5'))}</h3>
+ <p class="tip">${esc(S.my_ins_ko)} · ${esc(S.my_ins[L])}</p>
+ <div class="my"><div class="row2"><input id="m0" placeholder="${esc(S.ph[0])}" value="${esc(st.my[0])}" autocomplete="off" aria-label="1"></div>
+ <div class="row2"><input id="m1" placeholder="${esc(S.ph[1])}" value="${esc(st.my[1])}" autocomplete="off" aria-label="2"></div></div>
+ <div class="row" style="margin-top:10px"><button class="btn coral" id="mchk" ${st.busy?'disabled':''}>${st.busy?esc(t('ai_wait')):'완성하기 · '+esc(t('check'))}</button></div>
+ ${st.mr?st.mr:''}</div>
+
+<div class="card"><h3 class="title">👣 다음 단계 · ${esc(t('s6'))}</h3>
+ <div class="links"><a class="c" href="../../#${L}">🎬 ${esc(t('more'))}</a>${BLOG?`<a class="g2" href="${BLOG}" target="_blank" rel="noopener">📖 블로그 글</a>`:''}</div></div>
+<div id="ml-sub"></div>`;
+    document.getElementById('qchk').onclick=()=>{st.q=S.quiz.map((a,i)=>document.getElementById('q'+i).value.trim());st.qr=S.quiz.map((a,i)=>norm(st.q[i])===norm(a[1]));draw()};
+    document.getElementById('mchk').onclick=checkMy;
+    if(window.YSsub)YSsub.mount(document.getElementById('ml-sub'));
+  }
+  function fb(cls,ko,tr){return `<div class="fb ${cls}">${ko}<span class="de">${esc(tr)}</span></div>`}
+  function hasPast(x){return [...x].some(ch=>{const c=ch.charCodeAt(0);return c>=0xAC00&&c<=0xD7A3&&(c-0xAC00)%28===20})}
+  async function checkMy(){
+    st.my=[0,1].map(i=>document.getElementById('m'+i).value.trim());
+    if(st.my.some(x=>!x)){st.mr=fb('retry','두 칸을 모두 채워 주세요.',t('e_empty'));return draw()}
+    const tgt=st.my[S.chk.n-1].replace(/[,.!?]+$/,''), re=new RegExp(S.chk.re);
+    if(!re.test(tgt)||(S.chk.past&&!hasPast(tgt))){st.mr=fb('retry',`${S.chk.n}번 칸에 ‘${esc(S.chk.p)}’ 형태를 써 주세요.`,t('e_form').replace('{n}',S.chk.n).replace('{p}',S.chk.p));return draw()}
+    let line=st.my[0].replace(/[,.]+$/,'')+' '+st.my[1];if(!/[.!?]$/.test(line))line+='.';
+    const show=`<p class="result">🎵 ${esc(line)}</p>`;
+    if(!ai){st.mr=show+fb('ok','멋진 문장이에요! 🎵',t('ok'));return draw()}
+    st.busy=true;st.mr=show;draw();
+    try{
+      const prompt=`당신은 한국어 튜터 YS입니다. 초급 학습자(모국어: ${UI.t[L]._langko||L})가 노래 제목 「${S.title}」(${S.artist})의 문법 ${S.grammar}로 문장을 만들었습니다: "${line}"
+점검: ${S.ai}. 칭찬을 먼저 하고 아주 짧게.
+JSON만 출력: {"ok":true/false,"ko":"쉬운 한국어 피드백 1~2문장","tr":"같은 내용을 학습자 모국어로","fixed":"고친 문장(고칠 것 없으면 원문)"}`;
+      const r=await fetch('/api/ai',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({messages:[{role:'user',content:prompt}]})});
+      const {text}=await r.json();const j=JSON.parse((String(text).match(/\{[\s\S]*\}/)||[text])[0]);
+      st.mr=show+fb(j.ok?'ok':'almost','🤖 AI 튜터 YS: '+esc(j.ko||''),j.tr||'')+(j.fixed&&j.fixed.replace(/\s/g,'')!==line.replace(/\s/g,'')?`<p class="tip">✏️ ${esc(j.fixed)}</p>`:'');
+    }catch(e){st.mr=show+fb('ok','멋진 문장이에요! 🎵',t('ok'))}
+    st.busy=false;draw();
+  }
+  window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(LANGS.includes(h)){L=h;draw()}});
+  draw();
+});
+}
+</script>
+</body>
+</html>
