@@ -1,5 +1,15 @@
 [
  {
+  "url": "song/friday/",
+  "kind": "song",
+  "title": "금요일에 만나요",
+  "title_en": "IU · Friday",
+  "ep": "2013",
+  "quote": "금요일에 만나요",
+  "grammar": "-아/어요",
+  "icon": "🎵"
+ },
+ {
   "url": "jiman/drama/",
   "title": "이상한 변호사 우영우",
   "title_en": "Extraordinary Attorney Woo",

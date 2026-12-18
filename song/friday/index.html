@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>노래 제목으로 배우는 -아/어요 · 금요일에 만나요 · 차곡차곡 연습실</title>
+<link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" rel="stylesheet">
+<link href="../../app/app.css" rel="stylesheet">
+<style>
+.hero h1{font-size:clamp(26px,5.5vw,40px)}
+.quote{font-size:clamp(24px,5.6vw,34px);font-weight:800;color:var(--navy);line-height:1.45;margin:6px 0}
+.quote b{color:var(--coral)}
+.src{font-size:13px;color:var(--mute)}
+.vwrap{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000;margin:12px 0 6px}.vwrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vbtn{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 18px;border-radius:22px;background:#c4302b;color:#fff;font-weight:700;text-decoration:none}
+.g{display:grid;gap:10px;margin-top:8px}.g .it{background:#f6f1e8;border-radius:12px;padding:12px 14px}
+.g .it b{color:var(--coral)}.g .it .de{display:block;margin-top:4px}
+.qz{display:grid;gap:10px;margin-top:10px}.qz label{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:17px}
+.qz input,.my input{height:44px;border:1.5px solid var(--line);border-radius:10px;padding:0 12px;font-size:17px;min-width:0}
+.qz input{width:9em}.my{display:grid;gap:8px;margin-top:10px}.my .row2{display:flex;align-items:center;gap:8px}.my .row2 input{flex:1}
+.m3{display:grid;gap:8px;margin-top:8px}.m3 div{display:flex;gap:10px;align-items:baseline;font-size:18px}.m3 .k{font-weight:800;color:var(--navy);min-width:7.5em}
+.result{font-size:20px;font-weight:800;color:var(--navy);margin-top:12px;line-height:1.5}
+.links{display:flex;flex-wrap:wrap;gap:10px}.links a{display:inline-flex;align-items:center;height:44px;padding:0 16px;border-radius:22px;background:#1f3442;color:#fff;font-weight:700;text-decoration:none}
+.links a.c{background:var(--coral)}.links a.g2{background:transparent;color:var(--navy);border:1.5px solid var(--line)}
+html[data-lang=zh] .de{font-style:normal}
+</style>
+<script>/* Vercel Web Analytics */if(/vercel\.app$/.test(location.hostname)){window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};var s=document.createElement("script");s.defer=true;s.src="/_vercel/insights/script.js";document.head.appendChild(s)}</script>
+</head>
+<body>
+<header class="hero"><div class="in">
+<div class="brand"><a href="../../" style="color:inherit;text-decoration:none">차곡차곡 한국어 노트 · Tutor YS</a></div>
+<h1>🎵 노래 제목으로 배우는 -아/어요</h1>
+<p><span class="de" id="hsub"></span></p>
+<label class="langsel">🌐 <select id="lang" aria-label="Language · 언어"></select></label>
+</div></header>
+<main id="m"></main>
+<script src="../../app/subscribe.js"></script>
+<script>
+{
+/* ▼ 공식 뮤직비디오: 유튜브 영상 ID만 넣으면 영상과 버튼이 나타나요 (예: 'abcd1234XYZ') */
+const VID='EiVmQZwJhsA';
+const BLOG='';  /* 블로그 글 주소 (올린 뒤 넣기) */
+const TT={"de": {"sub": "Koreanisch mit einem K-Pop-Songtitel lernen", "s1": "Der Songtitel des Tages", "tr": "„Wir sehen uns am Freitag“ – oder: „Treffen wir uns am Freitag!“", "fact": "IU hat den Song selbst geschrieben und komponiert (2013).", "video": "Offizielles Musikvideo ansehen (YouTube)", "s2": "Zwei Grammatikpunkte im Titel", "g1": "N + 에 = Zeitangabe: 금요일에 = am Freitag", "g2": "Verbstamm + -아/어요 = höfliche Endung im Alltag: 만나다 → 만나요", "s3": "Bilde die -아/어요-Formen", "q_ins": "Bilde selbst die -아/어요-Form.", "check": "Prüfen", "right": "Richtig!", "h_a": "Stamm mit ㅏ/ㅗ → -아요 (가 + 아요 → 가요, 보 + 아요 → 봐요)", "h_eo": "anderer Vokal → -어요 (먹 + 어요 → 먹어요)", "h_ha": "-하다 → -해요", "s4": "Ein Satz – drei Bedeutungen", "m1": "Aussage: Wir treffen uns am Freitag.", "m2": "Frage: Treffen wir uns am Freitag?", "m3": "Vorschlag: Treffen wir uns am Freitag!", "m_note": "Bei -아/어요 entscheidet die Satzmelodie. Der Songtitel ist eine liebevolle Einladung.", "s5": "Kultur-Tipp: 불금", "culture": "Koreaner sagen gern 불금 – kurz für 불타는 금요일, „brennender Freitag“. Gemeint ist der Freitagabend, an dem man nach der Arbeit ausgeht und feiert.", "s6": "Deine eigene Einladung", "my_ins": "Schreib einen Tag mit -에 und eine Aktivität mit -아/어요.", "e_empty": "Bitte fülle beide Felder aus.", "e_e": "Das erste Feld soll mit 에 enden (z. B. 토요일에).", "e_yo": "Das zweite Feld soll mit -아/어요 enden (z. B. 영화 봐요).", "ok": "Eine schöne Einladung! 🎵", "ai_wait": "KI-Tutor YS liest …", "s7": "Weiter geht’s", "more": "Mehr Kultzitate und Songtitel", "listen": "Hör-Aufgabe: Wie oft hörst du „금요일에 만나요“ im Musikvideo?"}, "en": {"sub": "Learn Korean with a K-pop song title", "s1": "Today’s song title", "tr": "“See you on Friday” – or: “Let’s meet on Friday!”", "fact": "IU wrote and composed the song herself (2013).", "video": "Watch the official music video (YouTube)", "s2": "Two grammar points in the title", "g1": "N + 에 = time: 금요일에 = on Friday", "g2": "verb stem + -아/어요 = polite everyday ending: 만나다 → 만나요", "s3": "Make the -아/어요 forms", "q_ins": "Make the -아/어요 form yourself.", "check": "Check", "right": "Correct!", "h_a": "stem with ㅏ/ㅗ → -아요 (가 + 아요 → 가요, 보 + 아요 → 봐요)", "h_eo": "other vowels → -어요 (먹 + 어요 → 먹어요)", "h_ha": "-하다 → -해요", "s4": "One sentence – three meanings", "m1": "Statement: We meet on Friday.", "m2": "Question: Shall we meet on Friday?", "m3": "Suggestion: Let’s meet on Friday!", "m_note": "With -아/어요, your intonation decides the meaning. The song title is a sweet invitation.", "s5": "Culture tip: 불금", "culture": "Koreans love the word 불금 – short for 불타는 금요일, “burning Friday”: Friday night, when people go out after work.", "s6": "Your own invitation", "my_ins": "Write a day with -에 and an activity with -아/어요.", "e_empty": "Please fill in both boxes.", "e_e": "The first box should end in 에 (e.g. 토요일에).", "e_yo": "The second box should end in -아/어요 (e.g. 영화 봐요).", "ok": "A lovely invitation! 🎵", "ai_wait": "AI Tutor YS is reading …", "s7": "Next steps", "more": "More famous lines and song titles", "listen": "Listening task: How often do you hear “금요일에 만나요” in the music video?"}, "uz": {"sub": "K-pop qo‘shiq nomi bilan koreys tili", "s1": "Bugungi qo‘shiq nomi", "tr": "“Juma kuni ko‘rishamiz” yoki “Juma kuni uchrashaylik!”", "fact": "IU qo‘shiqni o‘zi yozgan va bastalagan (2013).", "video": "Rasmiy klipni ko‘rish (YouTube)", "s2": "Nomda ikki grammatika", "g1": "N + 에 = vaqt: 금요일에 = juma kuni", "g2": "fe’l o‘zagi + -아/어요 = kundalik hurmat shakli: 만나다 → 만나요", "s3": "-아/어요 shaklini yasang", "q_ins": "-아/어요 shaklini o‘zingiz yasang.", "check": "Tekshirish", "right": "To‘g‘ri!", "h_a": "ㅏ/ㅗ li o‘zak → -아요 (가 + 아요 → 가요, 보 + 아요 → 봐요)", "h_eo": "boshqa unli → -어요 (먹 + 어요 → 먹어요)", "h_ha": "-하다 → -해요", "s4": "Bitta gap – uch ma’no", "m1": "Darak: Juma kuni uchrashamiz.", "m2": "So‘roq: Juma kuni uchrashamizmi?", "m3": "Taklif: Juma kuni uchrashaylik!", "m_note": "-아/어요 da ma’noni ohang hal qiladi. Qo‘shiq nomi – shirin taklif.", "s5": "Madaniyat: 불금", "culture": "Koreyslar 불금 deyishni yaxshi ko‘radi – 불타는 금요일 (“yonayotgan juma”) qisqartmasi: ishdan keyin dam olinadigan juma oqshomi.", "s6": "O‘z taklifingiz", "my_ins": "-에 bilan kunni va -아/어요 bilan ishni yozing.", "e_empty": "Ikkala katakni to‘ldiring.", "e_e": "Birinchi katak 에 bilan tugasin (masalan: 토요일에).", "e_yo": "Ikkinchi katak -아/어요 bilan tugasin (masalan: 영화 봐요).", "ok": "Ajoyib taklif! 🎵", "ai_wait": "AI tutor YS o‘qiyapti …", "s7": "Keyingi qadam", "more": "Yana mashhur iboralar va qo‘shiq nomlari", "listen": "Tinglash: Klipda “금요일에 만나요” necha marta eshitiladi?"}, "ru": {"sub": "Учим корейский по названию K-pop песни", "s1": "Название песни дня", "tr": "«Увидимся в пятницу» или «Давай встретимся в пятницу!»", "fact": "IU сама написала слова и музыку (2013).", "video": "Смотреть официальный клип (YouTube)", "s2": "Две грамматики в названии", "g1": "N + 에 = время: 금요일에 = в пятницу", "g2": "основа глагола + -아/어요 = вежливое окончание: 만나다 → 만나요", "s3": "Образуй формы -아/어요", "q_ins": "Образуй форму -아/어요 сам(а).", "check": "Проверить", "right": "Верно!", "h_a": "основа с ㅏ/ㅗ → -아요 (가 + 아요 → 가요, 보 + 아요 → 봐요)", "h_eo": "другие гласные → -어요 (먹 + 어요 → 먹어요)", "h_ha": "-하다 → -해요", "s4": "Одна фраза – три значения", "m1": "Утверждение: Мы встречаемся в пятницу.", "m2": "Вопрос: Встретимся в пятницу?", "m3": "Предложение: Давай встретимся в пятницу!", "m_note": "С -아/어요 значение решает интонация. Название песни – милое приглашение.", "s5": "Культура: 불금", "culture": "Корейцы любят слово 불금 – сокращение от 불타는 금요일, «горящая пятница»: пятничный вечер, когда после работы идут отдыхать.", "s6": "Твоё приглашение", "my_ins": "Напиши день с -에 и занятие с -아/어요.", "e_empty": "Заполни оба поля.", "e_e": "Первое поле должно заканчиваться на 에 (например: 토요일에).", "e_yo": "Второе поле должно заканчиваться на -아/어요 (например: 영화 봐요).", "ok": "Чудесное приглашение! 🎵", "ai_wait": "AI-тьютор YS читает …", "s7": "Дальше", "more": "Ещё фразы из дорам и названия песен", "listen": "Аудирование: сколько раз в клипе звучит «금요일에 만나요»?"}, "vi": {"sub": "Học tiếng Hàn qua tên bài hát K-pop", "s1": "Tên bài hát hôm nay", "tr": "“Hẹn gặp vào thứ Sáu” – hoặc “Thứ Sáu gặp nhau nhé!”", "fact": "IU tự viết lời và sáng tác bài hát (2013).", "video": "Xem MV chính thức (YouTube)", "s2": "Hai điểm ngữ pháp trong tên bài", "g1": "N + 에 = thời gian: 금요일에 = vào thứ Sáu", "g2": "gốc động từ + -아/어요 = đuôi lịch sự thường ngày: 만나다 → 만나요", "s3": "Tạo dạng -아/어요", "q_ins": "Hãy tự tạo dạng -아/어요.", "check": "Kiểm tra", "right": "Đúng rồi!", "h_a": "gốc có ㅏ/ㅗ → -아요 (가 + 아요 → 가요, 보 + 아요 → 봐요)", "h_eo": "nguyên âm khác → -어요 (먹 + 어요 → 먹어요)", "h_ha": "-하다 → -해요", "s4": "Một câu – ba nghĩa", "m1": "Trần thuật: Chúng ta gặp vào thứ Sáu.", "m2": "Câu hỏi: Thứ Sáu gặp nhau không?", "m3": "Rủ rê: Thứ Sáu gặp nhau nhé!", "m_note": "Với -아/어요, ngữ điệu quyết định nghĩa. Tên bài hát là một lời mời ngọt ngào.", "s5": "Văn hóa: 불금", "culture": "Người Hàn hay nói 불금 – viết tắt của 불타는 금요일, “thứ Sáu rực lửa”: tối thứ Sáu đi chơi sau giờ làm.", "s6": "Lời mời của bạn", "my_ins": "Viết một ngày với -에 và một hoạt động với -아/어요.", "e_empty": "Hãy điền cả hai ô.", "e_e": "Ô đầu tiên nên kết thúc bằng 에 (ví dụ: 토요일에).", "e_yo": "Ô thứ hai nên kết thúc bằng -아/어요 (ví dụ: 영화 봐요).", "ok": "Lời mời thật dễ thương! 🎵", "ai_wait": "Gia sư AI YS đang đọc …", "s7": "Bước tiếp theo", "more": "Thêm câu thoại và tên bài hát", "listen": "Bài nghe: Trong MV, bạn nghe “금요일에 만나요” bao nhiêu lần?"}, "zh": {"sub": "跟着K-pop歌名学韩语", "s1": "今日歌名", "tr": "“星期五见”——或者“星期五见面吧！”", "fact": "这首歌由IU亲自作词作曲（2013）。", "video": "观看官方MV（YouTube）", "s2": "歌名里的两个语法", "g1": "N + 에 = 时间：금요일에 = 在星期五", "g2": "动词词干 + -아/어요 = 日常敬语结尾：만나다 → 만나요", "s3": "写出 -아/어요 形式", "q_ins": "自己写出 -아/어요 形式。", "check": "检查", "right": "正确！", "h_a": "词干是 ㅏ/ㅗ → -아요（가 + 아요 → 가요，보 + 아요 → 봐요）", "h_eo": "其他元音 → -어요（먹 + 어요 → 먹어요）", "h_ha": "-하다 → -해요", "s4": "一句话——三种意思", "m1": "陈述：我们星期五见面。", "m2": "疑问：星期五见面吗？", "m3": "提议：星期五见面吧！", "m_note": "用 -아/어요 时，语调决定意思。这个歌名是一个甜蜜的邀请。", "s5": "文化小知识：불금", "culture": "韩国人很爱说 불금——“불타는 금요일（燃烧的星期五）”的缩写，指下班后出去玩的星期五晚上。", "s6": "写出你的邀请", "my_ins": "用 -에 写一天，再用 -아/어요 写一件事。", "e_empty": "请把两个空都填上。", "e_e": "第一个空要以 에 结尾（例：토요일에）。", "e_yo": "第二个空要以 -아/어요 结尾（例：영화 봐요）。", "ok": "很可爱的邀请！🎵", "ai_wait": "AI 老师 YS 正在看……", "s7": "下一步", "more": "更多名台词和歌名", "listen": "听力任务：MV里一共听到几次“금요일에 만나요”？"}, "ky": {"sub": "K-pop ырдын аталышы менен корей тили", "s1": "Бүгүнкү ырдын аталышы", "tr": "«Жумада көрүшөбүз» же «Жумада жолугалы!»", "fact": "IU ырдын сөзүн жана обонун өзү жазган (2013).", "video": "Расмий клипти көрүү (YouTube)", "s2": "Аталыштагы эки грамматика", "g1": "N + 에 = убакыт: 금요일에 = жумада", "g2": "этиш уңгусу + -아/어요 = күнүмдүк сылык мүчө: 만나다 → 만나요", "s3": "-아/어요 формасын жасаңыз", "q_ins": "-아/어요 формасын өзүңүз жасаңыз.", "check": "Текшерүү", "right": "Туура!", "h_a": "ㅏ/ㅗ уңгу → -아요 (가 + 아요 → 가요, 보 + 아요 → 봐요)", "h_eo": "башка үндүү → -어요 (먹 + 어요 → 먹어요)", "h_ha": "-하다 → -해요", "s4": "Бир сүйлөм – үч маани", "m1": "Билдирүү: Жумада жолугабыз.", "m2": "Суроо: Жумада жолугабызбы?", "m3": "Сунуш: Жумада жолугалы!", "m_note": "-아/어요 до маанини интонация чечет. Ырдын аталышы – жылуу чакыруу.", "s5": "Маданият: 불금", "culture": "Корейлер 불금 деп айтканды жакшы көрүшөт – 불타는 금요일 («күйгөн жума») деген сөздүн кыскасы: иштен кийин эс алууга чыккан жума кечи.", "s6": "Өз чакырууңуз", "my_ins": "-에 менен күндү, -아/어요 менен иш-аракетти жазыңыз.", "e_empty": "Эки кутучаны тең толтуруңуз.", "e_e": "Биринчи кутуча 에 менен бүтсүн (мисалы: 토요일에).", "e_yo": "Экинчи кутуча -아/어요 менен бүтсүн (мисалы: 영화 봐요).", "ok": "Сонун чакыруу! 🎵", "ai_wait": "AI тьютор YS окуп жатат …", "s7": "Кийинки кадам", "more": "Дагы атактуу сөздөр жана ыр аталыштары", "listen": "Угуу: Клипте «금요일에 만나요» канча жолу угулат?"}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+fetch('../../app/ui.json').then(r=>r.json()).then(UI=>{
+  const LANGS=UI.langs;
+  let L=(()=>{const h=location.hash.slice(1);if(LANGS.includes(h))return h;try{const s=localStorage.getItem('ys-lang');if(LANGS.includes(s))return s}catch(e){}const n=(navigator.language||'').slice(0,2);return LANGS.includes(n)?n:'de'})();
+  const t=k=>TT[L][k], st={q:['','','',''],qr:null,my:['',''],mr:null,busy:false};
+  let ai=null;
+  fetch('/api/ai').then(r=>r.ok?r.json():null).then(j=>{if(j&&j.ok)ai=true}).catch(()=>{});
+  const sel=document.getElementById('lang');
+  sel.innerHTML=LANGS.map(l=>`<option value="${l}">${esc(UI.t[l]._name)}</option>`).join('');
+  sel.addEventListener('change',e=>{L=e.target.value;try{localStorage.setItem('ys-lang',L)}catch(x){};history.replaceState(null,'','#'+L);draw()});
+  const ANS=[['가다','가요','h_a'],['보다','봐요','h_a'],['먹다','먹어요','h_eo'],['공부하다','공부해요','h_ha']];
+  function draw(){
+    sel.value=L;document.documentElement.setAttribute('data-lang',L);
+    document.getElementById('hsub').textContent=t('sub');
+    const qr=st.qr;
+    document.getElementById('m').innerHTML=`
+<div class="card"><h3 class="title">🎵 오늘의 노래 제목 · ${esc(t('s1'))}</h3>
+ <p class="quote">금요일<b>에</b> 만나<b>요</b></p>
+ <p class="de">${esc(t('tr'))}</p>
+ <p class="src">아이유 (IU) · 「금요일에 만나요」 (Friday) · ${esc(t('fact'))}</p>
+ ${VID?`<div class="vwrap"><iframe src="https://www.youtube-nocookie.com/embed/${VID}?rel=0" title="아이유 금요일에 만나요 MV" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+ <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px"><a class="vbtn" href="https://www.youtube.com/watch?v=${VID}" target="_blank" rel="noopener">▶ 뮤직비디오 보기 · ${esc(t('video'))}</a>${BLOG?`<a class="vbtn" style="background:#03c75a" href="${BLOG}" target="_blank" rel="noopener">📖 블로그 글 보기</a>`:''}</div>
+ <p class="tip" style="margin-top:10px">🎧 ${esc(t('listen'))}</p>`:''}</div>
+
+<div class="card"><h3 class="title">🔍 제목 속 문법 두 개 · ${esc(t('s2'))}</h3>
+ <div class="g"><div class="it">① 금요일<b>에</b> — 시간 뒤에 ‘에’<span class="de">${esc(t('g1'))}</span></div>
+ <div class="it">② 만나<b>요</b> — 만나다 → 만나요 (ㅏ + 아요 → 아요)<span class="de">${esc(t('g2'))}</span></div></div></div>
+
+<div class="card"><h3 class="title">✏️ -아/어요 만들기 · ${esc(t('s3'))}</h3>
+ <p class="tip">-아/어요 형태를 직접 만들어 보세요. · ${esc(t('q_ins'))}</p>
+ <div class="qz">${ANS.map((a,i)=>`<label>${a[0]} → <input id="q${i}" value="${esc(st.q[i])}" autocomplete="off" aria-label="${a[0]}"> ${qr?(qr[i]?'✅':'❌ <span class="tip">'+esc(t(a[2]))+'</span>'):''}</label>`).join('')}</div>
+ <div class="row" style="margin-top:10px"><button class="btn" id="qchk">확인 · ${esc(t('check'))}</button></div>
+ ${qr&&qr.every(Boolean)?`<div class="fb ok">정답! 🎉 ${esc(t('right'))}<span class="de">가요 · 봐요 · 먹어요 · 공부해요</span></div>`:''}</div>
+
+<div class="card"><h3 class="title">💡 한 문장, 세 가지 뜻 · ${esc(t('s4'))}</h3>
+ <div class="m3"><div><span class="k">금요일에 만나요.</span><span class="de">${esc(t('m1'))}</span></div>
+ <div><span class="k">금요일에 만나요? ↗</span><span class="de">${esc(t('m2'))}</span></div>
+ <div><span class="k">금요일에 만나요!</span><span class="de">${esc(t('m3'))}</span></div></div>
+ <p style="margin-top:10px">-아/어요는 말투(억양)에 따라 설명, 질문, 제안이 돼요. 노래 제목은 다정한 제안이에요.</p>
+ <p class="de">${esc(t('m_note'))}</p></div>
+
+<div class="card"><h3 class="title">🔥 문화 한 스푼: 불금 · ${esc(t('s5'))}</h3>
+ <p>한국 사람들은 금요일 밤을 ‘<b>불금</b>’(불타는 금요일)이라고 불러요. 일이 끝나고 친구를 만나 즐겁게 노는 금요일 밤이에요.</p>
+ <p class="de">${esc(t('culture'))}</p></div>
+
+<div class="card"><h3 class="title">💌 나만의 초대 문장 · ${esc(t('s6'))}</h3>
+ <p class="tip">‘-에’로 요일을, ‘-아/어요’로 하고 싶은 일을 써 보세요. · ${esc(t('my_ins'))}</p>
+ <div class="my"><div class="row2"><input id="m0" placeholder="예: 토요일에" value="${esc(st.my[0])}" autocomplete="off" aria-label="1"></div>
+ <div class="row2"><input id="m1" placeholder="예: 같이 영화 봐요" value="${esc(st.my[1])}" autocomplete="off" aria-label="2">!</div></div>
+ <div class="row" style="margin-top:10px"><button class="btn coral" id="mchk" ${st.busy?'disabled':''}>${st.busy?esc(t('ai_wait')):'완성하기 · '+esc(t('check'))}</button></div>
+ ${st.mr?st.mr:''}</div>
+
+<div class="card"><h3 class="title">👣 다음 단계 · ${esc(t('s7'))}</h3>
+ <div class="links"><a class="c" href="../../#${L}">🎬 ${esc(t('more'))}</a>${BLOG?`<a class="g2" href="${BLOG}" target="_blank" rel="noopener">📖 블로그 글</a>`:''}</div></div>
+<div id="ml-sub"></div>`;
+    document.getElementById('qchk').onclick=()=>{st.q=ANS.map((a,i)=>document.getElementById('q'+i).value.trim());st.qr=ANS.map((a,i)=>st.q[i].replace(/\s/g,'').replace(/[.!?]$/,'')===a[1]);draw()};
+    document.getElementById('mchk').onclick=checkMy;
+    if(window.YSsub)YSsub.mount(document.getElementById('ml-sub'));
+  }
+  function fb(cls,ko,tr){return `<div class="fb ${cls}">${ko}<span class="de">${esc(tr)}</span></div>`}
+  async function checkMy(){
+    st.my=[0,1].map(i=>document.getElementById('m'+i).value.trim().replace(/[,.?!]+$/,''));
+    if(st.my.some(x=>!x)){st.mr=fb('retry','두 칸을 모두 채워 주세요.',t('e_empty'));return draw()}
+    if(!/에$/.test(st.my[0])){st.mr=fb('retry','첫 칸은 ‘에’로 끝나게 써 주세요. (예: 토요일에)',t('e_e'));return draw()}
+    if(!/요$/.test(st.my[1])){st.mr=fb('retry','둘째 칸은 ‘-아/어요’로 끝나게 써 주세요. (예: 영화 봐요)',t('e_yo'));return draw()}
+    const line=st.my[0]+' '+st.my[1]+'!';
+    const show=`<p class="result">💌 ${esc(line)}</p>`;
+    if(!ai){st.mr=show+fb('ok','멋진 초대예요! 🎵',t('ok'));return draw()}
+    st.busy=true;st.mr=show;draw();
+    try{
+      const prompt=`당신은 한국어 튜터 YS입니다. 초급 학습자(모국어: ${UI.t[L]._langko||L})가 아이유 노래 제목 "금요일에 만나요"를 따라 초대 문장을 만들었습니다: "${line}"
+점검: ① 시간 + 에가 맞는지 ② 동사가 -아/어요 형태로 맞는지(ㅏ/ㅗ → 아요, 그 밖 → 어요, 하다 → 해요, 축약 포함) ③ 자연스러운 제안인지. 칭찬을 먼저 하고 아주 짧게.
+JSON만 출력: {"ok":true/false,"ko":"쉬운 한국어 피드백 1~2문장","tr":"같은 내용을 학습자 모국어로","fixed":"고친 문장(고칠 것 없으면 원문)"}`;
+      const r=await fetch('/api/ai',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({messages:[{role:'user',content:prompt}]})});
+      const {text}=await r.json();const j=JSON.parse((String(text).match(/\{[\s\S]*\}/)||[text])[0]);
+      st.mr=show+fb(j.ok?'ok':'almost','🤖 AI 튜터 YS: '+esc(j.ko||''),j.tr||'')+(j.fixed&&j.fixed.replace(/\s/g,'')!==line.replace(/\s/g,'')?`<p class="tip">✏️ ${esc(j.fixed)}</p>`:'');
+    }catch(e){st.mr=show+fb('ok','멋진 초대예요! 🎵',t('ok'))}
+    st.busy=false;draw();
+  }
+  window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(LANGS.includes(h)){L=h;draw()}});
+  draw();
+});
+}
+</script>
+</body>
+</html>

@@ -38,7 +38,7 @@
 <label class="langsel">🌐 <select id="lang" aria-label="Language · 언어"></select></label>
 </div></header>
 <main>
-<h2 class="sec">🎬 한국 드라마 명대사로 한국어 배우기</h2><span class="de" id="dsec"></span>
+<h2 class="sec">🎬 K-컬처로 배우는 한국어</h2><span class="de" id="dsec"></span>
 <div class="dgrid" id="dlist"></div>
 <h2 class="sec">✏️ 문법 연습</h2>
 <p id="intro" class="tip" style="margin:0 0 14px"></p>
@@ -51,7 +51,7 @@
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 Promise.all([fetch('app/ui.json').then(r=>r.json()),fetch('app/grammars.json').then(r=>r.json()),fetch('app/dramas.json').then(r=>r.ok?r.json():[]).catch(()=>[])]).then(([UI,GS,DR])=>{
-  const DSEC={de:'Koreanisch mit berühmten Drama-Zitaten – mit offiziellem Video und KI-Feedback',en:'Learn Korean with famous drama lines – official clip and AI feedback',uz:'Mashhur drama iboralari bilan koreys tili – rasmiy video va AI fikri',ru:'Корейский по знаменитым фразам из дорам – официальное видео и отзыв ИИ',vi:'Học tiếng Hàn qua câu thoại nổi tiếng – video chính thức và phản hồi AI',zh:'跟着经典台词学韩语——官方视频 + AI 反馈',ky:'Атактуу драма сөздөрү менен корей тили – расмий видео жана AI пикири'};
+  const DSEC={de:'Koreanisch mit Kultzitaten aus K-Dramen und K-Pop-Songtiteln – mit Video und KI-Feedback',en:'Learn Korean with famous K-drama lines and K-pop song titles – with video and AI feedback',uz:'K-drama iboralari va K-pop qo‘shiq nomlari bilan koreys tili – video va AI fikri',ru:'Корейский по фразам из дорам и названиям K-pop песен – с видео и отзывом ИИ',vi:'Học tiếng Hàn qua câu thoại K-drama và tên bài hát K-pop – có video và phản hồi AI',zh:'跟着韩剧名台词和K-pop歌名学韩语——视频 + AI 反馈',ky:'K-драма сөздөрү жана K-pop ыр аталыштары менен корей тили – видео жана AI пикири'};
   const LANGS=UI.langs;
   let LANG=(()=>{const h=location.hash.slice(1);if(LANGS.includes(h))return h;try{const s=localStorage.getItem('ys-lang');if(LANGS.includes(s))return s}catch(e){}
     const n=(navigator.language||'').slice(0,2).toLowerCase();return LANGS.includes(n)?n:'de'})();
@@ -67,7 +67,7 @@ Promise.all([fetch('app/ui.json').then(r=>r.json()),fetch('app/grammars.json').t
     document.getElementById('dlist').innerHTML=DR.map(d=>`<a class="dcard" href="${esc(d.url)}#${LANG}">
       <div class="t">${esc(d.icon||'🎬')} ${esc(d.title)}</div><div class="en">${esc(d.title_en)} · ${esc(d.ep)}</div>
       <div class="q">“${esc(d.quote)}”</div><span class="lv">${esc(d.grammar)}</span><br>
-      <span class="go">명대사로 연습하기 · ${esc(T('scene_btn'))} →</span></a>`).join('');
+      <span class="go">${d.kind==='song'?'노래 제목으로 연습하기 · '+esc(T('song_btn')):'명대사로 연습하기 · '+esc(T('scene_btn'))} →</span></a>`).join('');
     document.getElementById('list').innerHTML=GS.map(g=>`<div class="gwrap"><a class="gcard" href="${esc(g.slug)}/#${LANG}">
       <div class="g">${esc(g.grammar)}</div><div class="lv">${esc(g.level)}</div>
       <div>${esc(g.desc.ko||'')}</div><div class="de">${esc(g.desc[LANG]||g.desc.de||'')}</div>
