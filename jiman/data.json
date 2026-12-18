@@ -41,7 +41,8 @@
   "s3_bad_example": "운동은 조금 힘들지만 너무 피곤하고 힘들어요",
   "selfcheck_form_ko": "어간에 바로 -지만, 명사에 (이)지만을 쓸 수 있다",
   "culture_label": "한국문화 읽기 #18 · 성균관 학생들의 공부와 생활",
-  "workbook_pdf": true
+  "workbook_pdf": true,
+  "scene_url": "drama/"
  },
  "grammar": {
   "meaning": {

@@ -1,4 +1,29 @@
 [
- {"url":"aado/drama/","title":"사랑의 불시착","title_en":"Crash Landing on You","ep":"EP.11","quote":"곁에 없어도?","grammar":"-아/어도","icon":"🪂"},
- {"url":"aseo/drama/","title":"도깨비","title_en":"Goblin","ep":"EP.6","quote":"날이 좋아서… 모든 날이 좋았다","grammar":"-아/어서","icon":"🕯️"}
+ {
+  "url": "jiman/drama/",
+  "title": "이상한 변호사 우영우",
+  "title_en": "Extraordinary Attorney Woo",
+  "ep": "EP.16",
+  "quote": "이상하고 별나지만, 가치 있고 아름답습니다",
+  "grammar": "-지만",
+  "icon": "🐋"
+ },
+ {
+  "url": "aado/drama/",
+  "title": "사랑의 불시착",
+  "title_en": "Crash Landing on You",
+  "ep": "EP.11",
+  "quote": "곁에 없어도?",
+  "grammar": "-아/어도",
+  "icon": "🪂"
+ },
+ {
+  "url": "aseo/drama/",
+  "title": "도깨비",
+  "title_en": "Goblin",
+  "ep": "EP.6",
+  "quote": "날이 좋아서… 모든 날이 좋았다",
+  "grammar": "-아/어서",
+  "icon": "🕯️"
+ }
 ]
