@@ -104,3 +104,6 @@ main{padding-bottom:90px!important}
 ul.check{list-style:none;padding:0;margin:0}ul.check li{padding:6px 0;border-bottom:1px solid var(--line)}
 .home{display:inline-block;margin-bottom:6px;color:#e3a37f;font-size:14px;text-decoration:none}
 .home:hover{text-decoration:underline}
+
+.wbdl{display:inline-flex;align-items:center;gap:4px;margin:12px 0 0 10px;height:40px;padding:0 16px;border-radius:20px;background:#c0674a;color:#fff;text-decoration:none;font-size:14px;font-weight:600}.wbdl:hover{background:#a9573d}
+@media(max-width:520px){.wbdl{margin-left:0}}

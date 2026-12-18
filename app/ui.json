@@ -72,7 +72,8 @@
    "hub_intro": "Wähle eine Grammatik und übe sie mit Wortkarten, Satzerweiterung und dem KI-Tutor YS.",
    "hub_start": "Los geht's",
    "hub_soon": "Weitere Grammatik folgt bald.",
-   "hub_blog": "Zum Blog"
+   "hub_blog": "Zum Blog",
+   "wb_dl": "Download (Deutsch)"
   },
   "en": {
    "sub": "Beginner · Change word forms + expand sentences in 3 steps",
@@ -137,7 +138,8 @@
    "hub_intro": "Pick a grammar point and practice it with word cards, sentence expansion and AI Tutor YS.",
    "hub_start": "Start",
    "hub_soon": "More grammar coming soon.",
-   "hub_blog": "Read the blog"
+   "hub_blog": "Read the blog",
+   "wb_dl": "Download (English)"
   },
   "uz": {
    "sub": "Boshlang‘ich daraja · So‘z shaklini o‘zgartirish + gapni 3 bosqichda kengaytirish",
@@ -202,7 +204,8 @@
    "hub_intro": "Grammatikani tanlang va uni so‘z kartalari, gapni kengaytirish va AI repetitor YS bilan mashq qiling.",
    "hub_start": "Boshlash",
    "hub_soon": "Tez orada yangi grammatika qo‘shiladi.",
-   "hub_blog": "Blogni o‘qish"
+   "hub_blog": "Blogni o‘qish",
+   "wb_dl": "Yuklab olish (o‘zbekcha)"
   },
   "ru": {
    "sub": "Начальный уровень · Изменение форм слов + расширение предложений в 3 шага",
@@ -267,7 +270,8 @@
    "hub_intro": "Выбери грамматику и тренируй её с карточками, расширением предложений и ИИ-репетитором YS.",
    "hub_start": "Начать",
    "hub_soon": "Скоро будет больше грамматики.",
-   "hub_blog": "Читать блог"
+   "hub_blog": "Читать блог",
+   "wb_dl": "Скачать (на русском)"
   },
   "vi": {
    "sub": "Sơ cấp · Biến đổi từ + mở rộng câu theo 3 bước",
@@ -332,7 +336,8 @@
    "hub_intro": "Chọn một điểm ngữ pháp và luyện tập với thẻ từ, mở rộng câu và gia sư AI YS.",
    "hub_start": "Bắt đầu",
    "hub_soon": "Sắp có thêm ngữ pháp mới.",
-   "hub_blog": "Đọc blog"
+   "hub_blog": "Đọc blog",
+   "wb_dl": "Tải về (tiếng Việt)"
   },
   "zh": {
    "sub": "初级 · 词形变换 + 三步扩展句子",
@@ -397,7 +402,8 @@
    "hub_intro": "选择一个语法，用词卡、句子扩展和 AI 导师 YS 来练习。",
    "hub_start": "开始",
    "hub_soon": "更多语法即将推出。",
-   "hub_blog": "阅读博客"
+   "hub_blog": "阅读博客",
+   "wb_dl": "下载（中文）"
   },
   "ky": {
    "sub": "Баштапкы деңгээл · Сөз формасын өзгөртүү + сүйлөмдү 3 кадамда кеңейтүү",
@@ -462,7 +468,8 @@
    "hub_intro": "Грамматиканы тандап, аны сөз карталары, сүйлөмдү кеңейтүү жана AI тьютор YS менен машыктырыңыз.",
    "hub_start": "Баштоо",
    "hub_soon": "Жакында жаңы грамматика кошулат.",
-   "hub_blog": "Блогду окуу"
+   "hub_blog": "Блогду окуу",
+   "wb_dl": "Жүктөп алуу (кыргызча)"
   }
  }
 }

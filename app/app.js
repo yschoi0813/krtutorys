@@ -15,6 +15,7 @@ document.body.insertAdjacentHTML('afterbegin',`<header><div class="in">
 <h1>${esc(D.meta.title_ko||G+' 연습')}</h1>
 <p>${esc(D.meta.level_ko||'')}<br><span class="de" id="hsub"></span></p>
 <label class="langsel">🌐 <select id="lang" aria-label="Language · 언어"></select></label>
+${D.meta.workbook_pdf?`<a class="wbdl" id="wbdl" target="_blank" rel="noopener">📄 <span>워크북 PDF</span> · <span id="wbdlt"></span></a>`:''}
 </div></header>
 <nav aria-label="단계"><div class="in" id="nav"></div></nav>
 <main id="app"></main>
@@ -48,7 +49,7 @@ function setLang(l){if(!LANGS.includes(l))return;LANG=l;try{localStorage.setItem
 function applyStatic(){const q=id=>document.getElementById(id);q('hhome').textContent=T('home');const qr=q('qrule');if(!T('q_rule'))qr.hidden=true;
   q('hsub').textContent=T('sub');q('tsub').textContent=T('tutor_sub');q('thello').textContent=T('tutor_hello');q('qtip').textContent=T('tip');
   q('qrule').textContent=T('q_rule_label');q('qrule').dataset.q=T('q_rule');q('tin').placeholder='질문을 쓰세요 · '+T('ask_ph');
-  const sel=q('lang');if(!sel.options.length)sel.innerHTML=LANGS.map(l=>`<option value="${l}">${esc(I18N.t[l]._name)}</option>`).join('');sel.value=LANG;document.documentElement.setAttribute('data-lang',LANG)}
+  const sel=q('lang');if(!sel.options.length)sel.innerHTML=LANGS.map(l=>`<option value="${l}">${esc(I18N.t[l]._name)}</option>`).join('');sel.value=LANG;document.documentElement.setAttribute('data-lang',LANG);const wb=q('wbdl');if(wb){wb.href=`workbook-${LANG}.pdf`;wb.setAttribute('download',`YS_Workbook_${D.meta.slug}_KR-${LANG.toUpperCase()}.pdf`);q('wbdlt').textContent=T('wb_dl')}}
 document.getElementById('lang').addEventListener('change',e=>setLang(e.target.value));
 window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(LANGS.includes(h)&&h!==LANG)setLang(h)});
 const qko=s=>s.stage3.question.ko.replace(/독일/g,T('_country_q'));
