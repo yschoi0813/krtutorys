@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>차곡차곡 문법 한눈에 보기 · Bonus PDF</title>
+<meta name="robots" content="noindex">
+<style>
+body{margin:0;font-family:"Pretendard","Noto Sans KR",system-ui,sans-serif;background:#faf6ef;color:#1f3442}
+main{max-width:560px;margin:0 auto;padding:40px 20px 60px;text-align:center}
+.brand{color:#c0674a;font-weight:700;font-size:13px;letter-spacing:.12em}
+h1{font-size:26px;margin:8px 0 6px}
+p{color:#4f6d7a;line-height:1.55;margin:4px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+a.b{display:block;background:#fff;border:2px solid #e2dccf;border-radius:14px;padding:14px 10px;text-decoration:none;color:#1f3442;font-weight:700;font-size:16px}
+a.b:hover,a.b.me{border-color:#c0674a;background:#fff4ef}
+a.b small{display:block;font-weight:400;color:#6b655c;font-size:12.5px;margin-top:2px}
+.go{margin-top:28px;font-size:14px}.go a{color:#c0674a}
+</style></head><body><main>
+<div class="brand">차곡차곡 한국어 노트 · TUTOR YS</div>
+<h1>🎁 차곡차곡 문법 한눈에 보기</h1>
+<p id="msg">언어를 고르세요 · Choose your language · Wähle deine Sprache</p>
+<div class="grid" id="g"></div>
+<div class="go"><a href="../">🖥️ Interaktive App · 인터랙티브 앱 →</a></div>
+</main>
+<script>
+var LS=[['de','Deutsch','Bonus-PDF herunterladen'],['en','English','Download the bonus PDF'],['uz','Oʻzbekcha','Bonus PDF ni yuklab olish'],['ru','Русский','Скачать бонус (PDF)'],['vi','Tiếng Việt','Tải PDF quà tặng'],['zh','中文','下载福利 PDF'],['ky','Кыргызча','Бонус PDF жүктөп алуу']];
+var q=(new URLSearchParams(location.search).get('l')||'').trim().toLowerCase().slice(0,2);
+var g=document.getElementById('g');
+LS.forEach(function(x){var a=document.createElement('a');a.className='b'+(x[0]===q?' me':'');a.href='cheatsheet-'+x[0]+'.pdf';a.innerHTML=x[1]+'<small>'+x[2]+'</small>';g.appendChild(a)});
+if(LS.some(function(x){return x[0]===q})){location.replace('cheatsheet-'+q+'.pdf')}
+</script>
+</body></html>
