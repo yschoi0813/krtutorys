@@ -74,7 +74,7 @@ function ctx(){
 
 function nav(){
   const done=i=>i===0?V.every(v=>st.res[v.id]):i<=S.length?['1','2','3'].every(k=>st.res[S[i-1].id+'-'+k]):false;
-  document.getElementById('nav').innerHTML=views.map((v,i)=>`<button data-go="${i}" class="${i===st.view?'on':''} ${done(i)?'done':''}" aria-label="${i===0?'어휘':i<=S.length?'문장 '+v:'결과'}">${i===0?'A 어휘':i<=S.length?'B'+v:'결과'}</button>`).join('');
+  document.getElementById('nav').innerHTML=views.map((v,i)=>`<button data-go="${i}" class="${i===st.view?'on':''} ${done(i)?'done':''}" aria-label="${i===0?'어휘':i<=S.length?'문장 '+v:'결과'}">${i===0?'A 어휘':i<=S.length?'문장 '+v:'결과'}</button>`).join('');
   const on=document.querySelector('nav .on');if(on)on.scrollIntoView({inline:'center',block:'nearest'});
 }
 
@@ -109,7 +109,7 @@ function sentView(i){
   const st2=s.stage2, st3=s.stage3;
   const i2=st.inp[id+'-2']??(r1?s.stage1.answer:'');
   const used=c=>tight(i2).includes(tight(c));
-  return `<div class="card"><div class="kick">B · 문장 확장 ${i+1} / ${S.length}</div>
+  return `<div class="card"><div class="kick">문장 확장 ${i+1} / ${S.length}</div>
   <div class="src">${esc(s.source[0])}<span class="plus">+</span>${esc(s.source[1])}</div><div class="de">${esc(T('s.'+s.id))}</div></div>
 
   <div class="card stage"><div><span class="tag">1단계</span><b>두 문장 잇기</b></div>
