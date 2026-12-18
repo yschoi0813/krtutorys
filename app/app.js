@@ -82,7 +82,7 @@ function vocabView(){
   const v=V[st.vi], r=st.res[v.id], fb=st.inp['fb_'+v.id]||'';
   const n=V.filter(x=>st.res[x.id]).length;
   return `<div class="card"><div class="kick">A · 어휘 바꾸기 · ${esc(T('vocab_kick'))}</div>
-  <div class="tip">예: 가다 → 가므로 · ${n} / ${V.length} 완료</div>
+  <div class="tip">${(()=>{const ex=D.vocab.find(v=>v.is_example);return ex?`예: ${esc(ex.word)} → ${esc(ex.answer)} · `:''})()}${n} / ${V.length} 완료</div>
   <div class="prog"><i style="width:${n/V.length*100}%"></i></div>
   <div class="word">${esc(v.word)}</div><div class="de">${esc(T('v.'+v.id))}</div>
   <div style="margin-top:12px"><label for="vin" class="ins">${G} 형태로 바꾸세요 · <span class="de">${esc(T('vocab_ins'))}</span></label>
