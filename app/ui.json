@@ -73,7 +73,8 @@
    "hub_start": "Los geht's",
    "hub_soon": "Weitere Grammatik folgt bald.",
    "hub_blog": "Zum Blog",
-   "wb_dl": "Download (Deutsch)"
+   "wb_dl": "Download (Deutsch)",
+   "scene_btn": "Drama-Zitat"
   },
   "en": {
    "sub": "Beginner · Change word forms + expand sentences in 3 steps",
@@ -139,7 +140,8 @@
    "hub_start": "Start",
    "hub_soon": "More grammar coming soon.",
    "hub_blog": "Read the blog",
-   "wb_dl": "Download (English)"
+   "wb_dl": "Download (English)",
+   "scene_btn": "Drama line"
   },
   "uz": {
    "sub": "Boshlang‘ich daraja · So‘z shaklini o‘zgartirish + gapni 3 bosqichda kengaytirish",
@@ -205,7 +207,8 @@
    "hub_start": "Boshlash",
    "hub_soon": "Tez orada yangi grammatika qo‘shiladi.",
    "hub_blog": "Blogni o‘qish",
-   "wb_dl": "Yuklab olish (o‘zbekcha)"
+   "wb_dl": "Yuklab olish (o‘zbekcha)",
+   "scene_btn": "Drama iborasi"
   },
   "ru": {
    "sub": "Начальный уровень · Изменение форм слов + расширение предложений в 3 шага",
@@ -271,7 +274,8 @@
    "hub_start": "Начать",
    "hub_soon": "Скоро будет больше грамматики.",
    "hub_blog": "Читать блог",
-   "wb_dl": "Скачать (на русском)"
+   "wb_dl": "Скачать (на русском)",
+   "scene_btn": "Фраза из дорамы"
   },
   "vi": {
    "sub": "Sơ cấp · Biến đổi từ + mở rộng câu theo 3 bước",
@@ -337,7 +341,8 @@
    "hub_start": "Bắt đầu",
    "hub_soon": "Sắp có thêm ngữ pháp mới.",
    "hub_blog": "Đọc blog",
-   "wb_dl": "Tải về (tiếng Việt)"
+   "wb_dl": "Tải về (tiếng Việt)",
+   "scene_btn": "Câu thoại phim"
   },
   "zh": {
    "sub": "初级 · 词形变换 + 三步扩展句子",
@@ -403,7 +408,8 @@
    "hub_start": "开始",
    "hub_soon": "更多语法即将推出。",
    "hub_blog": "阅读博客",
-   "wb_dl": "下载（中文）"
+   "wb_dl": "下载（中文）",
+   "scene_btn": "电视剧台词"
   },
   "ky": {
    "sub": "Баштапкы деңгээл · Сөз формасын өзгөртүү + сүйлөмдү 3 кадамда кеңейтүү",
@@ -469,7 +475,8 @@
    "hub_start": "Баштоо",
    "hub_soon": "Жакында жаңы грамматика кошулат.",
    "hub_blog": "Блогду окуу",
-   "wb_dl": "Жүктөп алуу (кыргызча)"
+   "wb_dl": "Жүктөп алуу (кыргызча)",
+   "scene_btn": "Драма сөзү"
   }
  }
 }

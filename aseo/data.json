@@ -41,7 +41,8 @@
   "s3_bad_example": "배가 아파서 저는 매운 떡볶이를 많이 먹을 거예요",
   "selfcheck_form_ko": "모음에 맞게 -아서 / -어서 / -해서를 쓸 수 있다 (과거형 ✗)",
   "culture_label": "한국문화 읽기 #21 · 한국의 배달 문화",
-  "workbook_pdf": true
+  "workbook_pdf": true,
+  "scene_url": "drama/"
  },
  "grammar": {
   "meaning": {

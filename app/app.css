@@ -107,3 +107,4 @@ ul.check{list-style:none;padding:0;margin:0}ul.check li{padding:6px 0;border-bot
 
 .wbdl{display:inline-flex;align-items:center;gap:4px;margin:12px 0 0 10px;height:40px;padding:0 16px;border-radius:20px;background:#c0674a;color:#fff;text-decoration:none;font-size:14px;font-weight:600}.wbdl:hover{background:#a9573d}
 @media(max-width:520px){.wbdl{margin-left:0}}
+.wbdl.scene{background:#1f3442}

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>명대사로 배우는 -아/어서 · 차곡차곡 연습실</title>
+<link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" rel="stylesheet">
+<link href="../../app/app.css" rel="stylesheet">
+<style>
+.hero h1{font-size:clamp(26px,5.5vw,40px)}
+.quote{font-size:clamp(20px,4.6vw,27px);font-weight:800;color:var(--navy);line-height:1.5;letter-spacing:-.01em;margin:6px 0}
+.quote b{color:var(--coral)}
+.src{font-size:13px;color:var(--mute)}
+.vwrap{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000;margin:12px 0 6px}.vwrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vbtn{display:inline-flex;align-items:center;gap:6px;margin-top:12px;height:44px;padding:0 18px;border-radius:22px;background:#c4302b;color:#fff;font-weight:700;text-decoration:none}
+.qz{display:grid;gap:10px;margin-top:10px}.qz label{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:17px}
+.qz input,.my input{height:44px;border:1.5px solid var(--line);border-radius:10px;padding:0 12px;font-size:17px;min-width:0}
+.qz input{width:9em}.my{display:grid;gap:8px;margin-top:10px}.my .row2{display:flex;align-items:center;gap:8px}.my .row2 input{flex:1}
+.my .end{font-weight:700;color:var(--navy)}
+.result{font-size:20px;font-weight:800;color:var(--navy);margin-top:12px;line-height:1.5}
+.links{display:flex;flex-wrap:wrap;gap:10px}.links a{display:inline-flex;align-items:center;height:44px;padding:0 16px;border-radius:22px;background:#1f3442;color:#fff;font-weight:700;text-decoration:none}
+.links a.c{background:var(--coral)}.links a.g{background:transparent;color:var(--navy);border:1.5px solid var(--line)}
+html[data-lang=zh] .de{font-style:normal}
+</style>
+<script>/* Vercel Web Analytics */if(/vercel\.app$/.test(location.hostname)){window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};var s=document.createElement("script");s.defer=true;s.src="/_vercel/insights/script.js";document.head.appendChild(s)}</script>
+</head>
+<body>
+<header class="hero"><div class="in">
+<div class="brand"><a href="../../" style="color:inherit;text-decoration:none">차곡차곡 한국어 노트 · Tutor YS</a></div>
+<h1>🎬 명대사로 배우는 -아/어서</h1>
+<p><span class="de" id="hsub"></span></p>
+<label class="langsel">🌐 <select id="lang" aria-label="Language · 언어"></select></label>
+</div></header>
+<main id="m"></main>
+<script src="../../app/subscribe.js"></script>
+<script>
+{
+/* ▼ 공식 영상 주소: tvN 공식 클립 주소를 찾으면 아래 VIDEO 값만 바꾸세요 (시작 시간은 &t=초 로 붙이기) */
+const VIDEO='https://www.youtube.com/watch?v=d4GaQ30slGI';
+const EMBED='https://www.youtube-nocookie.com/embed/d4GaQ30slGI?rel=0';
+const BLOG='';  /* 블로그 글 주소 (올린 뒤 넣기) */
+const TT={"de": {"sub": "-아/어서 mit einem berühmten Drama-Zitat lernen", "s1": "Das Zitat des Tages", "quote": "„Weil das Wetter schön war, weil es nicht schön war, weil es genau richtig war – jeder Tag war schön.“", "video": "Offizielles Video ansehen (tvN, YouTube)", "s2": "Finde die drei -아/어서", "q_ins": "Bilde die drei -아/어서-Formen aus dem Zitat selbst.", "check": "Prüfen", "right": "Richtig!", "a_o": "Stamm mit ㅏ/ㅗ → -아서", "past": "Vergangenheit nur am Satzende!", "s3": "Die versteckte Bedeutung", "mean": "Die drei Gründe widersprechen sich. Egal, wie das Wetter war – weil du da warst, war jeder Tag schön. Eine Liebeserklärung!", "s4": "Noch ein Ausdruck aus derselben Serie", "b_tr": "„Ich sag das, weil du die ganze Zeit so strahlst …“", "b_ex": "„-아/어서 하는 말인데“ = „Ich sage das, weil …“ – oft vor einem Geständnis oder einer Bitte.", "s5": "Dein eigenes Kultzitat", "m_ins": "Schreib drei Gründe mit -아/어서 und vollende deine Zeile. Keine Vergangenheit vor -아/어서.", "e_empty": "Bitte fülle alle drei Felder aus.", "e_seo": "Bitte mit -아/어서 enden (z. B. 비가 와서).", "e_past": "Keine Vergangenheit vor -아/어서: 왔어서 ✗ → 와서 ✓", "ok": "Ein tolles Zitat! 🎬", "ai_wait": "KI-Tutor YS liest …", "s6": "Weiter geht’s", "practice": "-아/어서: 8 Sätze üben", "wb": "Arbeitsblatt (PDF)", "blog": "Blogartikel lesen"}, "en": {"sub": "Learn -아/어서 with a famous drama line", "s1": "Today’s line", "quote": "“Because the weather was nice, because it wasn’t nice, because it was just right – every day was good.”", "video": "Watch the official clip (tvN, YouTube)", "s2": "Find the three -아/어서", "q_ins": "Make the three -아/어서 forms from the line yourself.", "check": "Check", "right": "Correct!", "a_o": "Stem with ㅏ/ㅗ → -아서", "past": "Past tense only at the end!", "s3": "The hidden meaning", "mean": "The three reasons contradict each other. Whatever the weather – because you were there, every day was good. It’s a love confession!", "s4": "One more expression from the same drama", "b_tr": "“I’m saying this because you keep dazzling me …”", "b_ex": "“-아/어서 하는 말인데” = “I’m saying this because …” – often used before a confession or a request.", "s5": "Make your own famous line", "m_ins": "Write three reasons with -아/어서 and finish your line. No past tense before -아/어서.", "e_empty": "Please fill in all three boxes.", "e_seo": "Please end with -아/어서 (e.g. 비가 와서).", "e_past": "No past tense before -아/어서: 왔어서 ✗ → 와서 ✓", "ok": "A great line! 🎬", "ai_wait": "AI Tutor YS is reading …", "s6": "Next steps", "practice": "-아/어서: practise 8 sentences", "wb": "Worksheet (PDF)", "blog": "Read the blog post"}, "uz": {"sub": "Mashhur drama iborasi bilan -아/어서 ni o‘rganing", "s1": "Bugungi ibora", "quote": "“Havo yaxshi bo‘lgani uchun, yaxshi bo‘lmagani uchun, ayni muddao bo‘lgani uchun – har bir kun yaxshi edi.”", "video": "Rasmiy videoni ko‘rish (tvN, YouTube)", "s2": "Uchta -아/어서 ni toping", "q_ins": "Iqtibosdagi uchta -아/어서 shaklini o‘zingiz yasang.", "check": "Tekshirish", "right": "To‘g‘ri!", "a_o": "ㅏ/ㅗ li o‘zak → -아서", "past": "O‘tgan zamon faqat oxirida!", "s3": "Yashirin ma’no", "mean": "Uchta sabab bir-biriga zid. Havo qanday bo‘lishidan qat’i nazar – sen bilan bo‘lganim uchun har bir kun yaxshi edi. Bu sevgi izhori!", "s4": "Shu dramadan yana bir ibora", "b_tr": "“Sen doim ko‘zni qamashtirganing uchun aytyapman …”", "b_ex": "“-아/어서 하는 말인데” = “… bo‘lgani uchun aytyapman” – ko‘pincha izhor yoki iltimosdan oldin.", "s5": "O‘z mashhur iborangizni yarating", "m_ins": "-아/어서 bilan uchta sabab yozing va iborangizni yakunlang. -아/어서 dan oldin o‘tgan zamon yo‘q.", "e_empty": "Uchala katakni to‘ldiring.", "e_seo": "-아/어서 bilan tugating (masalan: 비가 와서).", "e_past": "-아/어서 dan oldin o‘tgan zamon yo‘q: 왔어서 ✗ → 와서 ✓", "ok": "Ajoyib ibora! 🎬", "ai_wait": "AI tutor YS o‘qiyapti …", "s6": "Keyingi qadam", "practice": "-아/어서: 8 ta gapni mashq qilish", "wb": "Ish varag‘i (PDF)", "blog": "Blog maqolasini o‘qish"}, "ru": {"sub": "Учим -아/어서 по знаменитой фразе из дорамы", "s1": "Фраза дня", "quote": "«Потому что погода была хорошей, потому что была плохой, потому что была в самый раз – каждый день был хорошим.»", "video": "Смотреть официальное видео (tvN, YouTube)", "s2": "Найди три -아/어서", "q_ins": "Образуй сам(а) три формы -아/어서 из цитаты.", "check": "Проверить", "right": "Верно!", "a_o": "Основа с ㅏ/ㅗ → -아서", "past": "Прошедшее время – только в конце!", "s3": "Скрытый смысл", "mean": "Три причины противоречат друг другу. Какой бы ни была погода – потому что ты был(а) рядом, каждый день был хорошим. Это признание в любви!", "s4": "Ещё одно выражение из той же дорамы", "b_tr": "«Говорю это, потому что ты всё время сияешь …»", "b_ex": "«-아/어서 하는 말인데» = «Говорю это, потому что …» – часто перед признанием или просьбой.", "s5": "Придумай свою знаменитую фразу", "m_ins": "Напиши три причины с -아/어서 и закончи фразу. Перед -아/어서 нет прошедшего времени.", "e_empty": "Заполни все три поля.", "e_seo": "Закончи на -아/어서 (например: 비가 와서).", "e_past": "Перед -아/어서 нет прошедшего: 왔어서 ✗ → 와서 ✓", "ok": "Отличная фраза! 🎬", "ai_wait": "AI-тьютор YS читает …", "s6": "Дальше", "practice": "-아/어서: потренировать 8 предложений", "wb": "Рабочий лист (PDF)", "blog": "Читать статью в блоге"}, "vi": {"sub": "Học -아/어서 qua câu thoại nổi tiếng", "s1": "Câu thoại hôm nay", "quote": "“Vì trời đẹp, vì trời không đẹp, vì trời vừa phải – ngày nào cũng tốt đẹp.”", "video": "Xem video chính thức (tvN, YouTube)", "s2": "Tìm ba -아/어서", "q_ins": "Hãy tự tạo ba dạng -아/어서 trong câu thoại.", "check": "Kiểm tra", "right": "Đúng rồi!", "a_o": "Gốc có ㅏ/ㅗ → -아서", "past": "Quá khứ chỉ ở cuối câu!", "s3": "Ý nghĩa ẩn", "mean": "Ba lý do trái ngược nhau. Dù trời thế nào – vì có em bên cạnh nên ngày nào cũng đẹp. Đây là lời tỏ tình!", "s4": "Thêm một cách nói trong cùng bộ phim", "b_tr": "“Vì em cứ rạng rỡ mãi nên anh mới nói …”", "b_ex": "“-아/어서 하는 말인데” = “Vì … nên mới nói thế này” – hay dùng trước lời tỏ tình hoặc nhờ vả.", "s5": "Tạo câu thoại của riêng bạn", "m_ins": "Viết ba lý do với -아/어서 và hoàn thành câu của bạn. Không dùng quá khứ trước -아/어서.", "e_empty": "Hãy điền cả ba ô.", "e_seo": "Hãy kết thúc bằng -아/어서 (ví dụ: 비가 와서).", "e_past": "Không dùng quá khứ trước -아/어서: 왔어서 ✗ → 와서 ✓", "ok": "Câu thoại tuyệt vời! 🎬", "ai_wait": "Gia sư AI YS đang đọc …", "s6": "Bước tiếp theo", "practice": "-아/어서: luyện 8 câu", "wb": "Bài tập (PDF)", "blog": "Đọc bài blog"}, "zh": {"sub": "跟着经典台词学 -아/어서", "s1": "今日台词", "quote": "“因为天气好，因为天气不好，因为天气刚刚好——每一天都很美好。”", "video": "观看官方视频（tvN，YouTube）", "s2": "找出三个 -아/어서", "q_ins": "自己写出台词里的三个 -아/어서 形式。", "check": "检查", "right": "正确！", "a_o": "词干是 ㅏ/ㅗ → -아서", "past": "过去时只放在句末！", "s3": "隐藏的含义", "mean": "三个原因互相矛盾。不管天气怎样——因为有你在，每一天都很美好。这是一段告白！", "s4": "同一部剧里的另一个表达", "b_tr": "“因为你一直这么耀眼，我才说……”", "b_ex": "“-아/어서 하는 말인데” = “因为……才这么说的”——常用在告白或请求之前。", "s5": "写出你自己的名台词", "m_ins": "用 -아/어서 写三个原因，完成你的台词。-아/어서 前面不用过去式。", "e_empty": "请把三个空都填上。", "e_seo": "请以 -아/어서 结尾（例：비가 와서）。", "e_past": "-아/어서 前不用过去式：왔어서 ✗ → 와서 ✓", "ok": "很棒的台词！🎬", "ai_wait": "AI 老师 YS 正在看……", "s6": "下一步", "practice": "-아/어서：练习8个句子", "wb": "练习册（PDF）", "blog": "阅读博客文章"}, "ky": {"sub": "Атактуу драма сөзү менен -아/어서 үйрөнүү", "s1": "Бүгүнкү сөз", "quote": "«Аба ырайы жакшы болгондуктан, жакшы болбогондуктан, так ылайыктуу болгондуктан – ар бир күн жакшы болду.»", "video": "Расмий видеону көрүү (tvN, YouTube)", "s2": "Үч -아/어서 ту табыңыз", "q_ins": "Цитатадагы үч -아/어서 формасын өзүңүз жасаңыз.", "check": "Текшерүү", "right": "Туура!", "a_o": "ㅏ/ㅗ уңгу → -아서", "past": "Өткөн чак аягында гана!", "s3": "Жашыруун маани", "mean": "Үч себеп бири-бирине карама-каршы. Аба ырайы кандай болбосун – сен жанымда болгондуктан ар бир күн жакшы болду. Бул сүйүү моюндоо!", "s4": "Ошол эле драмадан дагы бир сөз айкашы", "b_tr": "«Сен дайыма жаркырап турганың үчүн айтып жатам …»", "b_ex": "«-아/어서 하는 말인데» = «… болгондуктан айтып жатам» – көбүнчө моюндоо же өтүнүчтөн мурун.", "s5": "Өз атактуу сөзүңүздү түзүңүз", "m_ins": "-아/어서 менен үч себеп жазып, сөзүңүздү бүтүрүңүз. -아/어서 дан мурун өткөн чак жок.", "e_empty": "Үч кутучанын баарын толтуруңуз.", "e_seo": "-아/어서 менен бүтүрүңүз (мисалы: 비가 와서).", "e_past": "-아/어서 дан мурун өткөн чак жок: 왔어서 ✗ → 와서 ✓", "ok": "Сонун сөз! 🎬", "ai_wait": "AI тьютор YS окуп жатат …", "s6": "Кийинки кадам", "practice": "-아/어서: 8 сүйлөмдү машыгуу", "wb": "Иш баракчасы (PDF)", "blog": "Блогдогу макаланы окуу"}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+fetch('../../app/ui.json').then(r=>r.json()).then(UI=>{
+  const LANGS=UI.langs;
+  let L=(()=>{const h=location.hash.slice(1);if(LANGS.includes(h))return h;try{const s=localStorage.getItem('ys-lang');if(LANGS.includes(s))return s}catch(e){}const n=(navigator.language||'').slice(0,2);return LANGS.includes(n)?n:'de'})();
+  const t=k=>TT[L][k], st={q:['','',''],qr:null,my:['','',''],end:'모든 날이 좋았다',mr:null,busy:false,ai:null};
+  let ai=null;
+  fetch('/api/ai').then(r=>r.ok?r.json():null).then(j=>{if(j&&j.ok)ai=true}).catch(()=>{});
+  const sel=document.getElementById('lang');
+  sel.innerHTML=LANGS.map(l=>`<option value="${l}">${esc(UI.t[l]._name)}</option>`).join('');
+  sel.addEventListener('change',e=>{L=e.target.value;try{localStorage.setItem('ys-lang',L)}catch(x){};history.replaceState(null,'','#'+L);draw()});
+  const ANS=[['좋다','좋아서','a_o'],['않다','않아서','a_o'],['적당하다','적당해서','h']];
+  function draw(){
+    sel.value=L;document.documentElement.setAttribute('data-lang',L);
+    document.getElementById('hsub').textContent=t('sub');
+    const qr=st.qr;
+    document.getElementById('m').innerHTML=`
+<div class="card"><h3 class="title">💬 오늘의 명대사 · ${esc(t('s1'))}</h3>
+ <p class="quote">날이 좋<b>아서</b>, 날이 좋지 않<b>아서</b>, 날이 적당<b>해서</b>.<br>모든 날이 좋았다.</p>
+ <p class="de">${esc(t('quote'))}</p>
+ <div class="vwrap"><iframe src="${EMBED}" title="도깨비 6회 명장면 (tvN DRAMA)" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+ <p class="src">드라마 〈도깨비〉 6회 (tvN, 2016) · 김신(공유) · Drama “Goblin” · 영상: tvN DRAMA 공식 채널</p>
+ <a class="vbtn" href="${VIDEO}" target="_blank" rel="noopener">▶ 공식 영상 보기 · ${esc(t('video'))}</a></div>
+
+<div class="card"><h3 class="title">🔍 -아/어서 세 개 찾기 · ${esc(t('s2'))}</h3>
+ <p class="tip">명대사 속 -아/어서 세 개를 직접 만들어 보세요. · ${esc(t('q_ins'))}</p>
+ <div class="qz">${ANS.map((a,i)=>`<label>${a[0]} → <input id="q${i}" value="${esc(st.q[i])}" autocomplete="off" aria-label="${a[0]}"> ${qr?(qr[i]?'✅':'❌ <span class="tip">'+esc(a[2]==='h'?'-하다 → -해서':t('a_o'))+'</span>'):''}</label>`).join('')}</div>
+ <div class="row" style="margin-top:10px"><button class="btn" id="qchk">확인 · ${esc(t('check'))}</button></div>
+ ${qr&&qr.every(Boolean)?`<div class="fb ok">정답! 🎉 ${esc(t('right'))}<span class="de">과거는 문장 끝에만! 좋았어서 ✗ → 좋아서 … 좋았다 ✓ · ${esc(t('past'))}</span></div>`:''}</div>
+
+<div class="card"><h3 class="title">💡 숨은 뜻 · ${esc(t('s3'))}</h3>
+ <p>세 가지 이유는 서로 반대예요. 날씨가 좋든, 나쁘든, 보통이든 상관없이 ‘너와 함께라서’ 모든 날이 좋았다는 고백이에요.</p>
+ <p class="de">${esc(t('mean'))}</p></div>
+
+<div class="card"><h3 class="title">➕ 한 걸음 더 · ${esc(t('s4'))}</h3>
+ <p class="quote" style="font-size:21px">니가 계속 눈부<b>셔서</b> 하는 말인데…</p>
+ <p class="de">${esc(t('b_tr'))}</p>
+ <p>‘-아/어서 하는 말인데’ = ‘…라서 이 말을 하는 거야’. 고백하거나 부탁할 때 자주 써요.<br>눈부시다 → 눈부셔서 (ㅣ + 어 → ㅕ)</p>
+ <p class="de">${esc(t('b_ex'))}</p>
+ <p class="src">〈도깨비〉 16회</p></div>
+
+<div class="card"><h3 class="title">✍️ 나만의 명대사 만들기 · ${esc(t('s5'))}</h3>
+ <p class="tip">‘-아/어서’로 이유 세 개를 쓰고, 나만의 명대사를 완성하세요. 과거형은 쓰지 않아요. · ${esc(t('m_ins'))}</p>
+ <div class="my">${['비가 와서','눈이 와서','바람이 불어서'].map((p,i)=>`<div class="row2"><input id="m${i}" placeholder="예: ${p}" value="${esc(st.my[i])}" autocomplete="off" aria-label="${i+1}">,</div>`).join('')}
+ <div class="row2"><input id="mend" value="${esc(st.end)}" aria-label="end">.</div></div>
+ <div class="row" style="margin-top:10px"><button class="btn coral" id="mchk" ${st.busy?'disabled':''}>${st.busy?esc(t('ai_wait')):'완성하기 · '+esc(t('check'))}</button></div>
+ ${st.mr?st.mr:''}</div>
+
+<div class="card"><h3 class="title">👣 다음 단계 · ${esc(t('s6'))}</h3>
+ <div class="links"><a class="c" href="../#${L}">✏️ ${esc(t('practice'))}</a><a href="../workbook-${L}.pdf" target="_blank" rel="noopener">📄 ${esc(t('wb'))}</a>${BLOG?`<a class="g" href="${BLOG}" target="_blank" rel="noopener">📖 ${esc(t('blog'))}</a>`:''}<a class="g" href="https://blog.naver.com/kr-tutor-ys/224517083317" target="_blank" rel="noopener">📖 -아/어서 ${esc(UI.t[L].hub_blog||'Blog')}</a></div></div>
+<div id="ml-sub"></div>`;
+    document.getElementById('qchk').onclick=()=>{st.q=ANS.map((a,i)=>document.getElementById('q'+i).value.trim());st.qr=ANS.map((a,i)=>st.q[i].replace(/\s/g,'')===a[1]);draw()};
+    document.getElementById('mchk').onclick=checkMy;
+    if(window.YSsub)YSsub.mount(document.getElementById('ml-sub'));
+  }
+  function fb(cls,ko,tr){return `<div class="fb ${cls}">${ko}<span class="de">${esc(tr)}</span></div>`}
+  async function checkMy(){
+    st.my=[0,1,2].map(i=>document.getElementById('m'+i).value.trim().replace(/[,.]$/,''));st.end=document.getElementById('mend').value.trim().replace(/[.]$/,'')||'모든 날이 좋았다';
+    if(st.my.some(x=>!x)){st.mr=fb('retry','세 칸을 모두 채워 주세요.',t('e_empty'));return draw()}
+    if(st.my.some(x=>!/서$/.test(x))){st.mr=fb('retry','‘-아/어서’로 끝나게 써 주세요. (예: 비가 와서)',t('e_seo'));return draw()}
+    const PAST=/[\uAC00-\uD7A3]/;if(st.my.some(x=>{const c=x.charCodeAt(x.length-3);return x.endsWith('어서')&&c>=0xAC00&&(c-0xAC00)%28===20&&x[x.length-3]!=='있'}))
+      {st.mr=fb('retry','-아/어서 앞에는 과거형을 쓰지 않아요. (왔어서 ✗ → 와서 ✓)',t('e_past'));return draw()}
+    const line=st.my.join(', ')+', '+st.end+'.';
+    const show=`<p class="result">🎬 ${esc(line)}</p>`;
+    if(!ai){st.mr=show+fb('ok','멋진 명대사예요! 🎬',t('ok'));return draw()}
+    st.busy=true;st.mr=show;draw();
+    try{
+      const prompt=`당신은 한국어 튜터 YS입니다. 초급 학습자(모국어: ${UI.t[L]._langko||L})가 드라마 〈도깨비〉 명대사 "날이 좋아서, 날이 좋지 않아서, 날이 적당해서 모든 날이 좋았다"를 따라 자기만의 문장을 만들었습니다: "${line}"
+점검: ① 세 부분이 -아/어서 형태로 맞는지(과거형 X, 불규칙 포함) ② 이유와 마지막 문장이 자연스럽게 이어지는지. 칭찬을 먼저 하고 아주 짧게.
+JSON만 출력: {"ok":true/false,"ko":"쉬운 한국어 피드백 1~2문장","tr":"같은 내용을 학습자 모국어로","fixed":"고친 문장(고칠 것 없으면 원문)"}`;
+      const r=await fetch('/api/ai',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({messages:[{role:'user',content:prompt}]})});
+      const {text}=await r.json();const j=JSON.parse((String(text).match(/\{[\s\S]*\}/)||[text])[0]);
+      st.mr=show+fb(j.ok?'ok':'almost','🤖 AI 튜터 YS: '+esc(j.ko||''),j.tr||'')+(j.fixed&&j.fixed.replace(/\s/g,'')!==line.replace(/\s/g,'')?`<p class="tip">✏️ ${esc(j.fixed)}</p>`:'');
+    }catch(e){st.mr=show+fb('ok','멋진 명대사예요! 🎬',t('ok'))}
+    st.busy=false;draw();
+  }
+  window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(LANGS.includes(h)){L=h;draw()}});
+  draw();
+});
+}
+</script>
+</body>
+</html>

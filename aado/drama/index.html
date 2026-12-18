@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>명대사로 배우는 -아/어도 · 차곡차곡 연습실</title>
+<link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" rel="stylesheet">
+<link href="../../app/app.css" rel="stylesheet">
+<style>
+.hero h1{font-size:clamp(26px,5.5vw,40px)}
+.quote{font-size:clamp(19px,4.4vw,25px);font-weight:800;color:var(--navy);line-height:1.55;letter-spacing:-.01em;margin:6px 0}
+.quote b{color:var(--coral)}
+.who{display:inline-block;min-width:2.6em;font-size:14px;font-weight:700;color:var(--mute);margin-right:6px}
+.dlg{display:grid;gap:4px;margin:6px 0}
+.src{font-size:13px;color:var(--mute)}
+.vwrap{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000;margin:12px 0 6px}.vwrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vbtn{display:inline-flex;align-items:center;gap:6px;margin-top:12px;height:44px;padding:0 18px;border-radius:22px;background:#c4302b;color:#fff;font-weight:700;text-decoration:none}
+.qz{display:grid;gap:10px;margin-top:10px}.qz label{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:17px}
+.qz input,.my input{height:44px;border:1.5px solid var(--line);border-radius:10px;padding:0 12px;font-size:17px;min-width:0}
+.qz input{width:9em}.my{display:grid;gap:8px;margin-top:10px}.my .row2{display:flex;align-items:center;gap:8px}.my .row2 input{flex:1}
+.result{font-size:20px;font-weight:800;color:var(--navy);margin-top:12px;line-height:1.5}
+.links{display:flex;flex-wrap:wrap;gap:10px}.links a{display:inline-flex;align-items:center;height:44px;padding:0 16px;border-radius:22px;background:#1f3442;color:#fff;font-weight:700;text-decoration:none}
+.links a.c{background:var(--coral)}.links a.g{background:transparent;color:var(--navy);border:1.5px solid var(--line)}
+html[data-lang=zh] .de{font-style:normal}
+</style>
+<script>/* Vercel Web Analytics */if(/vercel\.app$/.test(location.hostname)){window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};var s=document.createElement("script");s.defer=true;s.src="/_vercel/insights/script.js";document.head.appendChild(s)}</script>
+</head>
+<body>
+<header class="hero"><div class="in">
+<div class="brand"><a href="../../" style="color:inherit;text-decoration:none">차곡차곡 한국어 노트 · Tutor YS</a></div>
+<h1>🎬 명대사로 배우는 -아/어도</h1>
+<p><span class="de" id="hsub"></span></p>
+<label class="langsel">🌐 <select id="lang" aria-label="Language · 언어"></select></label>
+</div></header>
+<main id="m"></main>
+<script src="../../app/subscribe.js"></script>
+<script>
+{
+/* ▼ 공식 영상: tvN DRAMA 〈사랑의 불시착〉 EP.11 클립 · 대사는 1분 40초(100초)부터 */
+const VIDEO='https://www.youtube.com/watch?v=Sevltx9R2Nw&t=100s';
+const EMBED='https://www.youtube-nocookie.com/embed/Sevltx9R2Nw?rel=0&start=100';
+const BLOG='';  /* 블로그 글 주소 (올린 뒤 넣기) */
+const TT={"de": {"sub": "-아/어도 mit einem berühmten Drama-Zitat lernen", "s1": "Das Zitat des Tages", "q1": "„Dann trag nur die guten Menschen im Herzen. Nur so kann man gut essen und gut leben.“", "q2": "„Auch wenn er nicht bei mir ist?“", "q3": "„Ja. Auch wenn er nicht bei dir ist.“", "video": "Offizielles Video ansehen (tvN, YouTube)", "s2": "Bilde die -아/어도-Formen", "q_ins": "Bilde selbst die -아/어도-Form.", "check": "Prüfen", "right": "Richtig!", "h_eo": "anderer Vokal → -어도", "h_a": "Stamm mit ㅏ/ㅗ → -아도 (보+아도 → 봐도)", "h_eu": "ㅡ fällt weg: 바쁘 + 아도 → 바빠도", "s3": "Die versteckte Bedeutung", "mean": "Se-ri fragt „곁에 없어도?“ mit steigender Stimme – „Auch wenn du nicht da bist?“. Jeong-hyeok antwortet mit denselben Worten: „Ja, auch wenn ich nicht da bin.“ Denn er weiß: Bald muss er zurück nach Nordkorea. -아/어도 heißt: Die Bedingung ändert nichts – die guten Menschen bleiben im Herzen.", "style": "„사시오“ ist eine alte, sehr höfliche Befehlsform. Jeong-hyeok spricht so – das klingt im Süden altmodisch und ist Teil seines Charmes.", "s4": "Noch eine Bedeutung: -아/어도 되다", "b_tr": "„… deshalb darf man auch mal Fehler machen …“", "b_ex": "-아/어도 되다 = „dürfen“. Wörtlich: „Auch wenn du einen Fehler machst, ist es okay.“ Einfach: 실수해도 돼요. = Du darfst Fehler machen.", "s5": "Dein eigenes Kultzitat", "m_ins": "Schreib eine Bedingung mit -아/어도 und dann, was trotzdem gilt.", "e_empty": "Bitte fülle beide Felder aus.", "e_do": "Das erste Feld soll mit -아/어도 enden (z. B. 비가 와도).", "ok": "Ein tolles Zitat! 🎬", "ai_wait": "KI-Tutor YS liest …", "s6": "Weiter geht’s", "practice": "-아/어도: 8 Sätze üben", "wb": "Arbeitsblatt (PDF)", "blog": "Blogartikel lesen"}, "en": {"sub": "Learn -아/어도 with a famous drama line", "s1": "Today’s line", "q1": "“Then keep only the good people in your heart. That’s how you get to eat well and live well.”", "q2": "“Even if he’s not by my side?”", "q3": "“Yes. Even if he’s not by your side.”", "video": "Watch the official clip (tvN, YouTube)", "s2": "Make the -아/어도 forms", "q_ins": "Make the -아/어도 form yourself.", "check": "Check", "right": "Correct!", "h_eo": "other vowels → -어도", "h_a": "stem with ㅏ/ㅗ → -아도 (보+아도 → 봐도)", "h_eu": "ㅡ drops: 바쁘 + 아도 → 바빠도", "s3": "The hidden meaning", "mean": "Se-ri asks “곁에 없어도?” with a rising voice – “Even if you’re not here?”. Jeong-hyeok answers with the very same words: “Yes, even if I’m not here.” He knows he must soon go back to North Korea. -아/어도 means the condition changes nothing – the good people stay in your heart.", "style": "“사시오” is an old, very polite command form. Jeong-hyeok talks like this – it sounds old-fashioned in the South and is part of his charm.", "s4": "One more meaning: -아/어도 되다", "b_tr": "“… so it’s okay to make a few mistakes …”", "b_ex": "-아/어도 되다 = “may / it’s okay to”. Literally: “Even if you make a mistake, it’s okay.” Simple: 실수해도 돼요. = You can make mistakes.", "s5": "Make your own famous line", "m_ins": "Write a condition with -아/어도, then what is still true.", "e_empty": "Please fill in both boxes.", "e_do": "The first box should end in -아/어도 (e.g. 비가 와도).", "ok": "A great line! 🎬", "ai_wait": "AI Tutor YS is reading …", "s6": "Next steps", "practice": "-아/어도: practise 8 sentences", "wb": "Worksheet (PDF)", "blog": "Read the blog post"}, "uz": {"sub": "Mashhur drama iborasi bilan -아/어도 ni o‘rganing", "s1": "Bugungi ibora", "q1": "“Unda yuragingda faqat yaxshi odamlarni saqla. Shundagina yaxshi yeb, yaxshi yashaysan.”", "q2": "“U yonimda bo‘lmasa ham-mi?”", "q3": "“Ha. Yoningda bo‘lmasa ham.”", "video": "Rasmiy videoni ko‘rish (tvN, YouTube)", "s2": "-아/어도 shaklini yasang", "q_ins": "-아/어도 shaklini o‘zingiz yasang.", "check": "Tekshirish", "right": "To‘g‘ri!", "h_eo": "boshqa unli → -어도", "h_a": "ㅏ/ㅗ li o‘zak → -아도 (보+아도 → 봐도)", "h_eu": "ㅡ tushib qoladi: 바쁘 + 아도 → 바빠도", "s3": "Yashirin ma’no", "mean": "Seri ko‘tarilgan ohangda “곁에 없어도?” deb so‘raydi – “Sen yonimda bo‘lmasang ham-mi?”. Jonhyok xuddi shu so‘zlar bilan javob beradi: “Ha, yoningda bo‘lmasam ham.” U tez orada Shimoliy Koreyaga qaytishini biladi. -아/어도 – shart hech narsani o‘zgartirmaydi: yaxshi odamlar yurakda qoladi.", "style": "“사시오” – eski, juda hurmatli buyruq shakli. Jonhyok shunday gapiradi – Janubda bu eskicha eshitiladi va uning jozibasining bir qismi.", "s4": "Yana bir ma’no: -아/어도 되다", "b_tr": "“… shuning uchun biroz xato qilsa ham bo‘ladi …”", "b_ex": "-아/어도 되다 = “… qilsa bo‘ladi”. So‘zma-so‘z: “Xato qilsang ham, mayli.” Oddiy: 실수해도 돼요. = Xato qilsangiz bo‘ladi.", "s5": "O‘z mashhur iborangizni yarating", "m_ins": "-아/어도 bilan shart yozing, keyin baribir nima to‘g‘riligini yozing.", "e_empty": "Ikkala katakni to‘ldiring.", "e_do": "Birinchi katak -아/어도 bilan tugasin (masalan: 비가 와도).", "ok": "Ajoyib ibora! 🎬", "ai_wait": "AI tutor YS o‘qiyapti …", "s6": "Keyingi qadam", "practice": "-아/어도: 8 ta gapni mashq qilish", "wb": "Ish varag‘i (PDF)", "blog": "Blog maqolasini o‘qish"}, "ru": {"sub": "Учим -아/어도 по знаменитой фразе из дорамы", "s1": "Фраза дня", "q1": "«Тогда храни в сердце только хороших людей. Только так можно хорошо есть и хорошо жить.»", "q2": "«Даже если его не будет рядом?»", "q3": "«Да. Даже если его не будет рядом.»", "video": "Смотреть официальное видео (tvN, YouTube)", "s2": "Образуй формы -아/어도", "q_ins": "Образуй форму -아/어도 сам(а).", "check": "Проверить", "right": "Верно!", "h_eo": "другие гласные → -어도", "h_a": "основа с ㅏ/ㅗ → -아도 (보+아도 → 봐도)", "h_eu": "ㅡ выпадает: 바쁘 + 아도 → 바빠도", "s3": "Скрытый смысл", "mean": "Сери спрашивает «곁에 없어도?» с повышением тона – «Даже если тебя не будет рядом?». Чон Хёк отвечает теми же словами: «Да, даже если меня не будет рядом». Он знает, что скоро должен вернуться в Северную Корею. -아/어도 значит: условие ничего не меняет – хорошие люди остаются в сердце.", "style": "«사시오» – старая, очень вежливая форма повеления. Так говорит Чон Хёк – на Юге это звучит старомодно, и в этом его обаяние.", "s4": "Ещё одно значение: -아/어도 되다", "b_tr": "«… поэтому можно и ошибиться …»", "b_ex": "-아/어도 되다 = «можно». Дословно: «Даже если ошибёшься – ничего». Просто: 실수해도 돼요. = Можно ошибаться.", "s5": "Придумай свою знаменитую фразу", "m_ins": "Напиши условие с -아/어도, а потом – что всё равно верно.", "e_empty": "Заполни оба поля.", "e_do": "Первое поле должно заканчиваться на -아/어도 (например: 비가 와도).", "ok": "Отличная фраза! 🎬", "ai_wait": "AI-тьютор YS читает …", "s6": "Дальше", "practice": "-아/어도: потренировать 8 предложений", "wb": "Рабочий лист (PDF)", "blog": "Читать статью в блоге"}, "vi": {"sub": "Học -아/어도 qua câu thoại nổi tiếng", "s1": "Câu thoại hôm nay", "q1": "“Vậy thì chỉ giữ người tốt trong tim thôi. Có vậy mới ăn ngon sống tốt được.”", "q2": "“Dù người đó không ở bên cạnh?”", "q3": "“Ừ. Dù không ở bên cạnh.”", "video": "Xem video chính thức (tvN, YouTube)", "s2": "Tạo dạng -아/어도", "q_ins": "Hãy tự tạo dạng -아/어도.", "check": "Kiểm tra", "right": "Đúng rồi!", "h_eo": "nguyên âm khác → -어도", "h_a": "gốc có ㅏ/ㅗ → -아도 (보+아도 → 봐도)", "h_eu": "bỏ ㅡ: 바쁘 + 아도 → 바빠도", "s3": "Ý nghĩa ẩn", "mean": "Se-ri hỏi “곁에 없어도?” với giọng lên cao – “Dù anh không ở bên cạnh?”. Jeong-hyeok trả lời bằng đúng những từ đó: “Ừ, dù không ở bên cạnh.” Anh biết mình sắp phải trở về Bắc Triều Tiên. -아/어도 nghĩa là điều kiện không thay đổi gì cả – người tốt vẫn ở trong tim.", "style": "“사시오” là dạng mệnh lệnh cổ, rất lịch sự. Jeong-hyeok nói như vậy – ở miền Nam nghe hơi cổ và đó là một phần sức hút của anh.", "s4": "Thêm một nghĩa: -아/어도 되다", "b_tr": "“… nên mắc lỗi một chút cũng được …”", "b_ex": "-아/어도 되다 = “được phép”. Nghĩa đen: “Dù mắc lỗi cũng không sao.” Đơn giản: 실수해도 돼요. = Bạn được phép mắc lỗi.", "s5": "Tạo câu thoại của riêng bạn", "m_ins": "Viết một điều kiện với -아/어도, rồi viết điều vẫn đúng.", "e_empty": "Hãy điền cả hai ô.", "e_do": "Ô đầu tiên nên kết thúc bằng -아/어도 (ví dụ: 비가 와도).", "ok": "Câu thoại tuyệt vời! 🎬", "ai_wait": "Gia sư AI YS đang đọc …", "s6": "Bước tiếp theo", "practice": "-아/어도: luyện 8 câu", "wb": "Bài tập (PDF)", "blog": "Đọc bài blog"}, "zh": {"sub": "跟着经典台词学 -아/어도", "s1": "今日台词", "q1": "“那就只把好人放在心里吧。这样才能吃得好、过得好。”", "q2": "“即使那个人不在身边？”", "q3": "“嗯。即使不在身边。”", "video": "观看官方视频（tvN，YouTube）", "s2": "写出 -아/어도 形式", "q_ins": "自己写出 -아/어도 形式。", "check": "检查", "right": "正确！", "h_eo": "其他元音 → -어도", "h_a": "词干是 ㅏ/ㅗ → -아도（보+아도 → 봐도）", "h_eu": "ㅡ 脱落：바쁘 + 아도 → 바빠도", "s3": "隐藏的含义", "mean": "世理用上扬的语调问“곁에 없어도?”——“即使你不在身边？”。正赫用同样的话回答：“嗯，即使不在身边。”他知道自己很快就要回北韩。-아/어도 表示条件改变不了什么——好人会一直留在心里。", "style": "“사시오”是一种古老而非常礼貌的命令形。正赫就是这样说话的——在南韩听起来有点老派，这也是他的魅力之一。", "s4": "另一个意思：-아/어도 되다", "b_tr": "“……所以犯点错也没关系……”", "b_ex": "-아/어도 되다 = “可以……”。直译：“即使犯错也没关系。”简单说：실수해도 돼요。= 可以犯错。", "s5": "写出你自己的名台词", "m_ins": "先用 -아/어도 写一个条件，再写依然成立的事。", "e_empty": "请把两个空都填上。", "e_do": "第一个空要以 -아/어도 结尾（例：비가 와도）。", "ok": "很棒的台词！🎬", "ai_wait": "AI 老师 YS 正在看……", "s6": "下一步", "practice": "-아/어도：练习8个句子", "wb": "练习册（PDF）", "blog": "阅读博客文章"}, "ky": {"sub": "Атактуу драма сөзү менен -아/어도 үйрөнүү", "s1": "Бүгүнкү сөз", "q1": "«Анда жүрөгүңдө жакшы адамдарды гана сакта. Ошондо гана жакшы жеп, жакшы жашайсың.»", "q2": "«Ал жанымда болбосо да бы?»", "q3": "«Ооба. Жаныңда болбосо да.»", "video": "Расмий видеону көрүү (tvN, YouTube)", "s2": "-아/어도 формасын жасаңыз", "q_ins": "-아/어도 формасын өзүңүз жасаңыз.", "check": "Текшерүү", "right": "Туура!", "h_eo": "башка үндүү → -어도", "h_a": "ㅏ/ㅗ уңгу → -아도 (보+아도 → 봐도)", "h_eu": "ㅡ түшүп калат: 바쁘 + 아도 → 바빠도", "s3": "Жашыруун маани", "mean": "Сери көтөрүңкү үн менен «곁에 없어도?» деп сурайт – «Сен жанымда болбосоң да бы?». Чон Хёк ошол эле сөздөр менен жооп берет: «Ооба, жаныңда болбосом да». Ал жакында Түндүк Кореяга кайтышы керектигин билет. -아/어도 – шарт эч нерсени өзгөртпөйт: жакшы адамдар жүрөктө калат.", "style": "«사시오» – эски, абдан сылык буйрук формасы. Чон Хёк ушундай сүйлөйт – Түштүктө бул эскичераак угулат жана анын сүйкүмдүүлүгүнүн бир бөлүгү.", "s4": "Дагы бир маани: -아/어도 되다", "b_tr": "«… ошондуктан бир аз ката кетирсе да болот …»", "b_ex": "-아/어도 되다 = «… болот / уруксат». Түз которгондо: «Ката кетирсең да, эч нерсе эмес.» Жөнөкөй: 실수해도 돼요. = Ката кетирсеңиз болот.", "s5": "Өз атактуу сөзүңүздү түзүңүз", "m_ins": "-아/어도 менен шарт жазып, андан кийин баары бир эмне туура экенин жазыңыз.", "e_empty": "Эки кутучаны тең толтуруңуз.", "e_do": "Биринчи кутуча -아/어도 менен бүтсүн (мисалы: 비가 와도).", "ok": "Сонун сөз! 🎬", "ai_wait": "AI тьютор YS окуп жатат …", "s6": "Кийинки кадам", "practice": "-아/어도: 8 сүйлөмдү машыгуу", "wb": "Иш баракчасы (PDF)", "blog": "Блогдогу макаланы окуу"}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+fetch('../../app/ui.json').then(r=>r.json()).then(UI=>{
+  const LANGS=UI.langs;
+  let L=(()=>{const h=location.hash.slice(1);if(LANGS.includes(h))return h;try{const s=localStorage.getItem('ys-lang');if(LANGS.includes(s))return s}catch(e){}const n=(navigator.language||'').slice(0,2);return LANGS.includes(n)?n:'de'})();
+  const t=k=>TT[L][k], st={q:['','',''],qr:null,my:['',''],mr:null,busy:false};
+  let ai=null;
+  fetch('/api/ai').then(r=>r.ok?r.json():null).then(j=>{if(j&&j.ok)ai=true}).catch(()=>{});
+  const sel=document.getElementById('lang');
+  sel.innerHTML=LANGS.map(l=>`<option value="${l}">${esc(UI.t[l]._name)}</option>`).join('');
+  sel.addEventListener('change',e=>{L=e.target.value;try{localStorage.setItem('ys-lang',L)}catch(x){};history.replaceState(null,'','#'+L);draw()});
+  const ANS=[['없다','없어도','h_eo'],['보다','봐도','h_a'],['바쁘다','바빠도','h_eu']];
+  function draw(){
+    sel.value=L;document.documentElement.setAttribute('data-lang',L);
+    document.getElementById('hsub').textContent=t('sub');
+    const qr=st.qr;
+    document.getElementById('m').innerHTML=`
+<div class="card"><h3 class="title">💬 오늘의 명대사 · ${esc(t('s1'))}</h3>
+ <div class="dlg">
+ <p class="quote" style="margin:0"><span class="who">정혁</span>그럼 좋은 사람만 가슴에 품고 사시오.<br><span class="who"></span>그래야 잘 먹고 잘 살 수 있으니까.</p>
+ <p class="de">${esc(t('q1'))}</p>
+ <p class="quote" style="margin:0"><span class="who">세리</span>곁에 <b>없어도</b>?</p>
+ <p class="de">${esc(t('q2'))}</p>
+ <p class="quote" style="margin:0"><span class="who">정혁</span>응. 곁에 <b>없어도</b>.</p>
+ <p class="de">${esc(t('q3'))}</p></div>
+ <div class="vwrap"><iframe src="${EMBED}" title="사랑의 불시착 11회 (tvN DRAMA)" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+ <p class="src">드라마 〈사랑의 불시착〉 11회 (tvN, 2020) · 리정혁(현빈) · 윤세리(손예진) · Drama “Crash Landing on You” · 영상: tvN DRAMA 공식 채널 · 1:40~</p>
+ <a class="vbtn" href="${VIDEO}" target="_blank" rel="noopener">▶ 공식 영상 보기 · ${esc(t('video'))}</a></div>
+
+<div class="card"><h3 class="title">🔍 -아/어도 만들기 · ${esc(t('s2'))}</h3>
+ <p class="tip">-아/어도 형태를 직접 만들어 보세요. · ${esc(t('q_ins'))}</p>
+ <div class="qz">${ANS.map((a,i)=>`<label>${a[0]} → <input id="q${i}" value="${esc(st.q[i])}" autocomplete="off" aria-label="${a[0]}"> ${qr?(qr[i]?'✅':'❌ <span class="tip">'+esc(t(a[2]))+'</span>'):''}</label>`).join('')}</div>
+ <div class="row" style="margin-top:10px"><button class="btn" id="qchk">확인 · ${esc(t('check'))}</button></div>
+ ${qr&&qr.every(Boolean)?`<div class="fb ok">정답! 🎉 ${esc(t('right'))}<span class="de">없다 → 없어도 · 보다 → 봐도 · 바쁘다 → 바빠도</span></div>`:''}</div>
+
+<div class="card"><h3 class="title">💡 숨은 뜻 · ${esc(t('s3'))}</h3>
+ <p>세리는 끝을 올려서 “곁에 없어도?” 하고 물어요. 정혁은 같은 말로 “응. 곁에 없어도.” 하고 대답해요. 곧 북으로 돌아가야 한다는 걸 알기 때문이에요. -아/어도는 ‘그 조건이 있어도 뒤의 마음은 바뀌지 않는다’는 뜻이에요.</p>
+ <p class="de">${esc(t('mean'))}</p>
+ <p class="tip">‘사시오’는 옛날식의 아주 정중한 명령 말투예요. 정혁의 말투라 남한 사람에게는 옛날 말처럼 들려요. · ${esc(t('style'))}</p></div>
+
+<div class="card"><h3 class="title">➕ 한 걸음 더 · ${esc(t('s4'))}</h3>
+ <p class="quote" style="font-size:21px">…그래서 실수 좀 <b>해도</b> 되는 건데…</p>
+ <p class="de">${esc(t('b_tr'))}</p>
+ <p>-아/어도 되다 = ‘~해도 괜찮다’. 쉽게: <b>실수해도 돼요.</b></p>
+ <p class="de">${esc(t('b_ex'))}</p>
+ <p class="src">〈괜찮아, 사랑이야〉 (SBS, 2014)</p></div>
+
+<div class="card"><h3 class="title">✍️ 나만의 명대사 만들기 · ${esc(t('s5'))}</h3>
+ <p class="tip">-아/어도로 조건을 쓰고, 그래도 바뀌지 않는 마음을 써 보세요. · ${esc(t('m_ins'))}</p>
+ <div class="my"><div class="row2"><input id="m0" placeholder="예: 곁에 없어도 / 비가 와도" value="${esc(st.my[0])}" autocomplete="off" aria-label="1">,</div>
+ <div class="row2"><input id="m1" placeholder="예: 항상 생각할게요" value="${esc(st.my[1])}" autocomplete="off" aria-label="2">.</div></div>
+ <div class="row" style="margin-top:10px"><button class="btn coral" id="mchk" ${st.busy?'disabled':''}>${st.busy?esc(t('ai_wait')):'완성하기 · '+esc(t('check'))}</button></div>
+ ${st.mr?st.mr:''}</div>
+
+<div class="card"><h3 class="title">👣 다음 단계 · ${esc(t('s6'))}</h3>
+ <div class="links"><a class="c" href="../#${L}">✏️ ${esc(t('practice'))}</a><a href="../workbook-${L}.pdf" target="_blank" rel="noopener">📄 ${esc(t('wb'))}</a>${BLOG?`<a class="g" href="${BLOG}" target="_blank" rel="noopener">📖 ${esc(t('blog'))}</a>`:''}<a class="g" href="https://blog.naver.com/kr-tutor-ys/224518848626" target="_blank" rel="noopener">📖 -아/어도 ${esc(UI.t[L].hub_blog||'Blog')}</a></div></div>
+<div id="ml-sub"></div>`;
+    document.getElementById('qchk').onclick=()=>{st.q=ANS.map((a,i)=>document.getElementById('q'+i).value.trim());st.qr=ANS.map((a,i)=>st.q[i].replace(/\s/g,'')===a[1]);draw()};
+    document.getElementById('mchk').onclick=checkMy;
+    if(window.YSsub)YSsub.mount(document.getElementById('ml-sub'));
+  }
+  function fb(cls,ko,tr){return `<div class="fb ${cls}">${ko}<span class="de">${esc(tr)}</span></div>`}
+  async function checkMy(){
+    st.my=[0,1].map(i=>document.getElementById('m'+i).value.trim().replace(/[,.?!]$/,''));
+    if(st.my.some(x=>!x)){st.mr=fb('retry','두 칸을 모두 채워 주세요.',t('e_empty'));return draw()}
+    if(!/도$/.test(st.my[0])||/에도$/.test(st.my[0])){st.mr=fb('retry','첫 칸은 ‘-아/어도’로 끝나게 써 주세요. (예: 비가 와도)',t('e_do'));return draw()}
+    const line=st.my[0]+', '+st.my[1]+'.';
+    const show=`<p class="result">🎬 ${esc(line)}</p>`;
+    if(!ai){st.mr=show+fb('ok','멋진 명대사예요! 🎬',t('ok'));return draw()}
+    st.busy=true;st.mr=show;draw();
+    try{
+      const prompt=`당신은 한국어 튜터 YS입니다. 초급 학습자(모국어: ${UI.t[L]._langko||L})가 드라마 〈사랑의 불시착〉 명대사 "곁에 없어도?" / "응. 곁에 없어도."를 따라 -아/어도 문장을 만들었습니다: "${line}"
+점검: ① 앞부분이 -아/어도 형태로 맞는지(ㅡ 탈락, ㅗ/ㅏ+아 → ㅘ/ㅏ, 하다 → 해도 등) ② '조건이 있어도 뒤의 생각·행동이 바뀌지 않는다'는 의미로 자연스러운지. 칭찬을 먼저 하고 아주 짧게.
+JSON만 출력: {"ok":true/false,"ko":"쉬운 한국어 피드백 1~2문장","tr":"같은 내용을 학습자 모국어로","fixed":"고친 문장(고칠 것 없으면 원문)"}`;
+      const r=await fetch('/api/ai',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({messages:[{role:'user',content:prompt}]})});
+      const {text}=await r.json();const j=JSON.parse((String(text).match(/\{[\s\S]*\}/)||[text])[0]);
+      st.mr=show+fb(j.ok?'ok':'almost','🤖 AI 튜터 YS: '+esc(j.ko||''),j.tr||'')+(j.fixed&&j.fixed.replace(/\s/g,'')!==line.replace(/\s/g,'')?`<p class="tip">✏️ ${esc(j.fixed)}</p>`:'');
+    }catch(e){st.mr=show+fb('ok','멋진 명대사예요! 🎬',t('ok'))}
+    st.busy=false;draw();
+  }
+  window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(LANGS.includes(h)){L=h;draw()}});
+  draw();
+});
+}
+</script>
+</body>
+</html>
