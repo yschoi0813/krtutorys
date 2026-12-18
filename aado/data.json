@@ -40,7 +40,8 @@
   "s3_rule_ko": "(-아/어도: 앞의 조건이 있어도 뒤의 생각·행동이 바뀌지 않거나, 예상과 다른 내용이 와야 자연스러움)",
   "s3_bad_example": "오늘 피곤해도 저는 일찍 자고 싶어요",
   "selfcheck_form_ko": "모음에 맞게 -아도 / -어도 / -해도를 쓸 수 있다",
-  "culture_label": "한국문화 읽기 · 한강 치맥"
+  "culture_label": "한국문화 읽기 · 한강 치맥",
+  "workbook_pdf": true
  },
  "grammar": {
   "meaning": {
