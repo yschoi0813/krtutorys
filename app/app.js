@@ -149,6 +149,7 @@ function doneView(){
   <div class="card"><h3 class="title" style="font-size:20px">스스로 점검 · ${esc(T('selfcheck'))}</h3><ul class="check">
   <li>□ ${esc(D.meta.selfcheck_form_ko||'받침에 맞게 '+G+' 형태를 쓸 수 있다')}</li><li>□ 두 문장을 한 문장으로 이을 수 있다</li><li>□ 단어 카드로 언제·어디·얼마나를 더할 수 있다</li><li>□ ${esc(PART)} 뒤에 나의 생각을 쓸 수 있다</li></ul></div>
   ${fbCard()}
+  <div id="ml-sub"></div>
   <div class="card"><h3 class="title" style="font-size:20px">이어서 읽기 · ${esc(T('further'))}</h3>
   <p>${/^https:/.test(D.meta.links.grammar_post||'')?`<a href="${esc(D.meta.links.grammar_post)}" target="_blank" rel="noopener">${esc(D.meta.blog_label||('블로그 문법 글: '+G))}</a><br>`:''}
   ${/^https:/.test(D.meta.links.culture_post||'')?`<a href="${esc(D.meta.links.culture_post)}" target="_blank" rel="noopener">${esc(D.meta.culture_label||'한국문화 읽기')}</a>`:''}</p>
@@ -219,6 +220,7 @@ function render(){
   requestAnimationFrame(indent3);
   const v=st.view, app=document.getElementById('app');
   app.innerHTML=v===0?vocabView():v<=S.length?sentView(v-1):doneView();
+  if(window.YSsub)YSsub.mount(document.getElementById('ml-sub'));
   save();
 }
 
