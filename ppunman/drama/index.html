@@ -71,7 +71,7 @@ fetch('../../app/ui.json').then(r=>r.json()).then(UI=>{
  ${st.play?`<div class="vwrap" id="vbox"><div id="ytp"></div></div>`:`<button class="vwrap cover" id="vplay" style="background-image:url(cover.jpg)" aria-label="▶ Play"><span class="ov"><span class="qt">“우리뿐 아니라”</span><span class="pl">▶</span><span class="lb">드라마 한 장면 보기 · ${esc(t('video'))}</span></span></button>`}
  <p class="src">드라마 〈엄마친구아들〉 14화 (tvN, 2024) · 최승효(정해인)·배석류(정소민) · Drama “Love Next Door” · 8:52~</p>
  <p class="src" style="font-size:12px;margin-top:2px">(해외에서 재생이 안 될 시, 공식 영상으로 재생됩니다 · ${esc(t('fbnote'))})</p>
- ${FB?`<p class="src" style="font-size:12px">🌍 <a href="https://www.youtube.com/watch?v=${FB}&t=${FB_START}s" target="_blank" rel="noopener">Netflix 공식 클립 · Netflix official clip (EN SUB)</a></p>`:''}
+ ${FB?`<p class="src" style="font-size:12px">🌍 <a href="https://www.youtube.com/watch?v=${FB}&t=${FB_START}s" target="_blank" rel="noopener">해외 시청용 Netflix 공식 클립 · For viewers outside Korea (EN SUB)</a></p>`:''}
  <div style="display:flex;flex-wrap:wrap;gap:8px"><a class="vbtn" href="${VIDEO}" target="_blank" rel="noopener">▶ 드라마 한 장면 보기 · ${esc(t('video'))}</a>${BLOG?`<a class="vbtn" style="background:#03c75a" href="${BLOG}" target="_blank" rel="noopener">📖 블로그 글 보기 · ${esc(t('blog'))}</a>`:''}</div></div>
 
 <div class="card"><h3 class="title">🔍 -(으)ㄹ 뿐만 아니라 만들기 · ${esc(t('s2'))}</h3>
