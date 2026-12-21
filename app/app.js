@@ -37,7 +37,7 @@ let st={view:0,vi:0,res:{},inp:{},att:{}};
 try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.res)st=Object.assign(st,s)}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const norm=s=>String(s||'').trim().replace(/\s+/g,' ').replace(/[.!?。]+$/,'').replace(/므로,/g,'므로');
-const tight=s=>norm(s).replace(/[\s,]/g,'');
+const tight=s=>norm(s).replace(/[\s,‘’'"“”]/g,'');
 const views=['어휘',...S.map((_,i)=>String(i+1)),'결과'];
 const fbBox=(lv,ko,de)=>`<div class="fb ${lv}" role="status">${esc(ko)}${de?`<span class="de">${esc(de)}</span>`:''}</div>`;
 const ruleFb=r=>[R[r].ko,T('r.'+r)];

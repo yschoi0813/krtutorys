@@ -1,0 +1,1565 @@
+{
+ "meta": {
+  "title": "-(으)로 인해 워크북 · 초급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "초급 · TOPIK 2~3급",
+   "cefr": "A2~B1"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-21",
+  "links": {
+   "grammar_post": "https://blog.naver.com/kr-tutor-ys/224515431741",
+   "culture_post": "https://blog.naver.com/kr-tutor-ys/224515423549"
+  },
+  "slug": "euroinhae",
+  "grammar": "-(으)로 인해",
+  "title_ko": "-(으)로 인해 연습",
+  "level_ko": "초급 · TOPIK 2~3급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "초급, TOPIK 2급, A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-euroinhae-basis-v1",
+  "workbook_pdf": true,
+  "quick": [
+   {
+    "label": "-(으)로 인해 vs -아/어서?",
+    "q": "-(으)로 인해와 -아/어서는 어떻게 달라요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: -(으)로 인해",
+  "part_ko": "앞부분",
+  "s3_title_ko": "-(으)로 인해 + 나의 이야기",
+  "s3_rule_ko": "(-(으)로 인해: 앞은 원인이 되는 명사, 뒤에는 그 원인 때문에 생긴 결과나 변화가 와야 자연스러움. 뒤에 명령형·청유형은 어색함. 해요체와 합니다체 모두 정답)",
+  "s3_bad_example": "큰 비로 인해 날씨가 정말 좋았어요",
+  "selfcheck_form_ko": "받침에 맞게 N-로 인해 / N-으로 인해를 쓸 수 있다",
+  "culture_label": "한국문화 읽기 #05 · 조선의 도서 대여점과 이야기꾼"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "어떤 일이나 변화가 생긴 원인을 격식 있게 말해요. 뉴스, 발표, 공지에서 자주 써요.",
+   "de": "„aufgrund … / durch …“ – nennt formell die Ursache eines Ereignisses (Nachrichten, Ansagen, Berichte)."
+  },
+  "rules": {
+   "v": {
+    "label": "받침 X + 로 인해",
+    "ko": "받침이 없으면 -로 인해를 써요. (사고 → 사고로 인해, 감기 → 감기로 인해)",
+    "de": "Ohne Schlusskonsonant: -로 인해 (사고 → 사고로 인해, 감기 → 감기로 인해)."
+   },
+   "r": {
+    "label": "ㄹ 받침 + 로 인해",
+    "ko": "ㄹ 받침 뒤에는 -으로가 아니라 -로 인해를 써요. (폭설 → 폭설로 인해, 발달 → 발달로 인해)",
+    "de": "Nach ㄹ: -로 인해, nicht -으로 인해 (폭설 → 폭설로 인해, 발달 → 발달로 인해)."
+   },
+   "c": {
+    "label": "받침 O + 으로 인해",
+    "ko": "ㄹ이 아닌 받침이 있으면 -으로 인해를 써요. (태풍 → 태풍으로 인해, 등장 → 등장으로 인해)",
+    "de": "Mit Schlusskonsonant (außer ㄹ): -으로 인해 (태풍 → 태풍으로 인해, 등장 → 등장으로 인해)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "(설|달|철|말|물|실)으로",
+   "ko": "ㄹ 받침 뒤에는 ‘-으로’가 아니라 ‘-로 인해’를 써요. (폭설 → 폭설로 인해)",
+   "de": "Nach ㄹ steht -로 인해, nicht -으로 인해 (폭설 → 폭설로 인해)."
+  },
+  {
+   "pattern": "(풍|장|승|검|진)로",
+   "ko": "ㄹ이 아닌 받침 뒤에는 ‘-으로 인해’를 써요. (태풍 → 태풍으로 인해)",
+   "de": "Nach einem Schlusskonsonanten (außer ㄹ) steht -으로 인해 (태풍 → 태풍으로 인해)."
+  },
+  {
+   "pattern": "(고|기|해|레|비)으로",
+   "ko": "받침이 없으면 ‘-로 인해’를 써요. (사고 → 사고로 인해, 감기 → 감기로 인해)",
+   "de": "Ohne Schlusskonsonant steht -로 인해 (사고 → 사고로 인해, 감기 → 감기로 인해)."
+  },
+  {
+   "pattern": "(이|가|을|를)( ?인해)?$",
+   "ko": "‘인해’ 앞에는 ‘-이/가’나 ‘-을/를’이 아니라 ‘-(으)로’가 와요. (태풍으로 인해)",
+   "de": "Vor 인해 steht -(으)로, nicht -이/가 oder -을/를 (태풍으로 인해)."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "사고",
+   "de": "Unfall",
+   "answer": "사고로 인해",
+   "accepted": [
+    "사고로 인해"
+   ],
+   "rule": "v",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "태풍",
+   "de": "Taifun",
+   "answer": "태풍으로 인해",
+   "rule": "c",
+   "accepted": [
+    "태풍으로 인해",
+    "태풍으로 인하여"
+   ],
+   "common_errors": [
+    {
+     "input": "태풍로 인해",
+     "rule": "c"
+    },
+    {
+     "input": "태풍이 인해",
+     "rule": "c"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "폭설",
+   "de": "starker Schneefall",
+   "answer": "폭설로 인해",
+   "rule": "r",
+   "accepted": [
+    "폭설로 인해",
+    "폭설로 인하여"
+   ],
+   "common_errors": [
+    {
+     "input": "폭설으로 인해",
+     "rule": "r"
+    },
+    {
+     "input": "폭설이 인해",
+     "rule": "r"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "교통사고",
+   "de": "Verkehrsunfall",
+   "answer": "교통사고로 인해",
+   "rule": "v",
+   "accepted": [
+    "교통사고로 인해",
+    "교통사고로 인하여"
+   ],
+   "common_errors": [
+    {
+     "input": "교통사고으로 인해",
+     "rule": "v"
+    },
+    {
+     "input": "교통사고가 인해",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "감기",
+   "de": "Erkältung",
+   "answer": "감기로 인해",
+   "rule": "v",
+   "accepted": [
+    "감기로 인해",
+    "감기로 인하여"
+   ],
+   "common_errors": [
+    {
+     "input": "감기으로 인해",
+     "rule": "v"
+    },
+    {
+     "input": "감기가 인해",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "오해",
+   "de": "Missverständnis",
+   "answer": "오해로 인해",
+   "rule": "v",
+   "accepted": [
+    "오해로 인해",
+    "오해로 인하여"
+   ],
+   "common_errors": [
+    {
+     "input": "오해으로 인해",
+     "rule": "v"
+    },
+    {
+     "input": "오해가 인해",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "등장",
+   "de": "Aufkommen, Erscheinen",
+   "answer": "등장으로 인해",
+   "rule": "c",
+   "accepted": [
+    "등장으로 인해",
+    "등장으로 인하여"
+   ],
+   "common_errors": [
+    {
+     "input": "등장로 인해",
+     "rule": "c"
+    },
+    {
+     "input": "등장이 인해",
+     "rule": "c"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "발달",
+   "de": "Entwicklung",
+   "answer": "발달로 인해",
+   "rule": "r",
+   "accepted": [
+    "발달로 인해",
+    "발달로 인하여"
+   ],
+   "common_errors": [
+    {
+     "input": "발달으로 인해",
+     "rule": "r"
+    },
+    {
+     "input": "발달이 인해",
+     "rule": "r"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "물가 상승",
+   "de": "Preisanstieg",
+   "answer": "물가 상승으로 인해",
+   "rule": "c",
+   "accepted": [
+    "물가 상승으로 인해",
+    "물가 상승으로 인하여"
+   ],
+   "common_errors": [
+    {
+     "input": "물가 상승로 인해",
+     "rule": "c"
+    },
+    {
+     "input": "물가 상승이 인해",
+     "rule": "c"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "점검",
+   "de": "Wartung, Überprüfung",
+   "answer": "점검으로 인해",
+   "rule": "c",
+   "accepted": [
+    "점검으로 인해",
+    "점검으로 인하여"
+   ],
+   "common_errors": [
+    {
+     "input": "점검로 인해",
+     "rule": "c"
+    },
+    {
+     "input": "점검을 인해",
+     "rule": "c"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "스트레스",
+   "de": "Stress",
+   "answer": "스트레스로 인해",
+   "rule": "v",
+   "accepted": [
+    "스트레스로 인해",
+    "스트레스로 인하여"
+   ],
+   "common_errors": [
+    {
+     "input": "스트레스으로 인해",
+     "rule": "v"
+    },
+    {
+     "input": "스트레스가 인해",
+     "rule": "v"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "B-S1",
+   "source": [
+    "큰 비가 왔어요.",
+    "행사가 취소되었어요."
+   ],
+   "de": "Es hat stark geregnet. + Die Veranstaltung wurde abgesagt.",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)로 인해 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "큰 비로 인해 행사가 취소되었어요.",
+    "accepted": [
+     "큰 비로 인해 행사가 취소되었어요."
+    ],
+    "target_form": "비로 인해",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "큰",
+      "비로",
+      "인해",
+      "행사가",
+      "취소되었어요."
+     ],
+     "distractors": [
+      "비으로",
+      "비가"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "비로 인해"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "어제"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "공원에서"
+     }
+    ],
+    "answer": "어제 큰 비로 인해 공원에서 행사가 취소되었어요.",
+    "accepted": [
+     "어제 큰 비로 인해 공원에서 행사가 취소되었어요.",
+     "어제 공원에서 큰 비로 인해 행사가 취소되었어요.",
+     "큰 비로 인해 어제 공원에서 행사가 취소되었어요.",
+     "어제 큰 비로 인해 공원 행사가 취소되었어요."
+    ],
+    "check": {
+     "must_contain": [
+      "어제",
+      "공원에서",
+      "비로 인해"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 원인 때문에 생긴 결과를 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was aufgrund dieser Ursache passiert."
+    },
+    "question": {
+     "ko": "큰 비로 인해 어떤 일이 생길 수 있어요?",
+     "de": "Was kann aufgrund von starkem Regen passieren?"
+    },
+    "frame": "큰 비로 인해 ______.",
+    "open_answer": true,
+    "samples": [
+     "큰 비로 인해 길이 많이 막혔어요.",
+     "큰 비로 인해 비행기가 늦게 출발했어요."
+    ],
+    "check": {
+     "must_start_with": "큰 비로 인해",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "폭설이 내렸어요.",
+    "버스가 늦게 왔어요."
+   ],
+   "de": "Es hat stark geschneit. + Der Bus kam spät.",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)로 인해 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "폭설로 인해 버스가 늦게 왔어요.",
+    "accepted": [
+     "폭설로 인해 버스가 늦게 왔어요."
+    ],
+    "target_form": "폭설로 인해",
+    "rule": "r",
+    "tiles": {
+     "tokens": [
+      "폭설로",
+      "인해",
+      "버스가",
+      "늦게",
+      "왔어요."
+     ],
+     "distractors": [
+      "폭설으로",
+      "폭설이"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "폭설로 인해"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "오늘 아침"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "출근길에"
+     }
+    ],
+    "answer": "오늘 아침 폭설로 인해 출근길에 버스가 늦게 왔어요.",
+    "accepted": [
+     "오늘 아침 폭설로 인해 출근길에 버스가 늦게 왔어요.",
+     "폭설로 인해 오늘 아침 출근길에 버스가 늦게 왔어요.",
+     "오늘 아침 출근길에 폭설로 인해 버스가 늦게 왔어요."
+    ],
+    "check": {
+     "must_contain": [
+      "오늘 아침",
+      "출근길에",
+      "폭설로 인해"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 원인 때문에 생긴 결과를 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was aufgrund dieser Ursache passiert."
+    },
+    "question": {
+     "ko": "폭설로 인해 학교나 회사가 쉬면 무엇을 하고 싶어요?",
+     "de": "Was möchtest du machen, wenn Schule oder Arbeit wegen starken Schneefalls ausfallen?"
+    },
+    "frame": "폭설로 인해 학교가 쉬면, ______.",
+    "open_answer": true,
+    "samples": [
+     "폭설로 인해 학교가 쉬면, 집에서 눈사람을 만들고 싶어요.",
+     "폭설로 인해 학교가 쉬면, 따뜻한 집에서 영화를 볼 거예요."
+    ],
+    "check": {
+     "must_start_with": "폭설로 인해 학교가 쉬면",
+     "sep": ",",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "교통사고가 났어요.",
+    "길이 많이 막혀요."
+   ],
+   "de": "Es gab einen Verkehrsunfall. + Es ist viel Stau.",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)로 인해 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "교통사고로 인해 길이 많이 막혀요.",
+    "accepted": [
+     "교통사고로 인해 길이 많이 막혀요."
+    ],
+    "target_form": "교통사고로 인해",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "교통사고로",
+      "인해",
+      "길이",
+      "많이",
+      "막혀요."
+     ],
+     "distractors": [
+      "교통사고으로",
+      "교통사고가"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "교통사고로 인해"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "지금"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "고속도로에서"
+     }
+    ],
+    "answer": "지금 고속도로에서 교통사고로 인해 길이 많이 막혀요.",
+    "accepted": [
+     "지금 고속도로에서 교통사고로 인해 길이 많이 막혀요.",
+     "지금 교통사고로 인해 고속도로에서 길이 많이 막혀요.",
+     "교통사고로 인해 지금 고속도로에서 길이 많이 막혀요.",
+     "고속도로에서 지금 교통사고로 인해 길이 많이 막혀요."
+    ],
+    "check": {
+     "must_contain": [
+      "지금",
+      "고속도로에서",
+      "교통사고로 인해"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 원인 때문에 생긴 결과를 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was aufgrund dieser Ursache passiert."
+    },
+    "question": {
+     "ko": "교통사고로 인해 길이 막히면 어떻게 해요?",
+     "de": "Was machst du, wenn es wegen eines Unfalls Stau gibt?"
+    },
+    "frame": "교통사고로 인해 길이 막히면, ______.",
+    "open_answer": true,
+    "samples": [
+     "교통사고로 인해 길이 막히면, 지하철을 타요.",
+     "교통사고로 인해 길이 막히면, 친구에게 늦는다고 연락해요."
+    ],
+    "check": {
+     "must_start_with": "교통사고로 인해 길이 막히면",
+     "sep": ",",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "감기에 걸렸어요.",
+    "수업에 못 갔어요."
+   ],
+   "de": "Ich war erkältet. + Ich konnte nicht zum Unterricht.",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)로 인해 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "감기로 인해 수업에 못 갔어요.",
+    "accepted": [
+     "감기로 인해 수업에 못 갔어요."
+    ],
+    "target_form": "감기로 인해",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "감기로",
+      "인해",
+      "수업에",
+      "못",
+      "갔어요."
+     ],
+     "distractors": [
+      "감기으로",
+      "감기가"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "감기로 인해"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "지난주에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "결국"
+     }
+    ],
+    "answer": "지난주에 감기로 인해 결국 수업에 못 갔어요.",
+    "accepted": [
+     "지난주에 감기로 인해 결국 수업에 못 갔어요.",
+     "저는 지난주에 감기로 인해 결국 수업에 못 갔어요.",
+     "감기로 인해 지난주에 결국 수업에 못 갔어요.",
+     "저는 감기로 인해 지난주에 결국 수업에 못 갔어요.",
+     "지난주에 감기로 인해 수업에 결국 못 갔어요.",
+     "저는 지난주에 감기로 인해 수업에 결국 못 갔어요."
+    ],
+    "check": {
+     "must_contain": [
+      "지난주에",
+      "결국",
+      "감기로 인해"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 원인 때문에 생긴 결과를 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was aufgrund dieser Ursache passiert."
+    },
+    "question": {
+     "ko": "스트레스로 인해 어떤 문제가 생길 수 있어요?",
+     "de": "Welche Probleme kann es aufgrund von Stress geben?"
+    },
+    "frame": "스트레스로 인해 ______.",
+    "open_answer": true,
+    "samples": [
+     "스트레스로 인해 잠을 잘 못 자요.",
+     "스트레스로 인해 머리가 자주 아파요."
+    ],
+    "check": {
+     "must_start_with": "스트레스로 인해",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "작은 오해가 있었어요.",
+    "친구와 싸웠어요."
+   ],
+   "de": "Es gab ein kleines Missverständnis. + Ich habe mich mit einem Freund gestritten.",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)로 인해 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "작은 오해로 인해 친구와 싸웠어요.",
+    "accepted": [
+     "작은 오해로 인해 친구와 싸웠어요."
+    ],
+    "target_form": "오해로 인해",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "작은",
+      "오해로",
+      "인해",
+      "친구와",
+      "싸웠어요."
+     ],
+     "distractors": [
+      "오해으로",
+      "오해가"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "오해로 인해"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "어제"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "카페에서"
+     }
+    ],
+    "answer": "어제 작은 오해로 인해 카페에서 친구와 싸웠어요.",
+    "accepted": [
+     "어제 작은 오해로 인해 카페에서 친구와 싸웠어요.",
+     "저는 어제 작은 오해로 인해 카페에서 친구와 싸웠어요.",
+     "어제 카페에서 작은 오해로 인해 친구와 싸웠어요.",
+     "저는 어제 카페에서 작은 오해로 인해 친구와 싸웠어요.",
+     "작은 오해로 인해 어제 카페에서 친구와 싸웠어요.",
+     "저는 작은 오해로 인해 어제 카페에서 친구와 싸웠어요."
+    ],
+    "check": {
+     "must_contain": [
+      "어제",
+      "카페에서",
+      "오해로 인해"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 원인 때문에 생긴 결과를 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was aufgrund dieser Ursache passiert."
+    },
+    "question": {
+     "ko": "작은 오해로 인해 친구와 싸우면 어떻게 해요?",
+     "de": "Was machst du, wenn du dich wegen eines kleinen Missverständnisses mit einem Freund streitest?"
+    },
+    "frame": "작은 오해로 인해 친구와 싸우면, ______.",
+    "open_answer": true,
+    "samples": [
+     "작은 오해로 인해 친구와 싸우면, 먼저 미안하다고 말해요.",
+     "작은 오해로 인해 친구와 싸우면, 만나서 이야기해요."
+    ],
+    "check": {
+     "must_start_with": "작은 오해로 인해 친구와 싸우면",
+     "sep": ",",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "물가가 많이 올랐어요.",
+    "사람들이 돈을 덜 써요."
+   ],
+   "de": "Die Preise sind stark gestiegen. + Die Leute geben weniger Geld aus.",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)로 인해 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "물가 상승으로 인해 사람들이 돈을 덜 써요.",
+    "accepted": [
+     "물가 상승으로 인해 사람들이 돈을 덜 써요."
+    ],
+    "target_form": "상승으로 인해",
+    "rule": "c",
+    "tiles": {
+     "tokens": [
+      "물가",
+      "상승으로",
+      "인해",
+      "사람들이",
+      "돈을",
+      "덜",
+      "써요."
+     ],
+     "distractors": [
+      "상승로",
+      "상승이"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "상승으로 인해"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "요즘"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "시장에서"
+     }
+    ],
+    "answer": "요즘 물가 상승으로 인해 사람들이 시장에서 돈을 덜 써요.",
+    "accepted": [
+     "요즘 물가 상승으로 인해 사람들이 시장에서 돈을 덜 써요.",
+     "요즘 물가 상승으로 인해 시장에서 사람들이 돈을 덜 써요.",
+     "물가 상승으로 인해 요즘 사람들이 시장에서 돈을 덜 써요.",
+     "물가 상승으로 인해 요즘 시장에서 사람들이 돈을 덜 써요."
+    ],
+    "check": {
+     "must_contain": [
+      "요즘",
+      "시장에서",
+      "상승으로 인해"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 원인 때문에 생긴 결과를 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was aufgrund dieser Ursache passiert."
+    },
+    "question": {
+     "ko": "물가 상승으로 인해 여러분의 생활은 어떻게 바뀌었어요?",
+     "de": "Wie hat sich dein Alltag aufgrund der Preissteigerungen verändert?"
+    },
+    "frame": "물가 상승으로 인해 ______.",
+    "open_answer": true,
+    "samples": [
+     "물가 상승으로 인해 외식을 덜 해요.",
+     "물가 상승으로 인해 집에서 요리를 더 자주 해요."
+    ],
+    "check": {
+     "must_start_with": "물가 상승으로 인해",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "라디오와 TV가 등장했어요.",
+    "전기수라는 직업이 사라졌어요."
+   ],
+   "de": "Radio und Fernsehen kamen auf. + Der Beruf Jeongisu verschwand.",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)로 인해 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "라디오와 TV의 등장으로 인해 전기수라는 직업이 사라졌어요.",
+    "accepted": [
+     "라디오와 TV의 등장으로 인해 전기수라는 직업이 사라졌어요."
+    ],
+    "target_form": "등장으로 인해",
+    "rule": "c",
+    "tiles": {
+     "tokens": [
+      "라디오와",
+      "TV의",
+      "등장으로",
+      "인해",
+      "전기수라는",
+      "직업이",
+      "사라졌어요."
+     ],
+     "distractors": [
+      "등장로",
+      "등장이"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "등장으로 인해"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "20세기에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "점점"
+     }
+    ],
+    "answer": "20세기에 라디오와 TV의 등장으로 인해 전기수라는 직업이 점점 사라졌어요.",
+    "accepted": [
+     "20세기에 라디오와 TV의 등장으로 인해 전기수라는 직업이 점점 사라졌어요.",
+     "라디오와 TV의 등장으로 인해 20세기에 전기수라는 직업이 점점 사라졌어요.",
+     "20세기에 라디오와 TV의 등장으로 인해 점점 전기수라는 직업이 사라졌어요."
+    ],
+    "check": {
+     "must_contain": [
+      "20세기에",
+      "점점",
+      "등장으로 인해"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 원인 때문에 생긴 결과를 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was aufgrund dieser Ursache passiert."
+    },
+    "question": {
+     "ko": "스마트폰의 등장으로 인해 무엇이 바뀌었어요?",
+     "de": "Was hat sich durch das Aufkommen des Smartphones verändert?"
+    },
+    "frame": "스마트폰의 등장으로 인해 ______.",
+    "open_answer": true,
+    "samples": [
+     "스마트폰의 등장으로 인해 사람들이 종이 지도를 잘 안 써요.",
+     "스마트폰의 등장으로 인해 어디에서나 영화를 볼 수 있어요."
+    ],
+    "check": {
+     "must_start_with": "스마트폰의 등장으로 인해",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "전기수: 조선 시대에는 사람들 앞에서 소설을 재미있게 읽어 주는 직업 ‘전기수’가 있었어요. 라디오와 TV의 등장으로 인해 이 직업은 사라졌어요.",
+     "de": "Jeongisu: In der Joseon-Zeit gab es den Beruf „전기수“ – Erzähler, die Romane lebendig vorlasen. Durch das Aufkommen von Radio und Fernsehen verschwand dieser Beruf."
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "시스템을 점검해요.",
+    "서비스가 중단됩니다."
+   ],
+   "de": "Das System wird gewartet. + Der Dienst wird unterbrochen.",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)로 인해 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "시스템 점검으로 인해 서비스가 중단됩니다.",
+    "accepted": [
+     "시스템 점검으로 인해 서비스가 중단됩니다."
+    ],
+    "target_form": "점검으로 인해",
+    "rule": "c",
+    "tiles": {
+     "tokens": [
+      "시스템",
+      "점검으로",
+      "인해",
+      "서비스가",
+      "중단됩니다."
+     ],
+     "distractors": [
+      "점검로",
+      "점검을"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "점검으로 인해"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "오늘 밤에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "잠시"
+     }
+    ],
+    "answer": "오늘 밤에 시스템 점검으로 인해 서비스가 잠시 중단됩니다.",
+    "accepted": [
+     "오늘 밤에 시스템 점검으로 인해 서비스가 잠시 중단됩니다.",
+     "시스템 점검으로 인해 오늘 밤에 서비스가 잠시 중단됩니다.",
+     "오늘 밤에 시스템 점검으로 인해 잠시 서비스가 중단됩니다."
+    ],
+    "check": {
+     "must_contain": [
+      "오늘 밤에",
+      "잠시",
+      "점검으로 인해"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 원인 때문에 생긴 결과를 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was aufgrund dieser Ursache passiert."
+    },
+    "question": {
+     "ko": "고객에게 공손하게 안내해 보세요. 날씨 문제로 인해 무엇이 바뀌었어요?",
+     "de": "Informiere Kunden höflich: Was hat sich wegen des Wetters geändert?"
+    },
+    "frame": "날씨 문제로 인해 ______.",
+    "open_answer": true,
+    "samples": [
+     "날씨 문제로 인해 배송이 하루 늦어질 예정입니다.",
+     "날씨 문제로 인해 행사 장소가 실내로 바뀌었습니다."
+    ],
+    "check": {
+     "must_start_with": "날씨 문제로 인해",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "비즈니스 팁: 공식 공지문에서는 ‘-(으)로 인하여’를 쓰면 더 정중해요. 명사를 꾸밀 때는 ‘-(으)로 인한 + N’을 써요. (점검으로 인한 불편을 드려 죄송합니다.)",
+     "de": "Business-Tipp: In offiziellen Mitteilungen klingt „-(으)로 인하여“ noch formeller. Vor einem Nomen steht „-(으)로 인한 + N“: 점검으로 인한 불편을 드려 죄송합니다. (Wir entschuldigen uns für die durch die Wartung entstandenen Unannehmlichkeiten.)"
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.v": "Ohne Schlusskonsonant: -로 인해 (사고 → 사고로 인해, 감기 → 감기로 인해).",
+   "r.r": "Nach ㄹ: -로 인해, nicht -으로 인해 (폭설 → 폭설로 인해, 발달 → 발달로 인해).",
+   "r.c": "Mit Schlusskonsonant (außer ㄹ): -으로 인해 (태풍 → 태풍으로 인해, 등장 → 등장으로 인해).",
+   "ce.0": "Nach ㄹ steht -로 인해, nicht -으로 인해 (폭설 → 폭설로 인해).",
+   "ce.1": "Nach einem Schlusskonsonanten (außer ㄹ) steht -으로 인해 (태풍 → 태풍으로 인해).",
+   "ce.2": "Ohne Schlusskonsonant steht -로 인해 (사고 → 사고로 인해, 감기 → 감기로 인해).",
+   "ce.3": "Vor 인해 steht -(으)로, nicht -이/가 oder -을/를 (태풍으로 인해).",
+   "v.B-V1": "Taifun",
+   "v.B-V2": "starker Schneefall",
+   "v.B-V3": "Verkehrsunfall",
+   "v.B-V4": "Erkältung",
+   "v.B-V5": "Missverständnis",
+   "v.B-V6": "Aufkommen, Erscheinen",
+   "v.B-V7": "Entwicklung",
+   "v.B-V8": "Preisanstieg",
+   "v.B-V9": "Wartung, Überprüfung",
+   "v.B-V10": "Stress",
+   "s.B-S1": "Es hat stark geregnet. + Die Veranstaltung wurde abgesagt.",
+   "q.B-S1": "Was kann aufgrund von starkem Regen passieren?",
+   "s.B-S2": "Es hat stark geschneit. + Der Bus kam spät.",
+   "q.B-S2": "Was möchtest du machen, wenn Schule oder Arbeit wegen starken Schneefalls ausfallen?",
+   "s.B-S3": "Es gab einen Verkehrsunfall. + Es ist viel Stau.",
+   "q.B-S3": "Was machst du, wenn es wegen eines Unfalls Stau gibt?",
+   "s.B-S4": "Ich war erkältet. + Ich konnte nicht zum Unterricht.",
+   "q.B-S4": "Welche Probleme kann es aufgrund von Stress geben?",
+   "s.B-S5": "Es gab ein kleines Missverständnis. + Ich habe mich mit einem Freund gestritten.",
+   "q.B-S5": "Was machst du, wenn du dich wegen eines kleinen Missverständnisses mit einem Freund streitest?",
+   "s.B-S6": "Die Preise sind stark gestiegen. + Die Leute geben weniger Geld aus.",
+   "q.B-S6": "Wie hat sich dein Alltag aufgrund der Preissteigerungen verändert?",
+   "s.B-S7": "Radio und Fernsehen kamen auf. + Der Beruf Jeongisu verschwand.",
+   "q.B-S7": "Was hat sich durch das Aufkommen des Smartphones verändert?",
+   "c.B-S7": "Jeongisu: In der Joseon-Zeit gab es den Beruf „전기수“ – Erzähler, die Romane lebendig vorlasen. Durch das Aufkommen von Radio und Fernsehen verschwand dieser Beruf.",
+   "s.B-S8": "Das System wird gewartet. + Der Dienst wird unterbrochen.",
+   "q.B-S8": "Informiere Kunden höflich: Was hat sich wegen des Wetters geändert?",
+   "c.B-S8": "Business-Tipp: In offiziellen Mitteilungen klingt „-(으)로 인하여“ noch formeller. Vor einem Nomen steht „-(으)로 인한 + N“: 점검으로 인한 불편을 드려 죄송합니다. (Wir entschuldigen uns für die durch die Wartung entstandenen Unannehmlichkeiten.)",
+   "q_rule": "Warum heißt es „폭설로 인해“ und nicht „폭설으로 인해“? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "폭설로 oder 폭설으로?",
+   "s3_ins": "Der Anfang bleibt – schreib, was aufgrund dieser Ursache passiert."
+  },
+  "en": {
+   "r.v": "No final consonant: -로 인해 (사고 → 사고로 인해, 감기 → 감기로 인해).",
+   "r.r": "After ㄹ: -로 인해, not -으로 인해 (폭설 → 폭설로 인해, 발달 → 발달로 인해).",
+   "r.c": "With a final consonant (except ㄹ): -으로 인해 (태풍 → 태풍으로 인해, 등장 → 등장으로 인해).",
+   "ce.0": "After ㄹ use -로 인해, not -으로 인해 (폭설 → 폭설로 인해).",
+   "ce.1": "After a final consonant (except ㄹ) use -으로 인해 (태풍 → 태풍으로 인해).",
+   "ce.2": "Without a final consonant use -로 인해 (사고 → 사고로 인해, 감기 → 감기로 인해).",
+   "ce.3": "Before 인해 use -(으)로, not -이/가 or -을/를 (태풍으로 인해).",
+   "v.B-V1": "typhoon",
+   "v.B-V2": "heavy snow",
+   "v.B-V3": "traffic accident",
+   "v.B-V4": "a cold",
+   "v.B-V5": "misunderstanding",
+   "v.B-V6": "advent, appearance",
+   "v.B-V7": "development",
+   "v.B-V8": "rising prices",
+   "v.B-V9": "maintenance, inspection",
+   "v.B-V10": "stress",
+   "s.B-S1": "There was heavy rain. + The event was canceled.",
+   "q.B-S1": "What can happen due to heavy rain?",
+   "s.B-S2": "It snowed heavily. + The bus came late.",
+   "q.B-S2": "What would you like to do if school or work is closed due to heavy snow?",
+   "s.B-S3": "There was a traffic accident. + The roads are very jammed.",
+   "q.B-S3": "What do you do when the roads are jammed due to an accident?",
+   "s.B-S4": "I caught a cold. + I couldn’t go to class.",
+   "q.B-S4": "What problems can come up due to stress?",
+   "s.B-S5": "There was a small misunderstanding. + I argued with a friend.",
+   "q.B-S5": "What do you do when you argue with a friend because of a small misunderstanding?",
+   "s.B-S6": "Prices have risen a lot. + People spend less money.",
+   "q.B-S6": "How has your life changed due to rising prices?",
+   "s.B-S7": "Radio and TV appeared. + The job called Jeongisu disappeared.",
+   "q.B-S7": "What has changed due to the advent of the smartphone?",
+   "c.B-S7": "Jeongisu: in the Joseon era there was a profession called “전기수” – storytellers who read novels aloud in a lively way. Due to the advent of radio and TV, this job disappeared.",
+   "s.B-S8": "The system is under maintenance. + The service will be suspended.",
+   "q.B-S8": "Inform customers politely: what has changed due to the weather?",
+   "c.B-S8": "Business tip: in official notices, “-(으)로 인하여” sounds even more formal. Before a noun use “-(으)로 인한 + N”: 점검으로 인한 불편을 드려 죄송합니다. (We apologize for the inconvenience caused by the maintenance.)",
+   "q_rule": "Why is it “폭설로 인해” and not “폭설으로 인해”? Please explain in English.",
+   "q_rule_label": "폭설로 or 폭설으로?",
+   "s3_ins": "Keep the beginning and write what happens due to this cause."
+  },
+  "uz": {
+   "r.v": "Unli bilan tugasa: -로 인해 (사고 → 사고로 인해, 감기 → 감기로 인해).",
+   "r.r": "ㄹ dan keyin -으로 emas, -로 인해 (폭설 → 폭설로 인해, 발달 → 발달로 인해).",
+   "r.c": "Undosh bilan tugasa (ㄹ dan tashqari): -으로 인해 (태풍 → 태풍으로 인해, 등장 → 등장으로 인해).",
+   "ce.0": "ㄹ dan keyin -으로 emas, -로 인해 (폭설 → 폭설로 인해).",
+   "ce.1": "ㄹ dan boshqa undoshdan keyin -으로 인해 (태풍 → 태풍으로 인해).",
+   "ce.2": "Unli bilan tugasa -로 인해 (사고 → 사고로 인해, 감기 → 감기로 인해).",
+   "ce.3": "인해 dan oldin -이/가 yoki -을/를 emas, -(으)로 (태풍으로 인해).",
+   "v.B-V1": "tayfun",
+   "v.B-V2": "kuchli qor",
+   "v.B-V3": "yo‘l-transport hodisasi",
+   "v.B-V4": "shamollash",
+   "v.B-V5": "tushunmovchilik",
+   "v.B-V6": "paydo bo‘lishi",
+   "v.B-V7": "rivojlanish",
+   "v.B-V8": "narxlar oshishi",
+   "v.B-V9": "texnik ko‘rik",
+   "v.B-V10": "stress",
+   "s.B-S1": "Kuchli yomg‘ir yog‘di. + Tadbir bekor qilindi.",
+   "q.B-S1": "Kuchli yomg‘ir sababli nimalar bo‘lishi mumkin?",
+   "s.B-S2": "Kuchli qor yog‘di. + Avtobus kech keldi.",
+   "q.B-S2": "Kuchli qor sababli maktab yoki ish dam bo‘lsa, nima qilmoqchisiz?",
+   "s.B-S3": "Yo‘l-transport hodisasi bo‘ldi. + Yo‘lda katta tirbandlik.",
+   "q.B-S3": "Yo‘l hodisasi sababli tirbandlik bo‘lsa nima qilasiz?",
+   "s.B-S4": "Shamolladim. + Darsga bora olmadim.",
+   "q.B-S4": "Stress sababli qanday muammolar paydo bo‘lishi mumkin?",
+   "s.B-S5": "Kichik tushunmovchilik bo‘ldi. + Do‘stim bilan janjallashdim.",
+   "q.B-S5": "Kichik tushunmovchilik sababli do‘stingiz bilan janjallashsangiz nima qilasiz?",
+   "s.B-S6": "Narxlar ancha oshdi. + Odamlar kamroq pul sarflaydi.",
+   "q.B-S6": "Narxlar oshishi sababli hayotingiz qanday o‘zgardi?",
+   "s.B-S7": "Radio va televizor paydo bo‘ldi. + Jeongisu kasbi yo‘qoldi.",
+   "q.B-S7": "Smartfon paydo bo‘lishi sababli nima o‘zgardi?",
+   "c.B-S7": "Jeongisu: Joseon davrida „전기수“ degan kasb bo‘lgan – odamlarga romanlarni qiziqarli o‘qib beruvchilar. Radio va televizor paydo bo‘lishi sababli bu kasb yo‘qoldi.",
+   "s.B-S8": "Tizim tekshiriladi. + Xizmat to‘xtatiladi.",
+   "q.B-S8": "Mijozlarga muloyim xabar bering: ob-havo sababli nima o‘zgardi?",
+   "c.B-S8": "Biznes maslahat: rasmiy e’lonlarda „-(으)로 인하여“ yanada rasmiy. Ot oldidan „-(으)로 인한 + N“: 점검으로 인한 불편을 드려 죄송합니다. (Texnik ko‘rik sababli noqulaylik uchun uzr so‘raymiz.)",
+   "q_rule": "Nega “폭설으로 인해” emas, “폭설로 인해”? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "폭설로 yoki 폭설으로?",
+   "s3_ins": "Boshlanish qoladi – shu sabab tufayli nima bo‘lishini yozing."
+  },
+  "ru": {
+   "r.v": "Без конечной согласной: -로 인해 (사고 → 사고로 인해, 감기 → 감기로 인해).",
+   "r.r": "После ㄹ: -로 인해, а не -으로 인해 (폭설 → 폭설로 인해, 발달 → 발달로 인해).",
+   "r.c": "С конечной согласной (кроме ㄹ): -으로 인해 (태풍 → 태풍으로 인해, 등장 → 등장으로 인해).",
+   "ce.0": "После ㄹ: -로 인해, а не -으로 인해 (폭설 → 폭설로 인해).",
+   "ce.1": "После согласной (кроме ㄹ): -으로 인해 (태풍 → 태풍으로 인해).",
+   "ce.2": "Без конечной согласной: -로 인해 (사고 → 사고로 인해, 감기 → 감기로 인해).",
+   "ce.3": "Перед 인해 стоит -(으)로, а не -이/가 или -을/를 (태풍으로 인해).",
+   "v.B-V1": "тайфун",
+   "v.B-V2": "сильный снегопад",
+   "v.B-V3": "ДТП",
+   "v.B-V4": "простуда",
+   "v.B-V5": "недоразумение",
+   "v.B-V6": "появление",
+   "v.B-V7": "развитие",
+   "v.B-V8": "рост цен",
+   "v.B-V9": "проверка, техобслуживание",
+   "v.B-V10": "стресс",
+   "s.B-S1": "Шёл сильный дождь. + Мероприятие отменили.",
+   "q.B-S1": "Что может случиться из-за сильного дождя?",
+   "s.B-S2": "Выпал сильный снег. + Автобус пришёл поздно.",
+   "q.B-S2": "Что ты хочешь делать, если из-за снегопада школа или работа закрыты?",
+   "s.B-S3": "Произошло ДТП. + Большая пробка.",
+   "q.B-S3": "Что ты делаешь, если из-за аварии пробка?",
+   "s.B-S4": "Я простудился(-ась). + Я не смог(ла) пойти на занятие.",
+   "q.B-S4": "Какие проблемы могут возникнуть из-за стресса?",
+   "s.B-S5": "Было небольшое недоразумение. + Я поссорился(-ась) с другом.",
+   "q.B-S5": "Что ты делаешь, если поссорился(-ась) с другом из-за недоразумения?",
+   "s.B-S6": "Цены сильно выросли. + Люди тратят меньше денег.",
+   "q.B-S6": "Как изменилась твоя жизнь из-за роста цен?",
+   "s.B-S7": "Появились радио и ТВ. + Профессия чонгису исчезла.",
+   "q.B-S7": "Что изменилось с появлением смартфона?",
+   "c.B-S7": "Чонгису: в эпоху Чосон была профессия «전기수» – рассказчики, которые живо читали романы вслух. С появлением радио и ТВ эта профессия исчезла.",
+   "s.B-S8": "Система на техобслуживании. + Сервис будет приостановлен.",
+   "q.B-S8": "Вежливо сообщи клиентам: что изменилось из-за погоды?",
+   "c.B-S8": "Деловой совет: в официальных объявлениях «-(으)로 인하여» звучит ещё формальнее. Перед существительным – «-(으)로 인한 + N»: 점검으로 인한 불편을 드려 죄송합니다. (Приносим извинения за неудобства из-за техобслуживания.)",
+   "q_rule": "Почему «폭설로 인해», а не «폭설으로 인해»? Объясни по-русски.",
+   "q_rule_label": "폭설로 или 폭설으로?",
+   "s3_ins": "Начало остаётся – напиши, что происходит по этой причине."
+  },
+  "vi": {
+   "r.v": "Không có patchim: -로 인해 (사고 → 사고로 인해, 감기 → 감기로 인해).",
+   "r.r": "Sau ㄹ: -로 인해, không phải -으로 인해 (폭설 → 폭설로 인해, 발달 → 발달로 인해).",
+   "r.c": "Có patchim (trừ ㄹ): -으로 인해 (태풍 → 태풍으로 인해, 등장 → 등장으로 인해).",
+   "ce.0": "Sau ㄹ dùng -로 인해, không dùng -으로 인해 (폭설 → 폭설로 인해).",
+   "ce.1": "Sau patchim (trừ ㄹ) dùng -으로 인해 (태풍 → 태풍으로 인해).",
+   "ce.2": "Không có patchim thì dùng -로 인해 (사고 → 사고로 인해, 감기 → 감기로 인해).",
+   "ce.3": "Trước 인해 dùng -(으)로, không dùng -이/가 hay -을/를 (태풍으로 인해).",
+   "v.B-V1": "bão",
+   "v.B-V2": "tuyết rơi dày",
+   "v.B-V3": "tai nạn giao thông",
+   "v.B-V4": "cảm cúm",
+   "v.B-V5": "hiểu lầm",
+   "v.B-V6": "sự xuất hiện",
+   "v.B-V7": "sự phát triển",
+   "v.B-V8": "giá cả tăng",
+   "v.B-V9": "bảo trì, kiểm tra",
+   "v.B-V10": "căng thẳng",
+   "s.B-S1": "Trời mưa to. + Sự kiện đã bị hủy.",
+   "q.B-S1": "Do mưa to, chuyện gì có thể xảy ra?",
+   "s.B-S2": "Tuyết rơi dày. + Xe buýt đến muộn.",
+   "q.B-S2": "Nếu trường hay công ty nghỉ vì tuyết dày, bạn muốn làm gì?",
+   "s.B-S3": "Có tai nạn giao thông. + Đường rất tắc.",
+   "q.B-S3": "Nếu đường tắc vì tai nạn, bạn làm gì?",
+   "s.B-S4": "Tôi bị cảm. + Tôi đã không đi học được.",
+   "q.B-S4": "Căng thẳng có thể gây ra vấn đề gì?",
+   "s.B-S5": "Có một hiểu lầm nhỏ. + Tôi đã cãi nhau với bạn.",
+   "q.B-S5": "Nếu cãi nhau với bạn vì một hiểu lầm nhỏ, bạn làm gì?",
+   "s.B-S6": "Giá cả tăng nhiều. + Mọi người tiêu ít tiền hơn.",
+   "q.B-S6": "Do giá cả tăng, cuộc sống của bạn thay đổi thế nào?",
+   "s.B-S7": "Radio và TV xuất hiện. + Nghề jeongisu biến mất.",
+   "q.B-S7": "Do điện thoại thông minh xuất hiện, điều gì đã thay đổi?",
+   "c.B-S7": "Jeongisu: thời Joseon có nghề “전기수” – người đọc tiểu thuyết thật hấp dẫn cho mọi người nghe. Do radio và TV xuất hiện, nghề này đã biến mất.",
+   "s.B-S8": "Hệ thống đang bảo trì. + Dịch vụ sẽ tạm ngừng.",
+   "q.B-S8": "Hãy thông báo lịch sự cho khách hàng: vì thời tiết, điều gì đã thay đổi?",
+   "c.B-S8": "Mẹo công sở: trong thông báo chính thức, “-(으)로 인하여” trang trọng hơn. Trước danh từ dùng “-(으)로 인한 + N”: 점검으로 인한 불편을 드려 죄송합니다. (Xin lỗi vì sự bất tiện do bảo trì.)",
+   "q_rule": "Tại sao là “폭설로 인해” mà không phải “폭설으로 인해”? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "폭설로 hay 폭설으로?",
+   "s3_ins": "Giữ nguyên phần đầu – viết điều xảy ra do nguyên nhân đó."
+  },
+  "zh": {
+   "r.v": "没有收音：-로 인해（사고 → 사고로 인해，감기 → 감기로 인해）。",
+   "r.r": "ㄹ 收音后用 -로 인해，不用 -으로 인해（폭설 → 폭설로 인해，발달 → 발달로 인해）。",
+   "r.c": "有收音（ㄹ 除外）：-으로 인해（태풍 → 태풍으로 인해，등장 → 등장으로 인해）。",
+   "ce.0": "ㄹ 收音后用 -로 인해，不用 -으로 인해（폭설 → 폭설로 인해）。",
+   "ce.1": "有收音（ㄹ 除外）时用 -으로 인해（태풍 → 태풍으로 인해）。",
+   "ce.2": "没有收音时用 -로 인해（사고 → 사고로 인해，감기 → 감기로 인해）。",
+   "ce.3": "인해 前面用 -(으)로，不用 -이/가 或 -을/를（태풍으로 인해）。",
+   "v.B-V1": "台风",
+   "v.B-V2": "大雪",
+   "v.B-V3": "交通事故",
+   "v.B-V4": "感冒",
+   "v.B-V5": "误会",
+   "v.B-V6": "出现",
+   "v.B-V7": "发展",
+   "v.B-V8": "物价上涨",
+   "v.B-V9": "检修",
+   "v.B-V10": "压力",
+   "s.B-S1": "下了大雨。+ 活动取消了。",
+   "q.B-S1": "由于大雨，可能会发生什么事？",
+   "s.B-S2": "下了大雪。+ 公交车来晚了。",
+   "q.B-S2": "如果因为大雪学校或公司放假，你想做什么？",
+   "s.B-S3": "发生了交通事故。+ 路上很堵。",
+   "q.B-S3": "由于交通事故堵车的时候，你会怎么做？",
+   "s.B-S4": "我感冒了。+ 没能去上课。",
+   "q.B-S4": "由于压力，可能会出现什么问题？",
+   "s.B-S5": "有个小误会。+ 我和朋友吵架了。",
+   "q.B-S5": "因为小误会和朋友吵架了，你会怎么做？",
+   "s.B-S6": "物价涨了很多。+ 人们花钱少了。",
+   "q.B-S6": "由于物价上涨，你的生活有什么变化？",
+   "s.B-S7": "出现了收音机和电视。+ 传奇叟这个职业消失了。",
+   "q.B-S7": "由于智能手机的出现，什么改变了？",
+   "c.B-S7": "传奇叟：朝鲜时代有一种叫“전기수”的职业，专门在众人面前生动地朗读小说。由于收音机和电视的出现，这个职业消失了。",
+   "s.B-S8": "系统检修。+ 服务会中断。",
+   "q.B-S8": "礼貌地通知客户：由于天气原因，什么有了变化？",
+   "c.B-S8": "职场小贴士：正式公告用“-(으)로 인하여”更正式。修饰名词时用“-(으)로 인한 + N”：점검으로 인한 불편을 드려 죄송합니다.（对因检修带来的不便深表歉意。）",
+   "q_rule": "为什么是“폭설로 인해”而不是“폭설으로 인해”？请用中文解释。",
+   "q_rule_label": "폭설로 还是 폭설으로？",
+   "s3_ins": "保留开头，写出由于这个原因发生了什么。"
+  },
+  "ky": {
+   "r.v": "Үнсүз менен бүтпөсө: -로 인해 (사고 → 사고로 인해, 감기 → 감기로 인해).",
+   "r.r": "ㄹ дан кийин -으로 эмес, -로 인해 (폭설 → 폭설로 인해, 발달 → 발달로 인해).",
+   "r.c": "Үнсүз менен бүтсө (ㄹ дан башка): -으로 인해 (태풍 → 태풍으로 인해, 등장 → 등장으로 인해).",
+   "ce.0": "ㄹ дан кийин -으로 эмес, -로 인해 (폭설 → 폭설로 인해).",
+   "ce.1": "ㄹ дан башка үнсүздөн кийин -으로 인해 (태풍 → 태풍으로 인해).",
+   "ce.2": "Үнсүз менен бүтпөсө -로 인해 (사고 → 사고로 인해, 감기 → 감기로 인해).",
+   "ce.3": "인해 дан мурун -이/가 же -을/를 эмес, -(으)로 (태풍으로 인해).",
+   "v.B-V1": "тайфун",
+   "v.B-V2": "катуу кар",
+   "v.B-V3": "жол кырсыгы",
+   "v.B-V4": "суук тийүү",
+   "v.B-V5": "туура эмес түшүнүү",
+   "v.B-V6": "пайда болуу",
+   "v.B-V7": "өнүгүү",
+   "v.B-V8": "баалардын өсүшү",
+   "v.B-V9": "текшерүү",
+   "v.B-V10": "стресс",
+   "s.B-S1": "Катуу жамгыр жаады. + Иш-чара жокко чыгарылды.",
+   "q.B-S1": "Катуу жамгырдан улам эмне болушу мүмкүн?",
+   "s.B-S2": "Катуу кар жаады. + Автобус кеч келди.",
+   "q.B-S2": "Катуу кардан улам мектеп же иш токтоп калса, эмне кылгыңыз келет?",
+   "s.B-S3": "Жол кырсыгы болду. + Жол абдан тыгын.",
+   "q.B-S3": "Жол кырсыгынан улам тыгын болсо эмне кыласыз?",
+   "s.B-S4": "Суук тийди. + Сабакка бара албадым.",
+   "q.B-S4": "Стресстен улам кандай көйгөйлөр чыгышы мүмкүн?",
+   "s.B-S5": "Кичинекей туура эмес түшүнүү болду. + Досум менен урушуп калдым.",
+   "q.B-S5": "Кичинекей түшүнбөстүктөн досуңуз менен урушуп калсаңыз эмне кыласыз?",
+   "s.B-S6": "Баалар абдан өстү. + Адамдар азыраак акча коротушат.",
+   "q.B-S6": "Баалардын өсүшүнөн улам жашооңуз кандай өзгөрдү?",
+   "s.B-S7": "Радио жана телевизор пайда болду. + Чонгису кесиби жоголду.",
+   "q.B-S7": "Смартфондун пайда болушунан улам эмне өзгөрдү?",
+   "c.B-S7": "Чонгису: Чосон доорунда «전기수» деген кесип болгон – элге романдарды кызыктуу окуп берүүчүлөр. Радио менен телевизордун пайда болушунан улам бул кесип жоголгон.",
+   "s.B-S8": "Система текшерилет. + Кызмат токтотулат.",
+   "q.B-S8": "Кардарларга сылык кабарлаңыз: аба ырайынан улам эмне өзгөрдү?",
+   "c.B-S8": "Бизнес кеңеш: расмий билдирүүлөрдө «-(으)로 인하여» андан да расмий. Зат атоочтун алдында «-(으)로 인한 + N»: 점검으로 인한 불편을 드려 죄송합니다. (Текшерүүдөн улам болгон ыңгайсыздык үчүн кечирим сурайбыз.)",
+   "q_rule": "Эмне үчүн “폭설으로 인해” эмес, “폭설로 인해”? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "폭설로 же 폭설으로?",
+   "s3_ins": "Башталыш калат – ушул себептен улам эмне болорун жазыңыз."
+  }
+ }
+}

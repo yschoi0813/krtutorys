@@ -1,0 +1,1557 @@
+{
+ "meta": {
+  "title": "-지 않도록 워크북 · 초급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "초급 · TOPIK 2~3급",
+   "cefr": "A2~B1"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-21",
+  "links": {
+   "grammar_post": "https://blog.naver.com/kr-tutor-ys/224515421069",
+   "culture_post": "https://blog.naver.com/kr-tutor-ys/224515423549"
+  },
+  "slug": "jianhdorok",
+  "grammar": "-지 않도록",
+  "title_ko": "-지 않도록 연습",
+  "level_ko": "초급 · TOPIK 2~3급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "초급, TOPIK 2급, A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-jianhdorok-basis-v1",
+  "workbook_pdf": true,
+  "quick": [
+   {
+    "label": "않도록 vs 안도록?",
+    "q": "‘않도록’과 ‘안도록’ 중에서 무엇이 맞아요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: -지 않도록",
+  "part_ko": "앞부분",
+  "s3_title_ko": "-지 않도록 + 나의 이야기",
+  "s3_rule_ko": "(-지 않도록: 앞은 생기면 안 되는 나쁜 일. 뒤에는 그 일을 막기 위한 행동이나 부탁(-(으)세요, -아/어 주세요)이 와야 자연스러움. 앞과 상관없는 행동은 어색함)",
+  "s3_bad_example": "감기에 걸리지 않도록 아이스크림을 많이 먹어요",
+  "selfcheck_form_ko": "동사·형용사 어간에 -지 않도록을 붙일 수 있다 (않도록 O, 안도록 X)",
+  "culture_label": "한국문화 읽기 #05 · 조선의 도서 대여점과 이야기꾼"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "나쁜 일이 생기지 않게 미리 막거나 조심하는 목적을 말해요.",
+   "de": "„damit … nicht / um nicht zu …“ – man beugt etwas Unerwünschtem vor."
+  },
+  "rules": {
+   "any": {
+    "label": "어간 + -지 않도록",
+    "ko": "받침과 상관없이 어간에 바로 -지 않도록을 붙여요. (늦다 → 늦지 않도록, 잊다 → 잊지 않도록)",
+    "de": "Direkt an den Stamm, egal ob mit oder ohne Schlusskonsonant: -지 않도록 (늦다 → 늦지 않도록, 잊다 → 잊지 않도록)."
+   },
+   "ha": {
+    "label": "하다 → 하지 않도록",
+    "ko": "‘하다’ 동사도 그대로 -지 않도록을 붙여요. (실수하다 → 실수하지 않도록, 상하다 → 상하지 않도록)",
+    "de": "Auch bei 하다-Verben einfach -지 않도록 (실수하다 → 실수하지 않도록, 상하다 → 상하지 않도록)."
+   },
+   "adj": {
+    "label": "형용사 + -지 않도록",
+    "ko": "형용사도 어간에 바로 붙여요. 불규칙 변화가 없어요. (아프다 → 아프지 않도록, 춥다 → 춥지 않도록)",
+    "de": "Auch Adjektive direkt am Stamm – ohne unregelmäßige Änderung (아프다 → 아프지 않도록, 춥다 → 춥지 않도록)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "안도록",
+   "ko": "‘않도록’은 ㅎ 받침이 있는 ‘않’으로 써요. (늦지 않도록 O, 늦지 안도록 X)",
+   "de": "Man schreibt 않도록 mit ㅎ im Schlusskonsonanten (늦지 않도록 ✓, 늦지 안도록 ✗)."
+  },
+  {
+   "pattern": "서$",
+   "ko": "‘-아/어서’는 이유예요. 나쁜 일을 막으려는 목적에는 ‘-지 않도록’을 써요.",
+   "de": "-아/어서 nennt einen Grund. Für den Zweck, etwas zu verhindern, brauchst du -지 않도록."
+  },
+  {
+   "pattern": "(추워|아파|실수해|상해|걱정해|져|버려|깨서)지",
+   "ko": "‘-지 않도록’은 어간에 바로 붙여요. (춥다 → 춥지 않도록, 아프다 → 아프지 않도록)",
+   "de": "-지 않도록 kommt direkt an den Stamm (춥다 → 춥지 않도록, 아프다 → 아프지 않도록)."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "늦다",
+   "de": "spät sein",
+   "answer": "늦지 않도록",
+   "accepted": [
+    "늦지 않도록"
+   ],
+   "rule": "any",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "잊다",
+   "de": "vergessen",
+   "answer": "잊지 않도록",
+   "rule": "any",
+   "accepted": [
+    "잊지 않도록"
+   ],
+   "common_errors": [
+    {
+     "input": "잊지 안도록",
+     "rule": "any"
+    },
+    {
+     "input": "잊어지 않도록",
+     "rule": "any"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "잃어버리다",
+   "de": "verlieren",
+   "answer": "잃어버리지 않도록",
+   "rule": "any",
+   "accepted": [
+    "잃어버리지 않도록"
+   ],
+   "common_errors": [
+    {
+     "input": "잃어버리지 안도록",
+     "rule": "any"
+    },
+    {
+     "input": "잃어버려지 않도록",
+     "rule": "any"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "실수하다",
+   "de": "einen Fehler machen",
+   "answer": "실수하지 않도록",
+   "rule": "ha",
+   "accepted": [
+    "실수하지 않도록"
+   ],
+   "common_errors": [
+    {
+     "input": "실수하지 안도록",
+     "rule": "ha"
+    },
+    {
+     "input": "실수해지 않도록",
+     "rule": "ha"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "아프다",
+   "de": "krank sein, wehtun",
+   "answer": "아프지 않도록",
+   "rule": "adj",
+   "accepted": [
+    "아프지 않도록"
+   ],
+   "common_errors": [
+    {
+     "input": "아프지 안도록",
+     "rule": "adj"
+    },
+    {
+     "input": "아파지 않도록",
+     "rule": "adj"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "넘어지다",
+   "de": "hinfallen",
+   "answer": "넘어지지 않도록",
+   "rule": "any",
+   "accepted": [
+    "넘어지지 않도록"
+   ],
+   "common_errors": [
+    {
+     "input": "넘어지지 안도록",
+     "rule": "any"
+    },
+    {
+     "input": "넘어져지 않도록",
+     "rule": "any"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "상하다",
+   "de": "verderben (Essen)",
+   "answer": "상하지 않도록",
+   "rule": "ha",
+   "accepted": [
+    "상하지 않도록"
+   ],
+   "common_errors": [
+    {
+     "input": "상하지 안도록",
+     "rule": "ha"
+    },
+    {
+     "input": "상해지 않도록",
+     "rule": "ha"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "춥다",
+   "de": "kalt sein, frieren",
+   "answer": "춥지 않도록",
+   "rule": "adj",
+   "accepted": [
+    "춥지 않도록"
+   ],
+   "common_errors": [
+    {
+     "input": "추워지 않도록",
+     "rule": "adj"
+    },
+    {
+     "input": "춥지 안도록",
+     "rule": "adj"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "깨다",
+   "de": "aufwachen",
+   "answer": "깨지 않도록",
+   "rule": "any",
+   "accepted": [
+    "깨지 않도록"
+   ],
+   "common_errors": [
+    {
+     "input": "깨지 안도록",
+     "rule": "any"
+    },
+    {
+     "input": "깨서지 않도록",
+     "rule": "any"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "걱정하다",
+   "de": "sich Sorgen machen",
+   "answer": "걱정하지 않도록",
+   "rule": "ha",
+   "accepted": [
+    "걱정하지 않도록"
+   ],
+   "common_errors": [
+    {
+     "input": "걱정하지 안도록",
+     "rule": "ha"
+    },
+    {
+     "input": "걱정해지 않도록",
+     "rule": "ha"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "찢어지다",
+   "de": "zerreißen",
+   "answer": "찢어지지 않도록",
+   "rule": "any",
+   "accepted": [
+    "찢어지지 않도록"
+   ],
+   "common_errors": [
+    {
+     "input": "찢어지지 안도록",
+     "rule": "any"
+    },
+    {
+     "input": "찢어져지 않도록",
+     "rule": "any"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "B-S1",
+   "source": [
+    "약속 시간에 늦고 싶지 않아요.",
+    "일찍 출발했어요."
+   ],
+   "de": "Ich will nicht zu spät zum Termin kommen. + Ich bin früh losgegangen.",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -지 않도록 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "약속 시간에 늦지 않도록 일찍 출발했어요.",
+    "accepted": [
+     "약속 시간에 늦지 않도록 일찍 출발했어요."
+    ],
+    "target_form": "늦지 않도록",
+    "rule": "any",
+    "tiles": {
+     "tokens": [
+      "약속",
+      "시간에",
+      "늦지",
+      "않도록",
+      "일찍",
+      "출발했어요."
+     ],
+     "distractors": [
+      "안도록",
+      "늦어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "늦지 않도록"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "아침에"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "집에서"
+     }
+    ],
+    "answer": "약속 시간에 늦지 않도록 아침에 집에서 일찍 출발했어요.",
+    "accepted": [
+     "약속 시간에 늦지 않도록 아침에 집에서 일찍 출발했어요.",
+     "저는 약속 시간에 늦지 않도록 아침에 집에서 일찍 출발했어요.",
+     "약속 시간에 늦지 않도록 아침에 일찍 집에서 출발했어요.",
+     "저는 약속 시간에 늦지 않도록 아침에 일찍 집에서 출발했어요.",
+     "아침에 약속 시간에 늦지 않도록 집에서 일찍 출발했어요.",
+     "저는 아침에 약속 시간에 늦지 않도록 집에서 일찍 출발했어요.",
+     "아침에 약속 시간에 늦지 않도록 일찍 집에서 출발했어요.",
+     "저는 아침에 약속 시간에 늦지 않도록 일찍 집에서 출발했어요."
+    ],
+    "check": {
+     "must_contain": [
+      "아침에",
+      "집에서",
+      "늦지 않도록"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그것을 막기 위해 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du tust, um das zu verhindern."
+    },
+    "question": {
+     "ko": "중요한 회의에 늦지 않도록 어떻게 해요?",
+     "de": "Was tust du, damit du nicht zu spät zu einem wichtigen Meeting kommst?"
+    },
+    "frame": "중요한 회의에 늦지 않도록 ______.",
+    "open_answer": true,
+    "samples": [
+     "중요한 회의에 늦지 않도록 30분 일찍 집에서 나가요.",
+     "중요한 회의에 늦지 않도록 알람을 두 개 맞춰요."
+    ],
+    "check": {
+     "must_start_with": "중요한 회의에 늦지 않도록",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "중요한 내용을 잊어버리면 안 돼요.",
+    "메모장에 적어 두세요."
+   ],
+   "de": "Wichtiges darf man nicht vergessen. + Schreib es in dein Notizbuch.",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -지 않도록 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "중요한 내용을 잊어버리지 않도록 메모장에 적어 두세요.",
+    "accepted": [
+     "중요한 내용을 잊어버리지 않도록 메모장에 적어 두세요."
+    ],
+    "target_form": "잊어버리지 않도록",
+    "rule": "any",
+    "tiles": {
+     "tokens": [
+      "중요한",
+      "내용을",
+      "잊어버리지",
+      "않도록",
+      "메모장에",
+      "적어",
+      "두세요."
+     ],
+     "distractors": [
+      "안도록",
+      "잊어버려서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "잊어버리지 않도록"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "수업 시간에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "바로"
+     }
+    ],
+    "answer": "수업 시간에 중요한 내용을 잊어버리지 않도록 메모장에 바로 적어 두세요.",
+    "accepted": [
+     "수업 시간에 중요한 내용을 잊어버리지 않도록 메모장에 바로 적어 두세요.",
+     "수업 시간에 중요한 내용을 잊어버리지 않도록 바로 메모장에 적어 두세요.",
+     "중요한 내용을 잊어버리지 않도록 수업 시간에 메모장에 바로 적어 두세요.",
+     "중요한 내용을 잊어버리지 않도록 수업 시간에 바로 메모장에 적어 두세요."
+    ],
+    "check": {
+     "must_contain": [
+      "수업 시간에",
+      "바로",
+      "잊어버리지 않도록"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그것을 막기 위해 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du tust, um das zu verhindern."
+    },
+    "question": {
+     "ko": "한국어 단어를 잊어버리지 않도록 어떻게 공부해요?",
+     "de": "Wie lernst du, damit du koreanische Wörter nicht vergisst?"
+    },
+    "frame": "한국어 단어를 잊어버리지 않도록 ______.",
+    "open_answer": true,
+    "samples": [
+     "한국어 단어를 잊어버리지 않도록 매일 단어 카드를 봐요.",
+     "한국어 단어를 잊어버리지 않도록 새 단어로 문장을 만들어요."
+    ],
+    "check": {
+     "must_start_with": "한국어 단어를 잊어버리지 않도록",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "감기에 걸리고 싶지 않아요.",
+    "따뜻한 옷을 입어요."
+   ],
+   "de": "Ich will mich nicht erkälten. + Ich ziehe warme Kleidung an.",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -지 않도록 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "감기에 걸리지 않도록 따뜻한 옷을 입어요.",
+    "accepted": [
+     "감기에 걸리지 않도록 따뜻한 옷을 입어요."
+    ],
+    "target_form": "걸리지 않도록",
+    "rule": "any",
+    "tiles": {
+     "tokens": [
+      "감기에",
+      "걸리지",
+      "않도록",
+      "따뜻한",
+      "옷을",
+      "입어요."
+     ],
+     "distractors": [
+      "안도록",
+      "걸려서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "걸리지 않도록"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "겨울에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "항상"
+     }
+    ],
+    "answer": "겨울에 감기에 걸리지 않도록 항상 따뜻한 옷을 입어요.",
+    "accepted": [
+     "겨울에 감기에 걸리지 않도록 항상 따뜻한 옷을 입어요.",
+     "저는 겨울에 감기에 걸리지 않도록 항상 따뜻한 옷을 입어요.",
+     "겨울에 감기에 걸리지 않도록 따뜻한 옷을 항상 입어요.",
+     "저는 겨울에 감기에 걸리지 않도록 따뜻한 옷을 항상 입어요.",
+     "감기에 걸리지 않도록 겨울에 항상 따뜻한 옷을 입어요.",
+     "저는 감기에 걸리지 않도록 겨울에 항상 따뜻한 옷을 입어요."
+    ],
+    "check": {
+     "must_contain": [
+      "겨울에",
+      "항상",
+      "걸리지 않도록"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그것을 막기 위해 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du tust, um das zu verhindern."
+    },
+    "question": {
+     "ko": "감기에 걸리지 않도록 무엇을 해요?",
+     "de": "Was tust du, damit du dich nicht erkältest?"
+    },
+    "frame": "감기에 걸리지 않도록 ______.",
+    "open_answer": true,
+    "samples": [
+     "감기에 걸리지 않도록 따뜻한 물을 자주 마셔요.",
+     "감기에 걸리지 않도록 밖에 나갔다 오면 손을 씻어요."
+    ],
+    "check": {
+     "must_start_with": "감기에 걸리지 않도록",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "시험에서 실수하고 싶지 않아요.",
+    "문제를 끝까지 읽어요."
+   ],
+   "de": "Ich will in der Prüfung keine Fehler machen. + Ich lese die Aufgaben bis zum Ende.",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -지 않도록 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "시험에서 실수하지 않도록 문제를 끝까지 읽어요.",
+    "accepted": [
+     "시험에서 실수하지 않도록 문제를 끝까지 읽어요."
+    ],
+    "target_form": "실수하지 않도록",
+    "rule": "ha",
+    "tiles": {
+     "tokens": [
+      "시험에서",
+      "실수하지",
+      "않도록",
+      "문제를",
+      "끝까지",
+      "읽어요."
+     ],
+     "distractors": [
+      "안도록",
+      "실수해서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "실수하지 않도록"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "항상"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "천천히"
+     }
+    ],
+    "answer": "시험에서 실수하지 않도록 항상 문제를 끝까지 천천히 읽어요.",
+    "accepted": [
+     "시험에서 실수하지 않도록 항상 문제를 끝까지 천천히 읽어요.",
+     "저는 시험에서 실수하지 않도록 항상 문제를 끝까지 천천히 읽어요.",
+     "시험에서 실수하지 않도록 항상 문제를 천천히 끝까지 읽어요.",
+     "저는 시험에서 실수하지 않도록 항상 문제를 천천히 끝까지 읽어요.",
+     "항상 시험에서 실수하지 않도록 문제를 끝까지 천천히 읽어요.",
+     "저는 항상 시험에서 실수하지 않도록 문제를 끝까지 천천히 읽어요.",
+     "시험에서 실수하지 않도록 문제를 항상 끝까지 천천히 읽어요.",
+     "저는 시험에서 실수하지 않도록 문제를 항상 끝까지 천천히 읽어요."
+    ],
+    "check": {
+     "must_contain": [
+      "항상",
+      "천천히",
+      "실수하지 않도록"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그것을 막기 위해 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du tust, um das zu verhindern."
+    },
+    "question": {
+     "ko": "한국어로 이메일을 쓸 때 실수하지 않도록 어떻게 해요?",
+     "de": "Was tust du, damit du beim Schreiben einer koreanischen E-Mail keine Fehler machst?"
+    },
+    "frame": "한국어로 이메일을 쓸 때 실수하지 않도록 ______.",
+    "open_answer": true,
+    "samples": [
+     "한국어로 이메일을 쓸 때 실수하지 않도록 보내기 전에 다시 읽어요.",
+     "한국어로 이메일을 쓸 때 실수하지 않도록 사전을 찾아봐요."
+    ],
+    "check": {
+     "must_start_with": "한국어로 이메일을 쓸 때 실수하지 않도록",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "가방을 잃어버리면 안 돼요.",
+    "소지품을 잘 챙기세요."
+   ],
+   "de": "Du darfst deine Tasche nicht verlieren. + Pass gut auf deine Sachen auf.",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -지 않도록 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "가방을 잃어버리지 않도록 소지품을 잘 챙기세요.",
+    "accepted": [
+     "가방을 잃어버리지 않도록 소지품을 잘 챙기세요."
+    ],
+    "target_form": "잃어버리지 않도록",
+    "rule": "any",
+    "tiles": {
+     "tokens": [
+      "가방을",
+      "잃어버리지",
+      "않도록",
+      "소지품을",
+      "잘",
+      "챙기세요."
+     ],
+     "distractors": [
+      "안도록",
+      "잃어버려서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "잃어버리지 않도록"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "여행할 때"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "지하철에서"
+     }
+    ],
+    "answer": "여행할 때 지하철에서 가방을 잃어버리지 않도록 소지품을 잘 챙기세요.",
+    "accepted": [
+     "여행할 때 지하철에서 가방을 잃어버리지 않도록 소지품을 잘 챙기세요.",
+     "여행할 때 가방을 지하철에서 잃어버리지 않도록 소지품을 잘 챙기세요.",
+     "지하철에서 가방을 잃어버리지 않도록 여행할 때 소지품을 잘 챙기세요."
+    ],
+    "check": {
+     "must_contain": [
+      "여행할 때",
+      "지하철에서",
+      "잃어버리지 않도록"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그것을 막기 위해 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du tust, um das zu verhindern."
+    },
+    "question": {
+     "ko": "여행 중에 지갑을 잃어버리지 않도록 어떻게 해요?",
+     "de": "Was tust du auf Reisen, damit du dein Portemonnaie nicht verlierst?"
+    },
+    "frame": "여행 중에 지갑을 잃어버리지 않도록 ______.",
+    "open_answer": true,
+    "samples": [
+     "여행 중에 지갑을 잃어버리지 않도록 가방 안쪽에 넣어요.",
+     "여행 중에 지갑을 잃어버리지 않도록 자주 확인해요."
+    ],
+    "check": {
+     "must_start_with": "여행 중에 지갑을 잃어버리지 않도록",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "음식이 상하면 안 돼요.",
+    "냉장고에 넣었어요."
+   ],
+   "de": "Das Essen darf nicht verderben. + Ich habe es in den Kühlschrank gestellt.",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -지 않도록 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "음식이 상하지 않도록 냉장고에 넣었어요.",
+    "accepted": [
+     "음식이 상하지 않도록 냉장고에 넣었어요."
+    ],
+    "target_form": "상하지 않도록",
+    "rule": "ha",
+    "tiles": {
+     "tokens": [
+      "음식이",
+      "상하지",
+      "않도록",
+      "냉장고에",
+      "넣었어요."
+     ],
+     "distractors": [
+      "안도록",
+      "상해서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "상하지 않도록"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "여름에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "바로"
+     }
+    ],
+    "answer": "여름에 음식이 상하지 않도록 냉장고에 바로 넣었어요.",
+    "accepted": [
+     "여름에 음식이 상하지 않도록 냉장고에 바로 넣었어요.",
+     "저는 여름에 음식이 상하지 않도록 냉장고에 바로 넣었어요.",
+     "여름에 음식이 상하지 않도록 바로 냉장고에 넣었어요.",
+     "저는 여름에 음식이 상하지 않도록 바로 냉장고에 넣었어요.",
+     "음식이 여름에 상하지 않도록 냉장고에 바로 넣었어요.",
+     "저는 음식이 여름에 상하지 않도록 냉장고에 바로 넣었어요.",
+     "음식이 여름에 상하지 않도록 바로 냉장고에 넣었어요.",
+     "저는 음식이 여름에 상하지 않도록 바로 냉장고에 넣었어요."
+    ],
+    "check": {
+     "must_contain": [
+      "여름에",
+      "바로",
+      "상하지 않도록"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그것을 막기 위해 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du tust, um das zu verhindern."
+    },
+    "question": {
+     "ko": "아기가 자고 있어요. 아기가 깨지 않도록 어떻게 해요?",
+     "de": "Das Baby schläft. Was tust du, damit es nicht aufwacht?"
+    },
+    "frame": "아기가 깨지 않도록 ______.",
+    "open_answer": true,
+    "samples": [
+     "아기가 깨지 않도록 조용히 이야기해요.",
+     "아기가 깨지 않도록 텔레비전을 꺼요."
+    ],
+    "check": {
+     "must_start_with": "아기가 깨지 않도록",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "책이 찢어질 수 있었어요.",
+    "튼튼하게 만들었어요."
+   ],
+   "de": "Die Bücher konnten zerreißen. + Man machte sie stabil.",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -지 않도록 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "책이 찢어지지 않도록 튼튼하게 만들었어요.",
+    "accepted": [
+     "책이 찢어지지 않도록 튼튼하게 만들었어요."
+    ],
+    "target_form": "찢어지지 않도록",
+    "rule": "any",
+    "tiles": {
+     "tokens": [
+      "책이",
+      "찢어지지",
+      "않도록",
+      "튼튼하게",
+      "만들었어요."
+     ],
+     "distractors": [
+      "안도록",
+      "찢어져서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "찢어지지 않도록"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "조선 시대에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "두꺼운 천으로"
+     }
+    ],
+    "answer": "조선 시대에 책이 찢어지지 않도록 두꺼운 천으로 튼튼하게 만들었어요.",
+    "accepted": [
+     "조선 시대에 책이 찢어지지 않도록 두꺼운 천으로 튼튼하게 만들었어요.",
+     "책이 찢어지지 않도록 조선 시대에 두꺼운 천으로 튼튼하게 만들었어요.",
+     "조선 시대에 책이 찢어지지 않도록 튼튼하게 두꺼운 천으로 만들었어요."
+    ],
+    "check": {
+     "must_contain": [
+      "조선 시대에",
+      "두꺼운 천으로",
+      "찢어지지 않도록"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그것을 막기 위해 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du tust, um das zu verhindern."
+    },
+    "question": {
+     "ko": "빌린 책이 더러워지지 않도록 어떻게 해요?",
+     "de": "Was tust du, damit ein geliehenes Buch nicht schmutzig wird?"
+    },
+    "frame": "빌린 책이 더러워지지 않도록 ______.",
+    "open_answer": true,
+    "samples": [
+     "빌린 책이 더러워지지 않도록 책 커버를 씌워요.",
+     "빌린 책이 더러워지지 않도록 책을 읽을 때 음식을 안 먹어요."
+    ],
+    "check": {
+     "must_start_with": "빌린 책이 더러워지지 않도록",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "세책점: 조선 시대에는 책을 빌려주는 가게 ‘세책점’이 있었어요. 많은 사람이 돌려 읽어서 책이 찢어지지 않도록 기름을 바르고 두꺼운 천을 대서 튼튼하게 만들었어요.",
+     "de": "Sechaekjeom: In der Joseon-Zeit gab es Buchverleihläden („세책점“). Viele Leute lasen dieselben Bücher, deshalb machte man sie mit Öl und dickem Stoff stabil, damit sie nicht zerrissen."
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "파일이 빠지면 안 돼요.",
+    "다시 확인해 주세요."
+   ],
+   "de": "Es darf keine Datei fehlen. + Bitte prüfen Sie es noch einmal.",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -지 않도록 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "파일이 빠지지 않도록 다시 확인해 주세요.",
+    "accepted": [
+     "파일이 빠지지 않도록 다시 확인해 주세요."
+    ],
+    "target_form": "빠지지 않도록",
+    "rule": "any",
+    "tiles": {
+     "tokens": [
+      "파일이",
+      "빠지지",
+      "않도록",
+      "다시",
+      "확인해",
+      "주세요."
+     ],
+     "distractors": [
+      "안도록",
+      "빠져서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "빠지지 않도록"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "보내기 전에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "꼼꼼하게"
+     }
+    ],
+    "answer": "보내기 전에 파일이 빠지지 않도록 꼼꼼하게 다시 확인해 주세요.",
+    "accepted": [
+     "보내기 전에 파일이 빠지지 않도록 꼼꼼하게 다시 확인해 주세요.",
+     "보내기 전에 파일이 빠지지 않도록 다시 꼼꼼하게 확인해 주세요.",
+     "파일이 빠지지 않도록 보내기 전에 꼼꼼하게 다시 확인해 주세요.",
+     "파일이 빠지지 않도록 보내기 전에 다시 꼼꼼하게 확인해 주세요."
+    ],
+    "check": {
+     "must_contain": [
+      "보내기 전에",
+      "꼼꼼하게",
+      "빠지지 않도록"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그것을 막기 위해 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du tust, um das zu verhindern."
+    },
+    "question": {
+     "ko": "동료에게 공손하게 부탁해 보세요. 고객이 불편하지 않도록 무엇을 해 주세요?",
+     "de": "Bitte eine Kollegin höflich: Was soll sie tun, damit die Kunden keine Unannehmlichkeiten haben?"
+    },
+    "frame": "고객이 불편하지 않도록 ______.",
+    "open_answer": true,
+    "samples": [
+     "고객이 불편하지 않도록 빨리 답장해 주세요.",
+     "고객이 불편하지 않도록 친절하게 설명해 주세요."
+    ],
+    "check": {
+     "must_start_with": "고객이 불편하지 않도록",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "비즈니스 팁: 공식 메일에서는 ‘-지 않도록 확인해 주시기 바랍니다’, ‘-지 않도록 최선을 다하겠습니다’처럼 정중한 끝맺음과 함께 써요.",
+     "de": "Business-Tipp: In offiziellen Mails kombiniert man -지 않도록 mit höflichen Schlüssen wie „-지 않도록 확인해 주시기 바랍니다“ (bitte prüfen Sie, dass … nicht …) oder „-지 않도록 최선을 다하겠습니다“ (wir tun alles, damit … nicht …)."
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.any": "Direkt an den Stamm, egal ob mit oder ohne Schlusskonsonant: -지 않도록 (늦다 → 늦지 않도록, 잊다 → 잊지 않도록).",
+   "r.ha": "Auch bei 하다-Verben einfach -지 않도록 (실수하다 → 실수하지 않도록, 상하다 → 상하지 않도록).",
+   "r.adj": "Auch Adjektive direkt am Stamm – ohne unregelmäßige Änderung (아프다 → 아프지 않도록, 춥다 → 춥지 않도록).",
+   "ce.0": "Man schreibt 않도록 mit ㅎ im Schlusskonsonanten (늦지 않도록 ✓, 늦지 안도록 ✗).",
+   "ce.1": "-아/어서 nennt einen Grund. Für den Zweck, etwas zu verhindern, brauchst du -지 않도록.",
+   "ce.2": "-지 않도록 kommt direkt an den Stamm (춥다 → 춥지 않도록, 아프다 → 아프지 않도록).",
+   "v.B-V1": "vergessen",
+   "v.B-V2": "verlieren",
+   "v.B-V3": "einen Fehler machen",
+   "v.B-V4": "krank sein, wehtun",
+   "v.B-V5": "hinfallen",
+   "v.B-V6": "verderben (Essen)",
+   "v.B-V7": "kalt sein, frieren",
+   "v.B-V8": "aufwachen",
+   "v.B-V9": "sich Sorgen machen",
+   "v.B-V10": "zerreißen",
+   "s.B-S1": "Ich will nicht zu spät zum Termin kommen. + Ich bin früh losgegangen.",
+   "q.B-S1": "Was tust du, damit du nicht zu spät zu einem wichtigen Meeting kommst?",
+   "s.B-S2": "Wichtiges darf man nicht vergessen. + Schreib es in dein Notizbuch.",
+   "q.B-S2": "Wie lernst du, damit du koreanische Wörter nicht vergisst?",
+   "s.B-S3": "Ich will mich nicht erkälten. + Ich ziehe warme Kleidung an.",
+   "q.B-S3": "Was tust du, damit du dich nicht erkältest?",
+   "s.B-S4": "Ich will in der Prüfung keine Fehler machen. + Ich lese die Aufgaben bis zum Ende.",
+   "q.B-S4": "Was tust du, damit du beim Schreiben einer koreanischen E-Mail keine Fehler machst?",
+   "s.B-S5": "Du darfst deine Tasche nicht verlieren. + Pass gut auf deine Sachen auf.",
+   "q.B-S5": "Was tust du auf Reisen, damit du dein Portemonnaie nicht verlierst?",
+   "s.B-S6": "Das Essen darf nicht verderben. + Ich habe es in den Kühlschrank gestellt.",
+   "q.B-S6": "Das Baby schläft. Was tust du, damit es nicht aufwacht?",
+   "s.B-S7": "Die Bücher konnten zerreißen. + Man machte sie stabil.",
+   "q.B-S7": "Was tust du, damit ein geliehenes Buch nicht schmutzig wird?",
+   "c.B-S7": "Sechaekjeom: In der Joseon-Zeit gab es Buchverleihläden („세책점“). Viele Leute lasen dieselben Bücher, deshalb machte man sie mit Öl und dickem Stoff stabil, damit sie nicht zerrissen.",
+   "s.B-S8": "Es darf keine Datei fehlen. + Bitte prüfen Sie es noch einmal.",
+   "q.B-S8": "Bitte eine Kollegin höflich: Was soll sie tun, damit die Kunden keine Unannehmlichkeiten haben?",
+   "c.B-S8": "Business-Tipp: In offiziellen Mails kombiniert man -지 않도록 mit höflichen Schlüssen wie „-지 않도록 확인해 주시기 바랍니다“ (bitte prüfen Sie, dass … nicht …) oder „-지 않도록 최선을 다하겠습니다“ (wir tun alles, damit … nicht …).",
+   "q_rule": "Warum heißt es „않도록“ und nicht „안도록“? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "않도록 oder 안도록?",
+   "s3_ins": "Der Anfang bleibt – schreib, was du tust, um das zu verhindern."
+  },
+  "en": {
+   "r.any": "Add -지 않도록 directly to the stem, with or without a final consonant (늦다 → 늦지 않도록, 잊다 → 잊지 않도록).",
+   "r.ha": "하다 verbs also just take -지 않도록 (실수하다 → 실수하지 않도록, 상하다 → 상하지 않도록).",
+   "r.adj": "Adjectives also attach directly to the stem – no irregular change (아프다 → 아프지 않도록, 춥다 → 춥지 않도록).",
+   "ce.0": "It is written 않도록 with ㅎ in the final consonant (늦지 않도록 ✓, 늦지 안도록 ✗).",
+   "ce.1": "-아/어서 gives a reason. For the purpose of preventing something, use -지 않도록.",
+   "ce.2": "-지 않도록 attaches directly to the stem (춥다 → 춥지 않도록, 아프다 → 아프지 않도록).",
+   "v.B-V1": "to forget",
+   "v.B-V2": "to lose",
+   "v.B-V3": "to make a mistake",
+   "v.B-V4": "to be sick, to hurt",
+   "v.B-V5": "to fall down",
+   "v.B-V6": "to go bad (food)",
+   "v.B-V7": "to be cold",
+   "v.B-V8": "to wake up",
+   "v.B-V9": "to worry",
+   "v.B-V10": "to tear",
+   "s.B-S1": "I don’t want to be late for the appointment. + I left early.",
+   "q.B-S1": "What do you do so that you’re not late for an important meeting?",
+   "s.B-S2": "You mustn’t forget important things. + Write them in your notebook.",
+   "q.B-S2": "How do you study so that you don’t forget Korean words?",
+   "s.B-S3": "I don’t want to catch a cold. + I wear warm clothes.",
+   "q.B-S3": "What do you do so that you don’t catch a cold?",
+   "s.B-S4": "I don’t want to make mistakes in the exam. + I read the questions to the end.",
+   "q.B-S4": "What do you do so that you don’t make mistakes when writing an email in Korean?",
+   "s.B-S5": "You mustn’t lose your bag. + Take good care of your belongings.",
+   "q.B-S5": "What do you do while traveling so that you don’t lose your wallet?",
+   "s.B-S6": "The food mustn’t go bad. + I put it in the fridge.",
+   "q.B-S6": "The baby is sleeping. What do you do so that it doesn’t wake up?",
+   "s.B-S7": "The books could tear. + They made them sturdy.",
+   "q.B-S7": "What do you do so that a borrowed book doesn’t get dirty?",
+   "c.B-S7": "Sechaekjeom: in the Joseon era there were book-rental shops (“세책점”). Many people read the same books, so they were made sturdy with oil and thick cloth so that they wouldn’t tear.",
+   "s.B-S8": "No file must be missing. + Please check again.",
+   "q.B-S8": "Ask a colleague politely: what should they do so that customers aren’t inconvenienced?",
+   "c.B-S8": "Business tip: in formal emails, combine -지 않도록 with polite endings like “-지 않도록 확인해 주시기 바랍니다” (please make sure that … not …) or “-지 않도록 최선을 다하겠습니다” (we will do our best so that … not …).",
+   "q_rule": "Why is it “않도록” and not “안도록”? Please explain in English.",
+   "q_rule_label": "않도록 or 안도록?",
+   "s3_ins": "Keep the beginning and write what you do to prevent it."
+  },
+  "uz": {
+   "r.any": "Undosh bor-yo‘qligidan qat’i nazar o‘zakka -지 않도록 (늦다 → 늦지 않도록, 잊다 → 잊지 않도록).",
+   "r.ha": "하다 fe’llariga ham shunchaki -지 않도록 (실수하다 → 실수하지 않도록, 상하다 → 상하지 않도록).",
+   "r.adj": "Sifatlar ham to‘g‘ridan-to‘g‘ri o‘zakka – noto‘g‘ri o‘zgarish yo‘q (아프다 → 아프지 않도록, 춥다 → 춥지 않도록).",
+   "ce.0": "않도록 ㅎ undoshi bilan yoziladi (늦지 않도록 ✓, 늦지 안도록 ✗).",
+   "ce.1": "-아/어서 sababni bildiradi. Oldini olish maqsadi uchun -지 않도록 kerak.",
+   "ce.2": "-지 않도록 to‘g‘ridan-to‘g‘ri o‘zakka qo‘shiladi (춥다 → 춥지 않도록, 아프다 → 아프지 않도록).",
+   "v.B-V1": "unutmoq",
+   "v.B-V2": "yo‘qotmoq",
+   "v.B-V3": "xato qilmoq",
+   "v.B-V4": "kasal bo‘lmoq",
+   "v.B-V5": "yiqilmoq",
+   "v.B-V6": "buzilmoq (ovqat)",
+   "v.B-V7": "sovqotmoq",
+   "v.B-V8": "uyg‘onmoq",
+   "v.B-V9": "xavotirlanmoq",
+   "v.B-V10": "yirtilmoq",
+   "s.B-S1": "Uchrashuvga kechikishni xohlamayman. + Erta chiqdim.",
+   "q.B-S1": "Muhim yig‘ilishga kechikmaslik uchun nima qilasiz?",
+   "s.B-S2": "Muhim narsani unutmaslik kerak. + Daftaringizga yozib qo‘ying.",
+   "q.B-S2": "Koreyscha so‘zlarni unutmaslik uchun qanday o‘qiysiz?",
+   "s.B-S3": "Shamollashni xohlamayman. + Issiq kiyim kiyaman.",
+   "q.B-S3": "Shamollamaslik uchun nima qilasiz?",
+   "s.B-S4": "Imtihonda xato qilishni xohlamayman. + Savollarni oxirigacha o‘qiyman.",
+   "q.B-S4": "Koreyscha xat yozganda xato qilmaslik uchun nima qilasiz?",
+   "s.B-S5": "Sumkangizni yo‘qotmang. + Narsalaringizga yaxshi qarang.",
+   "q.B-S5": "Sayohatda hamyoningizni yo‘qotmaslik uchun nima qilasiz?",
+   "s.B-S6": "Ovqat buzilmasligi kerak. + Muzlatgichga qo‘ydim.",
+   "q.B-S6": "Chaqaloq uxlayapti. Uyg‘onmasligi uchun nima qilasiz?",
+   "s.B-S7": "Kitoblar yirtilishi mumkin edi. + Ularni mustahkam qilishdi.",
+   "q.B-S7": "Olingan kitob kirlanmasligi uchun nima qilasiz?",
+   "c.B-S7": "Sechaekjeom: Joseon davrida kitob ijaraga beradigan do‘konlar („세책점“) bo‘lgan. Ko‘p odam o‘qigani uchun kitoblar yirtilmasligi uchun yog‘ surtib, qalin mato bilan mustahkamlangan.",
+   "s.B-S8": "Hech bir fayl tushib qolmasligi kerak. + Iltimos, yana tekshiring.",
+   "q.B-S8": "Hamkasbingizdan muloyim so‘rang: mijozlar noqulaylik sezmasligi uchun nima qilsin?",
+   "c.B-S8": "Biznes maslahat: rasmiy xatlarda -지 않도록 ni „-지 않도록 확인해 주시기 바랍니다“ (… bo‘lmasligini tekshiring) yoki „-지 않도록 최선을 다하겠습니다“ (… bo‘lmasligi uchun qo‘limizdan kelganini qilamiz) kabi muloyim yakunlar bilan ishlating.",
+   "q_rule": "Nega “안도록” emas, “않도록”? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "않도록 yoki 안도록?",
+   "s3_ins": "Boshlanish qoladi – buni oldini olish uchun nima qilishingizni yozing."
+  },
+  "ru": {
+   "r.any": "Прямо к основе, независимо от конечной согласной: -지 않도록 (늦다 → 늦지 않도록, 잊다 → 잊지 않도록).",
+   "r.ha": "Глаголы на 하다 тоже просто + -지 않도록 (실수하다 → 실수하지 않도록, 상하다 → 상하지 않도록).",
+   "r.adj": "Прилагательные тоже прямо к основе – без чередований (아프다 → 아프지 않도록, 춥다 → 춥지 않도록).",
+   "ce.0": "Пишется 않도록 с ㅎ на конце слога (늦지 않도록 ✓, 늦지 안도록 ✗).",
+   "ce.1": "-아/어서 – это причина. Для цели «чтобы не» нужно -지 않도록.",
+   "ce.2": "-지 않도록 присоединяется прямо к основе (춥다 → 춥지 않도록, 아프다 → 아프지 않도록).",
+   "v.B-V1": "забыть",
+   "v.B-V2": "потерять",
+   "v.B-V3": "ошибиться",
+   "v.B-V4": "болеть",
+   "v.B-V5": "упасть",
+   "v.B-V6": "испортиться (о еде)",
+   "v.B-V7": "мёрзнуть",
+   "v.B-V8": "проснуться",
+   "v.B-V9": "беспокоиться",
+   "v.B-V10": "порваться",
+   "s.B-S1": "Я не хочу опоздать на встречу. + Я вышел (вышла) рано.",
+   "q.B-S1": "Что ты делаешь, чтобы не опоздать на важную встречу?",
+   "s.B-S2": "Нельзя забывать важное. + Запиши это в блокнот.",
+   "q.B-S2": "Как ты учишься, чтобы не забывать корейские слова?",
+   "s.B-S3": "Я не хочу простудиться. + Я надеваю тёплую одежду.",
+   "q.B-S3": "Что ты делаешь, чтобы не простудиться?",
+   "s.B-S4": "Я не хочу ошибиться на экзамене. + Я читаю задания до конца.",
+   "q.B-S4": "Что ты делаешь, чтобы не ошибиться, когда пишешь письмо по-корейски?",
+   "s.B-S5": "Нельзя потерять сумку. + Следи за своими вещами.",
+   "q.B-S5": "Что ты делаешь в поездке, чтобы не потерять кошелёк?",
+   "s.B-S6": "Еда не должна испортиться. + Я положил(а) её в холодильник.",
+   "q.B-S6": "Ребёнок спит. Что ты делаешь, чтобы он не проснулся?",
+   "s.B-S7": "Книги могли порваться. + Их делали прочными.",
+   "q.B-S7": "Что ты делаешь, чтобы взятая книга не испачкалась?",
+   "c.B-S7": "Сечхэкчжом: в эпоху Чосон были лавки проката книг («세책점»). Книги читали многие, поэтому их пропитывали маслом и укрепляли плотной тканью, чтобы они не рвались.",
+   "s.B-S8": "Ни один файл не должен пропасть. + Пожалуйста, проверьте ещё раз.",
+   "q.B-S8": "Вежливо попроси коллегу: что сделать, чтобы клиентам не было неудобно?",
+   "c.B-S8": "Деловой совет: в официальных письмах -지 않도록 сочетают с вежливыми концовками: «-지 않도록 확인해 주시기 바랍니다» (просим проверить, чтобы не …) или «-지 않도록 최선을 다하겠습니다» (сделаем всё, чтобы не …).",
+   "q_rule": "Почему «않도록», а не «안도록»? Объясни по-русски.",
+   "q_rule_label": "않도록 или 안도록?",
+   "s3_ins": "Начало остаётся – напиши, что ты делаешь, чтобы это предотвратить."
+  },
+  "vi": {
+   "r.any": "Gắn thẳng -지 않도록 vào gốc, dù có patchim hay không (늦다 → 늦지 않도록, 잊다 → 잊지 않도록).",
+   "r.ha": "Động từ 하다 cũng chỉ thêm -지 않도록 (실수하다 → 실수하지 않도록, 상하다 → 상하지 않도록).",
+   "r.adj": "Tính từ cũng gắn thẳng vào gốc – không biến đổi bất quy tắc (아프다 → 아프지 않도록, 춥다 → 춥지 않도록).",
+   "ce.0": "Viết là 않도록 có ㅎ ở patchim (늦지 않도록 ✓, 늦지 안도록 ✗).",
+   "ce.1": "-아/어서 chỉ lý do. Với mục đích phòng tránh, dùng -지 않도록.",
+   "ce.2": "-지 않도록 gắn thẳng vào gốc (춥다 → 춥지 않도록, 아프다 → 아프지 않도록).",
+   "v.B-V1": "quên",
+   "v.B-V2": "làm mất",
+   "v.B-V3": "mắc lỗi",
+   "v.B-V4": "đau, ốm",
+   "v.B-V5": "ngã",
+   "v.B-V6": "bị hỏng (đồ ăn)",
+   "v.B-V7": "lạnh",
+   "v.B-V8": "thức dậy",
+   "v.B-V9": "lo lắng",
+   "v.B-V10": "bị rách",
+   "s.B-S1": "Tôi không muốn trễ hẹn. + Tôi đã xuất phát sớm.",
+   "q.B-S1": "Bạn làm gì để không trễ một cuộc họp quan trọng?",
+   "s.B-S2": "Không được quên nội dung quan trọng. + Hãy ghi vào sổ.",
+   "q.B-S2": "Bạn học thế nào để không quên từ tiếng Hàn?",
+   "s.B-S3": "Tôi không muốn bị cảm. + Tôi mặc áo ấm.",
+   "q.B-S3": "Bạn làm gì để không bị cảm?",
+   "s.B-S4": "Tôi không muốn mắc lỗi trong kỳ thi. + Tôi đọc đề đến hết.",
+   "q.B-S4": "Khi viết email tiếng Hàn, bạn làm gì để không mắc lỗi?",
+   "s.B-S5": "Không được làm mất túi. + Hãy giữ đồ cẩn thận.",
+   "q.B-S5": "Khi đi du lịch, bạn làm gì để không làm mất ví?",
+   "s.B-S6": "Đồ ăn không được hỏng. + Tôi đã cho vào tủ lạnh.",
+   "q.B-S6": "Em bé đang ngủ. Bạn làm gì để bé không thức dậy?",
+   "s.B-S7": "Sách có thể bị rách. + Người ta làm sách thật chắc.",
+   "q.B-S7": "Bạn làm gì để sách mượn không bị bẩn?",
+   "c.B-S7": "Sechaekjeom: thời Joseon có tiệm cho thuê sách (“세책점”). Nhiều người đọc chung nên sách được quét dầu và bọc vải dày để không bị rách.",
+   "s.B-S8": "Không được thiếu tệp nào. + Vui lòng kiểm tra lại.",
+   "q.B-S8": "Hãy nhờ đồng nghiệp lịch sự: nên làm gì để khách hàng không thấy bất tiện?",
+   "c.B-S8": "Mẹo công sở: trong email chính thức, dùng -지 않도록 với kết câu lịch sự như “-지 않도록 확인해 주시기 바랍니다” (vui lòng kiểm tra để không …) hoặc “-지 않도록 최선을 다하겠습니다” (chúng tôi sẽ cố gắng hết sức để không …).",
+   "q_rule": "Tại sao là “않도록” mà không phải “안도록”? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "않도록 hay 안도록?",
+   "s3_ins": "Giữ nguyên phần đầu – viết điều bạn làm để phòng tránh việc đó."
+  },
+  "zh": {
+   "r.any": "不管有没有收音，直接在词干后加 -지 않도록（늦다 → 늦지 않도록，잊다 → 잊지 않도록）。",
+   "r.ha": "하다 动词也直接加 -지 않도록（실수하다 → 실수하지 않도록，상하다 → 상하지 않도록）。",
+   "r.adj": "形容词也直接加在词干后，没有不规则变化（아프다 → 아프지 않도록，춥다 → 춥지 않도록）。",
+   "ce.0": "要写成带 ㅎ 收音的“않도록”（늦지 않도록 ✓，늦지 안도록 ✗）。",
+   "ce.1": "-아/어서 表示原因。表示防止的目的要用 -지 않도록。",
+   "ce.2": "-지 않도록 直接加在词干后（춥다 → 춥지 않도록，아프다 → 아프지 않도록）。",
+   "v.B-V1": "忘记",
+   "v.B-V2": "丢失",
+   "v.B-V3": "出错",
+   "v.B-V4": "生病, 疼",
+   "v.B-V5": "摔倒",
+   "v.B-V6": "变质",
+   "v.B-V7": "冷",
+   "v.B-V8": "醒",
+   "v.B-V9": "担心",
+   "v.B-V10": "撕破",
+   "s.B-S1": "我不想约会迟到。+ 我早早出发了。",
+   "q.B-S1": "为了重要的会议不迟到，你会怎么做？",
+   "s.B-S2": "不能忘记重要的内容。+ 请记在本子上。",
+   "q.B-S2": "为了不忘记韩语单词，你怎么学习？",
+   "s.B-S3": "我不想感冒。+ 我穿暖和的衣服。",
+   "q.B-S3": "为了不感冒，你会做什么？",
+   "s.B-S4": "我不想考试出错。+ 我把题目读到最后。",
+   "q.B-S4": "用韩语写邮件时，为了不出错，你会怎么做？",
+   "s.B-S5": "不能把包弄丢。+ 请保管好随身物品。",
+   "q.B-S5": "旅行中为了不丢钱包，你会怎么做？",
+   "s.B-S6": "食物不能变质。+ 我把它放进了冰箱。",
+   "q.B-S6": "宝宝在睡觉。为了不吵醒他，你会怎么做？",
+   "s.B-S7": "书可能会被撕破。+ 人们把书做得很结实。",
+   "q.B-S7": "为了借来的书不弄脏，你会怎么做？",
+   "c.B-S7": "贳册店：朝鲜时代有出租书的店（“세책점”）。很多人轮流读，为了书不被撕破，人们给书涂油、加厚布，做得很结实。",
+   "s.B-S8": "文件不能漏掉。+ 请再确认一下。",
+   "q.B-S8": "礼貌地拜托同事：为了不让客户感到不便，请他做什么？",
+   "c.B-S8": "职场小贴士：正式邮件中 -지 않도록 常和礼貌的结尾一起用，如“-지 않도록 확인해 주시기 바랍니다”（请确认以免……）、“-지 않도록 최선을 다하겠습니다”（我们会尽力避免……）。",
+   "q_rule": "为什么是“않도록”而不是“안도록”？请用中文解释。",
+   "q_rule_label": "않도록 还是 안도록？",
+   "s3_ins": "保留开头，写出为了防止这件事你会做什么。"
+  },
+  "ky": {
+   "r.any": "Үнсүз бар-жогуна карабай уңгуга түз -지 않도록 (늦다 → 늦지 않도록, 잊다 → 잊지 않도록).",
+   "r.ha": "하다 этиштерине да жөн эле -지 않도록 (실수하다 → 실수하지 않도록, 상하다 → 상하지 않도록).",
+   "r.adj": "Сын атоочтор да уңгуга түз – туура эмес өзгөрүү жок (아프다 → 아프지 않도록, 춥다 → 춥지 않도록).",
+   "ce.0": "않도록 ㅎ үнсүзү менен жазылат (늦지 않도록 ✓, 늦지 안도록 ✗).",
+   "ce.1": "-아/어서 себепти билдирет. Алдын алуу максаты үчүн -지 않도록 керек.",
+   "ce.2": "-지 않도록 уңгуга түз кошулат (춥다 → 춥지 않도록, 아프다 → 아프지 않도록).",
+   "v.B-V1": "унутуу",
+   "v.B-V2": "жоготуу",
+   "v.B-V3": "ката кетирүү",
+   "v.B-V4": "ооруу",
+   "v.B-V5": "жыгылуу",
+   "v.B-V6": "бузулуу (тамак)",
+   "v.B-V7": "үшүү",
+   "v.B-V8": "ойгонуу",
+   "v.B-V9": "кооптонуу",
+   "v.B-V10": "айрылуу",
+   "s.B-S1": "Жолугушууга кечикким келбейт. + Эрте чыктым.",
+   "q.B-S1": "Маанилүү жыйынга кечикпөө үчүн эмне кыласыз?",
+   "s.B-S2": "Маанилүү нерсени унутпаш керек. + Дептериңизге жазып коюңуз.",
+   "q.B-S2": "Корей сөздөрүн унутпоо үчүн кантип окуйсуз?",
+   "s.B-S3": "Суук тийгизгим келбейт. + Жылуу кийим кийем.",
+   "q.B-S3": "Суук тийгизбөө үчүн эмне кыласыз?",
+   "s.B-S4": "Сынакта ката кетиргим келбейт. + Суроолорду аягына чейин окуйм.",
+   "q.B-S4": "Корейче кат жазганда ката кетирбөө үчүн эмне кыласыз?",
+   "s.B-S5": "Сумкаңызды жоготпоңуз. + Буюмдарыңызды жакшы караңыз.",
+   "q.B-S5": "Саякатта капчыгыңызды жоготпоо үчүн эмне кыласыз?",
+   "s.B-S6": "Тамак бузулбашы керек. + Муздаткычка салдым.",
+   "q.B-S6": "Бала уктап жатат. Ойгонбосу үчүн эмне кыласыз?",
+   "s.B-S7": "Китептер айрылышы мүмкүн эле. + Аларды бекем жасашкан.",
+   "q.B-S7": "Алган китеп булганбашы үчүн эмне кыласыз?",
+   "c.B-S7": "Сечхэкчжом: Чосон доорунда китеп ижарага берүүчү дүкөндөр («세책점») болгон. Көп адам окугандыктан китептер айрылбасын деп май сыйпап, калың кездеме менен бекемдешкен.",
+   "s.B-S8": "Бир да файл түшүп калбашы керек. + Сураныч, кайра текшериңиз.",
+   "q.B-S8": "Кесиптешиңизден сылык сураңыз: кардарларга ыңгайсыз болбосу үчүн эмне кылсын?",
+   "c.B-S8": "Бизнес кеңеш: расмий каттарда -지 않도록 сылык аяктоолор менен колдонулат: «-지 않도록 확인해 주시기 바랍니다» (… болбосун текшериңиз), «-지 않도록 최선을 다하겠습니다» (… болбосу үчүн колдон келгенди жасайбыз).",
+   "q_rule": "Эмне үчүн “안도록” эмес, “않도록”? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "않도록 же 안도록?",
+   "s3_ins": "Башталыш калат – мунун алдын алуу үчүн эмне кыларыңызды жазыңыз."
+  }
+ }
+}

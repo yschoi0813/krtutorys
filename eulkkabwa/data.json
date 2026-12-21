@@ -1,0 +1,1570 @@
+{
+ "meta": {
+  "title": "-(으)ㄹ까 봐 워크북 · 초급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "초급 · TOPIK 2~3급",
+   "cefr": "A2~B1"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-21",
+  "links": {
+   "grammar_post": "https://blog.naver.com/kr-tutor-ys/224515389123",
+   "culture_post": "https://blog.naver.com/kr-tutor-ys/224515395773"
+  },
+  "slug": "eulkkabwa",
+  "grammar": "-(으)ㄹ까 봐",
+  "title_ko": "-(으)ㄹ까 봐 연습",
+  "level_ko": "초급 · TOPIK 2~3급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "초급, TOPIK 2급, A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-eulkkabwa-basis-v1",
+  "workbook_pdf": true,
+  "quick": [
+   {
+    "label": "-(으)ㄹ까 봐 vs -(으)니까?",
+    "q": "-(으)ㄹ까 봐와 -(으)니까는 어떻게 달라요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: -(으)ㄹ까 봐",
+  "part_ko": "앞부분",
+  "s3_title_ko": "-(으)ㄹ까 봐 + 나의 이야기",
+  "s3_rule_ko": "(-(으)ㄹ까 봐: 앞은 아직 일어나지 않은 나쁜 일에 대한 걱정. 뒤에는 그 걱정 때문에 하는 대비 행동이나 걱정하는 감정이 와야 자연스러움. 뒤에 명령형 -(으)세요, 청유형 -(으)ㅂ시다는 어색함)",
+  "s3_bad_example": "비가 올까 봐 기분이 정말 좋아요",
+  "selfcheck_form_ko": "받침에 맞게 -ㄹ까 봐 / -을까 봐를 쓸 수 있다",
+  "culture_label": "한국문화 읽기 #04 · K-pop과 개량 한복"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "나쁜 일이 생길까 걱정해서 뒤의 행동을 하거나 걱정하는 마음을 말해요.",
+   "de": "„aus Angst, dass … / falls …“ – man befürchtet etwas und handelt deshalb (vor)."
+  },
+  "rules": {
+   "v": {
+    "label": "받침 X + -ㄹ까 봐",
+    "ko": "받침이 없으면 -ㄹ까 봐를 붙여요. (오다 → 올까 봐, 틀리다 → 틀릴까 봐)",
+    "de": "Ohne Schlusskonsonant: -ㄹ까 봐 (오다 → 올까 봐, 틀리다 → 틀릴까 봐)."
+   },
+   "r": {
+    "label": "ㄹ 받침",
+    "ko": "ㄹ 받침은 그대로 두고 -까 봐를 붙여요. ㄹ은 하나만 써요. (울다 → 울까 봐, 들다 → 들까 봐)",
+    "de": "Stamm auf ㄹ: bleibt, dann -까 봐 – nur ein ㄹ (울다 → 울까 봐, 들다 → 들까 봐)."
+   },
+   "c": {
+    "label": "받침 O + -을까 봐",
+    "ko": "받침이 있으면 -을까 봐를 붙여요. (늦다 → 늦을까 봐, 잊다 → 잊을까 봐)",
+    "de": "Mit Schlusskonsonant: -을까 봐 (늦다 → 늦을까 봐, 잊다 → 잊을까 봐)."
+   },
+   "b": {
+    "label": "ㅂ 불규칙",
+    "ko": "ㅂ이 ‘우’로 바뀌고 -ㄹ까 봐를 붙여요. (춥다 → 추울까 봐, 덥다 → 더울까 봐)",
+    "de": "ㅂ wird zu 우, dann -ㄹ까 봐 (춥다 → 추울까 봐, 덥다 → 더울까 봐)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "서$",
+   "ko": "‘-아/어서’는 이유예요. 아직 일어나지 않은 일을 걱정할 때는 ‘-(으)ㄹ까 봐’를 써요.",
+   "de": "-아/어서 nennt einen Grund. Für eine Sorge um etwas, das noch nicht passiert ist, brauchst du -(으)ㄹ까 봐."
+  },
+  {
+   "pattern": "면$",
+   "ko": "‘-(으)면’은 조건이에요. 걱정하는 마음을 말할 때는 ‘-(으)ㄹ까 봐’를 써요.",
+   "de": "-(으)면 ist eine Bedingung („wenn“). Für eine Befürchtung brauchst du -(으)ㄹ까 봐."
+  },
+  {
+   "pattern": "(춥|덥|맵|어렵)을까",
+   "ko": "ㅂ 받침은 ‘우’로 바뀌어요. (춥다 → 추울까 봐, 덥다 → 더울까 봐)",
+   "de": "ㅂ wird zu 우 (춥다 → 추울까 봐, 덥다 → 더울까 봐)."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "오다",
+   "de": "kommen",
+   "answer": "올까 봐",
+   "accepted": [
+    "올까 봐"
+   ],
+   "rule": "v",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "늦다",
+   "de": "spät sein",
+   "answer": "늦을까 봐",
+   "rule": "c",
+   "accepted": [
+    "늦을까 봐"
+   ],
+   "common_errors": [
+    {
+     "input": "늦ㄹ까 봐",
+     "rule": "c"
+    },
+    {
+     "input": "늦어서",
+     "rule": "c"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "잊다",
+   "de": "vergessen",
+   "answer": "잊을까 봐",
+   "rule": "c",
+   "accepted": [
+    "잊을까 봐"
+   ],
+   "common_errors": [
+    {
+     "input": "잊ㄹ까 봐",
+     "rule": "c"
+    },
+    {
+     "input": "잊어서",
+     "rule": "c"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "틀리다",
+   "de": "falsch sein",
+   "answer": "틀릴까 봐",
+   "rule": "v",
+   "accepted": [
+    "틀릴까 봐"
+   ],
+   "common_errors": [
+    {
+     "input": "틀리을까 봐",
+     "rule": "v"
+    },
+    {
+     "input": "틀려서",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "떨어지다",
+   "de": "durchfallen",
+   "answer": "떨어질까 봐",
+   "rule": "v",
+   "accepted": [
+    "떨어질까 봐"
+   ],
+   "common_errors": [
+    {
+     "input": "떨어지을까 봐",
+     "rule": "v"
+    },
+    {
+     "input": "떨어져서",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "춥다",
+   "de": "kalt sein",
+   "answer": "추울까 봐",
+   "rule": "b",
+   "accepted": [
+    "추울까 봐"
+   ],
+   "common_errors": [
+    {
+     "input": "춥을까 봐",
+     "rule": "b"
+    },
+    {
+     "input": "추워서",
+     "rule": "b"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "잃어버리다",
+   "de": "verlieren",
+   "answer": "잃어버릴까 봐",
+   "rule": "v",
+   "accepted": [
+    "잃어버릴까 봐"
+   ],
+   "common_errors": [
+    {
+     "input": "잃어버리을까 봐",
+     "rule": "v"
+    },
+    {
+     "input": "잃어버려서",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "울다",
+   "de": "weinen",
+   "answer": "울까 봐",
+   "rule": "r",
+   "accepted": [
+    "울까 봐"
+   ],
+   "common_errors": [
+    {
+     "input": "울을까 봐",
+     "rule": "r"
+    },
+    {
+     "input": "우는까 봐",
+     "rule": "r"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "작다",
+   "de": "klein sein",
+   "answer": "작을까 봐",
+   "rule": "c",
+   "accepted": [
+    "작을까 봐"
+   ],
+   "common_errors": [
+    {
+     "input": "작ㄹ까 봐",
+     "rule": "c"
+    },
+    {
+     "input": "작아서",
+     "rule": "c"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "덥다",
+   "de": "heiß sein",
+   "answer": "더울까 봐",
+   "rule": "b",
+   "accepted": [
+    "더울까 봐"
+   ],
+   "common_errors": [
+    {
+     "input": "덥을까 봐",
+     "rule": "b"
+    },
+    {
+     "input": "더워서",
+     "rule": "b"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "막히다",
+   "de": "verstopft sein (Straße)",
+   "answer": "막힐까 봐",
+   "rule": "v",
+   "accepted": [
+    "막힐까 봐"
+   ],
+   "common_errors": [
+    {
+     "input": "막히을까 봐",
+     "rule": "v"
+    },
+    {
+     "input": "막혀서",
+     "rule": "v"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "B-S1",
+   "source": [
+    "비가 올 것 같아요.",
+    "우산을 가져왔어요."
+   ],
+   "de": "Es sieht nach Regen aus. + Ich habe einen Schirm mitgebracht.",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ까 봐 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "비가 올까 봐 우산을 가져왔어요.",
+    "accepted": [
+     "비가 올까 봐 우산을 가져왔어요."
+    ],
+    "target_form": "올까 봐",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "비가",
+      "올까",
+      "봐",
+      "우산을",
+      "가져왔어요."
+     ],
+     "distractors": [
+      "와서",
+      "오면"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "올까 봐"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "오후에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "미리"
+     }
+    ],
+    "answer": "오후에 비가 올까 봐 우산을 미리 가져왔어요.",
+    "accepted": [
+     "오후에 비가 올까 봐 우산을 미리 가져왔어요.",
+     "저는 오후에 비가 올까 봐 우산을 미리 가져왔어요.",
+     "오후에 비가 올까 봐 미리 우산을 가져왔어요.",
+     "저는 오후에 비가 올까 봐 미리 우산을 가져왔어요.",
+     "비가 오후에 올까 봐 우산을 미리 가져왔어요.",
+     "저는 비가 오후에 올까 봐 우산을 미리 가져왔어요.",
+     "비가 오후에 올까 봐 미리 우산을 가져왔어요.",
+     "저는 비가 오후에 올까 봐 미리 우산을 가져왔어요."
+    ],
+    "check": {
+     "must_contain": [
+      "오후에",
+      "미리",
+      "올까 봐"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 걱정 때문에 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du wegen dieser Sorge tust."
+    },
+    "question": {
+     "ko": "비가 올까 봐 걱정될 때 무엇을 해요?",
+     "de": "Was machst du, wenn du Angst hast, dass es regnet?"
+    },
+    "frame": "비가 올까 봐, ______.",
+    "open_answer": true,
+    "samples": [
+     "비가 올까 봐, 가방에 작은 우산을 넣어요.",
+     "비가 올까 봐, 오늘은 자전거를 안 타요."
+    ],
+    "check": {
+     "must_start_with": "비가 올까 봐",
+     "sep": ",",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "길이 막힐 것 같아요.",
+    "일찍 출발했어요."
+   ],
+   "de": "Die Straßen sind wohl verstopft. + Ich bin früh losgefahren.",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ까 봐 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "길이 막힐까 봐 일찍 출발했어요.",
+    "accepted": [
+     "길이 막힐까 봐 일찍 출발했어요."
+    ],
+    "target_form": "막힐까 봐",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "길이",
+      "막힐까",
+      "봐",
+      "일찍",
+      "출발했어요."
+     ],
+     "distractors": [
+      "막혀서",
+      "막히면"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "막힐까 봐"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "아침에"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "집에서"
+     }
+    ],
+    "answer": "아침에 길이 막힐까 봐 집에서 일찍 출발했어요.",
+    "accepted": [
+     "아침에 길이 막힐까 봐 집에서 일찍 출발했어요.",
+     "저는 아침에 길이 막힐까 봐 집에서 일찍 출발했어요.",
+     "아침에 길이 막힐까 봐 일찍 집에서 출발했어요.",
+     "저는 아침에 길이 막힐까 봐 일찍 집에서 출발했어요.",
+     "길이 아침에 막힐까 봐 집에서 일찍 출발했어요.",
+     "저는 길이 아침에 막힐까 봐 집에서 일찍 출발했어요.",
+     "길이 아침에 막힐까 봐 일찍 집에서 출발했어요.",
+     "저는 길이 아침에 막힐까 봐 일찍 집에서 출발했어요."
+    ],
+    "check": {
+     "must_contain": [
+      "아침에",
+      "집에서",
+      "막힐까 봐"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 걱정 때문에 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du wegen dieser Sorge tust."
+    },
+    "question": {
+     "ko": "약속에 늦을까 봐 걱정되면 어떻게 해요?",
+     "de": "Was machst du, wenn du Angst hast, zu spät zu kommen?"
+    },
+    "frame": "약속에 늦을까 봐, ______.",
+    "open_answer": true,
+    "samples": [
+     "약속에 늦을까 봐, 30분 일찍 집에서 나가요.",
+     "약속에 늦을까 봐, 택시를 탔어요."
+    ],
+    "check": {
+     "must_start_with": "약속에 늦을까 봐",
+     "sep": ",",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "시험에 떨어질 것 같아요.",
+    "밤새 공부했어요."
+   ],
+   "de": "Ich falle vielleicht durch die Prüfung. + Ich habe die ganze Nacht gelernt.",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ까 봐 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "시험에 떨어질까 봐 밤새 공부했어요.",
+    "accepted": [
+     "시험에 떨어질까 봐 밤새 공부했어요."
+    ],
+    "target_form": "떨어질까 봐",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "시험에",
+      "떨어질까",
+      "봐",
+      "밤새",
+      "공부했어요."
+     ],
+     "distractors": [
+      "떨어져서",
+      "떨어지면"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "떨어질까 봐"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "도서관에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "열심히"
+     }
+    ],
+    "answer": "시험에 떨어질까 봐 도서관에서 밤새 열심히 공부했어요.",
+    "accepted": [
+     "시험에 떨어질까 봐 도서관에서 밤새 열심히 공부했어요.",
+     "저는 시험에 떨어질까 봐 도서관에서 밤새 열심히 공부했어요.",
+     "시험에 떨어질까 봐 밤새 도서관에서 열심히 공부했어요.",
+     "저는 시험에 떨어질까 봐 밤새 도서관에서 열심히 공부했어요.",
+     "시험에 떨어질까 봐 도서관에서 열심히 밤새 공부했어요.",
+     "저는 시험에 떨어질까 봐 도서관에서 열심히 밤새 공부했어요."
+    ],
+    "check": {
+     "must_contain": [
+      "도서관에서",
+      "열심히",
+      "떨어질까 봐"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 걱정 때문에 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du wegen dieser Sorge tust."
+    },
+    "question": {
+     "ko": "시험에서 실수할까 봐 어떻게 준비해요?",
+     "de": "Wie bereitest du dich vor, wenn du Angst vor Fehlern in der Prüfung hast?"
+    },
+    "frame": "시험에서 실수할까 봐, ______.",
+    "open_answer": true,
+    "samples": [
+     "시험에서 실수할까 봐, 매일 복습해요.",
+     "시험에서 실수할까 봐, 문제를 끝까지 잘 읽어요."
+    ],
+    "check": {
+     "must_start_with": "시험에서 실수할까 봐",
+     "sep": ",",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "날씨가 추울 것 같아요.",
+    "따뜻한 옷을 준비했어요."
+   ],
+   "de": "Es wird wohl kalt. + Ich habe warme Kleidung vorbereitet.",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ까 봐 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "날씨가 추울까 봐 따뜻한 옷을 준비했어요.",
+    "accepted": [
+     "날씨가 추울까 봐 따뜻한 옷을 준비했어요."
+    ],
+    "target_form": "추울까 봐",
+    "rule": "b",
+    "tiles": {
+     "tokens": [
+      "날씨가",
+      "추울까",
+      "봐",
+      "따뜻한",
+      "옷을",
+      "준비했어요."
+     ],
+     "distractors": [
+      "춥을까",
+      "추워서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "추울까 봐"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "내일"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "산에서"
+     }
+    ],
+    "answer": "내일 산에서 날씨가 추울까 봐 따뜻한 옷을 준비했어요.",
+    "accepted": [
+     "내일 산에서 날씨가 추울까 봐 따뜻한 옷을 준비했어요.",
+     "저는 내일 산에서 날씨가 추울까 봐 따뜻한 옷을 준비했어요.",
+     "산에서 내일 날씨가 추울까 봐 따뜻한 옷을 준비했어요.",
+     "저는 산에서 내일 날씨가 추울까 봐 따뜻한 옷을 준비했어요."
+    ],
+    "check": {
+     "must_contain": [
+      "내일",
+      "산에서",
+      "추울까 봐"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 걱정 때문에 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du wegen dieser Sorge tust."
+    },
+    "question": {
+     "ko": "여름 여행 때 날씨가 더울까 봐 무엇을 챙겨요?",
+     "de": "Was packst du auf eine Sommerreise ein, falls es heiß wird?"
+    },
+    "frame": "날씨가 더울까 봐, ______.",
+    "open_answer": true,
+    "samples": [
+     "날씨가 더울까 봐, 모자와 물을 챙겨요.",
+     "날씨가 더울까 봐, 얇은 옷을 많이 가져가요."
+    ],
+    "check": {
+     "must_start_with": "날씨가 더울까 봐",
+     "sep": ",",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "길을 잃어버릴 것 같아요.",
+    "지도를 확인했어요."
+   ],
+   "de": "Ich verlaufe mich vielleicht. + Ich habe die Karte geprüft.",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ까 봐 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "길을 잃어버릴까 봐 지도를 확인했어요.",
+    "accepted": [
+     "길을 잃어버릴까 봐 지도를 확인했어요."
+    ],
+    "target_form": "잃어버릴까 봐",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "길을",
+      "잃어버릴까",
+      "봐",
+      "지도를",
+      "확인했어요."
+     ],
+     "distractors": [
+      "잃어버려서",
+      "잃어버리면"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "잃어버릴까 봐"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "여행 전에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "미리"
+     }
+    ],
+    "answer": "여행 전에 길을 잃어버릴까 봐 지도를 미리 확인했어요.",
+    "accepted": [
+     "여행 전에 길을 잃어버릴까 봐 지도를 미리 확인했어요.",
+     "저는 여행 전에 길을 잃어버릴까 봐 지도를 미리 확인했어요.",
+     "여행 전에 길을 잃어버릴까 봐 미리 지도를 확인했어요.",
+     "저는 여행 전에 길을 잃어버릴까 봐 미리 지도를 확인했어요.",
+     "길을 잃어버릴까 봐 여행 전에 지도를 미리 확인했어요.",
+     "저는 길을 잃어버릴까 봐 여행 전에 지도를 미리 확인했어요.",
+     "길을 잃어버릴까 봐 여행 전에 미리 지도를 확인했어요.",
+     "저는 길을 잃어버릴까 봐 여행 전에 미리 지도를 확인했어요."
+    ],
+    "check": {
+     "must_contain": [
+      "여행 전에",
+      "미리",
+      "잃어버릴까 봐"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 걱정 때문에 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du wegen dieser Sorge tust."
+    },
+    "question": {
+     "ko": "처음 가는 곳에서 길을 잃어버릴까 봐 무엇을 해요?",
+     "de": "Was machst du an einem neuen Ort, damit du dich nicht verläufst?"
+    },
+    "frame": "길을 잃어버릴까 봐, ______.",
+    "open_answer": true,
+    "samples": [
+     "길을 잃어버릴까 봐, 스마트폰으로 지도를 봐요.",
+     "길을 잃어버릴까 봐, 친구와 같이 가요."
+    ],
+    "check": {
+     "must_start_with": "길을 잃어버릴까 봐",
+     "sep": ",",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "옷이 작을 것 같아요.",
+    "큰 옷을 샀어요."
+   ],
+   "de": "Die Kleidung ist wohl zu klein. + Ich habe eine größere gekauft.",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ까 봐 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "옷이 작을까 봐 큰 옷을 샀어요.",
+    "accepted": [
+     "옷이 작을까 봐 큰 옷을 샀어요."
+    ],
+    "target_form": "작을까 봐",
+    "rule": "c",
+    "tiles": {
+     "tokens": [
+      "옷이",
+      "작을까",
+      "봐",
+      "큰",
+      "옷을",
+      "샀어요."
+     ],
+     "distractors": [
+      "작아서",
+      "작으면"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "작을까 봐"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "어제"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "인터넷에서"
+     }
+    ],
+    "answer": "옷이 작을까 봐 어제 인터넷에서 큰 옷을 샀어요.",
+    "accepted": [
+     "옷이 작을까 봐 어제 인터넷에서 큰 옷을 샀어요.",
+     "저는 옷이 작을까 봐 어제 인터넷에서 큰 옷을 샀어요.",
+     "어제 옷이 작을까 봐 인터넷에서 큰 옷을 샀어요.",
+     "저는 어제 옷이 작을까 봐 인터넷에서 큰 옷을 샀어요.",
+     "어제 인터넷에서 옷이 작을까 봐 큰 옷을 샀어요.",
+     "저는 어제 인터넷에서 옷이 작을까 봐 큰 옷을 샀어요."
+    ],
+    "check": {
+     "must_contain": [
+      "어제",
+      "인터넷에서",
+      "작을까 봐"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 걱정 때문에 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du wegen dieser Sorge tust."
+    },
+    "question": {
+     "ko": "한국어로 말할 때 틀릴까 봐 걱정돼요? 어떻게 해요?",
+     "de": "Hast du Angst, beim Koreanischsprechen Fehler zu machen? Was tust du?"
+    },
+    "frame": "한국어 발음이 틀릴까 봐, ______.",
+    "open_answer": true,
+    "samples": [
+     "한국어 발음이 틀릴까 봐, 매일 큰 소리로 연습해요.",
+     "한국어 발음이 틀릴까 봐, 처음에는 말을 잘 못 했어요."
+    ],
+    "check": {
+     "must_start_with": "한국어 발음이 틀릴까 봐",
+     "sep": ",",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "전통 한복의 가치가 사라질 것 같아요.",
+    "걱정하는 사람도 있어요."
+   ],
+   "de": "Der Wert des traditionellen Hanbok könnte verloren gehen. + Manche machen sich Sorgen.",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ까 봐 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "전통 한복의 가치가 사라질까 봐 걱정하는 사람도 있어요.",
+    "accepted": [
+     "전통 한복의 가치가 사라질까 봐 걱정하는 사람도 있어요."
+    ],
+    "target_form": "사라질까 봐",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "전통",
+      "한복의",
+      "가치가",
+      "사라질까",
+      "봐",
+      "걱정하는",
+      "사람도",
+      "있어요."
+     ],
+     "distractors": [
+      "사라져서",
+      "사라지면"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "사라질까 봐"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "요즘"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "한국에서"
+     }
+    ],
+    "answer": "요즘 한국에서 전통 한복의 가치가 사라질까 봐 걱정하는 사람도 있어요.",
+    "accepted": [
+     "요즘 한국에서 전통 한복의 가치가 사라질까 봐 걱정하는 사람도 있어요.",
+     "한국에서 요즘 전통 한복의 가치가 사라질까 봐 걱정하는 사람도 있어요.",
+     "요즘 전통 한복의 가치가 사라질까 봐 걱정하는 사람도 한국에서 있어요."
+    ],
+    "check": {
+     "must_contain": [
+      "요즘",
+      "한국에서",
+      "사라질까 봐"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 걱정 때문에 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du wegen dieser Sorge tust."
+    },
+    "question": {
+     "ko": "전통이 사라질까 봐 걱정하는 사람들은 무엇을 할까요?",
+     "de": "Was tun Menschen, die befürchten, dass Traditionen verschwinden?"
+    },
+    "frame": "전통이 사라질까 봐, ______.",
+    "open_answer": true,
+    "samples": [
+     "전통이 사라질까 봐, 아이들에게 전통 놀이를 가르쳐요.",
+     "전통이 사라질까 봐, 명절에 한복을 입어요."
+    ],
+    "check": {
+     "must_start_with": "전통이 사라질까 봐",
+     "sep": ",",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "개량 한복: 요즘 K-pop 아이돌이 무대에서 현대적으로 바꾼 ‘개량 한복’을 입어요. 전 세계에서 인기가 많지만, 전통의 아름다움이 사라질까 봐 걱정하는 사람도 있어요.",
+     "de": "Modernisierter Hanbok: K-Pop-Idole tragen auf der Bühne oft einen modern umgestalteten Hanbok. Er ist weltweit beliebt, aber manche befürchten, dass die Schönheit der Tradition verloren geht."
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "일정이 늦어질 것 같아요.",
+    "미리 연락드렸어요."
+   ],
+   "de": "Der Zeitplan verzögert sich vielleicht. + Ich habe mich vorher gemeldet.",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ까 봐 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "일정이 늦어질까 봐 미리 연락드렸어요.",
+    "accepted": [
+     "일정이 늦어질까 봐 미리 연락드렸어요."
+    ],
+    "target_form": "늦어질까 봐",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "일정이",
+      "늦어질까",
+      "봐",
+      "미리",
+      "연락드렸어요."
+     ],
+     "distractors": [
+      "늦어져서",
+      "늦어지면"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "늦어질까 봐"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "어제"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "이메일로"
+     }
+    ],
+    "answer": "일정이 늦어질까 봐 어제 이메일로 미리 연락드렸어요.",
+    "accepted": [
+     "일정이 늦어질까 봐 어제 이메일로 미리 연락드렸어요.",
+     "일정이 늦어질까 봐 어제 미리 이메일로 연락드렸어요.",
+     "어제 일정이 늦어질까 봐 이메일로 미리 연락드렸어요.",
+     "어제 일정이 늦어질까 봐 미리 이메일로 연락드렸어요."
+    ],
+    "check": {
+     "must_contain": [
+      "어제",
+      "이메일로",
+      "늦어질까 봐"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 걱정 때문에 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du wegen dieser Sorge tust."
+    },
+    "question": {
+     "ko": "동료에게 공손하게 말해 보세요. 회의 자료가 부족할까 봐 무엇을 했어요?",
+     "de": "Sag es höflich zu einem Kollegen: Was hast du getan, weil du befürchtet hast, dass die Unterlagen nicht reichen?"
+    },
+    "frame": "회의 자료가 부족할까 봐, ______.",
+    "open_answer": true,
+    "samples": [
+     "회의 자료가 부족할까 봐, 미리 더 준비했어요.",
+     "회의 자료가 부족할까 봐, 이메일로 파일도 보내 드렸어요."
+    ],
+    "check": {
+     "must_start_with": "회의 자료가 부족할까 봐",
+     "sep": ",",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "비즈니스 팁: 공식 메일에서는 ‘-(으)ㄹ까 봐’ 대신 ‘-(으)ㄹ 우려가 있어’, ‘-는 것을 방지하기 위해’를 써요. (일정이 지연될 우려가 있어 사전에 안내 말씀드립니다.)",
+     "de": "Business-Tipp: In offiziellen Mails statt -(으)ㄹ까 봐 lieber „-(으)ㄹ 우려가 있어“ (da die Gefahr besteht) oder „-는 것을 방지하기 위해“ (um … zu verhindern): 일정이 지연될 우려가 있어 사전에 안내 말씀드립니다."
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.v": "Ohne Schlusskonsonant: -ㄹ까 봐 (오다 → 올까 봐, 틀리다 → 틀릴까 봐).",
+   "r.r": "Stamm auf ㄹ: bleibt, dann -까 봐 – nur ein ㄹ (울다 → 울까 봐, 들다 → 들까 봐).",
+   "r.c": "Mit Schlusskonsonant: -을까 봐 (늦다 → 늦을까 봐, 잊다 → 잊을까 봐).",
+   "r.b": "ㅂ wird zu 우, dann -ㄹ까 봐 (춥다 → 추울까 봐, 덥다 → 더울까 봐).",
+   "ce.0": "-아/어서 nennt einen Grund. Für eine Sorge um etwas, das noch nicht passiert ist, brauchst du -(으)ㄹ까 봐.",
+   "ce.1": "-(으)면 ist eine Bedingung („wenn“). Für eine Befürchtung brauchst du -(으)ㄹ까 봐.",
+   "ce.2": "ㅂ wird zu 우 (춥다 → 추울까 봐, 덥다 → 더울까 봐).",
+   "v.B-V1": "spät sein",
+   "v.B-V2": "vergessen",
+   "v.B-V3": "falsch sein",
+   "v.B-V4": "durchfallen",
+   "v.B-V5": "kalt sein",
+   "v.B-V6": "verlieren",
+   "v.B-V7": "weinen",
+   "v.B-V8": "klein sein",
+   "v.B-V9": "heiß sein",
+   "v.B-V10": "verstopft sein (Straße)",
+   "s.B-S1": "Es sieht nach Regen aus. + Ich habe einen Schirm mitgebracht.",
+   "q.B-S1": "Was machst du, wenn du Angst hast, dass es regnet?",
+   "s.B-S2": "Die Straßen sind wohl verstopft. + Ich bin früh losgefahren.",
+   "q.B-S2": "Was machst du, wenn du Angst hast, zu spät zu kommen?",
+   "s.B-S3": "Ich falle vielleicht durch die Prüfung. + Ich habe die ganze Nacht gelernt.",
+   "q.B-S3": "Wie bereitest du dich vor, wenn du Angst vor Fehlern in der Prüfung hast?",
+   "s.B-S4": "Es wird wohl kalt. + Ich habe warme Kleidung vorbereitet.",
+   "q.B-S4": "Was packst du auf eine Sommerreise ein, falls es heiß wird?",
+   "s.B-S5": "Ich verlaufe mich vielleicht. + Ich habe die Karte geprüft.",
+   "q.B-S5": "Was machst du an einem neuen Ort, damit du dich nicht verläufst?",
+   "s.B-S6": "Die Kleidung ist wohl zu klein. + Ich habe eine größere gekauft.",
+   "q.B-S6": "Hast du Angst, beim Koreanischsprechen Fehler zu machen? Was tust du?",
+   "s.B-S7": "Der Wert des traditionellen Hanbok könnte verloren gehen. + Manche machen sich Sorgen.",
+   "q.B-S7": "Was tun Menschen, die befürchten, dass Traditionen verschwinden?",
+   "c.B-S7": "Modernisierter Hanbok: K-Pop-Idole tragen auf der Bühne oft einen modern umgestalteten Hanbok. Er ist weltweit beliebt, aber manche befürchten, dass die Schönheit der Tradition verloren geht.",
+   "s.B-S8": "Der Zeitplan verzögert sich vielleicht. + Ich habe mich vorher gemeldet.",
+   "q.B-S8": "Sag es höflich zu einem Kollegen: Was hast du getan, weil du befürchtet hast, dass die Unterlagen nicht reichen?",
+   "c.B-S8": "Business-Tipp: In offiziellen Mails statt -(으)ㄹ까 봐 lieber „-(으)ㄹ 우려가 있어“ (da die Gefahr besteht) oder „-는 것을 방지하기 위해“ (um … zu verhindern): 일정이 지연될 우려가 있어 사전에 안내 말씀드립니다.",
+   "q_rule": "Warum heißt es „추울까 봐“ und nicht „춥을까 봐“? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "추울까 봐 oder 춥을까 봐?",
+   "s3_ins": "Der Anfang bleibt – schreib, was du wegen dieser Sorge tust."
+  },
+  "en": {
+   "r.v": "No final consonant: -ㄹ까 봐 (오다 → 올까 봐, 틀리다 → 틀릴까 봐).",
+   "r.r": "Stem ending in ㄹ: keep it, then -까 봐 – only one ㄹ (울다 → 울까 봐, 들다 → 들까 봐).",
+   "r.c": "With a final consonant: -을까 봐 (늦다 → 늦을까 봐, 잊다 → 잊을까 봐).",
+   "r.b": "ㅂ changes to 우, then -ㄹ까 봐 (춥다 → 추울까 봐, 덥다 → 더울까 봐).",
+   "ce.0": "-아/어서 gives a reason. To worry about something that hasn’t happened yet, use -(으)ㄹ까 봐.",
+   "ce.1": "-(으)면 is a condition (“if”). To express worry, use -(으)ㄹ까 봐.",
+   "ce.2": "ㅂ changes to 우 (춥다 → 추울까 봐, 덥다 → 더울까 봐).",
+   "v.B-V1": "to be late",
+   "v.B-V2": "to forget",
+   "v.B-V3": "to be wrong",
+   "v.B-V4": "to fail (an exam)",
+   "v.B-V5": "to be cold",
+   "v.B-V6": "to lose",
+   "v.B-V7": "to cry",
+   "v.B-V8": "to be small",
+   "v.B-V9": "to be hot",
+   "v.B-V10": "to be jammed (traffic)",
+   "s.B-S1": "It looks like rain. + I brought an umbrella.",
+   "q.B-S1": "What do you do when you’re worried it might rain?",
+   "s.B-S2": "The roads will probably be jammed. + I left early.",
+   "q.B-S2": "What do you do when you’re worried you’ll be late?",
+   "s.B-S3": "I might fail the exam. + I studied all night.",
+   "q.B-S3": "How do you prepare when you’re worried about making mistakes in an exam?",
+   "s.B-S4": "It will probably be cold. + I prepared warm clothes.",
+   "q.B-S4": "What do you pack for a summer trip in case it’s hot?",
+   "s.B-S5": "I might get lost. + I checked the map.",
+   "q.B-S5": "What do you do in a new place in case you get lost?",
+   "s.B-S6": "The clothes might be too small. + I bought a bigger size.",
+   "q.B-S6": "Are you worried about making mistakes when speaking Korean? What do you do?",
+   "s.B-S7": "The value of the traditional hanbok might disappear. + Some people worry.",
+   "q.B-S7": "What do people do who worry that traditions might disappear?",
+   "c.B-S7": "Modernized hanbok: K-pop idols often wear a modernized hanbok on stage. It is popular worldwide, but some people worry that the beauty of the tradition might be lost.",
+   "s.B-S8": "The schedule might be delayed. + I contacted you in advance.",
+   "q.B-S8": "Say it politely to a colleague: what did you do because you worried the meeting materials might not be enough?",
+   "c.B-S8": "Business tip: in formal emails, use “-(으)ㄹ 우려가 있어” (as there is a risk that) or “-는 것을 방지하기 위해” (to prevent) instead of -(으)ㄹ까 봐: 일정이 지연될 우려가 있어 사전에 안내 말씀드립니다.",
+   "q_rule": "Why is it “추울까 봐” and not “춥을까 봐”? Please explain in English.",
+   "q_rule_label": "추울까 봐 or 춥을까 봐?",
+   "s3_ins": "Keep the beginning and write what you do because of this worry."
+  },
+  "uz": {
+   "r.v": "Unli bilan tugasa: -ㄹ까 봐 (오다 → 올까 봐, 틀리다 → 틀릴까 봐).",
+   "r.r": "ㄹ bilan tugasa: o‘zgarmaydi, keyin -까 봐 – bitta ㄹ (울다 → 울까 봐, 들다 → 들까 봐).",
+   "r.c": "Undosh bilan tugasa: -을까 봐 (늦다 → 늦을까 봐, 잊다 → 잊을까 봐).",
+   "r.b": "ㅂ 우 ga aylanadi, keyin -ㄹ까 봐 (춥다 → 추울까 봐, 덥다 → 더울까 봐).",
+   "ce.0": "-아/어서 sababni bildiradi. Hali bo‘lmagan narsadan xavotir uchun -(으)ㄹ까 봐 kerak.",
+   "ce.1": "-(으)면 shart („agar“). Xavotirni aytish uchun -(으)ㄹ까 봐 kerak.",
+   "ce.2": "ㅂ 우 ga aylanadi (춥다 → 추울까 봐, 덥다 → 더울까 봐).",
+   "v.B-V1": "kechikmoq",
+   "v.B-V2": "unutmoq",
+   "v.B-V3": "xato bo‘lmoq",
+   "v.B-V4": "yiqilmoq (imtihondan)",
+   "v.B-V5": "sovuq bo‘lmoq",
+   "v.B-V6": "yo‘qotmoq",
+   "v.B-V7": "yig‘lamoq",
+   "v.B-V8": "kichik bo‘lmoq",
+   "v.B-V9": "issiq bo‘lmoq",
+   "v.B-V10": "tirbandlik bo‘lmoq",
+   "s.B-S1": "Yomg‘ir yog‘adiganga o‘xshaydi. + Soyabon olib keldim.",
+   "q.B-S1": "Yomg‘ir yog‘ishidan xavotirlansangiz nima qilasiz?",
+   "s.B-S2": "Yo‘lda tirbandlik bo‘lsa kerak. + Erta yo‘lga chiqdim.",
+   "q.B-S2": "Uchrashuvga kechikishdan xavotirlansangiz nima qilasiz?",
+   "s.B-S3": "Imtihondan yiqilishim mumkin. + Tun bo‘yi o‘qidim.",
+   "q.B-S3": "Imtihonda xato qilishdan xavotirlansangiz qanday tayyorlanasiz?",
+   "s.B-S4": "Havo sovuq bo‘lsa kerak. + Issiq kiyim tayyorladim.",
+   "q.B-S4": "Yozgi sayohatda issiq bo‘lishidan xavotirlanib nima olasiz?",
+   "s.B-S5": "Adashib qolishim mumkin. + Xaritani tekshirdim.",
+   "q.B-S5": "Yangi joyda adashib qolishdan qo‘rqib nima qilasiz?",
+   "s.B-S6": "Kiyim kichik bo‘lsa kerak. + Kattaroq kiyim sotib oldim.",
+   "q.B-S6": "Koreyscha gapirganda xato qilishdan xavotirlanasizmi? Nima qilasiz?",
+   "s.B-S7": "An’anaviy hanbokning qadri yo‘qolishi mumkin. + Xavotirlanadiganlar ham bor.",
+   "q.B-S7": "An’analar yo‘qolishidan xavotirlanadigan odamlar nima qiladi?",
+   "c.B-S7": "Zamonaviy hanbok: K-pop yulduzlari sahnada ko‘pincha zamonaviylashtirilgan hanbok kiyadi. U dunyoda mashhur, lekin ba’zilar an’ananing go‘zalligi yo‘qolishidan xavotirda.",
+   "s.B-S8": "Jadval kechikishi mumkin. + Oldindan bog‘landim.",
+   "q.B-S8": "Hamkasbingizga muloyim ayting: yig‘ilish hujjatlari yetmasligidan xavotirlanib nima qildingiz?",
+   "c.B-S8": "Biznes maslahat: rasmiy xatlarda -(으)ㄹ까 봐 o‘rniga „-(으)ㄹ 우려가 있어“ (… xavfi bor) yoki „-는 것을 방지하기 위해“ (oldini olish uchun) ishlating: 일정이 지연될 우려가 있어 사전에 안내 말씀드립니다.",
+   "q_rule": "Nega “춥을까 봐” emas, “추울까 봐”? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "추울까 봐 yoki 춥을까 봐?",
+   "s3_ins": "Boshlanish qoladi – shu xavotir sababli nima qilishingizni yozing."
+  },
+  "ru": {
+   "r.v": "Без конечной согласной: -ㄹ까 봐 (오다 → 올까 봐, 틀리다 → 틀릴까 봐).",
+   "r.r": "Основа на ㄹ: не меняется, затем -까 봐 – одна ㄹ (울다 → 울까 봐, 들다 → 들까 봐).",
+   "r.c": "С конечной согласной: -을까 봐 (늦다 → 늦을까 봐, 잊다 → 잊을까 봐).",
+   "r.b": "ㅂ → 우, затем -ㄹ까 봐 (춥다 → 추울까 봐, 덥다 → 더울까 봐).",
+   "ce.0": "-아/어서 – это причина. Для беспокойства о том, что ещё не случилось, нужно -(으)ㄹ까 봐.",
+   "ce.1": "-(으)면 – это условие («если»). Для опасения нужно -(으)ㄹ까 봐.",
+   "ce.2": "ㅂ меняется на 우 (춥다 → 추울까 봐, 덥다 → 더울까 봐).",
+   "v.B-V1": "опаздывать",
+   "v.B-V2": "забыть",
+   "v.B-V3": "ошибиться",
+   "v.B-V4": "провалиться (на экзамене)",
+   "v.B-V5": "быть холодным",
+   "v.B-V6": "потерять",
+   "v.B-V7": "плакать",
+   "v.B-V8": "быть маленьким",
+   "v.B-V9": "быть жарким",
+   "v.B-V10": "быть в пробке",
+   "s.B-S1": "Похоже, будет дождь. + Я взял(а) зонт.",
+   "q.B-S1": "Что ты делаешь, если боишься, что пойдёт дождь?",
+   "s.B-S2": "Наверное, будут пробки. + Я выехал(а) рано.",
+   "q.B-S2": "Что ты делаешь, если боишься опоздать на встречу?",
+   "s.B-S3": "Я могу провалить экзамен. + Я занимался(-ась) всю ночь.",
+   "q.B-S3": "Как ты готовишься, если боишься ошибиться на экзамене?",
+   "s.B-S4": "Наверное, будет холодно. + Я приготовил(а) тёплую одежду.",
+   "q.B-S4": "Что ты берёшь в летнюю поездку на случай жары?",
+   "s.B-S5": "Я могу заблудиться. + Я посмотрел(а) карту.",
+   "q.B-S5": "Что ты делаешь в новом месте, чтобы не заблудиться?",
+   "s.B-S6": "Одежда, наверное, мала. + Я купил(а) побольше.",
+   "q.B-S6": "Ты боишься ошибиться, когда говоришь по-корейски? Что ты делаешь?",
+   "s.B-S7": "Ценность традиционного ханбока может исчезнуть. + Некоторые беспокоятся.",
+   "q.B-S7": "Что делают люди, которые боятся, что традиции исчезнут?",
+   "c.B-S7": "Модернизированный ханбок: K-pop-айдолы часто выступают в современном ханбоке. Он популярен во всём мире, но некоторые боятся, что красота традиции исчезнет.",
+   "s.B-S8": "График может сдвинуться. + Я заранее связался(-ась) с вами.",
+   "q.B-S8": "Скажи вежливо коллеге: что ты сделал(а), боясь, что материалов для встречи не хватит?",
+   "c.B-S8": "Деловой совет: в официальных письмах вместо -(으)ㄹ까 봐 пишут «-(으)ㄹ 우려가 있어» (так как есть риск) или «-는 것을 방지하기 위해» (чтобы предотвратить): 일정이 지연될 우려가 있어 사전에 안내 말씀드립니다.",
+   "q_rule": "Почему «추울까 봐», а не «춥을까 봐»? Объясни по-русски.",
+   "q_rule_label": "추울까 봐 или 춥을까 봐?",
+   "s3_ins": "Начало остаётся – напиши, что ты делаешь из-за этого опасения."
+  },
+  "vi": {
+   "r.v": "Không có patchim: -ㄹ까 봐 (오다 → 올까 봐, 틀리다 → 틀릴까 봐).",
+   "r.r": "Gốc kết thúc bằng ㄹ: giữ nguyên rồi thêm -까 봐 – chỉ một ㄹ (울다 → 울까 봐, 들다 → 들까 봐).",
+   "r.c": "Có patchim: -을까 봐 (늦다 → 늦을까 봐, 잊다 → 잊을까 봐).",
+   "r.b": "ㅂ đổi thành 우 rồi thêm -ㄹ까 봐 (춥다 → 추울까 봐, 덥다 → 더울까 봐).",
+   "ce.0": "-아/어서 chỉ lý do. Để nói lo lắng về việc chưa xảy ra, dùng -(으)ㄹ까 봐.",
+   "ce.1": "-(으)면 là điều kiện (“nếu”). Để nói nỗi lo, dùng -(으)ㄹ까 봐.",
+   "ce.2": "ㅂ đổi thành 우 (춥다 → 추울까 봐, 덥다 → 더울까 봐).",
+   "v.B-V1": "muộn",
+   "v.B-V2": "quên",
+   "v.B-V3": "sai",
+   "v.B-V4": "trượt (thi)",
+   "v.B-V5": "lạnh",
+   "v.B-V6": "làm mất",
+   "v.B-V7": "khóc",
+   "v.B-V8": "nhỏ",
+   "v.B-V9": "nóng",
+   "v.B-V10": "bị tắc (đường)",
+   "s.B-S1": "Có vẻ trời sẽ mưa. + Tôi đã mang ô.",
+   "q.B-S1": "Khi sợ trời mưa, bạn làm gì?",
+   "s.B-S2": "Có lẽ đường sẽ tắc. + Tôi đã xuất phát sớm.",
+   "q.B-S2": "Khi sợ trễ hẹn, bạn làm gì?",
+   "s.B-S3": "Có thể tôi sẽ trượt kỳ thi. + Tôi đã học suốt đêm.",
+   "q.B-S3": "Khi sợ mắc lỗi trong kỳ thi, bạn chuẩn bị thế nào?",
+   "s.B-S4": "Có lẽ trời sẽ lạnh. + Tôi đã chuẩn bị quần áo ấm.",
+   "q.B-S4": "Đi du lịch mùa hè, sợ trời nóng thì bạn mang gì?",
+   "s.B-S5": "Có thể tôi sẽ lạc đường. + Tôi đã xem bản đồ.",
+   "q.B-S5": "Ở nơi mới, sợ lạc đường thì bạn làm gì?",
+   "s.B-S6": "Có lẽ áo sẽ nhỏ. + Tôi đã mua áo to hơn.",
+   "q.B-S6": "Bạn có sợ nói sai khi nói tiếng Hàn không? Bạn làm gì?",
+   "s.B-S7": "Giá trị của hanbok truyền thống có thể mất đi. + Có người lo lắng.",
+   "q.B-S7": "Những người sợ truyền thống biến mất sẽ làm gì?",
+   "c.B-S7": "Hanbok cải tiến: thần tượng K-pop thường mặc hanbok cách tân trên sân khấu. Nó được yêu thích khắp thế giới, nhưng có người lo vẻ đẹp truyền thống sẽ mất đi.",
+   "s.B-S8": "Lịch trình có thể bị chậm. + Tôi đã liên lạc trước.",
+   "q.B-S8": "Hãy nói lịch sự với đồng nghiệp: sợ tài liệu họp không đủ, bạn đã làm gì?",
+   "c.B-S8": "Mẹo công sở: trong email chính thức, thay -(으)ㄹ까 봐 bằng “-(으)ㄹ 우려가 있어” (vì có nguy cơ) hoặc “-는 것을 방지하기 위해” (để phòng tránh): 일정이 지연될 우려가 있어 사전에 안내 말씀드립니다.",
+   "q_rule": "Tại sao là “추울까 봐” mà không phải “춥을까 봐”? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "추울까 봐 hay 춥을까 봐?",
+   "s3_ins": "Giữ nguyên phần đầu – viết điều bạn làm vì nỗi lo đó."
+  },
+  "zh": {
+   "r.v": "没有收音：加 -ㄹ까 봐（오다 → 올까 봐，틀리다 → 틀릴까 봐）。",
+   "r.r": "以 ㄹ 收音：不变，加 -까 봐，只写一个 ㄹ（울다 → 울까 봐，들다 → 들까 봐）。",
+   "r.c": "有收音：加 -을까 봐（늦다 → 늦을까 봐，잊다 → 잊을까 봐）。",
+   "r.b": "ㅂ 变成 우，再加 -ㄹ까 봐（춥다 → 추울까 봐，덥다 → 더울까 봐）。",
+   "ce.0": "-아/어서 表示原因。担心还没发生的事要用 -(으)ㄹ까 봐。",
+   "ce.1": "-(으)면 表示条件（如果）。表达担心要用 -(으)ㄹ까 봐。",
+   "ce.2": "ㅂ 变成 우（춥다 → 추울까 봐，덥다 → 더울까 봐）。",
+   "v.B-V1": "迟到",
+   "v.B-V2": "忘记",
+   "v.B-V3": "错",
+   "v.B-V4": "落榜, 没考上",
+   "v.B-V5": "冷",
+   "v.B-V6": "丢失",
+   "v.B-V7": "哭",
+   "v.B-V8": "小",
+   "v.B-V9": "热",
+   "v.B-V10": "堵车",
+   "s.B-S1": "好像要下雨。+ 我带了伞。",
+   "q.B-S1": "怕下雨的时候你会做什么？",
+   "s.B-S2": "好像会堵车。+ 我早早出发了。",
+   "q.B-S2": "怕约会迟到的时候你会怎么做？",
+   "s.B-S3": "我可能考不过。+ 我熬夜学习了。",
+   "q.B-S3": "怕考试出错的时候你怎么准备？",
+   "s.B-S4": "天气可能会冷。+ 我准备了暖和的衣服。",
+   "q.B-S4": "夏天旅行时怕天热，你会带什么？",
+   "s.B-S5": "我可能会迷路。+ 我查看了地图。",
+   "q.B-S5": "去陌生的地方怕迷路，你会做什么？",
+   "s.B-S6": "衣服可能会小。+ 我买了大一点的。",
+   "q.B-S6": "说韩语时你怕说错吗？你会怎么做？",
+   "s.B-S7": "传统韩服的价值可能会消失。+ 也有人担心。",
+   "q.B-S7": "担心传统消失的人会做什么？",
+   "c.B-S7": "改良韩服：K-pop 偶像常在舞台上穿现代改良的韩服。它在全世界很受欢迎，但也有人担心传统之美会消失。",
+   "s.B-S8": "日程可能会推迟。+ 我提前联系了您。",
+   "q.B-S8": "礼貌地对同事说：你怕会议资料不够，做了什么？",
+   "c.B-S8": "职场小贴士：正式邮件里不用 -(으)ㄹ까 봐，而用“-(으)ㄹ 우려가 있어”（因为有……的可能）或“-는 것을 방지하기 위해”（为了防止……）：일정이 지연될 우려가 있어 사전에 안내 말씀드립니다.",
+   "q_rule": "为什么是“추울까 봐”而不是“춥을까 봐”？请用中文解释。",
+   "q_rule_label": "추울까 봐 还是 춥을까 봐？",
+   "s3_ins": "保留开头，写出你因为这个担心会做什么。"
+  },
+  "ky": {
+   "r.v": "Үнсүз менен бүтпөсө: -ㄹ까 봐 (오다 → 올까 봐, 틀리다 → 틀릴까 봐).",
+   "r.r": "ㄹ менен бүтсө: өзгөрбөйт, анан -까 봐 – бир ㄹ (울다 → 울까 봐, 들다 → 들까 봐).",
+   "r.c": "Үнсүз менен бүтсө: -을까 봐 (늦다 → 늦을까 봐, 잊다 → 잊을까 봐).",
+   "r.b": "ㅂ 우га айланат, анан -ㄹ까 봐 (춥다 → 추울까 봐, 덥다 → 더울까 봐).",
+   "ce.0": "-아/어서 себепти билдирет. Боло элек нерседен кооптонуу үчүн -(으)ㄹ까 봐 керек.",
+   "ce.1": "-(으)면 – шарт («эгер»). Кооптонууну айтуу үчүн -(으)ㄹ까 봐 керек.",
+   "ce.2": "ㅂ 우га айланат (춥다 → 추울까 봐, 덥다 → 더울까 봐).",
+   "v.B-V1": "кечигүү",
+   "v.B-V2": "унутуу",
+   "v.B-V3": "ката болуу",
+   "v.B-V4": "кулоо (сынактан)",
+   "v.B-V5": "суук болуу",
+   "v.B-V6": "жоготуу",
+   "v.B-V7": "ыйлоо",
+   "v.B-V8": "кичине болуу",
+   "v.B-V9": "ысык болуу",
+   "v.B-V10": "тыгын болуу",
+   "s.B-S1": "Жамгыр жааганы жатат окшойт. + Кол чатыр алып келдим.",
+   "q.B-S1": "Жамгыр жаап калат деп кооптонсоңуз эмне кыласыз?",
+   "s.B-S2": "Жолдо тыгын болот окшойт. + Эрте жолго чыктым.",
+   "q.B-S2": "Жолугушууга кечигип каламбы деп кооптонсоңуз эмне кыласыз?",
+   "s.B-S3": "Сынактан кулашым мүмкүн. + Түнү бою окудум.",
+   "q.B-S3": "Сынакта ката кетирем деп кооптонсоңуз кантип даярданасыз?",
+   "s.B-S4": "Аба ырайы суук болот окшойт. + Жылуу кийим даярдадым.",
+   "q.B-S4": "Жайкы саякатта ысык болот деп эмне аласыз?",
+   "s.B-S5": "Адашып калышым мүмкүн. + Картаны текшердим.",
+   "q.B-S5": "Жаңы жерде адашып каламбы деп эмне кыласыз?",
+   "s.B-S6": "Кийим кичине болот окшойт. + Чоңураак кийим сатып алдым.",
+   "q.B-S6": "Корейче сүйлөгөндө ката кетирем деп кооптоносузбу? Эмне кыласыз?",
+   "s.B-S7": "Салттуу ханбоктун баалуулугу жоголушу мүмкүн. + Кооптонгондор да бар.",
+   "q.B-S7": "Салттар жоголот деп кооптонгон адамдар эмне кылат?",
+   "c.B-S7": "Заманбап ханбок: K-pop жылдыздары сахнада көбүнчө заманбап ханбок кийишет. Ал дүйнөдө популярдуу, бирок айрымдар салттын сулуулугу жоголот деп кооптонушат.",
+   "s.B-S8": "График кечигиши мүмкүн. + Алдын ала байланыштым.",
+   "q.B-S8": "Кесиптешиңизге сылык айтыңыз: жыйын материалдары жетпей калат деп эмне кылдыңыз?",
+   "c.B-S8": "Бизнес кеңеш: расмий каттарда -(으)ㄹ까 봐 ордуна «-(으)ㄹ 우려가 있어» (… коркунучу бар) же «-는 것을 방지하기 위해» (алдын алуу үчүн) колдонулат: 일정이 지연될 우려가 있어 사전에 안내 말씀드립니다.",
+   "q_rule": "Эмне үчүн “춥을까 봐” эмес, “추울까 봐”? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "추울까 봐 же 춥을까 봐?",
+   "s3_ins": "Башталыш калат – ушул кооптонуудан улам эмне кыларыңызды жазыңыз."
+  }
+ }
+}

@@ -1,0 +1,1622 @@
+{
+ "meta": {
+  "title": "N(이)라는 말은 -ㄴ/는다는 뜻이다 워크북 · 초급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "초급 · TOPIK 2급",
+   "cefr": "A2"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-21",
+  "links": {
+   "grammar_post": "https://blog.naver.com/kr-tutor-ys/224515454248",
+   "culture_post": "https://blog.naver.com/kr-tutor-ys/224515460883"
+  },
+  "slug": "raneunmal",
+  "grammar": "N(이)라는 말은 -ㄴ/는다는 뜻이다",
+  "title_ko": "N(이)라는 말은 -ㄴ/는다는 뜻이다 연습",
+  "level_ko": "초급 · TOPIK 2급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "초급, TOPIK 2급, A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-raneunmal-basis-v1",
+  "workbook_pdf": true,
+  "quick": [
+   {
+    "label": "-는다는 / -ㄴ다는 / -다는?",
+    "q": "먹는다는, 간다는, 좋다는은 어떻게 구별해요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: N(이)라는 말은 -ㄴ/는다는 뜻이다",
+  "part_ko": "앞부분",
+  "s3_title_ko": "N(이)라는 말은 -ㄴ/는다는 뜻이다 + 나의 이야기",
+  "s3_rule_ko": "(N-(이)라는 말은 -ㄴ/는다는 뜻이다: 학습자가 그 단어의 뜻을 설명해야 함. 끝은 동사 받침O -는다는 / 받침X·ㄹ -ㄴ다는 / 형용사 -다는 / 명사 -(이)라는 + 뜻이에요(뜻입니다)가 와야 함. 뜻이 대략 맞으면 good. 형태가 틀리면 almost)",
+  "s3_bad_example": "‘혼술’이라는 말은 혼자서 술을 마시는 뜻이에요",
+  "selfcheck_form_ko": "-는다는 / -ㄴ다는 / -다는 / -(이)라는 뜻이에요를 구별해 쓸 수 있다",
+  "culture_label": "한국문화 읽기 · 옛날 한국의 결혼 이야기"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "모르는 단어나 표현의 뜻을 풀어서 설명해요.",
+   "de": "„Das Wort / Der Ausdruck N bedeutet, dass …“ – erklärt die Bedeutung eines Wortes."
+  },
+  "rules": {
+   "vc": {
+    "label": "동사 받침 O → -는다는",
+    "ko": "받침이 있는 동사는 -는다는을 붙여요. (먹다 → 먹는다는, 읽다 → 읽는다는)",
+    "de": "Verb mit Schlusskonsonant: -는다는 (먹다 → 먹는다는, 읽다 → 읽는다는)."
+   },
+   "vv": {
+    "label": "동사 받침 X → -ㄴ다는",
+    "ko": "받침이 없는 동사는 -ㄴ다는을 붙여요. (가다 → 간다는, 팔리다 → 팔린다는, 하다 → 한다는)",
+    "de": "Verb ohne Schlusskonsonant: -ㄴ다는 (가다 → 간다는, 팔리다 → 팔린다는, 하다 → 한다는)."
+   },
+   "vr": {
+    "label": "동사 ㄹ 받침 → ㄹ 빠지고 -ㄴ다는",
+    "ko": "ㄹ 받침 동사는 ㄹ이 빠지고 -ㄴ다는이 돼요. (만들다 → 만든다는, 살다 → 산다는)",
+    "de": "Verb auf ㄹ: ㄹ fällt weg, dann -ㄴ다는 (만들다 → 만든다는, 살다 → 산다는)."
+   },
+   "a": {
+    "label": "형용사 → -다는",
+    "ko": "형용사는 받침과 상관없이 -다는을 붙여요. (좋다 → 좋다는, 싸다 → 싸다는)",
+    "de": "Adjektiv: -다는, egal ob Schlusskonsonant (좋다 → 좋다는, 싸다 → 싸다는)."
+   },
+   "n": {
+    "label": "명사 → -(이)라는",
+    "ko": "명사 뒤에는 받침이 있으면 -이라는, 없으면 -라는을 붙여요. (휴일 → 휴일이라는, 친구 → 친구라는)",
+    "de": "Nomen: mit Schlusskonsonant -이라는, ohne -라는 (휴일 → 휴일이라는, 친구 → 친구라는)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "(좋|싸|없|있|재미없)(는|은|ㄴ)다는",
+   "ko": "형용사는 받침과 상관없이 ‘-다는’을 써요. (좋다 → 좋다는, 싸다 → 싸다는)",
+   "de": "Adjektive bekommen immer -다는 (좋다 → 좋다는, 싸다 → 싸다는)."
+  },
+  {
+   "pattern": "^(싼|만들는|만들ㄴ|살는|살ㄴ|만들은)다는",
+   "ko": "ㄹ 받침 동사는 ㄹ이 빠지고 ‘-ㄴ다는’이 돼요. 형용사는 ‘-다는’이에요. (만들다 → 만든다는, 싸다 → 싸다는)",
+   "de": "Verben auf ㄹ: ㄹ fällt weg + -ㄴ다는. Adjektive: -다는 (만들다 → 만든다는, 싸다 → 싸다는)."
+  },
+  {
+   "pattern": "(먹|읽)(다는|ㄴ다는|은다는)",
+   "ko": "받침이 있는 동사는 ‘-는다는’을 써요. (먹다 → 먹는다는, 읽다 → 읽는다는)",
+   "de": "Verben mit Schlusskonsonant: -는다는 (먹다 → 먹는다는, 읽다 → 읽는다는)."
+  },
+  {
+   "pattern": "(가|하|내|주|리|일하)(는다는|다는)$",
+   "ko": "받침이 없는 동사는 ‘-ㄴ다는’을 써요. (가다 → 간다는, 하다 → 한다는)",
+   "de": "Verben ohne Schlusskonsonant: -ㄴ다는 (가다 → 간다는, 하다 → 한다는)."
+  },
+  {
+   "pattern": "(밥|근|경|일)’?라는$",
+   "ko": "앞의 명사에 받침이 있으면 ‘-이라는’을 써요. (혼밥 → ‘혼밥’이라는, 휴일 → 휴일이라는)",
+   "de": "Hat das Nomen einen Schlusskonsonanten, steht -이라는 (혼밥 → ‘혼밥’이라는, 휴일 → 휴일이라는)."
+  },
+  {
+   "pattern": "(료|다|무)’?이라는$",
+   "ko": "앞의 말에 받침이 없으면 ‘-라는’을 써요. (무료 → ‘무료’라는, 시집가다 → ‘시집가다’라는)",
+   "de": "Ohne Schlusskonsonant steht -라는 (무료 → ‘무료’라는, 시집가다 → ‘시집가다’라는)."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "가다",
+   "de": "gehen",
+   "answer": "간다는",
+   "accepted": [
+    "간다는"
+   ],
+   "rule": "vv",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "먹다",
+   "de": "essen",
+   "answer": "먹는다는",
+   "rule": "vc",
+   "accepted": [
+    "먹는다는",
+    "먹는다는 뜻이에요",
+    "먹는다는 뜻이다"
+   ],
+   "common_errors": [
+    {
+     "input": "먹다는",
+     "rule": "vc"
+    },
+    {
+     "input": "먹ㄴ다는",
+     "rule": "vc"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "팔리다",
+   "de": "verkauft werden",
+   "answer": "팔린다는",
+   "rule": "vv",
+   "accepted": [
+    "팔린다는",
+    "팔린다는 뜻이에요",
+    "팔린다는 뜻이다"
+   ],
+   "common_errors": [
+    {
+     "input": "팔리는다는",
+     "rule": "vv"
+    },
+    {
+     "input": "팔리다는",
+     "rule": "vv"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "좋다",
+   "de": "gut sein",
+   "answer": "좋다는",
+   "rule": "a",
+   "accepted": [
+    "좋다는",
+    "좋다는 뜻이에요",
+    "좋다는 뜻이다"
+   ],
+   "common_errors": [
+    {
+     "input": "좋는다는",
+     "rule": "a"
+    },
+    {
+     "input": "좋은다는",
+     "rule": "a"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "싸다",
+   "de": "billig sein",
+   "answer": "싸다는",
+   "rule": "a",
+   "accepted": [
+    "싸다는",
+    "싸다는 뜻이에요",
+    "싸다는 뜻이다"
+   ],
+   "common_errors": [
+    {
+     "input": "싼다는",
+     "rule": "a"
+    },
+    {
+     "input": "싸는다는",
+     "rule": "a"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "만들다",
+   "de": "machen",
+   "answer": "만든다는",
+   "rule": "vr",
+   "accepted": [
+    "만든다는",
+    "만든다는 뜻이에요",
+    "만든다는 뜻이다"
+   ],
+   "common_errors": [
+    {
+     "input": "만들는다는",
+     "rule": "vr"
+    },
+    {
+     "input": "만들ㄴ다는",
+     "rule": "vr"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "읽다",
+   "de": "lesen",
+   "answer": "읽는다는",
+   "rule": "vc",
+   "accepted": [
+    "읽는다는",
+    "읽는다는 뜻이에요",
+    "읽는다는 뜻이다"
+   ],
+   "common_errors": [
+    {
+     "input": "읽다는",
+     "rule": "vc"
+    },
+    {
+     "input": "읽ㄴ다는",
+     "rule": "vc"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "없다",
+   "de": "nicht geben, nicht haben",
+   "answer": "없다는",
+   "rule": "a",
+   "accepted": [
+    "없다는",
+    "없다는 뜻이에요",
+    "없다는 뜻이다"
+   ],
+   "common_errors": [
+    {
+     "input": "없는다는",
+     "rule": "a"
+    },
+    {
+     "input": "없은다는",
+     "rule": "a"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "하다",
+   "de": "machen, tun",
+   "answer": "한다는",
+   "rule": "vv",
+   "accepted": [
+    "한다는",
+    "한다는 뜻이에요",
+    "한다는 뜻이다"
+   ],
+   "common_errors": [
+    {
+     "input": "하는다는",
+     "rule": "vv"
+    },
+    {
+     "input": "하다는",
+     "rule": "vv"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "휴일",
+   "de": "Feiertag, freier Tag",
+   "answer": "휴일이라는",
+   "rule": "n",
+   "accepted": [
+    "휴일이라는",
+    "휴일이라는 뜻이에요",
+    "휴일이라는 뜻이다"
+   ],
+   "common_errors": [
+    {
+     "input": "휴일라는",
+     "rule": "n"
+    },
+    {
+     "input": "휴일다는",
+     "rule": "n"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "살다",
+   "de": "leben, wohnen",
+   "answer": "산다는",
+   "rule": "vr",
+   "accepted": [
+    "산다는",
+    "산다는 뜻이에요",
+    "산다는 뜻이다"
+   ],
+   "common_errors": [
+    {
+     "input": "살는다는",
+     "rule": "vr"
+    },
+    {
+     "input": "살ㄴ다는",
+     "rule": "vr"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "B-S1",
+   "source": [
+    "‘혼밥’이 무슨 뜻이에요?",
+    "혼자서 밥을 먹어요."
+   ],
+   "de": "Was bedeutet „Honbap“? + Man isst allein.",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N(이)라는 말은 -ㄴ/는다는 뜻이다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "‘혼밥’이라는 말은 혼자서 밥을 먹는다는 뜻이에요.",
+    "accepted": [
+     "‘혼밥’이라는 말은 혼자서 밥을 먹는다는 뜻이에요."
+    ],
+    "target_form": "먹는다는 뜻이에요",
+    "rule": "vc",
+    "tiles": {
+     "tokens": [
+      "‘혼밥’이라는",
+      "말은",
+      "혼자서",
+      "밥을",
+      "먹는다는",
+      "뜻이에요."
+     ],
+     "distractors": [
+      "먹다는",
+      "‘혼밥’라는"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "먹는다는 뜻이에요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "식당에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "편하게"
+     }
+    ],
+    "answer": "‘혼밥’이라는 말은 식당에서 혼자서 편하게 밥을 먹는다는 뜻이에요.",
+    "accepted": [
+     "‘혼밥’이라는 말은 식당에서 혼자서 편하게 밥을 먹는다는 뜻이에요.",
+     "‘혼밥’이라는 말은 혼자서 식당에서 편하게 밥을 먹는다는 뜻이에요.",
+     "‘혼밥’이라는 말은 식당에서 편하게 혼자서 밥을 먹는다는 뜻이에요.",
+     "‘혼밥’이라는 말은 혼자서 편하게 식당에서 밥을 먹는다는 뜻이에요."
+    ],
+    "check": {
+     "must_contain": [
+      "식당에서",
+      "편하게",
+      "먹는다는 뜻이에요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 말의 뜻을 -ㄴ/는다는 뜻이에요로 설명하세요.",
+     "de": "Der Anfang bleibt – erkläre die Bedeutung des Wortes mit -ㄴ/는다는 뜻이에요."
+    },
+    "question": {
+     "ko": "‘혼술’은 무슨 뜻일까요? 설명해 보세요.",
+     "de": "Was könnte „Honsul“ bedeuten? Erkläre es."
+    },
+    "frame": "‘혼술’이라는 말은 ______.",
+    "open_answer": true,
+    "samples": [
+     "‘혼술’이라는 말은 혼자서 술을 마신다는 뜻이에요.",
+     "‘혼술’이라는 말은 집에서 혼자 술을 마신다는 뜻이에요."
+    ],
+    "check": {
+     "must_start_with": "‘혼술’이라는 말은",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "‘칼퇴근’이 무슨 뜻이에요?",
+    "일이 끝나면 집에 가요."
+   ],
+   "de": "Was bedeutet „Kaltoegeun“? + Wenn die Arbeit vorbei ist, geht man nach Hause.",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N(이)라는 말은 -ㄴ/는다는 뜻이다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "‘칼퇴근’이라는 말은 일이 끝나면 집에 간다는 뜻이에요.",
+    "accepted": [
+     "‘칼퇴근’이라는 말은 일이 끝나면 집에 간다는 뜻이에요."
+    ],
+    "target_form": "간다는 뜻이에요",
+    "rule": "vv",
+    "tiles": {
+     "tokens": [
+      "‘칼퇴근’이라는",
+      "말은",
+      "일이",
+      "끝나면",
+      "집에",
+      "간다는",
+      "뜻이에요."
+     ],
+     "distractors": [
+      "가는다는",
+      "‘칼퇴근’라는"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "간다는 뜻이에요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "회사에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "바로"
+     }
+    ],
+    "answer": "‘칼퇴근’이라는 말은 회사에서 일이 끝나면 바로 집에 간다는 뜻이에요.",
+    "accepted": [
+     "‘칼퇴근’이라는 말은 회사에서 일이 끝나면 바로 집에 간다는 뜻이에요.",
+     "‘칼퇴근’이라는 말은 회사에서 일이 끝나면 집에 바로 간다는 뜻이에요."
+    ],
+    "check": {
+     "must_contain": [
+      "회사에서",
+      "바로",
+      "간다는 뜻이에요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 말의 뜻을 -ㄴ/는다는 뜻이에요로 설명하세요.",
+     "de": "Der Anfang bleibt – erkläre die Bedeutung des Wortes mit -ㄴ/는다는 뜻이에요."
+    },
+    "question": {
+     "ko": "‘불금(불타는 금요일)’은 무슨 뜻일까요?",
+     "de": "Was könnte „Bulgeum“ (brennender Freitag) bedeuten?"
+    },
+    "frame": "‘불금’이라는 말은 ______.",
+    "open_answer": true,
+    "samples": [
+     "‘불금’이라는 말은 금요일 밤에 신나게 논다는 뜻이에요.",
+     "‘불금’이라는 말은 금요일 밤이 아주 즐겁다는 뜻이에요."
+    ],
+    "check": {
+     "must_start_with": "‘불금’이라는 말은",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "‘가성비가 좋다’가 무슨 뜻이에요?",
+    "가격에 비해 품질이 좋아요."
+   ],
+   "de": "Was bedeutet „Gaseongbi ga jota“? + Die Qualität ist gut im Verhältnis zum Preis.",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N(이)라는 말은 -ㄴ/는다는 뜻이다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "‘가성비가 좋다’라는 말은 가격에 비해 품질이 좋다는 뜻이에요.",
+    "accepted": [
+     "‘가성비가 좋다’라는 말은 가격에 비해 품질이 좋다는 뜻이에요."
+    ],
+    "target_form": "좋다는 뜻이에요",
+    "rule": "a",
+    "tiles": {
+     "tokens": [
+      "‘가성비가",
+      "좋다’라는",
+      "말은",
+      "가격에",
+      "비해",
+      "품질이",
+      "좋다는",
+      "뜻이에요."
+     ],
+     "distractors": [
+      "좋는다는",
+      "좋은다는"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "좋다는 뜻이에요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "생각보다"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "훨씬"
+     }
+    ],
+    "answer": "‘가성비가 좋다’라는 말은 가격에 비해 품질이 생각보다 훨씬 좋다는 뜻이에요.",
+    "accepted": [
+     "‘가성비가 좋다’라는 말은 가격에 비해 품질이 생각보다 훨씬 좋다는 뜻이에요.",
+     "‘가성비가 좋다’라는 말은 가격에 비해 생각보다 품질이 훨씬 좋다는 뜻이에요."
+    ],
+    "check": {
+     "must_contain": [
+      "생각보다",
+      "훨씬",
+      "좋다는 뜻이에요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 말의 뜻을 -ㄴ/는다는 뜻이에요로 설명하세요.",
+     "de": "Der Anfang bleibt – erkläre die Bedeutung des Wortes mit -ㄴ/는다는 뜻이에요."
+    },
+    "question": {
+     "ko": "‘꿀팁’은 무슨 뜻일까요?",
+     "de": "Was könnte „Kkultip“ bedeuten?"
+    },
+    "frame": "‘꿀팁’이라는 말은 ______.",
+    "open_answer": true,
+    "samples": [
+     "‘꿀팁’이라는 말은 아주 좋고 도움이 되는 정보라는 뜻이에요.",
+     "‘꿀팁’이라는 말은 꿀처럼 좋은 팁이라는 뜻이에요."
+    ],
+    "check": {
+     "must_start_with": "‘꿀팁’이라는 말은",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "‘소식하다’가 무슨 뜻이에요?",
+    "음식을 조금만 먹어요."
+   ],
+   "de": "Was bedeutet „Sosikhada“? + Man isst nur wenig.",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N(이)라는 말은 -ㄴ/는다는 뜻이다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "‘소식하다’라는 말은 음식을 조금만 먹는다는 뜻이에요.",
+    "accepted": [
+     "‘소식하다’라는 말은 음식을 조금만 먹는다는 뜻이에요."
+    ],
+    "target_form": "먹는다는 뜻이에요",
+    "rule": "vc",
+    "tiles": {
+     "tokens": [
+      "‘소식하다’라는",
+      "말은",
+      "음식을",
+      "조금만",
+      "먹는다는",
+      "뜻이에요."
+     ],
+     "distractors": [
+      "먹다는",
+      "먹은다는"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "먹는다는 뜻이에요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "매일"
+     },
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "건강을 위해서"
+     }
+    ],
+    "answer": "‘소식하다’라는 말은 건강을 위해서 매일 음식을 조금만 먹는다는 뜻이에요.",
+    "accepted": [
+     "‘소식하다’라는 말은 건강을 위해서 매일 음식을 조금만 먹는다는 뜻이에요.",
+     "‘소식하다’라는 말은 매일 건강을 위해서 음식을 조금만 먹는다는 뜻이에요."
+    ],
+    "check": {
+     "must_contain": [
+      "매일",
+      "건강을 위해서",
+      "먹는다는 뜻이에요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 말의 뜻을 -ㄴ/는다는 뜻이에요로 설명하세요.",
+     "de": "Der Anfang bleibt – erkläre die Bedeutung des Wortes mit -ㄴ/는다는 뜻이에요."
+    },
+    "question": {
+     "ko": "‘과식하다’는 ‘소식하다’의 반대말이에요. 무슨 뜻일까요?",
+     "de": "„Gwasikhada“ ist das Gegenteil von „Sosikhada“. Was könnte es bedeuten?"
+    },
+    "frame": "‘과식하다’라는 말은 ______.",
+    "open_answer": true,
+    "samples": [
+     "‘과식하다’라는 말은 음식을 너무 많이 먹는다는 뜻이에요.",
+     "‘과식하다’라는 말은 배가 아플 때까지 많이 먹는다는 뜻이에요."
+    ],
+    "check": {
+     "must_start_with": "‘과식하다’라는 말은",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "‘무료’가 무슨 뜻이에요?",
+    "돈을 안 내요."
+   ],
+   "de": "Was bedeutet „Muryo“? + Man bezahlt nichts.",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N(이)라는 말은 -ㄴ/는다는 뜻이다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "‘무료’라는 말은 돈을 안 낸다는 뜻이에요.",
+    "accepted": [
+     "‘무료’라는 말은 돈을 안 낸다는 뜻이에요."
+    ],
+    "target_form": "낸다는 뜻이에요",
+    "rule": "vv",
+    "tiles": {
+     "tokens": [
+      "‘무료’라는",
+      "말은",
+      "돈을",
+      "안",
+      "낸다는",
+      "뜻이에요."
+     ],
+     "distractors": [
+      "내는다는",
+      "‘무료’이라는"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "낸다는 뜻이에요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "가게에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "하나도"
+     }
+    ],
+    "answer": "‘무료’라는 말은 가게에서 돈을 하나도 안 낸다는 뜻이에요.",
+    "accepted": [
+     "‘무료’라는 말은 가게에서 돈을 하나도 안 낸다는 뜻이에요."
+    ],
+    "check": {
+     "must_contain": [
+      "가게에서",
+      "하나도",
+      "낸다는 뜻이에요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 말의 뜻을 -ㄴ/는다는 뜻이에요로 설명하세요.",
+     "de": "Der Anfang bleibt – erkläre die Bedeutung des Wortes mit -ㄴ/는다는 뜻이에요."
+    },
+    "question": {
+     "ko": "‘유료’는 ‘무료’의 반대말이에요. 무슨 뜻일까요?",
+     "de": "„Yuryo“ ist das Gegenteil von „Muryo“. Was könnte es bedeuten?"
+    },
+    "frame": "‘유료’라는 말은 ______.",
+    "open_answer": true,
+    "samples": [
+     "‘유료’라는 말은 돈을 내야 한다는 뜻이에요.",
+     "‘유료’라는 말은 돈을 내고 쓴다는 뜻이에요."
+    ],
+    "check": {
+     "must_start_with": "‘유료’라는 말은",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "‘식후경’이 무슨 뜻이에요?",
+    "밥을 먹은 후에 구경을 해요."
+   ],
+   "de": "Was bedeutet „Sikhugyeong“? + Nach dem Essen schaut man sich etwas an.",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N(이)라는 말은 -ㄴ/는다는 뜻이다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "‘식후경’이라는 말은 밥을 먹은 후에 구경을 한다는 뜻이에요.",
+    "accepted": [
+     "‘식후경’이라는 말은 밥을 먹은 후에 구경을 한다는 뜻이에요."
+    ],
+    "target_form": "한다는 뜻이에요",
+    "rule": "vv",
+    "tiles": {
+     "tokens": [
+      "‘식후경’이라는",
+      "말은",
+      "밥을",
+      "먹은",
+      "후에",
+      "구경을",
+      "한다는",
+      "뜻이에요."
+     ],
+     "distractors": [
+      "하는다는",
+      "‘식후경’라는"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "한다는 뜻이에요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "배부르게"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "천천히"
+     }
+    ],
+    "answer": "‘식후경’이라는 말은 밥을 배부르게 먹은 후에 구경을 천천히 한다는 뜻이에요.",
+    "accepted": [
+     "‘식후경’이라는 말은 밥을 배부르게 먹은 후에 구경을 천천히 한다는 뜻이에요.",
+     "‘식후경’이라는 말은 밥을 배부르게 먹은 후에 천천히 구경을 한다는 뜻이에요."
+    ],
+    "check": {
+     "must_contain": [
+      "배부르게",
+      "천천히",
+      "한다는 뜻이에요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 말의 뜻을 -ㄴ/는다는 뜻이에요로 설명하세요.",
+     "de": "Der Anfang bleibt – erkläre die Bedeutung des Wortes mit -ㄴ/는다는 뜻이에요."
+    },
+    "question": {
+     "ko": "‘금강산도 식후경’은 무슨 뜻일까요? 여러분 나라에도 비슷한 말이 있어요?",
+     "de": "Was bedeutet „Auch das Geumgang-Gebirge erst nach dem Essen“? Gibt es so ein Sprichwort auch in deinem Land?"
+    },
+    "frame": "‘금강산도 식후경’이라는 말은 ______.",
+    "open_answer": true,
+    "samples": [
+     "‘금강산도 식후경’이라는 말은 배가 고프면 아무것도 재미없다는 뜻이에요.",
+     "‘금강산도 식후경’이라는 말은 좋은 구경도 밥을 먹은 후에 한다는 뜻이에요."
+    ],
+    "check": {
+     "must_start_with": "‘금강산도 식후경’이라는 말은",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "‘시집가다’가 무슨 뜻이에요?",
+    "신부가 신랑의 부모님 집으로 가요."
+   ],
+   "de": "Was bedeutet „Sijipgada“? + Die Braut geht ins Haus der Eltern des Bräutigams.",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N(이)라는 말은 -ㄴ/는다는 뜻이다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "‘시집가다’라는 말은 신부가 신랑의 부모님 집으로 간다는 뜻이에요.",
+    "accepted": [
+     "‘시집가다’라는 말은 신부가 신랑의 부모님 집으로 간다는 뜻이에요."
+    ],
+    "target_form": "간다는 뜻이에요",
+    "rule": "vv",
+    "tiles": {
+     "tokens": [
+      "‘시집가다’라는",
+      "말은",
+      "신부가",
+      "신랑의",
+      "부모님",
+      "집으로",
+      "간다는",
+      "뜻이에요."
+     ],
+     "distractors": [
+      "가는다는",
+      "‘시집가다’이라는"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "간다는 뜻이에요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "옛날에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "결혼해서"
+     }
+    ],
+    "answer": "‘시집가다’라는 말은 옛날에 신부가 결혼해서 신랑의 부모님 집으로 간다는 뜻이에요.",
+    "accepted": [
+     "‘시집가다’라는 말은 옛날에 신부가 결혼해서 신랑의 부모님 집으로 간다는 뜻이에요.",
+     "옛날에 ‘시집가다’라는 말은 신부가 결혼해서 신랑의 부모님 집으로 간다는 뜻이에요.",
+     "‘시집가다’라는 말은 신부가 옛날에 결혼해서 신랑의 부모님 집으로 간다는 뜻이에요."
+    ],
+    "check": {
+     "must_contain": [
+      "옛날에",
+      "결혼해서",
+      "간다는 뜻이에요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 말의 뜻을 -ㄴ/는다는 뜻이에요로 설명하세요.",
+     "de": "Der Anfang bleibt – erkläre die Bedeutung des Wortes mit -ㄴ/는다는 뜻이에요."
+    },
+    "question": {
+     "ko": "‘장가들다’는 무슨 뜻일까요?",
+     "de": "Was könnte „Janggadeulda“ bedeuten?"
+    },
+    "frame": "‘장가들다’라는 말은 ______.",
+    "open_answer": true,
+    "samples": [
+     "‘장가들다’라는 말은 신랑이 아내의 집으로 들어간다는 뜻이에요.",
+     "‘장가들다’라는 말은 남자가 결혼한다는 뜻이에요."
+    ],
+    "check": {
+     "must_start_with": "‘장가들다’라는 말은",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "시집가다 · 장가들다: 옛날에는 결혼하면 신부가 신랑의 집(시집)으로 가서 ‘시집가다’, 신랑이 아내의 집(장가)으로 들어가서 ‘장가들다’라고 했어요.",
+     "de": "Sijipgada · Janggadeulda: Früher zog die Braut nach der Hochzeit ins Haus der Familie des Bräutigams (시집) – daher „시집가다“. Der Bräutigam „trat ins Haus der Frau ein“ (장가) – daher „장가들다“."
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "‘재택근무’가 무슨 뜻이에요?",
+    "회사에 가지 않고 집에서 일해요."
+   ],
+   "de": "Was bedeutet „Jaetaekgeunmu“? + Man geht nicht ins Büro, sondern arbeitet zu Hause.",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N(이)라는 말은 -ㄴ/는다는 뜻이다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "‘재택근무’라는 말은 회사에 가지 않고 집에서 일한다는 뜻이에요.",
+    "accepted": [
+     "‘재택근무’라는 말은 회사에 가지 않고 집에서 일한다는 뜻이에요."
+    ],
+    "target_form": "일한다는 뜻이에요",
+    "rule": "vv",
+    "tiles": {
+     "tokens": [
+      "‘재택근무’라는",
+      "말은",
+      "회사에",
+      "가지",
+      "않고",
+      "집에서",
+      "일한다는",
+      "뜻이에요."
+     ],
+     "distractors": [
+      "일하는다는",
+      "‘재택근무’이라는"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "일한다는 뜻이에요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "가끔"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "컴퓨터로"
+     }
+    ],
+    "answer": "‘재택근무’라는 말은 가끔 회사에 가지 않고 집에서 컴퓨터로 일한다는 뜻이에요.",
+    "accepted": [
+     "‘재택근무’라는 말은 가끔 회사에 가지 않고 집에서 컴퓨터로 일한다는 뜻이에요.",
+     "‘재택근무’라는 말은 회사에 가지 않고 가끔 집에서 컴퓨터로 일한다는 뜻이에요.",
+     "‘재택근무’라는 말은 가끔 회사에 가지 않고 컴퓨터로 집에서 일한다는 뜻이에요."
+    ],
+    "check": {
+     "must_contain": [
+      "가끔",
+      "컴퓨터로",
+      "일한다는 뜻이에요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 말의 뜻을 -ㄴ/는다는 뜻이에요로 설명하세요.",
+     "de": "Der Anfang bleibt – erkläre die Bedeutung des Wortes mit -ㄴ/는다는 뜻이에요."
+    },
+    "question": {
+     "ko": "동료에게 공손하게 설명해 보세요. ‘회신’은 무슨 뜻이에요?",
+     "de": "Erkläre es höflich einem Kollegen: Was bedeutet „Hoesin“?"
+    },
+    "frame": "‘회신’이라는 말은 ______.",
+    "open_answer": true,
+    "samples": [
+     "‘회신’이라는 말은 받은 메일에 답장을 보낸다는 뜻입니다.",
+     "‘회신’이라는 말은 질문에 대답한다는 뜻입니다."
+    ],
+    "check": {
+     "must_start_with": "‘회신’이라는 말은",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "비즈니스 팁: 회의나 발표에서는 ‘~라는 말은’ 대신 ‘~라는 용어는’, ‘~의 개념은’을 쓰고, 끝도 ‘~을/를 의미합니다’로 바꾸면 더 전문적이에요. (‘무상 지원’이라는 용어는 비용 없이 서비스를 제공함을 의미합니다.)",
+     "de": "Business-Tipp: In Meetings und Präsentationen sagt man statt „~라는 말은“ lieber „~라는 용어는“ (der Begriff …) oder „~의 개념은“ (das Konzept …) und am Ende „~을/를 의미합니다“ (bedeutet …)."
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.vc": "Verb mit Schlusskonsonant: -는다는 (먹다 → 먹는다는, 읽다 → 읽는다는).",
+   "r.vv": "Verb ohne Schlusskonsonant: -ㄴ다는 (가다 → 간다는, 팔리다 → 팔린다는, 하다 → 한다는).",
+   "r.vr": "Verb auf ㄹ: ㄹ fällt weg, dann -ㄴ다는 (만들다 → 만든다는, 살다 → 산다는).",
+   "r.a": "Adjektiv: -다는, egal ob Schlusskonsonant (좋다 → 좋다는, 싸다 → 싸다는).",
+   "r.n": "Nomen: mit Schlusskonsonant -이라는, ohne -라는 (휴일 → 휴일이라는, 친구 → 친구라는).",
+   "ce.0": "Adjektive bekommen immer -다는 (좋다 → 좋다는, 싸다 → 싸다는).",
+   "ce.1": "Verben auf ㄹ: ㄹ fällt weg + -ㄴ다는. Adjektive: -다는 (만들다 → 만든다는, 싸다 → 싸다는).",
+   "ce.2": "Verben mit Schlusskonsonant: -는다는 (먹다 → 먹는다는, 읽다 → 읽는다는).",
+   "ce.3": "Verben ohne Schlusskonsonant: -ㄴ다는 (가다 → 간다는, 하다 → 한다는).",
+   "ce.4": "Hat das Nomen einen Schlusskonsonanten, steht -이라는 (혼밥 → ‘혼밥’이라는, 휴일 → 휴일이라는).",
+   "ce.5": "Ohne Schlusskonsonant steht -라는 (무료 → ‘무료’라는, 시집가다 → ‘시집가다’라는).",
+   "v.B-V1": "essen",
+   "v.B-V2": "verkauft werden",
+   "v.B-V3": "gut sein",
+   "v.B-V4": "billig sein",
+   "v.B-V5": "machen",
+   "v.B-V6": "lesen",
+   "v.B-V7": "nicht geben, nicht haben",
+   "v.B-V8": "machen, tun",
+   "v.B-V9": "Feiertag, freier Tag",
+   "v.B-V10": "leben, wohnen",
+   "s.B-S1": "Was bedeutet „Honbap“? + Man isst allein.",
+   "q.B-S1": "Was könnte „Honsul“ bedeuten? Erkläre es.",
+   "s.B-S2": "Was bedeutet „Kaltoegeun“? + Wenn die Arbeit vorbei ist, geht man nach Hause.",
+   "q.B-S2": "Was könnte „Bulgeum“ (brennender Freitag) bedeuten?",
+   "s.B-S3": "Was bedeutet „Gaseongbi ga jota“? + Die Qualität ist gut im Verhältnis zum Preis.",
+   "q.B-S3": "Was könnte „Kkultip“ bedeuten?",
+   "s.B-S4": "Was bedeutet „Sosikhada“? + Man isst nur wenig.",
+   "q.B-S4": "„Gwasikhada“ ist das Gegenteil von „Sosikhada“. Was könnte es bedeuten?",
+   "s.B-S5": "Was bedeutet „Muryo“? + Man bezahlt nichts.",
+   "q.B-S5": "„Yuryo“ ist das Gegenteil von „Muryo“. Was könnte es bedeuten?",
+   "s.B-S6": "Was bedeutet „Sikhugyeong“? + Nach dem Essen schaut man sich etwas an.",
+   "q.B-S6": "Was bedeutet „Auch das Geumgang-Gebirge erst nach dem Essen“? Gibt es so ein Sprichwort auch in deinem Land?",
+   "s.B-S7": "Was bedeutet „Sijipgada“? + Die Braut geht ins Haus der Eltern des Bräutigams.",
+   "q.B-S7": "Was könnte „Janggadeulda“ bedeuten?",
+   "c.B-S7": "Sijipgada · Janggadeulda: Früher zog die Braut nach der Hochzeit ins Haus der Familie des Bräutigams (시집) – daher „시집가다“. Der Bräutigam „trat ins Haus der Frau ein“ (장가) – daher „장가들다“.",
+   "s.B-S8": "Was bedeutet „Jaetaekgeunmu“? + Man geht nicht ins Büro, sondern arbeitet zu Hause.",
+   "q.B-S8": "Erkläre es höflich einem Kollegen: Was bedeutet „Hoesin“?",
+   "c.B-S8": "Business-Tipp: In Meetings und Präsentationen sagt man statt „~라는 말은“ lieber „~라는 용어는“ (der Begriff …) oder „~의 개념은“ (das Konzept …) und am Ende „~을/를 의미합니다“ (bedeutet …).",
+   "q_rule": "Wann sagt man „먹는다는“, „간다는“ und „좋다는“? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "먹는다는 · 간다는 · 좋다는?",
+   "s3_ins": "Der Anfang bleibt – erkläre die Bedeutung des Wortes mit -ㄴ/는다는 뜻이에요."
+  },
+  "en": {
+   "r.vc": "Verb with a final consonant: -는다는 (먹다 → 먹는다는, 읽다 → 읽는다는).",
+   "r.vv": "Verb without a final consonant: -ㄴ다는 (가다 → 간다는, 팔리다 → 팔린다는, 하다 → 한다는).",
+   "r.vr": "Verb ending in ㄹ: ㄹ drops, then -ㄴ다는 (만들다 → 만든다는, 살다 → 산다는).",
+   "r.a": "Adjective: -다는, with or without a final consonant (좋다 → 좋다는, 싸다 → 싸다는).",
+   "r.n": "Noun: -이라는 with a final consonant, -라는 without (휴일 → 휴일이라는, 친구 → 친구라는).",
+   "ce.0": "Adjectives always take -다는 (좋다 → 좋다는, 싸다 → 싸다는).",
+   "ce.1": "Verbs ending in ㄹ: ㄹ drops + -ㄴ다는. Adjectives: -다는 (만들다 → 만든다는, 싸다 → 싸다는).",
+   "ce.2": "Verbs with a final consonant: -는다는 (먹다 → 먹는다는, 읽다 → 읽는다는).",
+   "ce.3": "Verbs without a final consonant: -ㄴ다는 (가다 → 간다는, 하다 → 한다는).",
+   "ce.4": "If the noun has a final consonant, use -이라는 (혼밥 → ‘혼밥’이라는, 휴일 → 휴일이라는).",
+   "ce.5": "Without a final consonant use -라는 (무료 → ‘무료’라는, 시집가다 → ‘시집가다’라는).",
+   "v.B-V1": "to eat",
+   "v.B-V2": "to be sold",
+   "v.B-V3": "to be good",
+   "v.B-V4": "to be cheap",
+   "v.B-V5": "to make",
+   "v.B-V6": "to read",
+   "v.B-V7": "to not exist / not have",
+   "v.B-V8": "to do",
+   "v.B-V9": "holiday, day off",
+   "v.B-V10": "to live",
+   "s.B-S1": "What does “honbap” mean? + You eat alone.",
+   "q.B-S1": "What might “honsul” mean? Explain it.",
+   "s.B-S2": "What does “kaltoegeun” mean? + When work is over, you go home.",
+   "q.B-S2": "What might “bulgeum” (burning Friday) mean?",
+   "s.B-S3": "What does “gaseongbi ga jota” mean? + The quality is good for the price.",
+   "q.B-S3": "What might “kkultip” mean?",
+   "s.B-S4": "What does “sosikhada” mean? + You eat only a little.",
+   "q.B-S4": "“Gwasikhada” is the opposite of “sosikhada”. What might it mean?",
+   "s.B-S5": "What does “muryo” mean? + You don’t pay.",
+   "q.B-S5": "“Yuryo” is the opposite of “muryo”. What might it mean?",
+   "s.B-S6": "What does “sikhugyeong” mean? + After eating, you go sightseeing.",
+   "q.B-S6": "What does “Even Mount Geumgang comes after eating” mean? Is there a similar saying in your country?",
+   "s.B-S7": "What does “sijipgada” mean? + The bride goes to the house of the groom’s parents.",
+   "q.B-S7": "What might “janggadeulda” mean?",
+   "c.B-S7": "Sijipgada · Janggadeulda: in the past, after the wedding the bride moved into the groom’s family home (시집) – hence “시집가다”. The groom “entered the wife’s house” (장가) – hence “장가들다”.",
+   "s.B-S8": "What does “jaetaekgeunmu” mean? + You don’t go to the office but work at home.",
+   "q.B-S8": "Explain politely to a colleague: what does “hoesin” mean?",
+   "c.B-S8": "Business tip: in meetings and presentations, say “~라는 용어는” (the term …) or “~의 개념은” (the concept of …) instead of “~라는 말은”, and end with “~을/를 의미합니다” (means …).",
+   "q_rule": "When do you say “먹는다는”, “간다는” and “좋다는”? Please explain in English.",
+   "q_rule_label": "먹는다는 · 간다는 · 좋다는?",
+   "s3_ins": "Keep the beginning and explain the meaning of the word with -ㄴ/는다는 뜻이에요."
+  },
+  "uz": {
+   "r.vc": "Undosh bilan tugagan fe’l: -는다는 (먹다 → 먹는다는, 읽다 → 읽는다는).",
+   "r.vv": "Unli bilan tugagan fe’l: -ㄴ다는 (가다 → 간다는, 팔리다 → 팔린다는, 하다 → 한다는).",
+   "r.vr": "ㄹ bilan tugagan fe’l: ㄹ tushadi, keyin -ㄴ다는 (만들다 → 만든다는, 살다 → 산다는).",
+   "r.a": "Sifat: undoshdan qat’i nazar -다는 (좋다 → 좋다는, 싸다 → 싸다는).",
+   "r.n": "Ot: undosh bo‘lsa -이라는, bo‘lmasa -라는 (휴일 → 휴일이라는, 친구 → 친구라는).",
+   "ce.0": "Sifatlarga doim -다는 (좋다 → 좋다는, 싸다 → 싸다는).",
+   "ce.1": "ㄹ bilan tugagan fe’llar: ㄹ tushadi + -ㄴ다는. Sifatlar: -다는 (만들다 → 만든다는, 싸다 → 싸다는).",
+   "ce.2": "Undosh bilan tugagan fe’llar: -는다는 (먹다 → 먹는다는, 읽다 → 읽는다는).",
+   "ce.3": "Unli bilan tugagan fe’llar: -ㄴ다는 (가다 → 간다는, 하다 → 한다는).",
+   "ce.4": "Ot undosh bilan tugasa -이라는 (혼밥 → ‘혼밥’이라는, 휴일 → 휴일이라는).",
+   "ce.5": "Undosh bo‘lmasa -라는 (무료 → ‘무료’라는, 시집가다 → ‘시집가다’라는).",
+   "v.B-V1": "yemoq",
+   "v.B-V2": "sotilmoq",
+   "v.B-V3": "yaxshi bo‘lmoq",
+   "v.B-V4": "arzon bo‘lmoq",
+   "v.B-V5": "yasamoq",
+   "v.B-V6": "o‘qimoq",
+   "v.B-V7": "yo‘q bo‘lmoq",
+   "v.B-V8": "qilmoq",
+   "v.B-V9": "dam olish kuni",
+   "v.B-V10": "yashamoq",
+   "s.B-S1": "„Honbap“ nima degani? + Yolg‘iz ovqatlanish.",
+   "q.B-S1": "„Honsul“ nima degani bo‘lishi mumkin? Tushuntiring.",
+   "s.B-S2": "„Kaltoegeun“ nima degani? + Ish tugasa uyga ketish.",
+   "q.B-S2": "„Bulgeum“ (yonayotgan juma) nima degani bo‘lishi mumkin?",
+   "s.B-S3": "„Gaseongbi ga jota“ nima degani? + Narxiga nisbatan sifati yaxshi.",
+   "q.B-S3": "„Kkultip“ nima degani bo‘lishi mumkin?",
+   "s.B-S4": "„Sosikhada“ nima degani? + Ozgina ovqat yeyish.",
+   "q.B-S4": "„Gwasikhada“ – „sosikhada“ning teskarisi. Nima degani bo‘lishi mumkin?",
+   "s.B-S5": "„Muryo“ nima degani? + Pul to‘lamaslik.",
+   "q.B-S5": "„Yuryo“ – „muryo“ning teskarisi. Nima degani bo‘lishi mumkin?",
+   "s.B-S6": "„Sikhugyeong“ nima degani? + Ovqatdan keyin tomosha qilish.",
+   "q.B-S6": "„Geumgang tog‘i ham ovqatdan keyin“ nima degani? Mamlakatingizda shunga o‘xshash maqol bormi?",
+   "s.B-S7": "„Sijipgada“ nima degani? + Kelin kuyovning ota-onasi uyiga boradi.",
+   "q.B-S7": "„Janggadeulda“ nima degani bo‘lishi mumkin?",
+   "c.B-S7": "Sijipgada · Janggadeulda: qadimda to‘ydan keyin kelin kuyovning oilasi uyiga (시집) borgan – shuning uchun „시집가다“. Kuyov esa xotinining uyiga (장가) kirgan – „장가들다“.",
+   "s.B-S8": "„Jaetaekgeunmu“ nima degani? + Ishxonaga bormay, uyda ishlash.",
+   "q.B-S8": "Hamkasbingizga muloyim tushuntiring: „hoesin“ nima degani?",
+   "c.B-S8": "Biznes maslahat: yig‘ilish va taqdimotlarda „~라는 말은“ o‘rniga „~라는 용어는“ (… atamasi) yoki „~의 개념은“ (… tushunchasi), oxirida esa „~을/를 의미합니다“ (… ni anglatadi) deyiladi.",
+   "q_rule": "Qachon “먹는다는”, “간다는” va “좋다는” deyiladi? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "먹는다는 · 간다는 · 좋다는?",
+   "s3_ins": "Boshlanish qoladi – so‘z ma’nosini -ㄴ/는다는 뜻이에요 bilan tushuntiring."
+  },
+  "ru": {
+   "r.vc": "Глагол с конечной согласной: -는다는 (먹다 → 먹는다는, 읽다 → 읽는다는).",
+   "r.vv": "Глагол без конечной согласной: -ㄴ다는 (가다 → 간다는, 팔리다 → 팔린다는, 하다 → 한다는).",
+   "r.vr": "Глагол на ㄹ: ㄹ выпадает, затем -ㄴ다는 (만들다 → 만든다는, 살다 → 산다는).",
+   "r.a": "Прилагательное: -다는, независимо от согласной (좋다 → 좋다는, 싸다 → 싸다는).",
+   "r.n": "Существительное: с согласной -이라는, без – -라는 (휴일 → 휴일이라는, 친구 → 친구라는).",
+   "ce.0": "Прилагательные всегда получают -다는 (좋다 → 좋다는, 싸다 → 싸다는).",
+   "ce.1": "Глаголы на ㄹ: ㄹ выпадает + -ㄴ다는. Прилагательные: -다는 (만들다 → 만든다는, 싸다 → 싸다는).",
+   "ce.2": "Глаголы с конечной согласной: -는다는 (먹다 → 먹는다는, 읽다 → 읽는다는).",
+   "ce.3": "Глаголы без конечной согласной: -ㄴ다는 (가다 → 간다는, 하다 → 한다는).",
+   "ce.4": "Если у существительного есть конечная согласная – -이라는 (혼밥 → ‘혼밥’이라는, 휴일 → 휴일이라는).",
+   "ce.5": "Без конечной согласной – -라는 (무료 → ‘무료’라는, 시집가다 → ‘시집가다’라는).",
+   "v.B-V1": "есть",
+   "v.B-V2": "продаваться",
+   "v.B-V3": "быть хорошим",
+   "v.B-V4": "быть дешёвым",
+   "v.B-V5": "делать",
+   "v.B-V6": "читать",
+   "v.B-V7": "не быть, не иметь",
+   "v.B-V8": "делать",
+   "v.B-V9": "выходной",
+   "v.B-V10": "жить",
+   "s.B-S1": "Что значит «хонбап»? + Есть в одиночку.",
+   "q.B-S1": "Что может значить «хонсуль»? Объясни.",
+   "s.B-S2": "Что значит «кхальтхвегын»? + Когда работа закончилась, идёшь домой.",
+   "q.B-S2": "Что может значить «пульгым» (пылающая пятница)?",
+   "s.B-S3": "Что значит «касонби ка чотха»? + Качество хорошее для своей цены.",
+   "q.B-S3": "Что может значить «ккультхип»?",
+   "s.B-S4": "Что значит «сосикхада»? + Есть совсем немного.",
+   "q.B-S4": "«Квасикхада» – противоположность «сосикхада». Что это может значить?",
+   "s.B-S5": "Что значит «мурё»? + Ничего не платишь.",
+   "q.B-S5": "«Юрё» – противоположность «мурё». Что это может значить?",
+   "s.B-S6": "Что значит «сикхугён»? + После еды идёшь смотреть достопримечательности.",
+   "q.B-S6": "Что значит «Даже горы Кымгансан – после еды»? Есть ли похожая поговорка в твоей стране?",
+   "s.B-S7": "Что значит «сиджипкада»? + Невеста уходит в дом родителей жениха.",
+   "q.B-S7": "Что может значить «чангадыльда»?",
+   "c.B-S7": "Сиджипкада · Чангадыльда: раньше после свадьбы невеста переезжала в дом семьи жениха (시집) – отсюда «시집가다». Жених «входил в дом жены» (장가) – отсюда «장가들다».",
+   "s.B-S8": "Что значит «чэтхэккынму»? + Не ходить в офис, а работать дома.",
+   "q.B-S8": "Вежливо объясни коллеге: что значит «хвесин»?",
+   "c.B-S8": "Деловой совет: на встречах и презентациях вместо «~라는 말은» говорят «~라는 용어는» (термин …) или «~의 개념은» (понятие …), а в конце – «~을/를 의미합니다» (означает …).",
+   "q_rule": "Когда говорят «먹는다는», «간다는» и «좋다는»? Объясни по-русски.",
+   "q_rule_label": "먹는다는 · 간다는 · 좋다는?",
+   "s3_ins": "Начало остаётся – объясни значение слова с помощью -ㄴ/는다는 뜻이에요."
+  },
+  "vi": {
+   "r.vc": "Động từ có patchim: -는다는 (먹다 → 먹는다는, 읽다 → 읽는다는).",
+   "r.vv": "Động từ không có patchim: -ㄴ다는 (가다 → 간다는, 팔리다 → 팔린다는, 하다 → 한다는).",
+   "r.vr": "Động từ có ㄹ: ㄹ rụng rồi thêm -ㄴ다는 (만들다 → 만든다는, 살다 → 산다는).",
+   "r.a": "Tính từ: -다는, dù có patchim hay không (좋다 → 좋다는, 싸다 → 싸다는).",
+   "r.n": "Danh từ: có patchim -이라는, không có -라는 (휴일 → 휴일이라는, 친구 → 친구라는).",
+   "ce.0": "Tính từ luôn dùng -다는 (좋다 → 좋다는, 싸다 → 싸다는).",
+   "ce.1": "Động từ có ㄹ: ㄹ rụng + -ㄴ다는. Tính từ: -다는 (만들다 → 만든다는, 싸다 → 싸다는).",
+   "ce.2": "Động từ có patchim: -는다는 (먹다 → 먹는다는, 읽다 → 읽는다는).",
+   "ce.3": "Động từ không có patchim: -ㄴ다는 (가다 → 간다는, 하다 → 한다는).",
+   "ce.4": "Nếu danh từ có patchim thì dùng -이라는 (혼밥 → ‘혼밥’이라는, 휴일 → 휴일이라는).",
+   "ce.5": "Không có patchim thì dùng -라는 (무료 → ‘무료’라는, 시집가다 → ‘시집가다’라는).",
+   "v.B-V1": "ăn",
+   "v.B-V2": "được bán",
+   "v.B-V3": "tốt",
+   "v.B-V4": "rẻ",
+   "v.B-V5": "làm",
+   "v.B-V6": "đọc",
+   "v.B-V7": "không có",
+   "v.B-V8": "làm",
+   "v.B-V9": "ngày nghỉ",
+   "v.B-V10": "sống",
+   "s.B-S1": "“Honbap” nghĩa là gì? + Ăn cơm một mình.",
+   "q.B-S1": "“Honsul” có thể có nghĩa là gì? Hãy giải thích.",
+   "s.B-S2": "“Kaltoegeun” nghĩa là gì? + Hết giờ làm là về nhà.",
+   "q.B-S2": "“Bulgeum” (thứ Sáu bùng cháy) có thể có nghĩa là gì?",
+   "s.B-S3": "“Gaseongbi ga jota” nghĩa là gì? + Chất lượng tốt so với giá.",
+   "q.B-S3": "“Kkultip” có thể có nghĩa là gì?",
+   "s.B-S4": "“Sosikhada” nghĩa là gì? + Chỉ ăn một chút.",
+   "q.B-S4": "“Gwasikhada” là từ trái nghĩa của “sosikhada”. Nó có thể có nghĩa là gì?",
+   "s.B-S5": "“Muryo” nghĩa là gì? + Không phải trả tiền.",
+   "q.B-S5": "“Yuryo” là từ trái nghĩa của “muryo”. Nó có thể có nghĩa là gì?",
+   "s.B-S6": "“Sikhugyeong” nghĩa là gì? + Ăn xong rồi mới đi ngắm cảnh.",
+   "q.B-S6": "“Núi Kim Cương cũng phải ăn no rồi mới ngắm” nghĩa là gì? Nước bạn có câu tương tự không?",
+   "s.B-S7": "“Sijipgada” nghĩa là gì? + Cô dâu về nhà bố mẹ chú rể.",
+   "q.B-S7": "“Janggadeulda” có thể có nghĩa là gì?",
+   "c.B-S7": "Sijipgada · Janggadeulda: ngày xưa sau khi cưới, cô dâu về nhà chồng (시집) nên gọi là “시집가다”; chú rể vào nhà vợ (장가) nên gọi là “장가들다”.",
+   "s.B-S8": "“Jaetaekgeunmu” nghĩa là gì? + Không đến công ty mà làm việc ở nhà.",
+   "q.B-S8": "Hãy giải thích lịch sự cho đồng nghiệp: “hoesin” nghĩa là gì?",
+   "c.B-S8": "Mẹo công sở: trong cuộc họp và thuyết trình, thay “~라는 말은” bằng “~라는 용어는” (thuật ngữ …) hoặc “~의 개념은” (khái niệm …), cuối câu dùng “~을/를 의미합니다” (có nghĩa là …).",
+   "q_rule": "Khi nào dùng “먹는다는”, “간다는” và “좋다는”? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "먹는다는 · 간다는 · 좋다는?",
+   "s3_ins": "Giữ nguyên phần đầu – giải thích nghĩa của từ bằng -ㄴ/는다는 뜻이에요."
+  },
+  "zh": {
+   "r.vc": "有收音的动词：-는다는（먹다 → 먹는다는，읽다 → 읽는다는）。",
+   "r.vv": "没有收音的动词：-ㄴ다는（가다 → 간다는，팔리다 → 팔린다는，하다 → 한다는）。",
+   "r.vr": "以 ㄹ 收音的动词：ㄹ 脱落，再加 -ㄴ다는（만들다 → 만든다는，살다 → 산다는）。",
+   "r.a": "形容词：不管有没有收音都加 -다는（좋다 → 좋다는，싸다 → 싸다는）。",
+   "r.n": "名词：有收音用 -이라는，没有用 -라는（휴일 → 휴일이라는，친구 → 친구라는）。",
+   "ce.0": "形容词一律用 -다는（좋다 → 좋다는，싸다 → 싸다는）。",
+   "ce.1": "ㄹ 收音动词：ㄹ 脱落 + -ㄴ다는。形容词：-다는（만들다 → 만든다는，싸다 → 싸다는）。",
+   "ce.2": "有收音的动词用 -는다는（먹다 → 먹는다는，읽다 → 읽는다는）。",
+   "ce.3": "没有收音的动词用 -ㄴ다는（가다 → 간다는，하다 → 한다는）。",
+   "ce.4": "名词有收音时用 -이라는（혼밥 → ‘혼밥’이라는，휴일 → 휴일이라는）。",
+   "ce.5": "没有收音时用 -라는（무료 → ‘무료’라는，시집가다 → ‘시집가다’라는）。",
+   "v.B-V1": "吃",
+   "v.B-V2": "被卖出",
+   "v.B-V3": "好",
+   "v.B-V4": "便宜",
+   "v.B-V5": "做",
+   "v.B-V6": "读",
+   "v.B-V7": "没有",
+   "v.B-V8": "做",
+   "v.B-V9": "休息日",
+   "v.B-V10": "生活, 住",
+   "s.B-S1": "“혼밥”是什么意思？+ 一个人吃饭。",
+   "q.B-S1": "“혼술”可能是什么意思？请解释一下。",
+   "s.B-S2": "“칼퇴근”是什么意思？+ 下班就回家。",
+   "q.B-S2": "“불금”（火热的星期五）可能是什么意思？",
+   "s.B-S3": "“가성비가 좋다”是什么意思？+ 相对价格质量很好。",
+   "q.B-S3": "“꿀팁”可能是什么意思？",
+   "s.B-S4": "“소식하다”是什么意思？+ 只吃一点点。",
+   "q.B-S4": "“과식하다”是“소식하다”的反义词。可能是什么意思？",
+   "s.B-S5": "“무료”是什么意思？+ 不用付钱。",
+   "q.B-S5": "“유료”是“무료”的反义词。可能是什么意思？",
+   "s.B-S6": "“식후경”是什么意思？+ 吃完饭再观光。",
+   "q.B-S6": "“金刚山也要饭后看”是什么意思？你们国家有类似的说法吗？",
+   "s.B-S7": "“시집가다”是什么意思？+ 新娘去新郎父母的家。",
+   "q.B-S7": "“장가들다”可能是什么意思？",
+   "c.B-S7": "시집가다 · 장가들다：以前结婚后新娘要去新郎家（시집），所以叫“시집가다”；新郎进入妻子家（장가），所以叫“장가들다”。",
+   "s.B-S8": "“재택근무”是什么意思？+ 不去公司，在家工作。",
+   "q.B-S8": "礼貌地给同事解释：“회신”是什么意思？",
+   "c.B-S8": "职场小贴士：在会议和发表中，用“~라는 용어는”（……这个术语）或“~의 개념은”（……的概念）代替“~라는 말은”，结尾用“~을/를 의미합니다”（意味着……）。",
+   "q_rule": "什么时候说“먹는다는”“간다는”“좋다는”？请用中文解释。",
+   "q_rule_label": "먹는다는 · 간다는 · 좋다는？",
+   "s3_ins": "保留开头，用 -ㄴ/는다는 뜻이에요 解释这个词的意思。"
+  },
+  "ky": {
+   "r.vc": "Үнсүз менен бүткөн этиш: -는다는 (먹다 → 먹는다는, 읽다 → 읽는다는).",
+   "r.vv": "Үндүү менен бүткөн этиш: -ㄴ다는 (가다 → 간다는, 팔리다 → 팔린다는, 하다 → 한다는).",
+   "r.vr": "ㄹ менен бүткөн этиш: ㄹ түшүп калат, анан -ㄴ다는 (만들다 → 만든다는, 살다 → 산다는).",
+   "r.a": "Сын атооч: үнсүзгө карабай -다는 (좋다 → 좋다는, 싸다 → 싸다는).",
+   "r.n": "Зат атооч: үнсүз болсо -이라는, болбосо -라는 (휴일 → 휴일이라는, 친구 → 친구라는).",
+   "ce.0": "Сын атоочторго дайыма -다는 (좋다 → 좋다는, 싸다 → 싸다는).",
+   "ce.1": "ㄹ менен бүткөн этиштер: ㄹ түшөт + -ㄴ다는. Сын атоочтор: -다는 (만들다 → 만든다는, 싸다 → 싸다는).",
+   "ce.2": "Үнсүз менен бүткөн этиштер: -는다는 (먹다 → 먹는다는, 읽다 → 읽는다는).",
+   "ce.3": "Үндүү менен бүткөн этиштер: -ㄴ다는 (가다 → 간다는, 하다 → 한다는).",
+   "ce.4": "Зат атооч үнсүз менен бүтсө -이라는 (혼밥 → ‘혼밥’이라는, 휴일 → 휴일이라는).",
+   "ce.5": "Үнсүз болбосо -라는 (무료 → ‘무료’라는, 시집가다 → ‘시집가다’라는).",
+   "v.B-V1": "жеш",
+   "v.B-V2": "сатылуу",
+   "v.B-V3": "жакшы болуу",
+   "v.B-V4": "арзан болуу",
+   "v.B-V5": "жасоо",
+   "v.B-V6": "окуу",
+   "v.B-V7": "жок болуу",
+   "v.B-V8": "кылуу",
+   "v.B-V9": "эс алуу күнү",
+   "v.B-V10": "жашоо",
+   "s.B-S1": "«Хонбап» эмнени билдирет? + Жалгыз тамактануу.",
+   "q.B-S1": "«Хонсул» эмнени билдириши мүмкүн? Түшүндүрүңүз.",
+   "s.B-S2": "«Калтөгүн» эмнени билдирет? + Иш бүтсө үйгө кетүү.",
+   "q.B-S2": "«Пулгым» (күйгөн жума) эмнени билдириши мүмкүн?",
+   "s.B-S3": "«Касонби га жота» эмнени билдирет? + Баасына карата сапаты жакшы.",
+   "q.B-S3": "«Култип» эмнени билдириши мүмкүн?",
+   "s.B-S4": "«Сосикхада» эмнени билдирет? + Аз гана жеш.",
+   "q.B-S4": "«Квасикхада» – «сосикхада» сөзүнүн карама-каршысы. Эмнени билдириши мүмкүн?",
+   "s.B-S5": "«Мурё» эмнени билдирет? + Акча төлөбөө.",
+   "q.B-S5": "«Юрё» – «мурё» сөзүнүн карама-каршысы. Эмнени билдириши мүмкүн?",
+   "s.B-S6": "«Сикхугён» эмнени билдирет? + Тамактангандан кийин сейилдеп көрүү.",
+   "q.B-S6": "«Кымгансан тоосу да тамактан кийин» эмнени билдирет? Өлкөңүздө ушундай макал барбы?",
+   "s.B-S7": "«Сижипкада» эмнени билдирет? + Келин күйөөнүн ата-энесинин үйүнө барат.",
+   "q.B-S7": "«Жангадылда» эмнени билдириши мүмкүн?",
+   "c.B-S7": "Сижипкада · Жангадылда: илгери үйлөнгөндөн кийин келин күйөөнүн үй-бүлөсүнүн үйүнө (시집) барган – ошондон «시집가다». Күйөө аялынын үйүнө (장가) кирген – «장가들다».",
+   "s.B-S8": "«Жэтэккынму» эмнени билдирет? + Кеңсеге барбай, үйдөн иштөө.",
+   "q.B-S8": "Кесиптешиңизге сылык түшүндүрүңүз: «хөсин» эмнени билдирет?",
+   "c.B-S8": "Бизнес кеңеш: жыйындарда жана презентацияларда «~라는 말은» ордуна «~라는 용어는» (… термини) же «~의 개념은» (… түшүнүгү), аягында «~을/를 의미합니다» (… дегенди билдирет) колдонулат.",
+   "q_rule": "Качан “먹는다는”, “간다는” жана “좋다는” дейт? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "먹는다는 · 간다는 · 좋다는?",
+   "s3_ins": "Башталыш калат – сөздүн маанисин -ㄴ/는다는 뜻이에요 менен түшүндүрүңүз."
+  }
+ }
+}

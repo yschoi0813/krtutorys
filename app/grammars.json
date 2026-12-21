@@ -142,5 +142,165 @@
    "ky": "… менен · … себептүү"
   },
   "blog": "https://blog.naver.com/kr-tutor-ys/224515628061"
+ },
+ {
+  "slug": "eulkkabwa",
+  "grammar": "-(으)ㄹ까 봐",
+  "level": "초·중급 · TOPIK 2~3 · A2~B1",
+  "desc": {
+   "ko": "걱정과 대비 행동 말하기",
+   "de": "aus Angst, dass … / falls …",
+   "en": "worried that … / in case …",
+   "uz": "… deb qo‘rqib",
+   "ru": "боясь, что … / на случай, если …",
+   "vi": "sợ rằng … / phòng khi …",
+   "zh": "怕……",
+   "ky": "… деп коркуп"
+  },
+  "blog": "https://blog.naver.com/kr-tutor-ys/224515389123"
+ },
+ {
+  "slug": "jianhdorok",
+  "grammar": "-지 않도록",
+  "level": "초·중급 · TOPIK 2~3 · A2~B1",
+  "desc": {
+   "ko": "나쁜 일을 막는 대비 말하기",
+   "de": "damit … nicht",
+   "en": "so that … not",
+   "uz": "… bo‘lmasligi uchun",
+   "ru": "чтобы не …",
+   "vi": "để không …",
+   "zh": "为了不……",
+   "ky": "… болбосу үчүн"
+  },
+  "blog": "https://blog.naver.com/kr-tutor-ys/224515421069"
+ },
+ {
+  "slug": "euroinhae",
+  "grammar": "-(으)로 인해",
+  "level": "초·중급 · TOPIK 2~3 · A2~B1",
+  "desc": {
+   "ko": "원인을 격식 있게 말하기",
+   "de": "aufgrund … / durch …",
+   "en": "due to … / because of …",
+   "uz": "… sababli",
+   "ru": "из-за … / вследствие …",
+   "vi": "do … / vì …",
+   "zh": "由于……",
+   "ky": "… себептүү"
+  },
+  "blog": "https://blog.naver.com/kr-tutor-ys/224515431741"
+ },
+ {
+  "slug": "gijota",
+  "grammar": "-기(가) 좋다 / 쉽다",
+  "level": "초급 · TOPIK 2 · A2",
+  "desc": {
+   "ko": "장소·물건의 장점 말하기",
+   "de": "gut / leicht zu …",
+   "en": "good / easy to …",
+   "uz": "… uchun qulay / oson",
+   "ru": "удобно / легко …",
+   "vi": "tiện / dễ để …",
+   "zh": "适合…… / 容易……",
+   "ky": "… үчүн ыңгайлуу / оңой"
+  },
+  "blog": "https://blog.naver.com/kr-tutor-ys/224515438910"
+ },
+ {
+  "slug": "raneunmal",
+  "grammar": "N(이)라는 말은 -ㄴ/는다는 뜻이다",
+  "level": "초급 · TOPIK 2 · A2",
+  "desc": {
+   "ko": "단어와 표현의 뜻 설명하기",
+   "de": "Das Wort … bedeutet, dass …",
+   "en": "The word … means that …",
+   "uz": "… degan so‘z … degani",
+   "ru": "Слово … значит, что …",
+   "vi": "Từ … có nghĩa là …",
+   "zh": "“……”这个词的意思是……",
+   "ky": "… деген сөз … дегенди билдирет"
+  },
+  "blog": "https://blog.naver.com/kr-tutor-ys/224515454248"
+ },
+ {
+  "slug": "gidoha",
+  "grammar": "-기도 하다",
+  "level": "초급 · TOPIK 2 · A2",
+  "desc": {
+   "ko": "평소와 다른 행동 덧붙이기",
+   "de": "manchmal auch …",
+   "en": "sometimes also …",
+   "uz": "ba’zan … ham",
+   "ru": "иногда и …",
+   "vi": "đôi khi cũng …",
+   "zh": "有时也……",
+   "ky": "кээде … да"
+  },
+  "blog": "https://blog.naver.com/kr-tutor-ys/224515467925"
+ },
+ {
+  "slug": "giroha",
+  "grammar": "-기로 하다",
+  "level": "초급 · TOPIK 2 · A2",
+  "desc": {
+   "ko": "결심과 약속 말하기",
+   "de": "beschließen, … zu …",
+   "en": "decide to … / promise to …",
+   "uz": "… qilishga qaror qilmoq",
+   "ru": "решить …",
+   "vi": "quyết định …",
+   "zh": "决定……",
+   "ky": "… кылууну чечүү"
+  },
+  "blog": "https://blog.naver.com/kr-tutor-ys/224515475029"
+ },
+ {
+  "slug": "myeonandoe",
+  "grammar": "-(으)면 안 되다",
+  "level": "초급 · TOPIK 2 · A2",
+  "desc": {
+   "ko": "금지와 주의 말하기",
+   "de": "man darf nicht …",
+   "en": "must not …",
+   "uz": "… mumkin emas",
+   "ru": "нельзя …",
+   "vi": "không được …",
+   "zh": "不可以……",
+   "ky": "… болбойт"
+  },
+  "blog": "https://blog.naver.com/kr-tutor-ys/224515488854"
+ },
+ {
+  "slug": "euryeomyeon",
+  "grammar": "-(으)려면",
+  "level": "초급 · TOPIK 2 · A2",
+  "desc": {
+   "ko": "목표와 해야 할 일 말하기",
+   "de": "wenn man … möchte / um … zu",
+   "en": "if you want to … / in order to …",
+   "uz": "… uchun",
+   "ru": "чтобы … / если хочешь …",
+   "vi": "nếu muốn …",
+   "zh": "要想……",
+   "ky": "… үчүн"
+  },
+  "blog": "https://blog.naver.com/kr-tutor-ys/224515550780"
+ },
+ {
+  "slug": "gijeonkkaji",
+  "grammar": "-기 전까지",
+  "level": "초급 · TOPIK 2 · A2",
+  "desc": {
+   "ko": "어떤 시점까지 계속되는 상태 말하기",
+   "de": "bis (bevor) …",
+   "en": "until (before) …",
+   "uz": "… gacha",
+   "ru": "до тех пор, пока не …",
+   "vi": "cho đến trước khi …",
+   "zh": "在……之前一直……",
+   "ky": "… чейин"
+  },
+  "blog": "https://blog.naver.com/kr-tutor-ys/224515602160"
  }
 ]

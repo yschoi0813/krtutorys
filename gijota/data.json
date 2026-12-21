@@ -1,0 +1,1552 @@
+{
+ "meta": {
+  "title": "-기(가) 좋다 / 쉽다 워크북 · 초급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "초급 · TOPIK 2급",
+   "cefr": "A2"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-21",
+  "links": {
+   "grammar_post": "https://blog.naver.com/kr-tutor-ys/224515438910",
+   "culture_post": ""
+  },
+  "slug": "gijota",
+  "grammar": "-기(가) 좋다 / 쉽다",
+  "title_ko": "-기(가) 좋다 / 쉽다 연습",
+  "level_ko": "초급 · TOPIK 2급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "초급, TOPIK 2급, A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-gijota-basis-v1",
+  "workbook_pdf": true,
+  "quick": [
+   {
+    "label": "쉬워요 vs 쉽어요?",
+    "q": "‘쉽다’는 왜 ‘쉬워요’가 돼요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: -기(가) 좋다 / 쉽다",
+  "part_ko": "앞부분",
+  "s3_title_ko": "-기(가) 좋다 / 쉽다 + 나의 이야기",
+  "s3_rule_ko": "(-기 좋다 / -기 쉽다: 앞은 장소나 물건의 특징(이유), 끝에는 V-기 좋아요 / V-기 쉬워요가 와야 함. 학습자가 직접 -기 좋다 / -기 쉽다를 써야 하며, 쉽다 → 쉬워요 형태가 맞아야 함. 이유와 행동이 자연스럽게 이어져야 함)",
+  "s3_bad_example": "우리 동네 카페는 시끄러워서 공부하기 좋아요",
+  "selfcheck_form_ko": "V-기 좋아요 / V-기 쉬워요를 쓸 수 있다 (쉽다 → 쉬워요)",
+  "culture_label": "한국문화 읽기 · 한국 카페 문화"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "어떤 행동을 하기에 적당하고 편하거나(-기 좋다), 하기 쉽다(-기 쉽다)고 말해요.",
+   "de": "„gut / praktisch / leicht zu …“ – sagt, dass sich etwas gut für eine Handlung eignet oder leicht ist."
+  },
+  "rules": {
+   "good": {
+    "label": "V-기 좋다",
+    "ko": "동사 어간에 -기 좋다를 붙여요. 받침, 불규칙과 상관없어요. (공부하다 → 공부하기 좋아요, 걷다 → 걷기 좋아요)",
+    "de": "Verbstamm + -기 좋다, egal ob Schlusskonsonant oder unregelmäßig (공부하다 → 공부하기 좋아요, 걷다 → 걷기 좋아요)."
+   },
+   "easy": {
+    "label": "V-기 쉽다 → 쉬워요",
+    "ko": "동사 어간에 -기 쉽다를 붙여요. ‘쉽다’는 ㅂ 불규칙이라서 ‘쉬워요’가 돼요. (읽다 → 읽기 쉬워요)",
+    "de": "Verbstamm + -기 쉽다. 쉽다 ist ㅂ-unregelmäßig → 쉬워요 (읽다 → 읽기 쉬워요)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "쉽(어|아)",
+   "ko": "‘쉽다’는 ㅂ 불규칙이에요. ‘쉽어요’가 아니라 ‘쉬워요’예요.",
+   "de": "쉽다 ist ㅂ-unregelmäßig: nicht 쉽어요, sondern 쉬워요."
+  },
+  {
+   "pattern": "^(걸|만드|사)기",
+   "ko": "‘-기’ 앞에서는 어간이 바뀌지 않아요. (걷다 → 걷기, 만들다 → 만들기, 살다 → 살기)",
+   "de": "Vor -기 bleibt der Stamm unverändert (걷다 → 걷기, 만들다 → 만들기, 살다 → 살기)."
+  },
+  {
+   "pattern": "(서|는)( 좋아요)?$",
+   "ko": "‘-아/어서’나 ‘-는’이 아니라 ‘-기’를 써요. 그 행동을 하기에 좋으면 ‘V-기 좋아요’예요.",
+   "de": "Nicht -아/어서 oder -는, sondern -기: „gut zum …“ heißt V-기 좋아요."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "살다 (좋다)",
+   "de": "leben, wohnen (gut)",
+   "answer": "살기 좋아요",
+   "accepted": [
+    "살기 좋아요"
+   ],
+   "rule": "good",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "공부하다 (좋다)",
+   "de": "lernen (gut)",
+   "answer": "공부하기 좋아요",
+   "rule": "good",
+   "accepted": [
+    "공부하기 좋아요",
+    "공부하기가 좋아요",
+    "공부하기 좋다"
+   ],
+   "common_errors": [
+    {
+     "input": "공부해서 좋아요",
+     "rule": "good"
+    },
+    {
+     "input": "공부하기 좋하요",
+     "rule": "good"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "읽다 (쉽다)",
+   "de": "lesen (leicht)",
+   "answer": "읽기 쉬워요",
+   "rule": "easy",
+   "accepted": [
+    "읽기 쉬워요",
+    "읽기가 쉬워요",
+    "읽기 쉽다"
+   ],
+   "common_errors": [
+    {
+     "input": "읽기 쉽어요",
+     "rule": "easy"
+    },
+    {
+     "input": "읽기 쉽아요",
+     "rule": "easy"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "이야기하다 (좋다)",
+   "de": "sich unterhalten (gut)",
+   "answer": "이야기하기 좋아요",
+   "rule": "good",
+   "accepted": [
+    "이야기하기 좋아요",
+    "이야기하기가 좋아요",
+    "이야기하기 좋다"
+   ],
+   "common_errors": [
+    {
+     "input": "이야기해서 좋아요",
+     "rule": "good"
+    },
+    {
+     "input": "이야기하는 좋아요",
+     "rule": "good"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "배우다 (쉽다)",
+   "de": "lernen (leicht)",
+   "answer": "배우기 쉬워요",
+   "rule": "easy",
+   "accepted": [
+    "배우기 쉬워요",
+    "배우기가 쉬워요",
+    "배우기 쉽다"
+   ],
+   "common_errors": [
+    {
+     "input": "배우기 쉽어요",
+     "rule": "easy"
+    },
+    {
+     "input": "배워기 쉬워요",
+     "rule": "easy"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "걷다 (좋다)",
+   "de": "gehen, laufen (gut)",
+   "answer": "걷기 좋아요",
+   "rule": "good",
+   "accepted": [
+    "걷기 좋아요",
+    "걷기가 좋아요",
+    "걷기 좋다"
+   ],
+   "common_errors": [
+    {
+     "input": "걸기 좋아요",
+     "rule": "good"
+    },
+    {
+     "input": "걸어기 좋아요",
+     "rule": "good"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "만들다 (쉽다)",
+   "de": "machen, kochen (leicht)",
+   "answer": "만들기 쉬워요",
+   "rule": "easy",
+   "accepted": [
+    "만들기 쉬워요",
+    "만들기가 쉬워요",
+    "만들기 쉽다"
+   ],
+   "common_errors": [
+    {
+     "input": "만드기 쉬워요",
+     "rule": "easy"
+    },
+    {
+     "input": "만들기 쉽어요",
+     "rule": "easy"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "쉬다 (좋다)",
+   "de": "sich ausruhen (gut)",
+   "answer": "쉬기 좋아요",
+   "rule": "good",
+   "accepted": [
+    "쉬기 좋아요",
+    "쉬기가 좋아요",
+    "쉬기 좋다"
+   ],
+   "common_errors": [
+    {
+     "input": "쉬어서 좋아요",
+     "rule": "good"
+    },
+    {
+     "input": "쉬기 좋하요",
+     "rule": "good"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "잊어버리다 (쉽다)",
+   "de": "vergessen (leicht)",
+   "answer": "잊어버리기 쉬워요",
+   "rule": "easy",
+   "accepted": [
+    "잊어버리기 쉬워요",
+    "잊어버리기가 쉬워요",
+    "잊어버리기 쉽다"
+   ],
+   "common_errors": [
+    {
+     "input": "잊어버리기 쉽어요",
+     "rule": "easy"
+    },
+    {
+     "input": "잊어버려기 쉬워요",
+     "rule": "easy"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "사용하다 (쉽다)",
+   "de": "benutzen (leicht)",
+   "answer": "사용하기 쉬워요",
+   "rule": "easy",
+   "accepted": [
+    "사용하기 쉬워요",
+    "사용하기가 쉬워요",
+    "사용하기 쉽다"
+   ],
+   "common_errors": [
+    {
+     "input": "사용하기 쉽어요",
+     "rule": "easy"
+    },
+    {
+     "input": "사용해기 쉬워요",
+     "rule": "easy"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "여행하다 (좋다)",
+   "de": "reisen (gut)",
+   "answer": "여행하기 좋아요",
+   "rule": "good",
+   "accepted": [
+    "여행하기 좋아요",
+    "여행하기가 좋아요",
+    "여행하기 좋다"
+   ],
+   "common_errors": [
+    {
+     "input": "여행해서 좋아요",
+     "rule": "good"
+    },
+    {
+     "input": "여행하기 좋하요",
+     "rule": "good"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "B-S1",
+   "source": [
+    "이 공원은 넓어요.",
+    "산책하다 + 좋다"
+   ],
+   "de": "Dieser Park ist groß. + spazieren gehen + gut sein",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기(가) 좋다 / 쉽다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "이 공원은 넓어서 산책하기 좋아요.",
+    "accepted": [
+     "이 공원은 넓어서 산책하기 좋아요.",
+     "이 공원은 넓어서 산책하기가 좋아요."
+    ],
+    "target_form": "산책하기 좋아요",
+    "rule": "good",
+    "tiles": {
+     "tokens": [
+      "이",
+      "공원은",
+      "넓어서",
+      "산책하기",
+      "좋아요."
+     ],
+     "distractors": [
+      "산책해서",
+      "산책하는"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "산책하기 좋아요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "아침에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "정말"
+     }
+    ],
+    "answer": "이 공원은 넓어서 아침에 산책하기 정말 좋아요.",
+    "accepted": [
+     "이 공원은 넓어서 아침에 산책하기 정말 좋아요.",
+     "이 공원은 넓어서 아침에 정말 산책하기 좋아요.",
+     "아침에 이 공원은 넓어서 산책하기 정말 좋아요.",
+     "이 공원은 넓어서 아침에 산책하기가 정말 좋아요."
+    ],
+    "check": {
+     "must_contain": [
+      "아침에",
+      "정말",
+      "산책하기 좋아요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 이유와 함께 무엇을 하기 좋은지(쉬운지) 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit Grund, wofür es gut (oder leicht) ist. Du brauchst selbst -기 좋다 / -기 쉽다."
+    },
+    "question": {
+     "ko": "우리 동네의 어떤 곳을 추천해요? 거기는 무엇을 하기 좋아요?",
+     "de": "Welchen Ort in deiner Nachbarschaft empfiehlst du? Wofür ist er gut?"
+    },
+    "frame": "우리 동네 카페는 ______.",
+    "open_answer": true,
+    "samples": [
+     "우리 동네 카페는 조용해서 책을 읽기 좋아요.",
+     "우리 동네 카페는 의자가 편해서 친구와 이야기하기 좋아요."
+    ],
+    "check": {
+     "must_start_with": "우리 동네 카페는",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "이 책은 그림이 많아요.",
+    "읽다 + 쉽다"
+   ],
+   "de": "Dieses Buch hat viele Bilder. + lesen + leicht sein",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기(가) 좋다 / 쉽다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "이 책은 그림이 많아서 읽기 쉬워요.",
+    "accepted": [
+     "이 책은 그림이 많아서 읽기 쉬워요.",
+     "이 책은 그림이 많아서 읽기가 쉬워요."
+    ],
+    "target_form": "읽기 쉬워요",
+    "rule": "easy",
+    "tiles": {
+     "tokens": [
+      "이",
+      "책은",
+      "그림이",
+      "많아서",
+      "읽기",
+      "쉬워요."
+     ],
+     "distractors": [
+      "쉽어요.",
+      "읽어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "읽기 쉬워요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "처음 배울 때"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "아주"
+     }
+    ],
+    "answer": "이 책은 그림이 많아서 처음 배울 때 읽기 아주 쉬워요.",
+    "accepted": [
+     "이 책은 그림이 많아서 처음 배울 때 읽기 아주 쉬워요.",
+     "이 책은 그림이 많아서 처음 배울 때 아주 읽기 쉬워요.",
+     "처음 배울 때 이 책은 그림이 많아서 읽기 아주 쉬워요.",
+     "이 책은 그림이 많아서 처음 배울 때 읽기가 아주 쉬워요."
+    ],
+    "check": {
+     "must_contain": [
+      "처음 배울 때",
+      "아주",
+      "읽기 쉬워요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 이유와 함께 무엇을 하기 좋은지(쉬운지) 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit Grund, wofür es gut (oder leicht) ist. Du brauchst selbst -기 좋다 / -기 쉽다."
+    },
+    "question": {
+     "ko": "한국어에서 무엇이 배우기 쉬워요? 왜요?",
+     "de": "Was ist am Koreanischen leicht zu lernen? Warum?"
+    },
+    "frame": "한글은 ______.",
+    "open_answer": true,
+    "samples": [
+     "한글은 글자가 많지 않아서 배우기 쉬워요.",
+     "한글은 소리와 글자가 비슷해서 읽기 쉬워요."
+    ],
+    "check": {
+     "must_start_with": "한글은",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "이 도시는 교통이 편리해요.",
+    "살다 + 좋다"
+   ],
+   "de": "Diese Stadt hat gute Verkehrsverbindungen. + leben + gut sein",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기(가) 좋다 / 쉽다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "이 도시는 교통이 편리해서 살기 좋아요.",
+    "accepted": [
+     "이 도시는 교통이 편리해서 살기 좋아요.",
+     "이 도시는 교통이 편리해서 살기가 좋아요."
+    ],
+    "target_form": "살기 좋아요",
+    "rule": "good",
+    "tiles": {
+     "tokens": [
+      "이",
+      "도시는",
+      "교통이",
+      "편리해서",
+      "살기",
+      "좋아요."
+     ],
+     "distractors": [
+      "사기",
+      "살아서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "살기 좋아요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "요즘"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "정말"
+     }
+    ],
+    "answer": "요즘 이 도시는 교통이 편리해서 살기 정말 좋아요.",
+    "accepted": [
+     "요즘 이 도시는 교통이 편리해서 살기 정말 좋아요.",
+     "이 도시는 요즘 교통이 편리해서 살기 정말 좋아요.",
+     "요즘 이 도시는 교통이 편리해서 정말 살기 좋아요.",
+     "이 도시는 요즘 교통이 편리해서 정말 살기 좋아요."
+    ],
+    "check": {
+     "must_contain": [
+      "요즘",
+      "정말",
+      "살기 좋아요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 이유와 함께 무엇을 하기 좋은지(쉬운지) 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit Grund, wofür es gut (oder leicht) ist. Du brauchst selbst -기 좋다 / -기 쉽다."
+    },
+    "question": {
+     "ko": "여러분의 고향은 무엇을 하기 좋아요? 왜요?",
+     "de": "Wofür ist deine Heimatstadt gut? Warum?"
+    },
+    "frame": "제 고향은 ______.",
+    "open_answer": true,
+    "samples": [
+     "제 고향은 바다가 가까워서 수영하기 좋아요.",
+     "제 고향은 산이 많아서 등산하기 좋아요."
+    ],
+    "check": {
+     "must_start_with": "제 고향은",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "이 음식은 간단해요.",
+    "만들다 + 쉽다"
+   ],
+   "de": "Dieses Gericht ist einfach. + kochen + leicht sein",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기(가) 좋다 / 쉽다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "이 음식은 간단해서 만들기 쉬워요.",
+    "accepted": [
+     "이 음식은 간단해서 만들기 쉬워요.",
+     "이 음식은 간단해서 만들기가 쉬워요."
+    ],
+    "target_form": "만들기 쉬워요",
+    "rule": "easy",
+    "tiles": {
+     "tokens": [
+      "이",
+      "음식은",
+      "간단해서",
+      "만들기",
+      "쉬워요."
+     ],
+     "distractors": [
+      "만드기",
+      "쉽어요."
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "만들기 쉬워요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "집에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "혼자서"
+     }
+    ],
+    "answer": "이 음식은 간단해서 집에서 혼자서 만들기 쉬워요.",
+    "accepted": [
+     "이 음식은 간단해서 집에서 혼자서 만들기 쉬워요.",
+     "이 음식은 간단해서 혼자서 집에서 만들기 쉬워요.",
+     "이 음식은 간단해서 집에서 혼자서 만들기가 쉬워요."
+    ],
+    "check": {
+     "must_contain": [
+      "집에서",
+      "혼자서",
+      "만들기 쉬워요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 이유와 함께 무엇을 하기 좋은지(쉬운지) 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit Grund, wofür es gut (oder leicht) ist. Du brauchst selbst -기 좋다 / -기 쉽다."
+    },
+    "question": {
+     "ko": "어떤 음식이 만들기 쉬워요? 왜요?",
+     "de": "Welches Essen ist leicht zu kochen? Warum?"
+    },
+    "frame": "라면은 ______.",
+    "open_answer": true,
+    "samples": [
+     "라면은 간단해서 만들기 쉬워요.",
+     "라면은 물만 끓이면 돼서 만들기 쉬워요."
+    ],
+    "check": {
+     "must_start_with": "라면은",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "이 신발은 편해요.",
+    "걷다 + 좋다"
+   ],
+   "de": "Diese Schuhe sind bequem. + gehen + gut sein",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기(가) 좋다 / 쉽다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "이 신발은 편해서 걷기 좋아요.",
+    "accepted": [
+     "이 신발은 편해서 걷기 좋아요.",
+     "이 신발은 편해서 걷기가 좋아요."
+    ],
+    "target_form": "걷기 좋아요",
+    "rule": "good",
+    "tiles": {
+     "tokens": [
+      "이",
+      "신발은",
+      "편해서",
+      "걷기",
+      "좋아요."
+     ],
+     "distractors": [
+      "걸기",
+      "걸어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "걷기 좋아요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "여행할 때"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "오래"
+     }
+    ],
+    "answer": "이 신발은 편해서 여행할 때 오래 걷기 좋아요.",
+    "accepted": [
+     "이 신발은 편해서 여행할 때 오래 걷기 좋아요.",
+     "여행할 때 이 신발은 편해서 오래 걷기 좋아요.",
+     "이 신발은 편해서 여행할 때 오래 걷기가 좋아요."
+    ],
+    "check": {
+     "must_contain": [
+      "여행할 때",
+      "오래",
+      "걷기 좋아요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 이유와 함께 무엇을 하기 좋은지(쉬운지) 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit Grund, wofür es gut (oder leicht) ist. Du brauchst selbst -기 좋다 / -기 쉽다."
+    },
+    "question": {
+     "ko": "어느 계절을 좋아해요? 그 계절은 무엇을 하기 좋아요?",
+     "de": "Welche Jahreszeit magst du? Wofür ist sie gut?"
+    },
+    "frame": "가을은 ______.",
+    "open_answer": true,
+    "samples": [
+     "가을은 날씨가 시원해서 산책하기 좋아요.",
+     "가을은 하늘이 맑아서 사진을 찍기 좋아요."
+    ],
+    "check": {
+     "must_start_with": "가을은",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "이 앱은 간단해요.",
+    "사용하다 + 쉽다"
+   ],
+   "de": "Diese App ist einfach. + benutzen + leicht sein",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기(가) 좋다 / 쉽다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "이 앱은 간단해서 사용하기 쉬워요.",
+    "accepted": [
+     "이 앱은 간단해서 사용하기 쉬워요.",
+     "이 앱은 간단해서 사용하기가 쉬워요."
+    ],
+    "target_form": "사용하기 쉬워요",
+    "rule": "easy",
+    "tiles": {
+     "tokens": [
+      "이",
+      "앱은",
+      "간단해서",
+      "사용하기",
+      "쉬워요."
+     ],
+     "distractors": [
+      "사용해서",
+      "쉽어요."
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "사용하기 쉬워요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "스마트폰에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "정말"
+     }
+    ],
+    "answer": "이 앱은 간단해서 스마트폰에서 사용하기 정말 쉬워요.",
+    "accepted": [
+     "이 앱은 간단해서 스마트폰에서 사용하기 정말 쉬워요.",
+     "이 앱은 간단해서 스마트폰에서 정말 사용하기 쉬워요.",
+     "이 앱은 간단해서 스마트폰에서 사용하기가 정말 쉬워요."
+    ],
+    "check": {
+     "must_contain": [
+      "스마트폰에서",
+      "정말",
+      "사용하기 쉬워요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 이유와 함께 무엇을 하기 좋은지(쉬운지) 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit Grund, wofür es gut (oder leicht) ist. Du brauchst selbst -기 좋다 / -기 쉽다."
+    },
+    "question": {
+     "ko": "여러분이 자주 쓰는 앱을 소개해 보세요. 무엇을 하기 좋아요?",
+     "de": "Stell eine App vor, die du oft benutzt. Wofür ist sie gut?"
+    },
+    "frame": "제가 자주 쓰는 앱은 ______.",
+    "open_answer": true,
+    "samples": [
+     "제가 자주 쓰는 앱은 단어가 많아서 한국어를 공부하기 좋아요.",
+     "제가 자주 쓰는 앱은 지도가 정확해서 길을 찾기 쉬워요."
+    ],
+    "check": {
+     "must_start_with": "제가 자주 쓰는 앱은",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "한국 카페는 편안해요.",
+    "공부하다 + 좋다"
+   ],
+   "de": "Koreanische Cafés sind gemütlich. + lernen + gut sein",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기(가) 좋다 / 쉽다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "한국 카페는 편안해서 공부하기 좋아요.",
+    "accepted": [
+     "한국 카페는 편안해서 공부하기 좋아요.",
+     "한국 카페는 편안해서 공부하기가 좋아요."
+    ],
+    "target_form": "공부하기 좋아요",
+    "rule": "good",
+    "tiles": {
+     "tokens": [
+      "한국",
+      "카페는",
+      "편안해서",
+      "공부하기",
+      "좋아요."
+     ],
+     "distractors": [
+      "공부해서",
+      "공부하는"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "공부하기 좋아요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "시험 기간에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "오래"
+     }
+    ],
+    "answer": "한국 카페는 편안해서 시험 기간에 오래 공부하기 좋아요.",
+    "accepted": [
+     "한국 카페는 편안해서 시험 기간에 오래 공부하기 좋아요.",
+     "시험 기간에 한국 카페는 편안해서 오래 공부하기 좋아요.",
+     "한국 카페는 편안해서 시험 기간에 오래 공부하기가 좋아요."
+    ],
+    "check": {
+     "must_contain": [
+      "시험 기간에",
+      "오래",
+      "공부하기 좋아요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 이유와 함께 무엇을 하기 좋은지(쉬운지) 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit Grund, wofür es gut (oder leicht) ist. Du brauchst selbst -기 좋다 / -기 쉽다."
+    },
+    "question": {
+     "ko": "여러분 나라의 카페는 어때요? 무엇을 하기 좋아요?",
+     "de": "Wie sind die Cafés in deinem Land? Wofür sind sie gut?"
+    },
+    "frame": "우리나라 카페는 ______.",
+    "open_answer": true,
+    "samples": [
+     "우리나라 카페는 케이크가 맛있어서 친구와 이야기하기 좋아요.",
+     "우리나라 카페는 밖에 자리가 많아서 쉬기 좋아요."
+    ],
+    "check": {
+     "must_start_with": "우리나라 카페는",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "카공족: 한국에는 카페에서 공부하는 사람들을 부르는 말 ‘카공족(카페 + 공부 + 족)’이 있어요. 24시간 문을 여는 카페도 있어서 밤늦게까지 공부하기 좋아요.",
+     "de": "Kagongjok: In Korea gibt es ein Wort für Leute, die im Café lernen: „카공족“ (Café + lernen + Gruppe). Manche Cafés haben 24 Stunden geöffnet – gut, um bis spät in die Nacht zu lernen."
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "이 회의실은 화면이 커요.",
+    "발표하다 + 좋다"
+   ],
+   "de": "Dieser Besprechungsraum hat einen großen Bildschirm. + präsentieren + gut sein",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기(가) 좋다 / 쉽다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "이 회의실은 화면이 커서 발표하기 좋아요.",
+    "accepted": [
+     "이 회의실은 화면이 커서 발표하기 좋아요.",
+     "이 회의실은 화면이 커서 발표하기가 좋아요."
+    ],
+    "target_form": "발표하기 좋아요",
+    "rule": "good",
+    "tiles": {
+     "tokens": [
+      "이",
+      "회의실은",
+      "화면이",
+      "커서",
+      "발표하기",
+      "좋아요."
+     ],
+     "distractors": [
+      "발표해서",
+      "발표하는"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "발표하기 좋아요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "회의할 때"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "편하게"
+     }
+    ],
+    "answer": "이 회의실은 화면이 커서 회의할 때 편하게 발표하기 좋아요.",
+    "accepted": [
+     "이 회의실은 화면이 커서 회의할 때 편하게 발표하기 좋아요.",
+     "회의할 때 이 회의실은 화면이 커서 편하게 발표하기 좋아요.",
+     "이 회의실은 화면이 커서 회의할 때 편하게 발표하기가 좋아요."
+    ],
+    "check": {
+     "must_contain": [
+      "회의할 때",
+      "편하게",
+      "발표하기 좋아요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 이유와 함께 무엇을 하기 좋은지(쉬운지) 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit Grund, wofür es gut (oder leicht) ist. Du brauchst selbst -기 좋다 / -기 쉽다."
+    },
+    "question": {
+     "ko": "회사에서 쓰는 프로그램을 공손하게 소개해 보세요. 무엇을 하기 좋아요?",
+     "de": "Stell ein Programm aus deiner Firma höflich vor. Wofür ist es gut?"
+    },
+    "frame": "이 프로그램은 ______.",
+    "open_answer": true,
+    "samples": [
+     "이 프로그램은 기능이 간단해서 처음 쓰는 사람도 사용하기 쉽습니다.",
+     "이 프로그램은 자료를 같이 볼 수 있어서 회의하기 좋습니다."
+    ],
+    "check": {
+     "must_start_with": "이 프로그램은",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "비즈니스 팁: 제품이나 서비스를 소개할 때는 ‘-기 좋다’ 대신 ‘-기에 적합합니다’, ‘-는 데 유용합니다’를 쓰면 더 전문적이에요. (이 프로그램은 업무 효율을 높이는 데 유용합니다.)",
+     "de": "Business-Tipp: Bei Produktvorstellungen klingt „-기에 적합합니다“ (eignet sich für …) oder „-는 데 유용합니다“ (ist nützlich, um …) professioneller als -기 좋다: 이 프로그램은 업무 효율을 높이는 데 유용합니다."
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.good": "Verbstamm + -기 좋다, egal ob Schlusskonsonant oder unregelmäßig (공부하다 → 공부하기 좋아요, 걷다 → 걷기 좋아요).",
+   "r.easy": "Verbstamm + -기 쉽다. 쉽다 ist ㅂ-unregelmäßig → 쉬워요 (읽다 → 읽기 쉬워요).",
+   "ce.0": "쉽다 ist ㅂ-unregelmäßig: nicht 쉽어요, sondern 쉬워요.",
+   "ce.1": "Vor -기 bleibt der Stamm unverändert (걷다 → 걷기, 만들다 → 만들기, 살다 → 살기).",
+   "ce.2": "Nicht -아/어서 oder -는, sondern -기: „gut zum …“ heißt V-기 좋아요.",
+   "v.B-V1": "lernen (gut)",
+   "v.B-V2": "lesen (leicht)",
+   "v.B-V3": "sich unterhalten (gut)",
+   "v.B-V4": "lernen (leicht)",
+   "v.B-V5": "gehen, laufen (gut)",
+   "v.B-V6": "machen, kochen (leicht)",
+   "v.B-V7": "sich ausruhen (gut)",
+   "v.B-V8": "vergessen (leicht)",
+   "v.B-V9": "benutzen (leicht)",
+   "v.B-V10": "reisen (gut)",
+   "s.B-S1": "Dieser Park ist groß. + spazieren gehen + gut sein",
+   "q.B-S1": "Welchen Ort in deiner Nachbarschaft empfiehlst du? Wofür ist er gut?",
+   "s.B-S2": "Dieses Buch hat viele Bilder. + lesen + leicht sein",
+   "q.B-S2": "Was ist am Koreanischen leicht zu lernen? Warum?",
+   "s.B-S3": "Diese Stadt hat gute Verkehrsverbindungen. + leben + gut sein",
+   "q.B-S3": "Wofür ist deine Heimatstadt gut? Warum?",
+   "s.B-S4": "Dieses Gericht ist einfach. + kochen + leicht sein",
+   "q.B-S4": "Welches Essen ist leicht zu kochen? Warum?",
+   "s.B-S5": "Diese Schuhe sind bequem. + gehen + gut sein",
+   "q.B-S5": "Welche Jahreszeit magst du? Wofür ist sie gut?",
+   "s.B-S6": "Diese App ist einfach. + benutzen + leicht sein",
+   "q.B-S6": "Stell eine App vor, die du oft benutzt. Wofür ist sie gut?",
+   "s.B-S7": "Koreanische Cafés sind gemütlich. + lernen + gut sein",
+   "q.B-S7": "Wie sind die Cafés in deinem Land? Wofür sind sie gut?",
+   "c.B-S7": "Kagongjok: In Korea gibt es ein Wort für Leute, die im Café lernen: „카공족“ (Café + lernen + Gruppe). Manche Cafés haben 24 Stunden geöffnet – gut, um bis spät in die Nacht zu lernen.",
+   "s.B-S8": "Dieser Besprechungsraum hat einen großen Bildschirm. + präsentieren + gut sein",
+   "q.B-S8": "Stell ein Programm aus deiner Firma höflich vor. Wofür ist es gut?",
+   "c.B-S8": "Business-Tipp: Bei Produktvorstellungen klingt „-기에 적합합니다“ (eignet sich für …) oder „-는 데 유용합니다“ (ist nützlich, um …) professioneller als -기 좋다: 이 프로그램은 업무 효율을 높이는 데 유용합니다.",
+   "q_rule": "Warum heißt es „쉬워요“ und nicht „쉽어요“? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "쉬워요 oder 쉽어요?",
+   "s3_ins": "Der Anfang bleibt – schreib mit Grund, wofür es gut (oder leicht) ist. Du brauchst selbst -기 좋다 / -기 쉽다."
+  },
+  "en": {
+   "r.good": "Verb stem + -기 좋다, regardless of final consonant or irregularity (공부하다 → 공부하기 좋아요, 걷다 → 걷기 좋아요).",
+   "r.easy": "Verb stem + -기 쉽다. 쉽다 is ㅂ-irregular → 쉬워요 (읽다 → 읽기 쉬워요).",
+   "ce.0": "쉽다 is ㅂ-irregular: not 쉽어요 but 쉬워요.",
+   "ce.1": "The stem doesn’t change before -기 (걷다 → 걷기, 만들다 → 만들기, 살다 → 살기).",
+   "ce.2": "Not -아/어서 or -는 but -기: “good for doing …” is V-기 좋아요.",
+   "v.B-V1": "to study (good)",
+   "v.B-V2": "to read (easy)",
+   "v.B-V3": "to talk (good)",
+   "v.B-V4": "to learn (easy)",
+   "v.B-V5": "to walk (good)",
+   "v.B-V6": "to make (easy)",
+   "v.B-V7": "to rest (good)",
+   "v.B-V8": "to forget (easy)",
+   "v.B-V9": "to use (easy)",
+   "v.B-V10": "to travel (good)",
+   "s.B-S1": "This park is big. + take a walk + be good",
+   "q.B-S1": "Which place in your neighborhood do you recommend? What is it good for?",
+   "s.B-S2": "This book has many pictures. + read + be easy",
+   "q.B-S2": "What is easy to learn in Korean? Why?",
+   "s.B-S3": "This city has convenient transport. + live + be good",
+   "q.B-S3": "What is your hometown good for? Why?",
+   "s.B-S4": "This dish is simple. + make + be easy",
+   "q.B-S4": "Which food is easy to make? Why?",
+   "s.B-S5": "These shoes are comfortable. + walk + be good",
+   "q.B-S5": "Which season do you like? What is it good for?",
+   "s.B-S6": "This app is simple. + use + be easy",
+   "q.B-S6": "Introduce an app you use often. What is it good for?",
+   "s.B-S7": "Korean cafés are cozy. + study + be good",
+   "q.B-S7": "What are cafés like in your country? What are they good for?",
+   "c.B-S7": "Kagongjok: Korea has a word for people who study in cafés: “카공족” (café + study + tribe). Some cafés are open 24 hours, so they’re good for studying late into the night.",
+   "s.B-S8": "This meeting room has a big screen. + present + be good",
+   "q.B-S8": "Politely introduce a program you use at work. What is it good for?",
+   "c.B-S8": "Business tip: when presenting a product, “-기에 적합합니다” (is suitable for …) or “-는 데 유용합니다” (is useful for …) sounds more professional than -기 좋다: 이 프로그램은 업무 효율을 높이는 데 유용합니다.",
+   "q_rule": "Why is it “쉬워요” and not “쉽어요”? Please explain in English.",
+   "q_rule_label": "쉬워요 or 쉽어요?",
+   "s3_ins": "Keep the beginning and write, with a reason, what it is good (or easy) for. Use -기 좋다 / -기 쉽다 yourself."
+  },
+  "uz": {
+   "r.good": "Fe’l o‘zagi + -기 좋다, undosh yoki noto‘g‘ri fe’ldan qat’i nazar (공부하다 → 공부하기 좋아요, 걷다 → 걷기 좋아요).",
+   "r.easy": "Fe’l o‘zagi + -기 쉽다. 쉽다 ㅂ-noto‘g‘ri → 쉬워요 (읽다 → 읽기 쉬워요).",
+   "ce.0": "쉽다 ㅂ-noto‘g‘ri: 쉽어요 emas, 쉬워요.",
+   "ce.1": "-기 dan oldin o‘zak o‘zgarmaydi (걷다 → 걷기, 만들다 → 만들기, 살다 → 살기).",
+   "ce.2": "-아/어서 yoki -는 emas, -기: „… uchun yaxshi“ – V-기 좋아요.",
+   "v.B-V1": "o‘qimoq (yaxshi)",
+   "v.B-V2": "o‘qimoq (oson)",
+   "v.B-V3": "suhbatlashmoq (yaxshi)",
+   "v.B-V4": "o‘rganmoq (oson)",
+   "v.B-V5": "yurmoq (yaxshi)",
+   "v.B-V6": "tayyorlamoq (oson)",
+   "v.B-V7": "dam olmoq (yaxshi)",
+   "v.B-V8": "unutmoq (oson)",
+   "v.B-V9": "foydalanmoq (oson)",
+   "v.B-V10": "sayohat qilmoq (yaxshi)",
+   "s.B-S1": "Bu bog‘ katta. + sayr qilmoq + yaxshi",
+   "q.B-S1": "Mahallangizdagi qaysi joyni tavsiya qilasiz? U yer nima qilish uchun yaxshi?",
+   "s.B-S2": "Bu kitobda rasm ko‘p. + o‘qimoq + oson",
+   "q.B-S2": "Koreys tilida nimani o‘rganish oson? Nega?",
+   "s.B-S3": "Bu shaharda transport qulay. + yashamoq + yaxshi",
+   "q.B-S3": "Ona shahringiz nima qilish uchun yaxshi? Nega?",
+   "s.B-S4": "Bu taom oddiy. + tayyorlamoq + oson",
+   "q.B-S4": "Qaysi taomni tayyorlash oson? Nega?",
+   "s.B-S5": "Bu poyabzal qulay. + yurmoq + yaxshi",
+   "q.B-S5": "Qaysi faslni yoqtirasiz? U fasl nima qilish uchun yaxshi?",
+   "s.B-S6": "Bu ilova oddiy. + foydalanmoq + oson",
+   "q.B-S6": "Tez-tez ishlatadigan ilovangizni tanishtiring. U nima uchun qulay?",
+   "s.B-S7": "Koreya kafelari qulay. + o‘qimoq + yaxshi",
+   "q.B-S7": "Mamlakatingizdagi kafelar qanday? Ular nima uchun qulay?",
+   "c.B-S7": "Kagongjok: Koreyada kafeda o‘qiydiganlar uchun maxsus so‘z bor: „카공족“ (kafe + o‘qish + guruh). Ba’zi kafelar 24 soat ochiq, shuning uchun kechgacha o‘qish uchun qulay.",
+   "s.B-S8": "Bu majlis xonasining ekrani katta. + taqdimot qilmoq + yaxshi",
+   "q.B-S8": "Ishxonangizda ishlatiladigan dasturni muloyim tanishtiring. U nima uchun qulay?",
+   "c.B-S8": "Biznes maslahat: mahsulotni tanishtirganda -기 좋다 o‘rniga „-기에 적합합니다“ (… uchun mos) yoki „-는 데 유용합니다“ (… uchun foydali) professionalroq: 이 프로그램은 업무 효율을 높이는 데 유용합니다.",
+   "q_rule": "Nega “쉽어요” emas, “쉬워요”? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "쉬워요 yoki 쉽어요?",
+   "s3_ins": "Boshlanish qoladi – sababi bilan nima uchun yaxshi (yoki oson) ekanini yozing. -기 좋다 / -기 쉽다 ni o‘zingiz ishlating."
+  },
+  "ru": {
+   "r.good": "Основа глагола + -기 좋다, без изменений основы (공부하다 → 공부하기 좋아요, 걷다 → 걷기 좋아요).",
+   "r.easy": "Основа глагола + -기 쉽다. 쉽다 – ㅂ-неправильный → 쉬워요 (읽다 → 읽기 쉬워요).",
+   "ce.0": "쉽다 – ㅂ-неправильный: не 쉽어요, а 쉬워요.",
+   "ce.1": "Перед -기 основа не меняется (걷다 → 걷기, 만들다 → 만들기, 살다 → 살기).",
+   "ce.2": "Не -아/어서 и не -는, а -기: «хорошо для …» – V-기 좋아요.",
+   "v.B-V1": "учиться (хорошо)",
+   "v.B-V2": "читать (легко)",
+   "v.B-V3": "разговаривать (хорошо)",
+   "v.B-V4": "учить (легко)",
+   "v.B-V5": "гулять, ходить (хорошо)",
+   "v.B-V6": "готовить, делать (легко)",
+   "v.B-V7": "отдыхать (хорошо)",
+   "v.B-V8": "забывать (легко)",
+   "v.B-V9": "пользоваться (легко)",
+   "v.B-V10": "путешествовать (хорошо)",
+   "s.B-S1": "Этот парк большой. + гулять + хорошо",
+   "q.B-S1": "Какое место в своём районе ты посоветуешь? Для чего оно хорошо?",
+   "s.B-S2": "В этой книге много картинок. + читать + легко",
+   "q.B-S2": "Что в корейском легко учить? Почему?",
+   "s.B-S3": "В этом городе удобный транспорт. + жить + хорошо",
+   "q.B-S3": "Для чего хорош твой родной город? Почему?",
+   "s.B-S4": "Это блюдо простое. + готовить + легко",
+   "q.B-S4": "Какое блюдо легко приготовить? Почему?",
+   "s.B-S5": "Эта обувь удобная. + ходить + хорошо",
+   "q.B-S5": "Какое время года ты любишь? Для чего оно хорошо?",
+   "s.B-S6": "Это приложение простое. + пользоваться + легко",
+   "q.B-S6": "Расскажи о приложении, которым часто пользуешься. Для чего оно хорошо?",
+   "s.B-S7": "Корейские кафе уютные. + учиться + хорошо",
+   "q.B-S7": "Какие кафе в твоей стране? Для чего они хороши?",
+   "c.B-S7": "Кагонджок: в Корее есть слово для тех, кто учится в кафе – «카공족» (кафе + учёба + племя). Некоторые кафе работают круглосуточно, поэтому там удобно заниматься допоздна.",
+   "s.B-S8": "В этой переговорной большой экран. + выступать + хорошо",
+   "q.B-S8": "Вежливо представь программу, которой пользуются у тебя на работе. Для чего она хороша?",
+   "c.B-S8": "Деловой совет: при презентации продукта вместо -기 좋다 профессиональнее звучит «-기에 적합합니다» (подходит для …) или «-는 데 유용합니다» (полезно для …): 이 프로그램은 업무 효율을 높이는 데 유용합니다.",
+   "q_rule": "Почему «쉬워요», а не «쉽어요»? Объясни по-русски.",
+   "q_rule_label": "쉬워요 или 쉽어요?",
+   "s3_ins": "Начало остаётся – напиши с причиной, для чего это хорошо (или легко). Используй -기 좋다 / -기 쉽다 сам(а)."
+  },
+  "vi": {
+   "r.good": "Gốc động từ + -기 좋다, không phụ thuộc patchim hay bất quy tắc (공부하다 → 공부하기 좋아요, 걷다 → 걷기 좋아요).",
+   "r.easy": "Gốc động từ + -기 쉽다. 쉽다 là bất quy tắc ㅂ → 쉬워요 (읽다 → 읽기 쉬워요).",
+   "ce.0": "쉽다 là bất quy tắc ㅂ: không phải 쉽어요 mà là 쉬워요.",
+   "ce.1": "Trước -기 gốc từ không đổi (걷다 → 걷기, 만들다 → 만들기, 살다 → 살기).",
+   "ce.2": "Không phải -아/어서 hay -는 mà là -기: “tiện để …” là V-기 좋아요.",
+   "v.B-V1": "học (tốt)",
+   "v.B-V2": "đọc (dễ)",
+   "v.B-V3": "nói chuyện (tốt)",
+   "v.B-V4": "học (dễ)",
+   "v.B-V5": "đi bộ (tốt)",
+   "v.B-V6": "làm (dễ)",
+   "v.B-V7": "nghỉ ngơi (tốt)",
+   "v.B-V8": "quên (dễ)",
+   "v.B-V9": "sử dụng (dễ)",
+   "v.B-V10": "du lịch (tốt)",
+   "s.B-S1": "Công viên này rộng. + đi dạo + tốt",
+   "q.B-S1": "Bạn giới thiệu nơi nào trong khu phố? Nơi đó tiện để làm gì?",
+   "s.B-S2": "Cuốn sách này có nhiều tranh. + đọc + dễ",
+   "q.B-S2": "Trong tiếng Hàn, cái gì dễ học? Tại sao?",
+   "s.B-S3": "Thành phố này giao thông thuận tiện. + sống + tốt",
+   "q.B-S3": "Quê bạn tiện để làm gì? Tại sao?",
+   "s.B-S4": "Món này đơn giản. + làm + dễ",
+   "q.B-S4": "Món nào dễ làm? Tại sao?",
+   "s.B-S5": "Đôi giày này thoải mái. + đi bộ + tốt",
+   "q.B-S5": "Bạn thích mùa nào? Mùa đó tiện để làm gì?",
+   "s.B-S6": "Ứng dụng này đơn giản. + sử dụng + dễ",
+   "q.B-S6": "Hãy giới thiệu ứng dụng bạn hay dùng. Nó tiện để làm gì?",
+   "s.B-S7": "Quán cà phê Hàn Quốc dễ chịu. + học + tốt",
+   "q.B-S7": "Quán cà phê ở nước bạn thế nào? Tiện để làm gì?",
+   "c.B-S7": "Kagongjok: ở Hàn Quốc có từ chỉ người học ở quán cà phê – “카공족” (cà phê + học + nhóm). Có quán mở 24 giờ nên rất tiện để học đến khuya.",
+   "s.B-S8": "Phòng họp này có màn hình lớn. + thuyết trình + tốt",
+   "q.B-S8": "Hãy giới thiệu lịch sự một chương trình dùng ở công ty. Nó tiện để làm gì?",
+   "c.B-S8": "Mẹo công sở: khi giới thiệu sản phẩm, “-기에 적합합니다” (phù hợp để …) hoặc “-는 데 유용합니다” (hữu ích cho …) chuyên nghiệp hơn -기 좋다: 이 프로그램은 업무 효율을 높이는 데 유용합니다.",
+   "q_rule": "Tại sao là “쉬워요” mà không phải “쉽어요”? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "쉬워요 hay 쉽어요?",
+   "s3_ins": "Giữ nguyên phần đầu – viết kèm lý do, nó tiện (hay dễ) để làm gì. Bạn tự dùng -기 좋다 / -기 쉽다."
+  },
+  "zh": {
+   "r.good": "动词词干 + -기 좋다，和收音、不规则都没关系（공부하다 → 공부하기 좋아요，걷다 → 걷기 좋아요）。",
+   "r.easy": "动词词干 + -기 쉽다。쉽다 是 ㅂ 不规则 → 쉬워요（읽다 → 읽기 쉬워요）。",
+   "ce.0": "쉽다 是 ㅂ 不规则：不是 쉽어요，而是 쉬워요。",
+   "ce.1": "-기 前面词干不变（걷다 → 걷기，만들다 → 만들기，살다 → 살기）。",
+   "ce.2": "不是 -아/어서 或 -는，而是 -기：“适合做……”是 V-기 좋아요。",
+   "v.B-V1": "学习（好）",
+   "v.B-V2": "读（容易）",
+   "v.B-V3": "聊天（好）",
+   "v.B-V4": "学（容易）",
+   "v.B-V5": "走路（好）",
+   "v.B-V6": "做（容易）",
+   "v.B-V7": "休息（好）",
+   "v.B-V8": "忘记（容易）",
+   "v.B-V9": "使用（容易）",
+   "v.B-V10": "旅行（好）",
+   "s.B-S1": "这个公园很大。+ 散步 + 好",
+   "q.B-S1": "你推荐你家附近的哪个地方？那里适合做什么？",
+   "s.B-S2": "这本书图很多。+ 读 + 容易",
+   "q.B-S2": "韩语里什么容易学？为什么？",
+   "s.B-S3": "这个城市交通方便。+ 生活 + 好",
+   "q.B-S3": "你的家乡适合做什么？为什么？",
+   "s.B-S4": "这道菜很简单。+ 做 + 容易",
+   "q.B-S4": "什么菜容易做？为什么？",
+   "s.B-S5": "这双鞋很舒服。+ 走路 + 好",
+   "q.B-S5": "你喜欢哪个季节？那个季节适合做什么？",
+   "s.B-S6": "这个应用很简单。+ 使用 + 容易",
+   "q.B-S6": "介绍一个你常用的应用。它适合做什么？",
+   "s.B-S7": "韩国的咖啡馆很舒适。+ 学习 + 好",
+   "q.B-S7": "你们国家的咖啡馆怎么样？适合做什么？",
+   "c.B-S7": "咖工族：韩国有个词叫“카공족”（咖啡馆 + 学习 + 族），指在咖啡馆学习的人。有的咖啡馆24小时营业，很适合学到深夜。",
+   "s.B-S8": "这个会议室屏幕很大。+ 发表 + 好",
+   "q.B-S8": "礼貌地介绍一个公司里用的软件。它适合做什么？",
+   "c.B-S8": "职场小贴士：介绍产品时，用“-기에 적합합니다”（适合……）或“-는 데 유용합니다”（对……有用）比 -기 좋다 更专业：이 프로그램은 업무 효율을 높이는 데 유용합니다.",
+   "q_rule": "为什么是“쉬워요”而不是“쉽어요”？请用中文解释。",
+   "q_rule_label": "쉬워요 还是 쉽어요？",
+   "s3_ins": "保留开头，写出原因和它适合（或容易）做什么。要自己用 -기 좋다 / -기 쉽다。"
+  },
+  "ky": {
+   "r.good": "Этиш уңгусу + -기 좋다, үнсүзгө же туура эмес этишке карабай (공부하다 → 공부하기 좋아요, 걷다 → 걷기 좋아요).",
+   "r.easy": "Этиш уңгусу + -기 쉽다. 쉽다 ㅂ-туура эмес → 쉬워요 (읽다 → 읽기 쉬워요).",
+   "ce.0": "쉽다 ㅂ-туура эмес: 쉽어요 эмес, 쉬워요.",
+   "ce.1": "-기 дан мурун уңгу өзгөрбөйт (걷다 → 걷기, 만들다 → 만들기, 살다 → 살기).",
+   "ce.2": "-아/어서 же -는 эмес, -기: «… үчүн жакшы» – V-기 좋아요.",
+   "v.B-V1": "окуу (жакшы)",
+   "v.B-V2": "окуу (оңой)",
+   "v.B-V3": "сүйлөшүү (жакшы)",
+   "v.B-V4": "үйрөнүү (оңой)",
+   "v.B-V5": "басуу (жакшы)",
+   "v.B-V6": "жасоо (оңой)",
+   "v.B-V7": "эс алуу (жакшы)",
+   "v.B-V8": "унутуу (оңой)",
+   "v.B-V9": "колдонуу (оңой)",
+   "v.B-V10": "саякаттоо (жакшы)",
+   "s.B-S1": "Бул парк чоң. + сейилдөө + жакшы",
+   "q.B-S1": "Конушуңуздагы кайсы жерди сунуштайсыз? Ал жер эмне кылууга ыңгайлуу?",
+   "s.B-S2": "Бул китепте сүрөт көп. + окуу + оңой",
+   "q.B-S2": "Корей тилинде эмнени үйрөнүү оңой? Эмне үчүн?",
+   "s.B-S3": "Бул шаардын транспорту ыңгайлуу. + жашоо + жакшы",
+   "q.B-S3": "Мекениңиз эмне кылууга ыңгайлуу? Эмне үчүн?",
+   "s.B-S4": "Бул тамак жөнөкөй. + жасоо + оңой",
+   "q.B-S4": "Кайсы тамакты жасоо оңой? Эмне үчүн?",
+   "s.B-S5": "Бул бут кийим ыңгайлуу. + басуу + жакшы",
+   "q.B-S5": "Кайсы мезгилди жакшы көрөсүз? Ал мезгил эмне кылууга ыңгайлуу?",
+   "s.B-S6": "Бул тиркеме жөнөкөй. + колдонуу + оңой",
+   "q.B-S6": "Көп колдонгон тиркемеңизди тааныштырыңыз. Ал эмне кылууга ыңгайлуу?",
+   "s.B-S7": "Корей кафелери жайлуу. + окуу + жакшы",
+   "q.B-S7": "Өлкөңүздөгү кафелер кандай? Алар эмне кылууга ыңгайлуу?",
+   "c.B-S7": "Кагонжок: Кореяда кафеде окугандар үчүн атайын сөз бар – «카공족» (кафе + окуу + топ). Айрым кафелер 24 саат иштейт, ошондуктан кечке чейин окууга ыңгайлуу.",
+   "s.B-S8": "Бул жыйын бөлмөсүнүн экраны чоң. + презентация кылуу + жакшы",
+   "q.B-S8": "Жумушта колдонулган программаны сылык тааныштырыңыз. Ал эмне кылууга ыңгайлуу?",
+   "c.B-S8": "Бизнес кеңеш: продуктту тааныштырганда -기 좋다 ордуна «-기에 적합합니다» (… үчүн ылайыктуу) же «-는 데 유용합니다» (… үчүн пайдалуу) кесипкөйлүгүрөөк: 이 프로그램은 업무 효율을 높이는 데 유용합니다.",
+   "q_rule": "Эмне үчүн “쉽어요” эмес, “쉬워요”? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "쉬워요 же 쉽어요?",
+   "s3_ins": "Башталыш калат – себеби менен эмне кылууга ыңгайлуу (же оңой) экенин жазыңыз. -기 좋다 / -기 쉽다 ны өзүңүз колдонуңуз."
+  }
+ }
+}
