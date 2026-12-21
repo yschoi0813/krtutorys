@@ -126,5 +126,21 @@
    "ky": "…гондо"
   },
   "blog": "https://blog.naver.com/kr-tutor-ys/224515647038"
+ },
+ {
+  "slug": "euro",
+  "grammar": "-(으)로",
+  "level": "초급 · TOPIK 2 · A2",
+  "desc": {
+   "ko": "수단·방법과 원인 말하기",
+   "de": "mit / per … · wegen …",
+   "en": "by / with … · because of …",
+   "uz": "… bilan · … sababli",
+   "ru": "на / с помощью … · из-за …",
+   "vi": "bằng … · vì …",
+   "zh": "用/坐…… · 因为……",
+   "ky": "… менен · … себептүү"
+  },
+  "blog": "https://blog.naver.com/kr-tutor-ys/224515628061"
  }
 ]

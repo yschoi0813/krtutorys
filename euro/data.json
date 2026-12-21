@@ -1,0 +1,1561 @@
+{
+ "meta": {
+  "title": "-(으)로 워크북 · 초급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "초급 · TOPIK 2급",
+   "cefr": "A2"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-21",
+  "links": {
+   "grammar_post": "https://blog.naver.com/kr-tutor-ys/224515628061",
+   "culture_post": "https://blog.naver.com/kr-tutor-ys/224515638501"
+  },
+  "slug": "euro",
+  "grammar": "-(으)로",
+  "title_ko": "-(으)로 연습",
+  "level_ko": "초급 · TOPIK 2급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "초급, TOPIK 2급, A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-euro-basis-v1",
+  "workbook_pdf": true,
+  "quick": [
+   {
+    "label": "수단 vs 원인?",
+    "q": "-(으)로가 수단일 때와 원인일 때는 어떻게 달라요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: -(으)로",
+  "part_ko": "앞부분",
+  "s3_title_ko": "-(으)로 + 나의 이야기",
+  "s3_rule_ko": "(-(으)로: 앞의 명사가 도구·수단·재료·언어(무엇을 이용해서) 또는 원인(무엇 때문에)이 되도록 뒤의 내용이 자연스럽게 이어져야 함. 앞부분이 ‘우리나라는’이면 학습자가 직접 N-(으)로 유명해요처럼 -(으)로를 써야 하며, ㄹ 받침 뒤 -로, 받침 뒤 -으로 형태가 맞아야 함)",
+  "s3_bad_example": "젓가락으로 음악을 들어 봤어요",
+  "selfcheck_form_ko": "받침에 맞게 N-로 / N-으로를 쓸 수 있다 (ㄹ 받침 → -로)",
+  "culture_label": "한국문화 읽기 #14 · 옷과 가발에서 반도체·스마트폰까지"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "무엇을 이용해서(수단·방법) 또는 무엇 때문에(원인) 했는지 말해요.",
+   "de": "„mit / per …“ (Mittel) oder „wegen …“ (Ursache) – sagt, womit oder weswegen etwas passiert."
+  },
+  "rules": {
+   "v": {
+    "label": "받침 X + 로",
+    "ko": "받침이 없으면 -로를 붙여요. (버스 → 버스로, 비행기 → 비행기로, 감기 → 감기로)",
+    "de": "Ohne Schlusskonsonant: -로 (버스 → 버스로, 비행기 → 비행기로, 감기 → 감기로)."
+   },
+   "r": {
+    "label": "ㄹ 받침 + 로",
+    "ko": "ㄹ 받침 뒤에는 -으로가 아니라 -로를 붙여요. (지하철 → 지하철로, 한국말 → 한국말로)",
+    "de": "Nach ㄹ steht -로, nicht -으로 (지하철 → 지하철로, 한국말 → 한국말로)."
+   },
+   "c": {
+    "label": "받침 O + 으로",
+    "ko": "ㄹ이 아닌 받침이 있으면 -으로를 붙여요. (젓가락 → 젓가락으로, 볼펜 → 볼펜으로, 태풍 → 태풍으로)",
+    "de": "Mit Schlusskonsonant (außer ㄹ): -으로 (젓가락 → 젓가락으로, 볼펜 → 볼펜으로, 태풍 → 태풍으로)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "(철|말|필|일|울|물|길|술|팔|발|실|탈|글|칠)으로$",
+   "ko": "ㄹ 받침 뒤에는 ‘-으로’가 아니라 ‘-로’를 써요. (지하철 → 지하철로, 한국말 → 한국말로)",
+   "de": "Nach ㄹ steht -로, nicht -으로 (지하철 → 지하철로, 한국말 → 한국말로)."
+  },
+  {
+   "pattern": "(락|펜|폰|풍|인|국|밥|손|책|문|강|산|컵|돈|창|약)로$",
+   "ko": "ㄹ이 아닌 받침 뒤에는 ‘-으로’를 써요. (젓가락 → 젓가락으로, 태풍 → 태풍으로)",
+   "de": "Nach einem Schlusskonsonanten (außer ㄹ) steht -으로 (젓가락 → 젓가락으로, 태풍 → 태풍으로)."
+  },
+  {
+   "pattern": "[가-힣](스|기|루|버)으로$",
+   "ko": "받침이 없으면 ‘-으로’가 아니라 ‘-로’를 써요. (버스 → 버스로, 감기 → 감기로)",
+   "de": "Ohne Schlusskonsonant steht -로, nicht -으로 (버스 → 버스로, 감기 → 감기로)."
+  },
+  {
+   "pattern": "(을|를)$",
+   "ko": "‘-을/를’은 목적어예요. 도구·수단(무엇을 이용해서)이나 원인(무엇 때문에)은 ‘-(으)로’로 말해요.",
+   "de": "-을/를 markiert das Objekt. Für das Mittel (womit) oder die Ursache (weswegen) brauchst du -(으)로."
+  },
+  {
+   "pattern": "(이|가|에서)$",
+   "ko": "원인(무엇 때문에)을 말할 때는 ‘-(으)로’를 써요. (태풍으로 비행기가 출발하지 못했어요.)",
+   "de": "Für die Ursache (weswegen) steht -(으)로 (태풍으로 비행기가 출발하지 못했어요 – wegen des Taifuns …)."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "버스",
+   "de": "Bus",
+   "answer": "버스로",
+   "accepted": [
+    "버스로"
+   ],
+   "rule": "v",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "비행기",
+   "de": "Flugzeug",
+   "answer": "비행기로",
+   "rule": "v",
+   "accepted": [
+    "비행기로"
+   ],
+   "common_errors": [
+    {
+     "input": "비행기으로",
+     "rule": "v"
+    },
+    {
+     "input": "비행기를",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "지하철",
+   "de": "U-Bahn",
+   "answer": "지하철로",
+   "rule": "r",
+   "accepted": [
+    "지하철로"
+   ],
+   "common_errors": [
+    {
+     "input": "지하철으로",
+     "rule": "r"
+    },
+    {
+     "input": "지하철을",
+     "rule": "r"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "젓가락",
+   "de": "Essstäbchen",
+   "answer": "젓가락으로",
+   "rule": "c",
+   "accepted": [
+    "젓가락으로"
+   ],
+   "common_errors": [
+    {
+     "input": "젓가락로",
+     "rule": "c"
+    },
+    {
+     "input": "젓가락을",
+     "rule": "c"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "볼펜",
+   "de": "Kugelschreiber",
+   "answer": "볼펜으로",
+   "rule": "c",
+   "accepted": [
+    "볼펜으로"
+   ],
+   "common_errors": [
+    {
+     "input": "볼펜로",
+     "rule": "c"
+    },
+    {
+     "input": "볼펜을",
+     "rule": "c"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "한국말",
+   "de": "Koreanisch (Sprache)",
+   "answer": "한국말로",
+   "rule": "r",
+   "accepted": [
+    "한국말로"
+   ],
+   "common_errors": [
+    {
+     "input": "한국말으로",
+     "rule": "r"
+    },
+    {
+     "input": "한국말을",
+     "rule": "r"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "스마트폰",
+   "de": "Smartphone",
+   "answer": "스마트폰으로",
+   "rule": "c",
+   "accepted": [
+    "스마트폰으로"
+   ],
+   "common_errors": [
+    {
+     "input": "스마트폰로",
+     "rule": "c"
+    },
+    {
+     "input": "스마트폰을",
+     "rule": "c"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "밀가루",
+   "de": "Mehl",
+   "answer": "밀가루로",
+   "rule": "v",
+   "accepted": [
+    "밀가루로"
+   ],
+   "common_errors": [
+    {
+     "input": "밀가루으로",
+     "rule": "v"
+    },
+    {
+     "input": "밀가루를",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "연필",
+   "de": "Bleistift",
+   "answer": "연필로",
+   "rule": "r",
+   "accepted": [
+    "연필로"
+   ],
+   "common_errors": [
+    {
+     "input": "연필으로",
+     "rule": "r"
+    },
+    {
+     "input": "연필을",
+     "rule": "r"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "감기 (원인)",
+   "de": "Erkältung (Ursache)",
+   "answer": "감기로",
+   "rule": "v",
+   "accepted": [
+    "감기로"
+   ],
+   "common_errors": [
+    {
+     "input": "감기으로",
+     "rule": "v"
+    },
+    {
+     "input": "감기에서",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "태풍 (원인)",
+   "de": "Taifun (Ursache)",
+   "answer": "태풍으로",
+   "rule": "c",
+   "accepted": [
+    "태풍으로"
+   ],
+   "common_errors": [
+    {
+     "input": "태풍로",
+     "rule": "c"
+    },
+    {
+     "input": "태풍에서",
+     "rule": "c"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "B-S1",
+   "source": [
+    "버스를 타요.",
+    "학교에 가요."
+   ],
+   "de": "Ich nehme den Bus. + Ich gehe zur Schule.",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)로 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "버스로 학교에 가요.",
+    "accepted": [
+     "버스로 학교에 가요."
+    ],
+    "target_form": "버스로",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "버스로",
+      "학교에",
+      "가요."
+     ],
+     "distractors": [
+      "버스으로",
+      "버스를"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "버스로"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "매일 아침"
+     },
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "집이 멀어서"
+     }
+    ],
+    "answer": "집이 멀어서 매일 아침 버스로 학교에 가요.",
+    "accepted": [
+     "집이 멀어서 매일 아침 버스로 학교에 가요.",
+     "저는 집이 멀어서 매일 아침 버스로 학교에 가요.",
+     "매일 아침 집이 멀어서 버스로 학교에 가요.",
+     "저는 매일 아침 집이 멀어서 버스로 학교에 가요.",
+     "집이 멀어서 저는 매일 아침 버스로 학교에 가요."
+    ],
+    "check": {
+     "must_contain": [
+      "매일 아침",
+      "집이 멀어서",
+      "버스로"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 뒤에 이어서 문장을 완성하세요. 7번은 직접 -(으)로를 써요.",
+     "de": "Der vorgegebene Anfang bleibt – schreib den Satz weiter. Bei Nr. 7 brauchst du selbst -(으)로."
+    },
+    "question": {
+     "ko": "버스로 어디에 자주 가요?",
+     "de": "Wohin fährst du oft mit dem Bus?"
+    },
+    "frame": "버스로 ______.",
+    "open_answer": true,
+    "samples": [
+     "버스로 시장에 자주 가요.",
+     "버스로 주말마다 친구 집에 가요."
+    ],
+    "check": {
+     "must_start_with": "버스로",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "젓가락을 사용해요.",
+    "밥을 먹어요."
+   ],
+   "de": "Ich benutze Essstäbchen. + Ich esse Reis.",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)로 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "젓가락으로 밥을 먹어요.",
+    "accepted": [
+     "젓가락으로 밥을 먹어요."
+    ],
+    "target_form": "젓가락으로",
+    "rule": "c",
+    "tiles": {
+     "tokens": [
+      "젓가락으로",
+      "밥을",
+      "먹어요."
+     ],
+     "distractors": [
+      "젓가락로",
+      "젓가락을"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "젓가락으로"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "한국 식당에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "맛있게"
+     }
+    ],
+    "answer": "한국 식당에서 젓가락으로 밥을 맛있게 먹어요.",
+    "accepted": [
+     "한국 식당에서 젓가락으로 밥을 맛있게 먹어요.",
+     "저는 한국 식당에서 젓가락으로 밥을 맛있게 먹어요.",
+     "한국 식당에서 젓가락으로 맛있게 밥을 먹어요.",
+     "저는 한국 식당에서 젓가락으로 맛있게 밥을 먹어요.",
+     "한국 식당에서 맛있게 젓가락으로 밥을 먹어요.",
+     "저는 한국 식당에서 맛있게 젓가락으로 밥을 먹어요."
+    ],
+    "check": {
+     "must_contain": [
+      "한국 식당에서",
+      "맛있게",
+      "젓가락으로"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 뒤에 이어서 문장을 완성하세요. 7번은 직접 -(으)로를 써요.",
+     "de": "Der vorgegebene Anfang bleibt – schreib den Satz weiter. Bei Nr. 7 brauchst du selbst -(으)로."
+    },
+    "question": {
+     "ko": "젓가락으로 무엇을 먹어 봤어요?",
+     "de": "Was hast du schon mit Essstäbchen gegessen?"
+    },
+    "frame": "젓가락으로 ______.",
+    "open_answer": true,
+    "samples": [
+     "젓가락으로 라면을 먹어 봤어요.",
+     "젓가락으로 김치를 먹어 봤어요. 조금 어려웠어요."
+    ],
+    "check": {
+     "must_start_with": "젓가락으로",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "한국말을 써요.",
+    "친구와 이야기해요."
+   ],
+   "de": "Ich spreche Koreanisch. + Ich unterhalte mich mit einem Freund.",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)로 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "한국말로 친구와 이야기해요.",
+    "accepted": [
+     "한국말로 친구와 이야기해요."
+    ],
+    "target_form": "한국말로",
+    "rule": "r",
+    "tiles": {
+     "tokens": [
+      "한국말로",
+      "친구와",
+      "이야기해요."
+     ],
+     "distractors": [
+      "한국말으로",
+      "한국말을"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "한국말로"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "주말에"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "카페에서"
+     }
+    ],
+    "answer": "주말에 카페에서 한국말로 친구와 이야기해요.",
+    "accepted": [
+     "주말에 카페에서 한국말로 친구와 이야기해요.",
+     "저는 주말에 카페에서 한국말로 친구와 이야기해요.",
+     "주말에 카페에서 친구와 한국말로 이야기해요.",
+     "저는 주말에 카페에서 친구와 한국말로 이야기해요.",
+     "주말에 한국말로 카페에서 친구와 이야기해요.",
+     "저는 주말에 한국말로 카페에서 친구와 이야기해요.",
+     "주말에 저는 카페에서 한국말로 친구와 이야기해요.",
+     "주말에 저는 카페에서 친구와 한국말로 이야기해요."
+    ],
+    "check": {
+     "must_contain": [
+      "주말에",
+      "카페에서",
+      "한국말로"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 뒤에 이어서 문장을 완성하세요. 7번은 직접 -(으)로를 써요.",
+     "de": "Der vorgegebene Anfang bleibt – schreib den Satz weiter. Bei Nr. 7 brauchst du selbst -(으)로."
+    },
+    "question": {
+     "ko": "한국말로 무엇을 하고 싶어요?",
+     "de": "Was möchtest du auf Koreanisch machen?"
+    },
+    "frame": "한국말로 ______.",
+    "open_answer": true,
+    "samples": [
+     "한국말로 한국 드라마를 보고 싶어요.",
+     "한국말로 한국 친구와 이야기하고 싶어요."
+    ],
+    "check": {
+     "must_start_with": "한국말로",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "엄마가 밀가루를 썼어요.",
+    "빵을 만들어 주셨어요."
+   ],
+   "de": "Mama hat Mehl genommen. + Sie hat (mir) Brot gebacken.",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)로 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "엄마가 밀가루로 빵을 만들어 주셨어요.",
+    "accepted": [
+     "엄마가 밀가루로 빵을 만들어 주셨어요."
+    ],
+    "target_form": "밀가루로",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "엄마가",
+      "밀가루로",
+      "빵을",
+      "만들어",
+      "주셨어요."
+     ],
+     "distractors": [
+      "밀가루으로",
+      "밀가루를"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "밀가루로"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "주말에"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "집에서"
+     }
+    ],
+    "answer": "주말에 엄마가 집에서 밀가루로 빵을 만들어 주셨어요.",
+    "accepted": [
+     "주말에 엄마가 집에서 밀가루로 빵을 만들어 주셨어요.",
+     "엄마가 주말에 집에서 밀가루로 빵을 만들어 주셨어요.",
+     "주말에 집에서 엄마가 밀가루로 빵을 만들어 주셨어요."
+    ],
+    "check": {
+     "must_contain": [
+      "주말에",
+      "집에서",
+      "밀가루로"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 뒤에 이어서 문장을 완성하세요. 7번은 직접 -(으)로를 써요.",
+     "de": "Der vorgegebene Anfang bleibt – schreib den Satz weiter. Bei Nr. 7 brauchst du selbst -(으)로."
+    },
+    "question": {
+     "ko": "밀가루로 무엇을 만들 수 있어요?",
+     "de": "Was kann man aus Mehl machen?"
+    },
+    "frame": "밀가루로 ______.",
+    "open_answer": true,
+    "samples": [
+     "밀가루로 국수를 만들 수 있어요.",
+     "밀가루로 맛있는 전을 만들 수 있어요."
+    ],
+    "check": {
+     "must_start_with": "밀가루로",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "감기에 걸렸어요.",
+    "병원에 갔어요."
+   ],
+   "de": "Ich habe mich erkältet. + Ich bin zum Arzt gegangen.",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)로 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "감기로 병원에 갔어요.",
+    "accepted": [
+     "감기로 병원에 갔어요."
+    ],
+    "target_form": "감기로",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "감기로",
+      "병원에",
+      "갔어요."
+     ],
+     "distractors": [
+      "감기으로",
+      "감기에서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "감기로"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "어제"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "혼자"
+     }
+    ],
+    "answer": "어제 감기로 혼자 병원에 갔어요.",
+    "accepted": [
+     "어제 감기로 혼자 병원에 갔어요.",
+     "저는 어제 감기로 혼자 병원에 갔어요.",
+     "감기로 어제 혼자 병원에 갔어요.",
+     "저는 감기로 어제 혼자 병원에 갔어요.",
+     "어제 저는 감기로 혼자 병원에 갔어요."
+    ],
+    "check": {
+     "must_contain": [
+      "어제",
+      "혼자",
+      "감기로"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 뒤에 이어서 문장을 완성하세요. 7번은 직접 -(으)로를 써요.",
+     "de": "Der vorgegebene Anfang bleibt – schreib den Satz weiter. Bei Nr. 7 brauchst du selbst -(으)로."
+    },
+    "question": {
+     "ko": "감기로 아플 때 무엇을 해요?",
+     "de": "Was machst du, wenn du wegen einer Erkältung krank bist?"
+    },
+    "frame": "감기로 아플 때, ______.",
+    "open_answer": true,
+    "samples": [
+     "감기로 아플 때, 따뜻한 차를 마시고 푹 쉬어요.",
+     "감기로 아플 때, 엄마가 만든 죽을 먹고 싶어요."
+    ],
+    "check": {
+     "must_start_with": "감기로 아플 때",
+     "sep": ",",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "태풍이 왔어요.",
+    "비행기가 출발하지 못했어요."
+   ],
+   "de": "Ein Taifun kam. + Das Flugzeug konnte nicht starten.",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)로 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "태풍으로 비행기가 출발하지 못했어요.",
+    "accepted": [
+     "태풍으로 비행기가 출발하지 못했어요."
+    ],
+    "target_form": "태풍으로",
+    "rule": "c",
+    "tiles": {
+     "tokens": [
+      "태풍으로",
+      "비행기가",
+      "출발하지",
+      "못했어요."
+     ],
+     "distractors": [
+      "태풍로",
+      "태풍이"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "태풍으로"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "지난 주말에"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "제주도에서"
+     }
+    ],
+    "answer": "지난 주말에 제주도에서 태풍으로 비행기가 출발하지 못했어요.",
+    "accepted": [
+     "지난 주말에 제주도에서 태풍으로 비행기가 출발하지 못했어요.",
+     "지난 주말에 태풍으로 제주도에서 비행기가 출발하지 못했어요.",
+     "지난 주말에 태풍으로 비행기가 제주도에서 출발하지 못했어요.",
+     "지난 주말에 제주도에서 비행기가 태풍으로 출발하지 못했어요."
+    ],
+    "check": {
+     "must_contain": [
+      "지난 주말에",
+      "제주도에서",
+      "태풍으로"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 뒤에 이어서 문장을 완성하세요. 7번은 직접 -(으)로를 써요.",
+     "de": "Der vorgegebene Anfang bleibt – schreib den Satz weiter. Bei Nr. 7 brauchst du selbst -(으)로."
+    },
+    "question": {
+     "ko": "태풍으로 여행을 못 가면 무엇을 할 거예요?",
+     "de": "Was machst du, wenn du wegen eines Taifuns nicht verreisen kannst?"
+    },
+    "frame": "태풍으로 여행을 못 가면, ______.",
+    "open_answer": true,
+    "samples": [
+     "태풍으로 여행을 못 가면, 집에서 영화를 볼 거예요.",
+     "태풍으로 여행을 못 가면, 다음 달에 다시 갈 거예요."
+    ],
+    "check": {
+     "must_start_with": "태풍으로 여행을 못 가면",
+     "sep": ",",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "한국 제품은 디자인이 좋아요.",
+    "세계에서 인기가 많아요."
+   ],
+   "de": "Koreanische Produkte haben ein gutes Design. + Sie sind weltweit sehr beliebt.",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)로 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "한국 제품은 좋은 디자인으로 세계에서 인기가 많아요.",
+    "accepted": [
+     "한국 제품은 좋은 디자인으로 세계에서 인기가 많아요."
+    ],
+    "target_form": "디자인으로",
+    "rule": "c",
+    "tiles": {
+     "tokens": [
+      "한국",
+      "제품은",
+      "좋은",
+      "디자인으로",
+      "세계에서",
+      "인기가",
+      "많아요."
+     ],
+     "distractors": [
+      "디자인로",
+      "디자인이"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "디자인으로"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "요즘"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "아주"
+     }
+    ],
+    "answer": "요즘 한국 제품은 좋은 디자인으로 세계에서 인기가 아주 많아요.",
+    "accepted": [
+     "요즘 한국 제품은 좋은 디자인으로 세계에서 인기가 아주 많아요.",
+     "한국 제품은 요즘 좋은 디자인으로 세계에서 인기가 아주 많아요.",
+     "요즘 한국 제품은 좋은 디자인으로 세계에서 아주 인기가 많아요.",
+     "한국 제품은 요즘 좋은 디자인으로 세계에서 아주 인기가 많아요."
+    ],
+    "check": {
+     "must_contain": [
+      "요즘",
+      "아주",
+      "디자인으로"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 뒤에 이어서 문장을 완성하세요. 7번은 직접 -(으)로를 써요.",
+     "de": "Der vorgegebene Anfang bleibt – schreib den Satz weiter. Bei Nr. 7 brauchst du selbst -(으)로."
+    },
+    "question": {
+     "ko": "여러분 나라는 무엇으로 유명해요? (…(으)로 유명해요)",
+     "de": "Wofür ist dein Land bekannt? (… (으)로 유명해요)"
+    },
+    "frame": "우리나라는 ______.",
+    "open_answer": true,
+    "samples": [
+     "우리나라는 맛있는 맥주로 유명해요.",
+     "우리나라는 아름다운 산과 호수로 유명해요."
+    ],
+    "check": {
+     "must_start_with": "우리나라는",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "한국의 수출: 1960년대 한국은 싼 인건비로 옷과 가발을 만들어 수출했어요. 지금은 좋은 기술과 디자인으로 반도체와 스마트폰을 세계에 팔아요.",
+     "de": "Koreas Export: In den 1960er-Jahren stellte Korea mit niedrigen Lohnkosten Kleidung und Perücken für den Export her. Heute verkauft es mit guter Technik und gutem Design Halbleiter und Smartphones in die ganze Welt."
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "이메일을 써요.",
+    "자료를 보내 드릴게요."
+   ],
+   "de": "Ich schreibe eine E-Mail. + Ich schicke Ihnen die Unterlagen.",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)로 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "이메일로 자료를 보내 드릴게요.",
+    "accepted": [
+     "이메일로 자료를 보내 드릴게요."
+    ],
+    "target_form": "이메일로",
+    "rule": "r",
+    "tiles": {
+     "tokens": [
+      "이메일로",
+      "자료를",
+      "보내",
+      "드릴게요."
+     ],
+     "distractors": [
+      "이메일으로",
+      "이메일을"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "이메일로"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "회의 후에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "바로"
+     }
+    ],
+    "answer": "회의 후에 이메일로 자료를 바로 보내 드릴게요.",
+    "accepted": [
+     "회의 후에 이메일로 자료를 바로 보내 드릴게요.",
+     "회의 후에 바로 이메일로 자료를 보내 드릴게요.",
+     "회의 후에 이메일로 바로 자료를 보내 드릴게요.",
+     "회의 후에 자료를 이메일로 바로 보내 드릴게요."
+    ],
+    "check": {
+     "must_contain": [
+      "회의 후에",
+      "바로",
+      "이메일로"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 뒤에 이어서 문장을 완성하세요. 7번은 직접 -(으)로를 써요.",
+     "de": "Der vorgegebene Anfang bleibt – schreib den Satz weiter. Bei Nr. 7 brauchst du selbst -(으)로."
+    },
+    "question": {
+     "ko": "동료에게 공손하게 말해 보세요. 이메일로 무엇을 보내 드릴 거예요?",
+     "de": "Sag es höflich zu einer Kollegin: Was schickst du ihr per E-Mail?"
+    },
+    "frame": "이메일로 ______.",
+    "open_answer": true,
+    "samples": [
+     "이메일로 회의 시간을 알려 드릴게요.",
+     "이메일로 내일까지 보고서를 보내 드리겠습니다."
+    ],
+    "check": {
+     "must_start_with": "이메일로",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "비즈니스 팁: 수단을 강조할 때는 ‘-을/를 통하여’, ‘-을/를 활용하여’를, 원인을 말할 때는 ‘-(으)로 인해’를 쓰면 더 격식 있어요. (기상 악화로 인해 배송이 하루 지연되었습니다.)",
+     "de": "Business-Tipp: Formeller wird es mit „-을/를 통하여“ / „-을/를 활용하여“ (mittels, unter Nutzung von) für das Mittel und mit „-(으)로 인해“ (aufgrund) für die Ursache: 기상 악화로 인해 배송이 하루 지연되었습니다. (Aufgrund schlechten Wetters verzögerte sich die Lieferung um einen Tag.)"
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.v": "Ohne Schlusskonsonant: -로 (버스 → 버스로, 비행기 → 비행기로, 감기 → 감기로).",
+   "r.r": "Nach ㄹ steht -로, nicht -으로 (지하철 → 지하철로, 한국말 → 한국말로).",
+   "r.c": "Mit Schlusskonsonant (außer ㄹ): -으로 (젓가락 → 젓가락으로, 볼펜 → 볼펜으로, 태풍 → 태풍으로).",
+   "ce.0": "Nach ㄹ steht -로, nicht -으로 (지하철 → 지하철로, 한국말 → 한국말로).",
+   "ce.1": "Nach einem Schlusskonsonanten (außer ㄹ) steht -으로 (젓가락 → 젓가락으로, 태풍 → 태풍으로).",
+   "ce.2": "Ohne Schlusskonsonant steht -로, nicht -으로 (버스 → 버스로, 감기 → 감기로).",
+   "ce.3": "-을/를 markiert das Objekt. Für das Mittel (womit) oder die Ursache (weswegen) brauchst du -(으)로.",
+   "ce.4": "Für die Ursache (weswegen) steht -(으)로 (태풍으로 비행기가 출발하지 못했어요 – wegen des Taifuns …).",
+   "v.B-V1": "Flugzeug",
+   "v.B-V2": "U-Bahn",
+   "v.B-V3": "Essstäbchen",
+   "v.B-V4": "Kugelschreiber",
+   "v.B-V5": "Koreanisch (Sprache)",
+   "v.B-V6": "Smartphone",
+   "v.B-V7": "Mehl",
+   "v.B-V8": "Bleistift",
+   "v.B-V9": "Erkältung (Ursache)",
+   "v.B-V10": "Taifun (Ursache)",
+   "s.B-S1": "Ich nehme den Bus. + Ich gehe zur Schule.",
+   "q.B-S1": "Wohin fährst du oft mit dem Bus?",
+   "s.B-S2": "Ich benutze Essstäbchen. + Ich esse Reis.",
+   "q.B-S2": "Was hast du schon mit Essstäbchen gegessen?",
+   "s.B-S3": "Ich spreche Koreanisch. + Ich unterhalte mich mit einem Freund.",
+   "q.B-S3": "Was möchtest du auf Koreanisch machen?",
+   "s.B-S4": "Mama hat Mehl genommen. + Sie hat (mir) Brot gebacken.",
+   "q.B-S4": "Was kann man aus Mehl machen?",
+   "s.B-S5": "Ich habe mich erkältet. + Ich bin zum Arzt gegangen.",
+   "q.B-S5": "Was machst du, wenn du wegen einer Erkältung krank bist?",
+   "s.B-S6": "Ein Taifun kam. + Das Flugzeug konnte nicht starten.",
+   "q.B-S6": "Was machst du, wenn du wegen eines Taifuns nicht verreisen kannst?",
+   "s.B-S7": "Koreanische Produkte haben ein gutes Design. + Sie sind weltweit sehr beliebt.",
+   "q.B-S7": "Wofür ist dein Land bekannt? (… (으)로 유명해요)",
+   "c.B-S7": "Koreas Export: In den 1960er-Jahren stellte Korea mit niedrigen Lohnkosten Kleidung und Perücken für den Export her. Heute verkauft es mit guter Technik und gutem Design Halbleiter und Smartphones in die ganze Welt.",
+   "s.B-S8": "Ich schreibe eine E-Mail. + Ich schicke Ihnen die Unterlagen.",
+   "q.B-S8": "Sag es höflich zu einer Kollegin: Was schickst du ihr per E-Mail?",
+   "c.B-S8": "Business-Tipp: Formeller wird es mit „-을/를 통하여“ / „-을/를 활용하여“ (mittels, unter Nutzung von) für das Mittel und mit „-(으)로 인해“ (aufgrund) für die Ursache: 기상 악화로 인해 배송이 하루 지연되었습니다. (Aufgrund schlechten Wetters verzögerte sich die Lieferung um einen Tag.)",
+   "q_rule": "Warum heißt es „지하철로“ und nicht „지하철으로“? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "지하철로 oder 지하철으로?",
+   "s3_ins": "Der vorgegebene Anfang bleibt – schreib den Satz weiter. Bei Nr. 7 brauchst du selbst -(으)로."
+  },
+  "en": {
+   "r.v": "No final consonant: -로 (버스 → 버스로, 비행기 → 비행기로, 감기 → 감기로).",
+   "r.r": "After ㄹ use -로, not -으로 (지하철 → 지하철로, 한국말 → 한국말로).",
+   "r.c": "With a final consonant (except ㄹ): -으로 (젓가락 → 젓가락으로, 볼펜 → 볼펜으로, 태풍 → 태풍으로).",
+   "ce.0": "After ㄹ use -로, not -으로 (지하철 → 지하철로, 한국말 → 한국말로).",
+   "ce.1": "After a final consonant (except ㄹ) use -으로 (젓가락 → 젓가락으로, 태풍 → 태풍으로).",
+   "ce.2": "Without a final consonant use -로, not -으로 (버스 → 버스로, 감기 → 감기로).",
+   "ce.3": "-을/를 marks the object. For the means (with what) or the cause (because of what), use -(으)로.",
+   "ce.4": "For the cause (because of what), use -(으)로 (태풍으로 비행기가 출발하지 못했어요 – because of the typhoon …).",
+   "v.B-V1": "airplane",
+   "v.B-V2": "subway",
+   "v.B-V3": "chopsticks",
+   "v.B-V4": "ballpoint pen",
+   "v.B-V5": "Korean (language)",
+   "v.B-V6": "smartphone",
+   "v.B-V7": "flour",
+   "v.B-V8": "pencil",
+   "v.B-V9": "a cold (cause)",
+   "v.B-V10": "typhoon (cause)",
+   "s.B-S1": "I take the bus. + I go to school.",
+   "q.B-S1": "Where do you often go by bus?",
+   "s.B-S2": "I use chopsticks. + I eat rice.",
+   "q.B-S2": "What have you eaten with chopsticks?",
+   "s.B-S3": "I use Korean. + I talk with a friend.",
+   "q.B-S3": "What would you like to do in Korean?",
+   "s.B-S4": "Mom used flour. + She made bread for me.",
+   "q.B-S4": "What can you make with flour?",
+   "s.B-S5": "I caught a cold. + I went to the hospital.",
+   "q.B-S5": "What do you do when you’re sick with a cold?",
+   "s.B-S6": "A typhoon came. + The plane couldn’t take off.",
+   "q.B-S6": "What will you do if you can’t travel because of a typhoon?",
+   "s.B-S7": "Korean products have good design. + They are very popular worldwide.",
+   "q.B-S7": "What is your country famous for? (… (으)로 유명해요)",
+   "c.B-S7": "Korea’s exports: in the 1960s, Korea made clothes and wigs for export with cheap labor. Today it sells semiconductors and smartphones worldwide with good technology and design.",
+   "s.B-S8": "I write an email. + I’ll send you the materials.",
+   "q.B-S8": "Say it politely to a colleague: what will you send them by email?",
+   "c.B-S8": "Business tip: it sounds more formal with “-을/를 통하여” / “-을/를 활용하여” (through, by using) for the means and “-(으)로 인해” (due to) for the cause: 기상 악화로 인해 배송이 하루 지연되었습니다. (Due to bad weather, the delivery was delayed by one day.)",
+   "q_rule": "Why is it “지하철로” and not “지하철으로”? Please explain in English.",
+   "q_rule_label": "지하철로 or 지하철으로?",
+   "s3_ins": "Keep the given beginning and continue the sentence. In no. 7 you use -(으)로 yourself."
+  },
+  "uz": {
+   "r.v": "Unli bilan tugasa: -로 (버스 → 버스로, 비행기 → 비행기로, 감기 → 감기로).",
+   "r.r": "ㄹ dan keyin -으로 emas, -로 (지하철 → 지하철로, 한국말 → 한국말로).",
+   "r.c": "Undosh bilan tugasa (ㄹ dan tashqari): -으로 (젓가락 → 젓가락으로, 볼펜 → 볼펜으로, 태풍 → 태풍으로).",
+   "ce.0": "ㄹ dan keyin -으로 emas, -로 (지하철 → 지하철로, 한국말 → 한국말로).",
+   "ce.1": "ㄹ dan boshqa undoshdan keyin -으로 (젓가락 → 젓가락으로, 태풍 → 태풍으로).",
+   "ce.2": "Unli bilan tugasa -으로 emas, -로 (버스 → 버스로, 감기 → 감기로).",
+   "ce.3": "-을/를 to‘ldiruvchini bildiradi. Vosita (nima bilan) yoki sabab (nima sababli) uchun -(으)로 kerak.",
+   "ce.4": "Sababni aytganda -(으)로 ishlatiladi (태풍으로 … – tayfun sababli …).",
+   "v.B-V1": "samolyot",
+   "v.B-V2": "metro",
+   "v.B-V3": "cho‘plar",
+   "v.B-V4": "ruchka",
+   "v.B-V5": "koreys tili",
+   "v.B-V6": "smartfon",
+   "v.B-V7": "un",
+   "v.B-V8": "qalam",
+   "v.B-V9": "shamollash (sabab)",
+   "v.B-V10": "tayfun (sabab)",
+   "s.B-S1": "Avtobusga o‘tiraman. + Maktabga boraman.",
+   "q.B-S1": "Avtobusda qayerga tez-tez borasiz?",
+   "s.B-S2": "Cho‘plardan foydalanaman. + Guruch yeyman.",
+   "q.B-S2": "Cho‘plar bilan nima yeb ko‘rgansiz?",
+   "s.B-S3": "Koreys tilida gapiraman. + Do‘stim bilan suhbatlashaman.",
+   "q.B-S3": "Koreys tilida nima qilmoqchisiz?",
+   "s.B-S4": "Onam un ishlatdi. + Menga non pishirib berdi.",
+   "q.B-S4": "Undan nima tayyorlash mumkin?",
+   "s.B-S5": "Shamollab qoldim. + Shifoxonaga bordim.",
+   "q.B-S5": "Shamollab kasal bo‘lganingizda nima qilasiz?",
+   "s.B-S6": "Tayfun keldi. + Samolyot uchib keta olmadi.",
+   "q.B-S6": "Tayfun sababli sayohatga bora olmasangiz nima qilasiz?",
+   "s.B-S7": "Koreya mahsulotlarining dizayni yaxshi. + Ular dunyoda juda mashhur.",
+   "q.B-S7": "Mamlakatingiz nima bilan mashhur? (… (으)로 유명해요)",
+   "c.B-S7": "Koreya eksporti: 1960-yillarda Koreya arzon ishchi kuchi bilan kiyim va parik ishlab chiqarib eksport qilgan. Hozir esa yaxshi texnologiya va dizayn bilan yarimo‘tkazgich va smartfonlarni dunyoga sotadi.",
+   "s.B-S8": "Elektron xat yozaman. + Sizga hujjatlarni yuboraman.",
+   "q.B-S8": "Hamkasbingizga muloyim ayting: elektron pochta orqali nima yuborasiz?",
+   "c.B-S8": "Biznes maslahat: vosita uchun „-을/를 통하여“ / „-을/를 활용하여“ (orqali, foydalanib), sabab uchun „-(으)로 인해“ (sababli) rasmiyroq: 기상 악화로 인해 배송이 하루 지연되었습니다. (Ob-havo yomonlashgani sababli yetkazib berish bir kunga kechikdi.)",
+   "q_rule": "Nega “지하철으로” emas, “지하철로”? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "지하철로 yoki 지하철으로?",
+   "s3_ins": "Berilgan boshlanish qoladi – gapni davom ettiring. 7-raqamda -(으)로 ni o‘zingiz ishlating."
+  },
+  "ru": {
+   "r.v": "Без конечной согласной: -로 (버스 → 버스로, 비행기 → 비행기로, 감기 → 감기로).",
+   "r.r": "После ㄹ ставится -로, а не -으로 (지하철 → 지하철로, 한국말 → 한국말로).",
+   "r.c": "С конечной согласной (кроме ㄹ): -으로 (젓가락 → 젓가락으로, 볼펜 → 볼펜으로, 태풍 → 태풍으로).",
+   "ce.0": "После ㄹ ставится -로, а не -으로 (지하철 → 지하철로, 한국말 → 한국말로).",
+   "ce.1": "После согласной (кроме ㄹ) ставится -으로 (젓가락 → 젓가락으로, 태풍 → 태풍으로).",
+   "ce.2": "Без конечной согласной ставится -로, а не -으로 (버스 → 버스로, 감기 → 감기로).",
+   "ce.3": "-을/를 обозначает объект. Для средства (чем) или причины (из-за чего) нужно -(으)로.",
+   "ce.4": "Для причины используется -(으)로 (태풍으로 … – из-за тайфуна …).",
+   "v.B-V1": "самолёт",
+   "v.B-V2": "метро",
+   "v.B-V3": "палочки для еды",
+   "v.B-V4": "шариковая ручка",
+   "v.B-V5": "корейский язык",
+   "v.B-V6": "смартфон",
+   "v.B-V7": "мука",
+   "v.B-V8": "карандаш",
+   "v.B-V9": "простуда (причина)",
+   "v.B-V10": "тайфун (причина)",
+   "s.B-S1": "Я сажусь на автобус. + Я еду в школу.",
+   "q.B-S1": "Куда ты часто ездишь на автобусе?",
+   "s.B-S2": "Я пользуюсь палочками. + Я ем рис.",
+   "q.B-S2": "Что ты уже ел(а) палочками?",
+   "s.B-S3": "Я говорю по-корейски. + Я разговариваю с другом.",
+   "q.B-S3": "Что ты хочешь делать на корейском?",
+   "s.B-S4": "Мама взяла муку. + Она испекла (мне) хлеб.",
+   "q.B-S4": "Что можно приготовить из муки?",
+   "s.B-S5": "Я простудился(-ась). + Я пошёл (пошла) в больницу.",
+   "q.B-S5": "Что ты делаешь, когда болеешь простудой?",
+   "s.B-S6": "Пришёл тайфун. + Самолёт не смог вылететь.",
+   "q.B-S6": "Что ты будешь делать, если из-за тайфуна не сможешь поехать в путешествие?",
+   "s.B-S7": "У корейских товаров хороший дизайн. + Они очень популярны в мире.",
+   "q.B-S7": "Чем знаменита твоя страна? (… (으)로 유명해요)",
+   "c.B-S7": "Экспорт Кореи: в 1960-е годы Корея за счёт дешёвой рабочей силы производила на экспорт одежду и парики. Сегодня она продаёт по всему миру полупроводники и смартфоны благодаря хорошим технологиям и дизайну.",
+   "s.B-S8": "Я пишу письмо. + Я пришлю вам материалы.",
+   "q.B-S8": "Скажи вежливо коллеге: что ты пришлёшь ему по электронной почте?",
+   "c.B-S8": "Деловой совет: формальнее звучит «-을/를 통하여» / «-을/를 활용하여» (посредством, используя) для средства и «-(으)로 인해» (по причине) для причины: 기상 악화로 인해 배송이 하루 지연되었습니다. (Из-за плохой погоды доставка задержалась на день.)",
+   "q_rule": "Почему «지하철로», а не «지하철으로»? Объясни по-русски.",
+   "q_rule_label": "지하철로 или 지하철으로?",
+   "s3_ins": "Начало остаётся – продолжи предложение. В № 7 используй -(으)로 сам(а)."
+  },
+  "vi": {
+   "r.v": "Không có patchim: -로 (버스 → 버스로, 비행기 → 비행기로, 감기 → 감기로).",
+   "r.r": "Sau ㄹ dùng -로, không dùng -으로 (지하철 → 지하철로, 한국말 → 한국말로).",
+   "r.c": "Có patchim (trừ ㄹ): -으로 (젓가락 → 젓가락으로, 볼펜 → 볼펜으로, 태풍 → 태풍으로).",
+   "ce.0": "Sau ㄹ dùng -로, không dùng -으로 (지하철 → 지하철로, 한국말 → 한국말로).",
+   "ce.1": "Sau patchim (trừ ㄹ) dùng -으로 (젓가락 → 젓가락으로, 태풍 → 태풍으로).",
+   "ce.2": "Không có patchim thì dùng -로, không dùng -으로 (버스 → 버스로, 감기 → 감기로).",
+   "ce.3": "-을/를 đánh dấu tân ngữ. Để nói phương tiện (bằng gì) hay nguyên nhân (vì gì), dùng -(으)로.",
+   "ce.4": "Khi nói nguyên nhân, dùng -(으)로 (태풍으로 … – vì bão …).",
+   "v.B-V1": "máy bay",
+   "v.B-V2": "tàu điện ngầm",
+   "v.B-V3": "đũa",
+   "v.B-V4": "bút bi",
+   "v.B-V5": "tiếng Hàn",
+   "v.B-V6": "điện thoại thông minh",
+   "v.B-V7": "bột mì",
+   "v.B-V8": "bút chì",
+   "v.B-V9": "cảm cúm (nguyên nhân)",
+   "v.B-V10": "bão (nguyên nhân)",
+   "s.B-S1": "Tôi đi xe buýt. + Tôi đến trường.",
+   "q.B-S1": "Bạn hay đi đâu bằng xe buýt?",
+   "s.B-S2": "Tôi dùng đũa. + Tôi ăn cơm.",
+   "q.B-S2": "Bạn đã từng ăn gì bằng đũa?",
+   "s.B-S3": "Tôi dùng tiếng Hàn. + Tôi nói chuyện với bạn.",
+   "q.B-S3": "Bạn muốn làm gì bằng tiếng Hàn?",
+   "s.B-S4": "Mẹ đã dùng bột mì. + Mẹ làm bánh mì cho tôi.",
+   "q.B-S4": "Có thể làm gì bằng bột mì?",
+   "s.B-S5": "Tôi bị cảm. + Tôi đã đi bệnh viện.",
+   "q.B-S5": "Khi bị cảm, bạn làm gì?",
+   "s.B-S6": "Bão đến. + Máy bay không thể cất cánh.",
+   "q.B-S6": "Nếu vì bão mà không đi du lịch được, bạn sẽ làm gì?",
+   "s.B-S7": "Sản phẩm Hàn Quốc có thiết kế đẹp. + Chúng rất được yêu thích trên thế giới.",
+   "q.B-S7": "Đất nước bạn nổi tiếng về điều gì? (… (으)로 유명해요)",
+   "c.B-S7": "Xuất khẩu của Hàn Quốc: thập niên 1960, Hàn Quốc dùng nhân công giá rẻ để làm quần áo và tóc giả xuất khẩu. Ngày nay, nhờ công nghệ và thiết kế tốt, Hàn Quốc bán chất bán dẫn và điện thoại thông minh ra khắp thế giới.",
+   "s.B-S8": "Tôi viết email. + Tôi sẽ gửi tài liệu cho anh/chị.",
+   "q.B-S8": "Hãy nói lịch sự với đồng nghiệp: bạn sẽ gửi gì qua email?",
+   "c.B-S8": "Mẹo công sở: dùng “-을/를 통하여” / “-을/를 활용하여” (thông qua, tận dụng) cho phương tiện và “-(으)로 인해” (do) cho nguyên nhân thì trang trọng hơn: 기상 악화로 인해 배송이 하루 지연되었습니다. (Do thời tiết xấu, việc giao hàng bị chậm một ngày.)",
+   "q_rule": "Tại sao là “지하철로” mà không phải “지하철으로”? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "지하철로 hay 지하철으로?",
+   "s3_ins": "Giữ nguyên phần đầu và viết tiếp câu. Ở câu 7, bạn tự dùng -(으)로."
+  },
+  "zh": {
+   "r.v": "没有收音：加 -로（버스 → 버스로，비행기 → 비행기로，감기 → 감기로）。",
+   "r.r": "ㄹ 收音后面用 -로，不用 -으로（지하철 → 지하철로，한국말 → 한국말로）。",
+   "r.c": "有收音（ㄹ 除外）：加 -으로（젓가락 → 젓가락으로，볼펜 → 볼펜으로，태풍 → 태풍으로）。",
+   "ce.0": "ㄹ 收音后面用 -로，不用 -으로（지하철 → 지하철로，한국말 → 한국말로）。",
+   "ce.1": "有收音（ㄹ 除外）时用 -으로（젓가락 → 젓가락으로，태풍 → 태풍으로）。",
+   "ce.2": "没有收音时用 -로，不用 -으로（버스 → 버스로，감기 → 감기로）。",
+   "ce.3": "-을/를 表示宾语。表示手段（用什么）或原因（因为什么）要用 -(으)로。",
+   "ce.4": "表示原因时用 -(으)로（태풍으로……——因为台风……）。",
+   "v.B-V1": "飞机",
+   "v.B-V2": "地铁",
+   "v.B-V3": "筷子",
+   "v.B-V4": "圆珠笔",
+   "v.B-V5": "韩国话",
+   "v.B-V6": "智能手机",
+   "v.B-V7": "面粉",
+   "v.B-V8": "铅笔",
+   "v.B-V9": "感冒（原因）",
+   "v.B-V10": "台风（原因）",
+   "s.B-S1": "我坐公交车。+ 我去学校。",
+   "q.B-S1": "你常坐公交车去哪儿？",
+   "s.B-S2": "我用筷子。+ 我吃饭。",
+   "q.B-S2": "你用筷子吃过什么？",
+   "s.B-S3": "我说韩国话。+ 我和朋友聊天。",
+   "q.B-S3": "你想用韩国话做什么？",
+   "s.B-S4": "妈妈用了面粉。+ 她给我做了面包。",
+   "q.B-S4": "用面粉可以做什么？",
+   "s.B-S5": "我感冒了。+ 我去了医院。",
+   "q.B-S5": "感冒不舒服的时候你做什么？",
+   "s.B-S6": "台风来了。+ 飞机没能起飞。",
+   "q.B-S6": "如果因为台风去不了旅行，你会做什么？",
+   "s.B-S7": "韩国产品设计好。+ 在世界上很受欢迎。",
+   "q.B-S7": "你的国家以什么出名？（……(으)로 유명해요）",
+   "c.B-S7": "韩国的出口：20世纪60年代，韩国凭借低廉的人工成本生产衣服和假发出口。如今，韩国凭借好的技术和设计向全世界出售半导体和智能手机。",
+   "s.B-S8": "我写邮件。+ 我会把资料发给您。",
+   "q.B-S8": "礼貌地对同事说：你会用邮件给他发什么？",
+   "c.B-S8": "职场小贴士：表示手段时用“-을/를 통하여”“-을/를 활용하여”（通过、利用），表示原因时用“-(으)로 인해”（由于），会更正式：기상 악화로 인해 배송이 하루 지연되었습니다.（由于天气恶劣，配送延迟了一天。）",
+   "q_rule": "为什么是“지하철로”而不是“지하철으로”？请用中文解释。",
+   "q_rule_label": "지하철로 还是 지하철으로？",
+   "s3_ins": "保留给出的开头，把句子写完。第7题要自己用 -(으)로。"
+  },
+  "ky": {
+   "r.v": "Үнсүз менен бүтпөсө: -로 (버스 → 버스로, 비행기 → 비행기로, 감기 → 감기로).",
+   "r.r": "ㄹ дан кийин -으로 эмес, -로 (지하철 → 지하철로, 한국말 → 한국말로).",
+   "r.c": "Үнсүз менен бүтсө (ㄹ дан башка): -으로 (젓가락 → 젓가락으로, 볼펜 → 볼펜으로, 태풍 → 태풍으로).",
+   "ce.0": "ㄹ дан кийин -으로 эмес, -로 (지하철 → 지하철로, 한국말 → 한국말로).",
+   "ce.1": "ㄹ дан башка үнсүздөн кийин -으로 (젓가락 → 젓가락으로, 태풍 → 태풍으로).",
+   "ce.2": "Үнсүз менен бүтпөсө -으로 эмес, -로 (버스 → 버스로, 감기 → 감기로).",
+   "ce.3": "-을/를 толуктоочту билдирет. Каражат (эмне менен) же себеп (эмнеден улам) үчүн -(으)로 керек.",
+   "ce.4": "Себепти айтканда -(으)로 колдонулат (태풍으로 … – тайфундан улам …).",
+   "v.B-V1": "учак",
+   "v.B-V2": "метро",
+   "v.B-V3": "таякчалар",
+   "v.B-V4": "калем",
+   "v.B-V5": "корей тили",
+   "v.B-V6": "смартфон",
+   "v.B-V7": "ун",
+   "v.B-V8": "карандаш",
+   "v.B-V9": "суук тийүү (себеп)",
+   "v.B-V10": "тайфун (себеп)",
+   "s.B-S1": "Автобуска отурам. + Мектепке барам.",
+   "q.B-S1": "Автобус менен кайда көп барасыз?",
+   "s.B-S2": "Таякчаларды колдоном. + Күрүч жейм.",
+   "q.B-S2": "Таякчалар менен эмне жеп көрдүңүз?",
+   "s.B-S3": "Корейче сүйлөйм. + Досум менен сүйлөшөм.",
+   "q.B-S3": "Корей тилинде эмне кылгыңыз келет?",
+   "s.B-S4": "Апам ун колдонду. + Мага нан бышырып берди.",
+   "q.B-S4": "Ундан эмне жасаса болот?",
+   "s.B-S5": "Суук тийди. + Ооруканага бардым.",
+   "q.B-S5": "Суук тийип ооруганда эмне кыласыз?",
+   "s.B-S6": "Тайфун келди. + Учак уча албады.",
+   "q.B-S6": "Тайфундан улам саякатка бара албасаңыз эмне кыласыз?",
+   "s.B-S7": "Корей буюмдарынын дизайны жакшы. + Алар дүйнөдө абдан популярдуу.",
+   "q.B-S7": "Өлкөңүз эмнеси менен белгилүү? (… (으)로 유명해요)",
+   "c.B-S7": "Кореянын экспорту: 1960-жылдары Корея арзан жумушчу күчү менен кийим жана парик жасап экспорттогон. Азыр жакшы технология жана дизайн менен жарым өткөргүчтөрдү жана смартфондорду дүйнөгө сатат.",
+   "s.B-S8": "Электрондук кат жазам. + Сизге материалдарды жиберем.",
+   "q.B-S8": "Кесиптешиңизге сылык айтыңыз: электрондук почта менен эмне жибересиз?",
+   "c.B-S8": "Бизнес кеңеш: каражат үчүн «-을/를 통하여» / «-을/를 활용하여» (аркылуу, колдонуп), себеп үчүн «-(으)로 인해» (себептүү) расмийирээк: 기상 악화로 인해 배송이 하루 지연되었습니다. (Аба ырайы начарлагандыктан жеткирүү бир күнгө кечикти.)",
+   "q_rule": "Эмне үчүн “지하철으로” эмес, “지하철로”? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "지하철로 же 지하철으로?",
+   "s3_ins": "Берилген башталыш калат – сүйлөмдү улантыңыз. 7-сүйлөмдө -(으)로 ну өзүңүз колдонуңуз."
+  }
+ }
+}
