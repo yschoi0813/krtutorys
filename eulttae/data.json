@@ -1,0 +1,1593 @@
+{
+ "meta": {
+  "title": "-(으)ㄹ 때 워크북 · 초급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "초급 · TOPIK 2급",
+   "cefr": "A2"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-21",
+  "links": {
+   "grammar_post": "https://blog.naver.com/kr-tutor-ys/224515647038",
+   "culture_post": "https://blog.naver.com/kr-tutor-ys/224515650759"
+  },
+  "slug": "eulttae",
+  "grammar": "-(으)ㄹ 때",
+  "title_ko": "-(으)ㄹ 때 연습",
+  "level_ko": "초급 · TOPIK 2급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "초급, TOPIK 2급, A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-eulttae-basis-v1",
+  "workbook_pdf": true,
+  "quick": [
+   {
+    "label": "-(으)ㄹ 때 vs -아/어서?",
+    "q": "-(으)ㄹ 때와 -아/어서는 어떻게 달라요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: -(으)ㄹ 때",
+  "part_ko": "‘-(으)ㄹ 때’ 부분",
+  "s3_title_ko": "‘-(으)ㄹ 때’ + 그때 하는 일",
+  "s3_rule_ko": "(-(으)ㄹ 때: 앞은 시간이나 상황. 뒤에는 그 시간·상황에 하는 일, 느끼는 것, 하고 싶은 것이 와야 자연스러움. 과거 상황이면 뒤도 과거형이 자연스러움)",
+  "s3_bad_example": "슬플 때 저는 어제 학교에 갔어요",
+  "selfcheck_form_ko": "V·A-(으)ㄹ 때, N 때, -았/었을 때를 쓸 수 있다",
+  "culture_label": "한국문화 읽기 #15 · 한국의 흥과 신명"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "어떤 일이 일어나는 시간이나 상황을 말해요.",
+   "de": "„wenn … / als …“ (zeitlich) – nennt die Zeit oder Situation, in der etwas passiert."
+  },
+  "rules": {
+   "v": {
+    "label": "받침 X + -ㄹ 때",
+    "ko": "받침이 없으면 -ㄹ 때를 붙여요. (가다 → 갈 때, 만나다 → 만날 때, 슬프다 → 슬플 때)",
+    "de": "Ohne Schlusskonsonant: -ㄹ 때 (가다 → 갈 때, 만나다 → 만날 때, 슬프다 → 슬플 때)."
+   },
+   "c": {
+    "label": "받침 O + -을 때",
+    "ko": "받침이 있으면 -을 때를 붙여요. (먹다 → 먹을 때, 좋다 → 좋을 때, 있다 → 있을 때)",
+    "de": "Mit Schlusskonsonant: -을 때 (먹다 → 먹을 때, 좋다 → 좋을 때, 있다 → 있을 때)."
+   },
+   "r": {
+    "label": "ㄹ 받침",
+    "ko": "ㄹ 받침은 그대로 두고 때를 붙여요. ㄹ은 하나만 써요. (만들다 → 만들 때, 놀다 → 놀 때)",
+    "de": "Stamm auf ㄹ: bleibt so, dann 때 – nur ein ㄹ (만들다 → 만들 때, 놀다 → 놀 때)."
+   },
+   "b": {
+    "label": "ㅂ 불규칙",
+    "ko": "ㅂ이 ‘우’로 바뀌고 -ㄹ 때를 붙여요. (춥다 → 추울 때, 덥다 → 더울 때)",
+    "de": "ㅂ wird zu 우, dann -ㄹ 때 (춥다 → 추울 때, 덥다 → 더울 때)."
+   },
+   "d": {
+    "label": "ㄷ 불규칙",
+    "ko": "ㄷ이 ㄹ로 바뀌고 -을 때를 붙여요. (듣다 → 들을 때, 걷다 → 걸을 때)",
+    "de": "ㄷ wird zu ㄹ, dann -을 때 (듣다 → 들을 때, 걷다 → 걸을 때)."
+   },
+   "noun": {
+    "label": "명사 + 때",
+    "ko": "명사 뒤에는 바로 때를 붙여요. (방학 → 방학 때, 점심시간 → 점심시간 때)",
+    "de": "Nomen: direkt 때 (방학 → 방학 때, 점심시간 → 점심시간 때)."
+   },
+   "past": {
+    "label": "과거 -았/었을 때",
+    "ko": "지난 일은 -았/었을 때를 써요. (오다 → 왔을 때, 만나다 → 만났을 때)",
+    "de": "Vergangenheit: -았/었을 때 (오다 → 왔을 때, 만나다 → 만났을 때)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "겠을( ?때)?$",
+   "ko": "‘-겠을 때’는 쓰지 않아요. 앞으로의 일도 ‘-(으)ㄹ 때’로 말해요. (내일 갈 때)",
+   "de": "„-겠을 때“ gibt es nicht. Auch für die Zukunft sagt man -(으)ㄹ 때 (내일 갈 때)."
+  },
+  {
+   "pattern": "서( ?때)?$",
+   "ko": "‘-아/어서’는 이유나 순서예요. 시간이나 상황을 말할 때는 ‘-(으)ㄹ 때’를 써요.",
+   "de": "-아/어서 nennt Grund oder Reihenfolge. Für Zeit oder Situation („wenn/als“) brauchst du -(으)ㄹ 때."
+  },
+  {
+   "pattern": "(는|은|픈|운|난|온|한|쁜|큰|든)( ?때)?$",
+   "ko": "‘때’ 앞에는 ‘-는’이나 ‘-(으)ㄴ’이 아니라 ‘-(으)ㄹ’을 써요. (좋다 → 좋을 때, 슬프다 → 슬플 때)",
+   "de": "Vor 때 steht -(으)ㄹ, nicht -는 oder -(으)ㄴ (좋다 → 좋을 때, 슬프다 → 슬플 때)."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "가다",
+   "de": "gehen",
+   "answer": "갈 때",
+   "accepted": [
+    "갈 때",
+    "갈"
+   ],
+   "rule": "v",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "만나다",
+   "de": "treffen",
+   "answer": "만날 때",
+   "rule": "v",
+   "accepted": [
+    "만날 때"
+   ],
+   "common_errors": [
+    {
+     "input": "만나을 때",
+     "rule": "v"
+    },
+    {
+     "input": "만난 때",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "슬프다",
+   "de": "traurig sein",
+   "answer": "슬플 때",
+   "rule": "v",
+   "accepted": [
+    "슬플 때"
+   ],
+   "common_errors": [
+    {
+     "input": "슬픈 때",
+     "rule": "v"
+    },
+    {
+     "input": "슬프을 때",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "먹다",
+   "de": "essen",
+   "answer": "먹을 때",
+   "rule": "c",
+   "accepted": [
+    "먹을 때"
+   ],
+   "common_errors": [
+    {
+     "input": "먹는 때",
+     "rule": "c"
+    },
+    {
+     "input": "먹ㄹ 때",
+     "rule": "c"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "좋다",
+   "de": "gut sein",
+   "answer": "좋을 때",
+   "rule": "c",
+   "accepted": [
+    "좋을 때"
+   ],
+   "common_errors": [
+    {
+     "input": "좋은 때",
+     "rule": "c"
+    },
+    {
+     "input": "좋ㄹ 때",
+     "rule": "c"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "만들다",
+   "de": "machen",
+   "answer": "만들 때",
+   "rule": "r",
+   "accepted": [
+    "만들 때"
+   ],
+   "common_errors": [
+    {
+     "input": "만들을 때",
+     "rule": "r"
+    },
+    {
+     "input": "만드는 때",
+     "rule": "r"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "놀다",
+   "de": "spielen, Spaß haben",
+   "answer": "놀 때",
+   "rule": "r",
+   "accepted": [
+    "놀 때"
+   ],
+   "common_errors": [
+    {
+     "input": "놀을 때",
+     "rule": "r"
+    },
+    {
+     "input": "노는 때",
+     "rule": "r"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "듣다",
+   "de": "hören",
+   "answer": "들을 때",
+   "rule": "d",
+   "accepted": [
+    "들을 때"
+   ],
+   "common_errors": [
+    {
+     "input": "듣을 때",
+     "rule": "d"
+    },
+    {
+     "input": "듣는 때",
+     "rule": "d"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "춥다",
+   "de": "kalt sein",
+   "answer": "추울 때",
+   "rule": "b",
+   "accepted": [
+    "추울 때"
+   ],
+   "common_errors": [
+    {
+     "input": "춥을 때",
+     "rule": "b"
+    },
+    {
+     "input": "추운 때",
+     "rule": "b"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "방학",
+   "de": "Ferien",
+   "answer": "방학 때",
+   "rule": "noun",
+   "accepted": [
+    "방학 때",
+    "방학일 때"
+   ],
+   "common_errors": [
+    {
+     "input": "방학을 때",
+     "rule": "noun"
+    },
+    {
+     "input": "방학할 때",
+     "rule": "noun"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "오다 (과거)",
+   "de": "kommen (Vergangenheit: kam)",
+   "answer": "왔을 때",
+   "rule": "past",
+   "accepted": [
+    "왔을 때"
+   ],
+   "common_errors": [
+    {
+     "input": "올 때",
+     "rule": "past"
+    },
+    {
+     "input": "온 때",
+     "rule": "past"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "B-S1",
+   "source": [
+    "슬퍼요.",
+    "친구를 만나요."
+   ],
+   "de": "Ich bin traurig. + Ich treffe einen Freund.",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 때 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "슬플 때 친구를 만나요.",
+    "accepted": [
+     "슬플 때 친구를 만나요."
+    ],
+    "target_form": "슬플 때",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "슬플",
+      "때",
+      "친구를",
+      "만나요."
+     ],
+     "distractors": [
+      "슬퍼서",
+      "슬픈"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "슬플 때"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "보통"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "카페에서"
+     }
+    ],
+    "answer": "슬플 때 보통 카페에서 친구를 만나요.",
+    "accepted": [
+     "슬플 때 보통 카페에서 친구를 만나요.",
+     "보통 슬플 때 카페에서 친구를 만나요.",
+     "저는 슬플 때 보통 카페에서 친구를 만나요.",
+     "슬플 때 저는 보통 카페에서 친구를 만나요.",
+     "저는 보통 슬플 때 카페에서 친구를 만나요.",
+     "슬플 때 카페에서 보통 친구를 만나요.",
+     "저는 슬플 때 카페에서 보통 친구를 만나요.",
+     "슬플 때 저는 카페에서 보통 친구를 만나요."
+    ],
+    "check": {
+     "must_contain": [
+      "보통",
+      "카페에서",
+      "슬플 때"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "‘-(으)ㄹ 때’ 부분은 그대로, 그때 무엇을 하는지 또는 어떤지 쓰세요.",
+     "de": "Der 때-Teil bleibt – schreib, was du in dieser Situation machst oder fühlst."
+    },
+    "question": {
+     "ko": "슬플 때 무엇을 해요?",
+     "de": "Was machst du, wenn du traurig bist?"
+    },
+    "frame": "슬플 때, ______.",
+    "open_answer": true,
+    "samples": [
+     "슬플 때, 저는 신나는 K-pop을 들어요.",
+     "슬플 때, 맛있는 음식을 먹으면 기분이 좋아져요."
+    ],
+    "check": {
+     "must_start_with": "슬플 때",
+     "sep": ",",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "시간이 있어요.",
+    "영화를 봐요."
+   ],
+   "de": "Ich habe Zeit. + Ich schaue einen Film.",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 때 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "시간이 있을 때 영화를 봐요.",
+    "accepted": [
+     "시간이 있을 때 영화를 봐요."
+    ],
+    "target_form": "있을 때",
+    "rule": "c",
+    "tiles": {
+     "tokens": [
+      "시간이",
+      "있을",
+      "때",
+      "영화를",
+      "봐요."
+     ],
+     "distractors": [
+      "있어서",
+      "있는"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "있을 때"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "주말에"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "집에서"
+     }
+    ],
+    "answer": "주말에 시간이 있을 때 집에서 영화를 봐요.",
+    "accepted": [
+     "주말에 시간이 있을 때 집에서 영화를 봐요.",
+     "저는 주말에 시간이 있을 때 집에서 영화를 봐요.",
+     "주말에 저는 시간이 있을 때 집에서 영화를 봐요.",
+     "주말에 시간이 있을 때 저는 집에서 영화를 봐요."
+    ],
+    "check": {
+     "must_contain": [
+      "주말에",
+      "집에서",
+      "있을 때"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "‘-(으)ㄹ 때’ 부분은 그대로, 그때 무엇을 하는지 또는 어떤지 쓰세요.",
+     "de": "Der 때-Teil bleibt – schreib, was du in dieser Situation machst oder fühlst."
+    },
+    "question": {
+     "ko": "시간이 있을 때 무엇을 해요?",
+     "de": "Was machst du, wenn du Zeit hast?"
+    },
+    "frame": "시간이 있을 때, ______.",
+    "open_answer": true,
+    "samples": [
+     "시간이 있을 때, 저는 한국 드라마를 봐요.",
+     "시간이 있을 때, 친구와 같이 한국 음식을 만들고 싶어요."
+    ],
+    "check": {
+     "must_start_with": "시간이 있을 때",
+     "sep": ",",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "날씨가 추워요.",
+    "따뜻한 차를 마셔요."
+   ],
+   "de": "Das Wetter ist kalt. + Ich trinke warmen Tee.",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 때 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "날씨가 추울 때 따뜻한 차를 마셔요.",
+    "accepted": [
+     "날씨가 추울 때 따뜻한 차를 마셔요."
+    ],
+    "target_form": "추울 때",
+    "rule": "b",
+    "tiles": {
+     "tokens": [
+      "날씨가",
+      "추울",
+      "때",
+      "따뜻한",
+      "차를",
+      "마셔요."
+     ],
+     "distractors": [
+      "춥을",
+      "추워서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "추울 때"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "겨울에"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "카페에서"
+     }
+    ],
+    "answer": "겨울에 날씨가 추울 때 카페에서 따뜻한 차를 마셔요.",
+    "accepted": [
+     "겨울에 날씨가 추울 때 카페에서 따뜻한 차를 마셔요.",
+     "저는 겨울에 날씨가 추울 때 카페에서 따뜻한 차를 마셔요.",
+     "겨울에 날씨가 추울 때 저는 카페에서 따뜻한 차를 마셔요."
+    ],
+    "check": {
+     "must_contain": [
+      "겨울에",
+      "카페에서",
+      "추울 때"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "‘-(으)ㄹ 때’ 부분은 그대로, 그때 무엇을 하는지 또는 어떤지 쓰세요.",
+     "de": "Der 때-Teil bleibt – schreib, was du in dieser Situation machst oder fühlst."
+    },
+    "question": {
+     "ko": "날씨가 추울 때 무엇을 먹거나 마셔요?",
+     "de": "Was isst oder trinkst du, wenn es kalt ist?"
+    },
+    "frame": "날씨가 추울 때, ______.",
+    "open_answer": true,
+    "samples": [
+     "날씨가 추울 때, 저는 붕어빵을 먹어요.",
+     "날씨가 추울 때, 집에서 따뜻한 수프를 먹고 싶어요."
+    ],
+    "check": {
+     "must_start_with": "날씨가 추울 때",
+     "sep": ",",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "음악을 들어요.",
+    "기분이 좋아요."
+   ],
+   "de": "Ich höre Musik. + Ich habe gute Laune.",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 때 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "음악을 들을 때 기분이 좋아요.",
+    "accepted": [
+     "음악을 들을 때 기분이 좋아요."
+    ],
+    "target_form": "들을 때",
+    "rule": "d",
+    "tiles": {
+     "tokens": [
+      "음악을",
+      "들을",
+      "때",
+      "기분이",
+      "좋아요."
+     ],
+     "distractors": [
+      "듣을",
+      "들어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "들을 때"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "아침에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "크게"
+     }
+    ],
+    "answer": "아침에 음악을 크게 들을 때 기분이 좋아요.",
+    "accepted": [
+     "아침에 음악을 크게 들을 때 기분이 좋아요.",
+     "저는 아침에 음악을 크게 들을 때 기분이 좋아요.",
+     "아침에 크게 음악을 들을 때 기분이 좋아요.",
+     "음악을 아침에 크게 들을 때 기분이 좋아요."
+    ],
+    "check": {
+     "must_contain": [
+      "아침에",
+      "크게",
+      "들을 때"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "‘-(으)ㄹ 때’ 부분은 그대로, 그때 무엇을 하는지 또는 어떤지 쓰세요.",
+     "de": "Der 때-Teil bleibt – schreib, was du in dieser Situation machst oder fühlst."
+    },
+    "question": {
+     "ko": "음악을 들을 때 기분이 어때요? 무엇을 해요?",
+     "de": "Wie fühlst du dich, wenn du Musik hörst? Was machst du?"
+    },
+    "frame": "음악을 들을 때, ______.",
+    "open_answer": true,
+    "samples": [
+     "음악을 들을 때, 저는 노래를 따라 불러요.",
+     "음악을 들을 때, 공부가 더 재미있어요."
+    ],
+    "check": {
+     "must_start_with": "음악을 들을 때",
+     "sep": ",",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "어제 친구를 만났어요.",
+    "정말 반가웠어요."
+   ],
+   "de": "Ich habe gestern einen Freund getroffen. + Ich habe mich sehr gefreut.",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 때 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "어제 친구를 만났을 때 정말 반가웠어요.",
+    "accepted": [
+     "어제 친구를 만났을 때 정말 반가웠어요."
+    ],
+    "target_form": "만났을 때",
+    "rule": "past",
+    "tiles": {
+     "tokens": [
+      "어제",
+      "친구를",
+      "만났을",
+      "때",
+      "정말",
+      "반가웠어요."
+     ],
+     "distractors": [
+      "만날",
+      "만나서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "만났을 때"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "카페에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "오랜만에"
+     }
+    ],
+    "answer": "어제 카페에서 친구를 오랜만에 만났을 때 정말 반가웠어요.",
+    "accepted": [
+     "어제 카페에서 친구를 오랜만에 만났을 때 정말 반가웠어요.",
+     "어제 오랜만에 카페에서 친구를 만났을 때 정말 반가웠어요.",
+     "어제 카페에서 오랜만에 친구를 만났을 때 정말 반가웠어요.",
+     "어제 친구를 카페에서 오랜만에 만났을 때 정말 반가웠어요."
+    ],
+    "check": {
+     "must_contain": [
+      "카페에서",
+      "오랜만에",
+      "만났을 때"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "‘-(으)ㄹ 때’ 부분은 그대로, 그때 무엇을 하는지 또는 어떤지 쓰세요.",
+     "de": "Der 때-Teil bleibt – schreib, was du in dieser Situation machst oder fühlst."
+    },
+    "question": {
+     "ko": "오랜만에 친구를 만났을 때 무엇을 했어요?",
+     "de": "Was hast du gemacht, als du einen Freund nach langer Zeit getroffen hast?"
+    },
+    "frame": "오랜만에 친구를 만났을 때, ______.",
+    "open_answer": true,
+    "samples": [
+     "오랜만에 친구를 만났을 때, 같이 맛있는 음식을 먹었어요.",
+     "오랜만에 친구를 만났을 때, 너무 반가워서 많이 웃었어요."
+    ],
+    "check": {
+     "must_start_with": "오랜만에 친구를 만났을 때",
+     "sep": ",",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "방학이에요.",
+    "고향에 가요."
+   ],
+   "de": "Es sind Ferien. + Ich fahre in meine Heimat.",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 때 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "방학 때 고향에 가요.",
+    "accepted": [
+     "방학 때 고향에 가요."
+    ],
+    "target_form": "방학 때",
+    "rule": "noun",
+    "tiles": {
+     "tokens": [
+      "방학",
+      "때",
+      "고향에",
+      "가요."
+     ],
+     "distractors": [
+      "방학을",
+      "방학해서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "방학 때"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "비행기로"
+     },
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "가족을 만나러"
+     }
+    ],
+    "answer": "방학 때 가족을 만나러 비행기로 고향에 가요.",
+    "accepted": [
+     "방학 때 가족을 만나러 비행기로 고향에 가요.",
+     "방학 때 비행기로 가족을 만나러 고향에 가요.",
+     "저는 방학 때 가족을 만나러 비행기로 고향에 가요.",
+     "저는 방학 때 비행기로 가족을 만나러 고향에 가요.",
+     "방학 때 저는 가족을 만나러 비행기로 고향에 가요."
+    ],
+    "check": {
+     "must_contain": [
+      "비행기로",
+      "가족을 만나러",
+      "방학 때"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "‘-(으)ㄹ 때’ 부분은 그대로, 그때 무엇을 하는지 또는 어떤지 쓰세요.",
+     "de": "Der 때-Teil bleibt – schreib, was du in dieser Situation machst oder fühlst."
+    },
+    "question": {
+     "ko": "방학 때 무엇을 하고 싶어요?",
+     "de": "Was möchtest du in den Ferien machen?"
+    },
+    "frame": "방학 때, ______.",
+    "open_answer": true,
+    "samples": [
+     "방학 때, 저는 한국에 여행을 가고 싶어요.",
+     "방학 때, 매일 한국어를 조금씩 공부하려고 해요."
+    ],
+    "check": {
+     "must_start_with": "방학 때",
+     "sep": ",",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "한국 사람들은 기분이 좋아요.",
+    "어깨춤을 춰요."
+   ],
+   "de": "Koreaner haben gute Laune. + Sie tanzen mit den Schultern.",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 때 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "한국 사람들은 기분이 좋을 때 어깨춤을 춰요.",
+    "accepted": [
+     "한국 사람들은 기분이 좋을 때 어깨춤을 춰요."
+    ],
+    "target_form": "좋을 때",
+    "rule": "c",
+    "tiles": {
+     "tokens": [
+      "한국",
+      "사람들은",
+      "기분이",
+      "좋을",
+      "때",
+      "어깨춤을",
+      "춰요."
+     ],
+     "distractors": [
+      "좋아서",
+      "좋은"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "좋을 때"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "콘서트에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "신나게"
+     }
+    ],
+    "answer": "한국 사람들은 콘서트에서 기분이 좋을 때 신나게 어깨춤을 춰요.",
+    "accepted": [
+     "한국 사람들은 콘서트에서 기분이 좋을 때 신나게 어깨춤을 춰요.",
+     "한국 사람들은 기분이 좋을 때 콘서트에서 신나게 어깨춤을 춰요.",
+     "콘서트에서 한국 사람들은 기분이 좋을 때 신나게 어깨춤을 춰요."
+    ],
+    "check": {
+     "must_contain": [
+      "콘서트에서",
+      "신나게",
+      "좋을 때"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "‘-(으)ㄹ 때’ 부분은 그대로, 그때 무엇을 하는지 또는 어떤지 쓰세요.",
+     "de": "Der 때-Teil bleibt – schreib, was du in dieser Situation machst oder fühlst."
+    },
+    "question": {
+     "ko": "여러분은 기분이 좋을 때 무엇을 해요?",
+     "de": "Was machst du, wenn du gute Laune hast?"
+    },
+    "frame": "기분이 좋을 때, ______.",
+    "open_answer": true,
+    "samples": [
+     "기분이 좋을 때, 저는 신나게 노래를 불러요.",
+     "기분이 좋을 때, 친구들과 같이 노래방에 가요."
+    ],
+    "check": {
+     "must_start_with": "기분이 좋을 때",
+     "sep": ",",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "흥과 신명: 한국 사람들은 기쁘고 신이 날 때 어깨를 들썩이며 ‘어깨춤’을 춰요. 힘든 일도 함께 노래하고 춤추며 이겨 내는 에너지예요.",
+     "de": "Heung & Sinmyeong: Wenn Koreaner fröhlich sind, bewegen sie die Schultern – der „Schultertanz“ (어깨춤). Diese Energie hilft, auch schwere Zeiten gemeinsam mit Singen und Tanzen zu überstehen."
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "문제가 생겨요.",
+    "바로 연락해 주세요."
+   ],
+   "de": "Es gibt ein Problem. + Bitte melden Sie sich sofort.",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 때 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "문제가 생길 때 바로 연락해 주세요.",
+    "accepted": [
+     "문제가 생길 때 바로 연락해 주세요."
+    ],
+    "target_form": "생길 때",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "문제가",
+      "생길",
+      "때",
+      "바로",
+      "연락해",
+      "주세요."
+     ],
+     "distractors": [
+      "생기을",
+      "생겨서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "생길 때"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "회의 중에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "이메일로"
+     }
+    ],
+    "answer": "회의 중에 문제가 생길 때 이메일로 바로 연락해 주세요.",
+    "accepted": [
+     "회의 중에 문제가 생길 때 이메일로 바로 연락해 주세요.",
+     "회의 중에 문제가 생길 때 바로 이메일로 연락해 주세요.",
+     "문제가 회의 중에 생길 때 이메일로 바로 연락해 주세요."
+    ],
+    "check": {
+     "must_contain": [
+      "회의 중에",
+      "이메일로",
+      "생길 때"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "‘-(으)ㄹ 때’ 부분은 그대로, 그때 무엇을 하는지 또는 어떤지 쓰세요.",
+     "de": "Der 때-Teil bleibt – schreib, was du in dieser Situation machst oder fühlst."
+    },
+    "question": {
+     "ko": "동료에게 공손하게 부탁해 보세요. 문제가 생길 때 어떻게 해 주면 좋아요?",
+     "de": "Bitte einen Kollegen höflich: Was soll er tun, wenn es ein Problem gibt?"
+    },
+    "frame": "문제가 생길 때, ______.",
+    "open_answer": true,
+    "samples": [
+     "문제가 생길 때, 팀장님께 먼저 말씀해 주세요.",
+     "문제가 생길 때, 메신저로 바로 알려 주세요."
+    ],
+    "check": {
+     "must_start_with": "문제가 생길 때",
+     "sep": ",",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "비즈니스 팁: 공식 안내문에서는 ‘-(으)ㄹ 때’ 대신 ‘문제가 발생할 경우’, ‘완료되는 시점에’처럼 더 격식 있게 써요.",
+     "de": "Business-Tipp: In offiziellen Mitteilungen schreibt man statt -(으)ㄹ 때 formeller: „문제가 발생할 경우“ (falls ein Problem auftritt) oder „완료되는 시점에“ (zum Zeitpunkt der Fertigstellung)."
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.v": "Ohne Schlusskonsonant: -ㄹ 때 (가다 → 갈 때, 만나다 → 만날 때, 슬프다 → 슬플 때).",
+   "r.c": "Mit Schlusskonsonant: -을 때 (먹다 → 먹을 때, 좋다 → 좋을 때, 있다 → 있을 때).",
+   "r.r": "Stamm auf ㄹ: bleibt so, dann 때 – nur ein ㄹ (만들다 → 만들 때, 놀다 → 놀 때).",
+   "r.b": "ㅂ wird zu 우, dann -ㄹ 때 (춥다 → 추울 때, 덥다 → 더울 때).",
+   "r.d": "ㄷ wird zu ㄹ, dann -을 때 (듣다 → 들을 때, 걷다 → 걸을 때).",
+   "r.noun": "Nomen: direkt 때 (방학 → 방학 때, 점심시간 → 점심시간 때).",
+   "r.past": "Vergangenheit: -았/었을 때 (오다 → 왔을 때, 만나다 → 만났을 때).",
+   "ce.0": "„-겠을 때“ gibt es nicht. Auch für die Zukunft sagt man -(으)ㄹ 때 (내일 갈 때).",
+   "ce.1": "-아/어서 nennt Grund oder Reihenfolge. Für Zeit oder Situation („wenn/als“) brauchst du -(으)ㄹ 때.",
+   "ce.2": "Vor 때 steht -(으)ㄹ, nicht -는 oder -(으)ㄴ (좋다 → 좋을 때, 슬프다 → 슬플 때).",
+   "v.B-V1": "treffen",
+   "v.B-V2": "traurig sein",
+   "v.B-V3": "essen",
+   "v.B-V4": "gut sein",
+   "v.B-V5": "machen",
+   "v.B-V6": "spielen, Spaß haben",
+   "v.B-V7": "hören",
+   "v.B-V8": "kalt sein",
+   "v.B-V9": "Ferien",
+   "v.B-V10": "kommen (Vergangenheit: kam)",
+   "s.B-S1": "Ich bin traurig. + Ich treffe einen Freund.",
+   "q.B-S1": "Was machst du, wenn du traurig bist?",
+   "s.B-S2": "Ich habe Zeit. + Ich schaue einen Film.",
+   "q.B-S2": "Was machst du, wenn du Zeit hast?",
+   "s.B-S3": "Das Wetter ist kalt. + Ich trinke warmen Tee.",
+   "q.B-S3": "Was isst oder trinkst du, wenn es kalt ist?",
+   "s.B-S4": "Ich höre Musik. + Ich habe gute Laune.",
+   "q.B-S4": "Wie fühlst du dich, wenn du Musik hörst? Was machst du?",
+   "s.B-S5": "Ich habe gestern einen Freund getroffen. + Ich habe mich sehr gefreut.",
+   "q.B-S5": "Was hast du gemacht, als du einen Freund nach langer Zeit getroffen hast?",
+   "s.B-S6": "Es sind Ferien. + Ich fahre in meine Heimat.",
+   "q.B-S6": "Was möchtest du in den Ferien machen?",
+   "s.B-S7": "Koreaner haben gute Laune. + Sie tanzen mit den Schultern.",
+   "q.B-S7": "Was machst du, wenn du gute Laune hast?",
+   "c.B-S7": "Heung & Sinmyeong: Wenn Koreaner fröhlich sind, bewegen sie die Schultern – der „Schultertanz“ (어깨춤). Diese Energie hilft, auch schwere Zeiten gemeinsam mit Singen und Tanzen zu überstehen.",
+   "s.B-S8": "Es gibt ein Problem. + Bitte melden Sie sich sofort.",
+   "q.B-S8": "Bitte einen Kollegen höflich: Was soll er tun, wenn es ein Problem gibt?",
+   "c.B-S8": "Business-Tipp: In offiziellen Mitteilungen schreibt man statt -(으)ㄹ 때 formeller: „문제가 발생할 경우“ (falls ein Problem auftritt) oder „완료되는 시점에“ (zum Zeitpunkt der Fertigstellung).",
+   "q_rule": "Warum heißt es „추울 때“ und nicht „춥을 때“? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "추울 때 oder 춥을 때?",
+   "s3_ins": "Der 때-Teil bleibt – schreib, was du in dieser Situation machst oder fühlst."
+  },
+  "en": {
+   "r.v": "No final consonant: -ㄹ 때 (가다 → 갈 때, 만나다 → 만날 때, 슬프다 → 슬플 때).",
+   "r.c": "With a final consonant: -을 때 (먹다 → 먹을 때, 좋다 → 좋을 때, 있다 → 있을 때).",
+   "r.r": "Stem ending in ㄹ: keep it, then 때 – only one ㄹ (만들다 → 만들 때, 놀다 → 놀 때).",
+   "r.b": "ㅂ changes to 우, then -ㄹ 때 (춥다 → 추울 때, 덥다 → 더울 때).",
+   "r.d": "ㄷ changes to ㄹ, then -을 때 (듣다 → 들을 때, 걷다 → 걸을 때).",
+   "r.noun": "Nouns: add 때 directly (방학 → 방학 때, 점심시간 → 점심시간 때).",
+   "r.past": "Past: -았/었을 때 (오다 → 왔을 때, 만나다 → 만났을 때).",
+   "ce.0": "“-겠을 때” is not used. For the future, too, use -(으)ㄹ 때 (내일 갈 때).",
+   "ce.1": "-아/어서 shows a reason or sequence. For time or situation (“when”), use -(으)ㄹ 때.",
+   "ce.2": "Before 때 use -(으)ㄹ, not -는 or -(으)ㄴ (좋다 → 좋을 때, 슬프다 → 슬플 때).",
+   "v.B-V1": "to meet",
+   "v.B-V2": "to be sad",
+   "v.B-V3": "to eat",
+   "v.B-V4": "to be good",
+   "v.B-V5": "to make",
+   "v.B-V6": "to play, hang out",
+   "v.B-V7": "to listen",
+   "v.B-V8": "to be cold",
+   "v.B-V9": "school vacation",
+   "v.B-V10": "to come (past: came)",
+   "s.B-S1": "I’m sad. + I meet a friend.",
+   "q.B-S1": "What do you do when you’re sad?",
+   "s.B-S2": "I have time. + I watch a movie.",
+   "q.B-S2": "What do you do when you have time?",
+   "s.B-S3": "The weather is cold. + I drink warm tea.",
+   "q.B-S3": "What do you eat or drink when it’s cold?",
+   "s.B-S4": "I listen to music. + I feel good.",
+   "q.B-S4": "How do you feel when you listen to music? What do you do?",
+   "s.B-S5": "I met a friend yesterday. + I was really happy to see them.",
+   "q.B-S5": "What did you do when you met a friend after a long time?",
+   "s.B-S6": "It’s vacation. + I go to my hometown.",
+   "q.B-S6": "What would you like to do during the vacation?",
+   "s.B-S7": "Koreans are in a good mood. + They do a shoulder dance.",
+   "q.B-S7": "What do you do when you’re in a good mood?",
+   "c.B-S7": "Heung & Sinmyeong: when Koreans are happy, they bounce their shoulders – the “shoulder dance” (어깨춤). This energy helps people get through hard times together by singing and dancing.",
+   "s.B-S8": "A problem comes up. + Please contact me right away.",
+   "q.B-S8": "Ask a colleague politely: what should they do when a problem comes up?",
+   "c.B-S8": "Business tip: in official notices, instead of -(으)ㄹ 때 you write more formally: “문제가 발생할 경우” (in case a problem occurs) or “완료되는 시점에” (at the time of completion).",
+   "q_rule": "Why is it “추울 때” and not “춥을 때”? Please explain in English.",
+   "q_rule_label": "추울 때 or 춥을 때?",
+   "s3_ins": "Keep the 때 part and write what you do or feel in that situation."
+  },
+  "uz": {
+   "r.v": "Unli bilan tugasa: -ㄹ 때 (가다 → 갈 때, 만나다 → 만날 때, 슬프다 → 슬플 때).",
+   "r.c": "Undosh bilan tugasa: -을 때 (먹다 → 먹을 때, 좋다 → 좋을 때, 있다 → 있을 때).",
+   "r.r": "ㄹ bilan tugasa: o‘zgarmaydi, keyin 때 – faqat bitta ㄹ (만들다 → 만들 때, 놀다 → 놀 때).",
+   "r.b": "ㅂ 우 ga aylanadi, keyin -ㄹ 때 (춥다 → 추울 때, 덥다 → 더울 때).",
+   "r.d": "ㄷ ㄹ ga aylanadi, keyin -을 때 (듣다 → 들을 때, 걷다 → 걸을 때).",
+   "r.noun": "Otlarga to‘g‘ridan-to‘g‘ri 때 (방학 → 방학 때, 점심시간 → 점심시간 때).",
+   "r.past": "O‘tgan zamon: -았/었을 때 (오다 → 왔을 때, 만나다 → 만났을 때).",
+   "ce.0": "„-겠을 때“ ishlatilmaydi. Kelasi zamon uchun ham -(으)ㄹ 때 (내일 갈 때).",
+   "ce.1": "-아/어서 sabab yoki ketma-ketlikni bildiradi. Vaqt yoki vaziyat („…ganda“) uchun -(으)ㄹ 때 kerak.",
+   "ce.2": "때 dan oldin -는 yoki -(으)ㄴ emas, -(으)ㄹ bo‘ladi (좋다 → 좋을 때, 슬프다 → 슬플 때).",
+   "v.B-V1": "uchrashmoq",
+   "v.B-V2": "xafa bo‘lmoq",
+   "v.B-V3": "yemoq",
+   "v.B-V4": "yaxshi bo‘lmoq",
+   "v.B-V5": "yasamoq",
+   "v.B-V6": "o‘ynamoq, dam olmoq",
+   "v.B-V7": "eshitmoq",
+   "v.B-V8": "sovuq bo‘lmoq",
+   "v.B-V9": "ta’til",
+   "v.B-V10": "kelmoq (o‘tgan zamon)",
+   "s.B-S1": "Xafa bo‘laman. + Do‘stim bilan uchrashaman.",
+   "q.B-S1": "Xafa bo‘lganingizda nima qilasiz?",
+   "s.B-S2": "Vaqtim bor. + Film ko‘raman.",
+   "q.B-S2": "Vaqtingiz bo‘lganda nima qilasiz?",
+   "s.B-S3": "Havo sovuq. + Iliq choy ichaman.",
+   "q.B-S3": "Havo sovuq bo‘lganda nima yeysiz yoki ichasiz?",
+   "s.B-S4": "Musiqa tinglayman. + Kayfiyatim yaxshi.",
+   "q.B-S4": "Musiqa tinglaganda o‘zingizni qanday his qilasiz? Nima qilasiz?",
+   "s.B-S5": "Kecha do‘stim bilan uchrashdim. + Juda xursand bo‘ldim.",
+   "q.B-S5": "Ko‘p vaqtdan keyin do‘stingiz bilan uchrashganda nima qildingiz?",
+   "s.B-S6": "Ta’til. + Ona yurtimga boraman.",
+   "q.B-S6": "Ta’tilda nima qilmoqchisiz?",
+   "s.B-S7": "Koreyslarning kayfiyati yaxshi. + Ular yelka raqsiga tushadi.",
+   "q.B-S7": "Kayfiyatingiz yaxshi bo‘lganda nima qilasiz?",
+   "c.B-S7": "Heung va Sinmyeong: koreyslar xursand bo‘lganda yelkalarini silkitib „yelka raqsi“ (어깨춤) ga tushadi. Bu energiya qiyin paytlarni birga qo‘shiq aytib, raqs tushib yengishga yordam beradi.",
+   "s.B-S8": "Muammo chiqadi. + Iltimos, darhol bog‘laning.",
+   "q.B-S8": "Hamkasbingizdan muloyim so‘rang: muammo chiqqanda nima qilish kerak?",
+   "c.B-S8": "Biznes maslahat: rasmiy e’lonlarda -(으)ㄹ 때 o‘rniga rasmiyroq yoziladi: „문제가 발생할 경우“ (muammo yuzaga kelsa), „완료되는 시점에“ (tugagan paytda).",
+   "q_rule": "Nega “춥을 때” emas, “추울 때”? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "추울 때 yoki 춥을 때?",
+   "s3_ins": "때 qismi qoladi – o‘sha vaziyatda nima qilishingiz yoki his qilishingizni yozing."
+  },
+  "ru": {
+   "r.v": "Без конечной согласной: -ㄹ 때 (가다 → 갈 때, 만나다 → 만날 때, 슬프다 → 슬플 때).",
+   "r.c": "С конечной согласной: -을 때 (먹다 → 먹을 때, 좋다 → 좋을 때, 있다 → 있을 때).",
+   "r.r": "Основа на ㄹ: не меняется, затем 때 – только одна ㄹ (만들다 → 만들 때, 놀다 → 놀 때).",
+   "r.b": "ㅂ → 우, затем -ㄹ 때 (춥다 → 추울 때, 덥다 → 더울 때).",
+   "r.d": "ㄷ → ㄹ, затем -을 때 (듣다 → 들을 때, 걷다 → 걸을 때).",
+   "r.noun": "Существительные: сразу 때 (방학 → 방학 때, 점심시간 → 점심시간 때).",
+   "r.past": "Прошедшее: -았/었을 때 (오다 → 왔을 때, 만나다 → 만났을 때).",
+   "ce.0": "«-겠을 때» не используется. И для будущего говорят -(으)ㄹ 때 (내일 갈 때).",
+   "ce.1": "-아/어서 выражает причину или последовательность. Для времени или ситуации («когда») нужно -(으)ㄹ 때.",
+   "ce.2": "Перед 때 ставится -(으)ㄹ, а не -는 или -(으)ㄴ (좋다 → 좋을 때, 슬프다 → 슬플 때).",
+   "v.B-V1": "встречаться",
+   "v.B-V2": "грустить",
+   "v.B-V3": "есть",
+   "v.B-V4": "быть хорошим",
+   "v.B-V5": "делать",
+   "v.B-V6": "играть, гулять",
+   "v.B-V7": "слушать",
+   "v.B-V8": "быть холодным",
+   "v.B-V9": "каникулы",
+   "v.B-V10": "прийти (прош. вр.)",
+   "s.B-S1": "Мне грустно. + Я встречаюсь с другом.",
+   "q.B-S1": "Что ты делаешь, когда тебе грустно?",
+   "s.B-S2": "У меня есть время. + Я смотрю фильм.",
+   "q.B-S2": "Что ты делаешь, когда у тебя есть время?",
+   "s.B-S3": "На улице холодно. + Я пью горячий чай.",
+   "q.B-S3": "Что ты ешь или пьёшь, когда холодно?",
+   "s.B-S4": "Я слушаю музыку. + У меня хорошее настроение.",
+   "q.B-S4": "Как ты себя чувствуешь, когда слушаешь музыку? Что ты делаешь?",
+   "s.B-S5": "Вчера я встретил(а) друга. + Я очень обрадовался(-ась).",
+   "q.B-S5": "Что ты делал(а), когда встретил(а) друга после долгого перерыва?",
+   "s.B-S6": "Каникулы. + Я еду на родину.",
+   "q.B-S6": "Что ты хочешь делать на каникулах?",
+   "s.B-S7": "У корейцев хорошее настроение. + Они танцуют плечами.",
+   "q.B-S7": "Что ты делаешь, когда у тебя хорошее настроение?",
+   "c.B-S7": "Хын и Синмён: когда корейцам весело, они двигают плечами – «танец плечами» (어깨춤). Эта энергия помогает вместе с песнями и танцами пережить трудные времена.",
+   "s.B-S8": "Возникает проблема. + Пожалуйста, сразу свяжитесь со мной.",
+   "q.B-S8": "Вежливо попроси коллегу: что делать, когда возникает проблема?",
+   "c.B-S8": "Деловой совет: в официальных объявлениях вместо -(으)ㄹ 때 пишут формальнее: «문제가 발생할 경우» (в случае проблемы), «완료되는 시점에» (в момент завершения).",
+   "q_rule": "Почему «추울 때», а не «춥을 때»? Объясни по-русски.",
+   "q_rule_label": "추울 때 или 춥을 때?",
+   "s3_ins": "Часть с 때 остаётся – напиши, что ты делаешь или чувствуешь в этой ситуации."
+  },
+  "vi": {
+   "r.v": "Không có patchim: -ㄹ 때 (가다 → 갈 때, 만나다 → 만날 때, 슬프다 → 슬플 때).",
+   "r.c": "Có patchim: -을 때 (먹다 → 먹을 때, 좋다 → 좋을 때, 있다 → 있을 때).",
+   "r.r": "Gốc kết thúc bằng ㄹ: giữ nguyên rồi thêm 때 – chỉ một ㄹ (만들다 → 만들 때, 놀다 → 놀 때).",
+   "r.b": "ㅂ đổi thành 우 rồi thêm -ㄹ 때 (춥다 → 추울 때, 덥다 → 더울 때).",
+   "r.d": "ㄷ đổi thành ㄹ rồi thêm -을 때 (듣다 → 들을 때, 걷다 → 걸을 때).",
+   "r.noun": "Danh từ: thêm 때 trực tiếp (방학 → 방학 때, 점심시간 → 점심시간 때).",
+   "r.past": "Quá khứ: -았/었을 때 (오다 → 왔을 때, 만나다 → 만났을 때).",
+   "ce.0": "Không dùng “-겠을 때”. Việc tương lai cũng dùng -(으)ㄹ 때 (내일 갈 때).",
+   "ce.1": "-아/어서 chỉ lý do hoặc trình tự. Để nói thời điểm, tình huống (“khi”), dùng -(으)ㄹ 때.",
+   "ce.2": "Trước 때 dùng -(으)ㄹ, không dùng -는 hay -(으)ㄴ (좋다 → 좋을 때, 슬프다 → 슬플 때).",
+   "v.B-V1": "gặp",
+   "v.B-V2": "buồn",
+   "v.B-V3": "ăn",
+   "v.B-V4": "tốt",
+   "v.B-V5": "làm",
+   "v.B-V6": "chơi",
+   "v.B-V7": "nghe",
+   "v.B-V8": "lạnh",
+   "v.B-V9": "kỳ nghỉ",
+   "v.B-V10": "đến (quá khứ)",
+   "s.B-S1": "Tôi buồn. + Tôi gặp bạn.",
+   "q.B-S1": "Khi buồn bạn làm gì?",
+   "s.B-S2": "Tôi có thời gian. + Tôi xem phim.",
+   "q.B-S2": "Khi có thời gian bạn làm gì?",
+   "s.B-S3": "Trời lạnh. + Tôi uống trà nóng.",
+   "q.B-S3": "Khi trời lạnh bạn ăn hoặc uống gì?",
+   "s.B-S4": "Tôi nghe nhạc. + Tâm trạng tôi vui.",
+   "q.B-S4": "Khi nghe nhạc bạn cảm thấy thế nào? Bạn làm gì?",
+   "s.B-S5": "Hôm qua tôi gặp bạn. + Tôi rất vui.",
+   "q.B-S5": "Khi gặp lại bạn sau một thời gian dài, bạn đã làm gì?",
+   "s.B-S6": "Đang kỳ nghỉ. + Tôi về quê.",
+   "q.B-S6": "Kỳ nghỉ bạn muốn làm gì?",
+   "s.B-S7": "Người Hàn đang vui. + Họ nhảy điệu múa vai.",
+   "q.B-S7": "Khi tâm trạng vui bạn làm gì?",
+   "c.B-S7": "Heung và Sinmyeong: khi vui, người Hàn nhún vai nhảy “điệu múa vai” (어깨춤). Năng lượng này giúp mọi người cùng hát, cùng nhảy để vượt qua khó khăn.",
+   "s.B-S8": "Có vấn đề. + Vui lòng liên lạc ngay.",
+   "q.B-S8": "Hãy nhờ đồng nghiệp một cách lịch sự: khi có vấn đề thì nên làm gì?",
+   "c.B-S8": "Mẹo công sở: trong thông báo chính thức, thay vì -(으)ㄹ 때 người ta viết trang trọng hơn: “문제가 발생할 경우” (trường hợp có vấn đề), “완료되는 시점에” (vào thời điểm hoàn thành).",
+   "q_rule": "Tại sao là “추울 때” mà không phải “춥을 때”? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "추울 때 hay 춥을 때?",
+   "s3_ins": "Giữ nguyên phần 때 – viết điều bạn làm hoặc cảm thấy trong tình huống đó."
+  },
+  "zh": {
+   "r.v": "没有收音：加 -ㄹ 때（가다 → 갈 때，만나다 → 만날 때，슬프다 → 슬플 때）。",
+   "r.c": "有收音：加 -을 때（먹다 → 먹을 때，좋다 → 좋을 때，있다 → 있을 때）。",
+   "r.r": "以 ㄹ 收音：不变，直接加 때，只写一个 ㄹ（만들다 → 만들 때，놀다 → 놀 때）。",
+   "r.b": "ㅂ 变成 우，再加 -ㄹ 때（춥다 → 추울 때，덥다 → 더울 때）。",
+   "r.d": "ㄷ 变成 ㄹ，再加 -을 때（듣다 → 들을 때，걷다 → 걸을 때）。",
+   "r.noun": "名词：直接加 때（방학 → 방학 때，점심시간 → 점심시간 때）。",
+   "r.past": "过去：-았/었을 때（오다 → 왔을 때，만나다 → 만났을 때）。",
+   "ce.0": "不说“-겠을 때”。将来的事也用 -(으)ㄹ 때（내일 갈 때）。",
+   "ce.1": "-아/어서 表示原因或顺序。表示时间或情况（“……的时候”）要用 -(으)ㄹ 때。",
+   "ce.2": "때 前面用 -(으)ㄹ，不用 -는 或 -(으)ㄴ（좋다 → 좋을 때，슬프다 → 슬플 때）。",
+   "v.B-V1": "见面",
+   "v.B-V2": "难过",
+   "v.B-V3": "吃",
+   "v.B-V4": "好",
+   "v.B-V5": "做",
+   "v.B-V6": "玩",
+   "v.B-V7": "听",
+   "v.B-V8": "冷",
+   "v.B-V9": "假期",
+   "v.B-V10": "来（过去时）",
+   "s.B-S1": "我难过。+ 我见朋友。",
+   "q.B-S1": "难过的时候你做什么？",
+   "s.B-S2": "我有时间。+ 我看电影。",
+   "q.B-S2": "有时间的时候你做什么？",
+   "s.B-S3": "天气冷。+ 我喝热茶。",
+   "q.B-S3": "天气冷的时候你吃什么、喝什么？",
+   "s.B-S4": "我听音乐。+ 我心情很好。",
+   "q.B-S4": "听音乐的时候你心情怎么样？做什么？",
+   "s.B-S5": "昨天我见了朋友。+ 我真的很高兴。",
+   "q.B-S5": "好久不见朋友，见面的时候你们做了什么？",
+   "s.B-S6": "放假了。+ 我回老家。",
+   "q.B-S6": "放假的时候你想做什么？",
+   "s.B-S7": "韩国人心情好。+ 他们跳肩膀舞。",
+   "q.B-S7": "心情好的时候你做什么？",
+   "c.B-S7": "兴与神明：韩国人开心的时候会耸动肩膀，跳“肩膀舞”（어깨춤）。这种能量帮助大家一起唱歌跳舞，渡过困难时期。",
+   "s.B-S8": "出现问题。+ 请马上联系我。",
+   "q.B-S8": "礼貌地拜托同事：出现问题的时候应该怎么做？",
+   "c.B-S8": "职场小贴士：正式通知里不用 -(으)ㄹ 때，而用更正式的说法：“문제가 발생할 경우”（如果发生问题）、“완료되는 시점에”（在完成的时候）。",
+   "q_rule": "为什么是“추울 때”而不是“춥을 때”？请用中文解释。",
+   "q_rule_label": "추울 때 还是 춥을 때？",
+   "s3_ins": "保留“때”部分，写出你在那个时候做什么或有什么感受。"
+  },
+  "ky": {
+   "r.v": "Үнсүз менен бүтпөсө: -ㄹ 때 (가다 → 갈 때, 만나다 → 만날 때, 슬프다 → 슬플 때).",
+   "r.c": "Үнсүз менен бүтсө: -을 때 (먹다 → 먹을 때, 좋다 → 좋을 때, 있다 → 있을 때).",
+   "r.r": "ㄹ менен бүтсө: өзгөрбөйт, анан 때 – бир гана ㄹ (만들다 → 만들 때, 놀다 → 놀 때).",
+   "r.b": "ㅂ 우га айланат, анан -ㄹ 때 (춥다 → 추울 때, 덥다 → 더울 때).",
+   "r.d": "ㄷ ㄹге айланат, анан -을 때 (듣다 → 들을 때, 걷다 → 걸을 때).",
+   "r.noun": "Зат атоочко түз эле 때 (방학 → 방학 때, 점심시간 → 점심시간 때).",
+   "r.past": "Өткөн чак: -았/었을 때 (오다 → 왔을 때, 만나다 → 만났을 때).",
+   "ce.0": "«-겠을 때» колдонулбайт. Келер чак үчүн да -(으)ㄹ 때 (내일 갈 때).",
+   "ce.1": "-아/어서 себепти же ырааттуулукту билдирет. Убакыт же кырдаал («…гондо») үчүн -(으)ㄹ 때 керек.",
+   "ce.2": "때 дан мурун -는 же -(으)ㄴ эмес, -(으)ㄹ болот (좋다 → 좋을 때, 슬프다 → 슬플 때).",
+   "v.B-V1": "жолугушуу",
+   "v.B-V2": "кайгыруу",
+   "v.B-V3": "жеш",
+   "v.B-V4": "жакшы болуу",
+   "v.B-V5": "жасоо",
+   "v.B-V6": "ойноо",
+   "v.B-V7": "угуу",
+   "v.B-V8": "суук болуу",
+   "v.B-V9": "каникул",
+   "v.B-V10": "келүү (өткөн чак)",
+   "s.B-S1": "Мен кайгырам. + Дос менен жолугам.",
+   "q.B-S1": "Кайгырганда эмне кыласыз?",
+   "s.B-S2": "Убактым бар. + Кино көрөм.",
+   "q.B-S2": "Убактыңыз болгондо эмне кыласыз?",
+   "s.B-S3": "Аба ырайы суук. + Жылуу чай ичем.",
+   "q.B-S3": "Аба суук болгондо эмне жейсиз же ичесиз?",
+   "s.B-S4": "Музыка угам. + Көңүлүм жакшы.",
+   "q.B-S4": "Музыка укканда өзүңүздү кандай сезесиз? Эмне кыласыз?",
+   "s.B-S5": "Кечээ дос менен жолуктум. + Абдан кубандым.",
+   "q.B-S5": "Көптөн бери көрбөгөн досуңуз менен жолукканда эмне кылдыңыз?",
+   "s.B-S6": "Каникул. + Мекениме барам.",
+   "q.B-S6": "Каникулда эмне кылгыңыз келет?",
+   "s.B-S7": "Корейлердин көңүлү жакшы. + Алар ийин бийин бийлешет.",
+   "q.B-S7": "Көңүлүңүз жакшы болгондо эмне кыласыз?",
+   "c.B-S7": "Хын жана Синмён: корейлер кубанганда ийиндерин кыймылдатып «ийин бийин» (어깨춤) бийлешет. Бул энергия оор күндөрдү бирге ырдап, бийлеп жеңүүгө жардам берет.",
+   "s.B-S8": "Көйгөй чыгат. + Сураныч, дароо байланышыңыз.",
+   "q.B-S8": "Кесиптешиңизден сылык сураңыз: көйгөй чыкканда эмне кылуу керек?",
+   "c.B-S8": "Бизнес кеңеш: расмий билдирүүлөрдө -(으)ㄹ 때 ордуна расмийирээк жазылат: «문제가 발생할 경우» (көйгөй чыкса), «완료되는 시점에» (бүткөн учурда).",
+   "q_rule": "Эмне үчүн “춥을 때” эмес, “추울 때”? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "추울 때 же 춥을 때?",
+   "s3_ins": "때 бөлүгү калат – ошол кырдаалда эмне кыларыңызды же сезериңизди жазыңыз."
+  }
+ }
+}
