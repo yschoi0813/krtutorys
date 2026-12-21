@@ -29,6 +29,26 @@
 .sec+.de{display:block;margin:0 0 12px}
 .lvl{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#3a6ea5;border-radius:10px;padding:1px 10px}.lvl.l2{background:#7a4fb0}
 .sub3{font-size:18px;font-weight:800;color:var(--navy);margin:6px 0 10px}
+
+.jump{position:sticky;top:0;z-index:5;display:flex;gap:8px;overflow-x:auto;padding:10px 2px;margin:0 0 10px;background:var(--bg,#faf7f2);scrollbar-width:none}
+.jump::-webkit-scrollbar{display:none}
+.jump a{flex:0 0 auto;text-decoration:none;font-weight:700;font-size:14px;color:var(--navy);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:7px 14px}
+.jump a:hover{border-color:var(--coral)}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 12px;margin-bottom:18px;scrollbar-width:thin}
+.strip .dcard{flex:0 0 min(78vw,300px);scroll-snap-align:start}
+.hint{font-size:13px;color:var(--mute);margin:-6px 0 8px}
+.gsearch{width:100%;box-sizing:border-box;height:44px;border:1px solid var(--line);border-radius:22px;padding:0 16px;font-size:16px;font-family:inherit;margin:0 0 12px;background:var(--card)}
+.glist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:8px}
+.grow{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.grow:hover{border-color:var(--coral)}
+.grow .main{flex:1;min-width:0;text-decoration:none;color:var(--ink)}
+.grow .g{font-size:19px;font-weight:800;color:var(--navy);letter-spacing:-.02em;line-height:1.25}
+.grow .d{font-size:13px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.grow .d .de{font-size:12px}
+.grow .lv2{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:var(--coral);border-radius:9px;padding:0 8px;margin-left:6px;vertical-align:2px}
+.grow .bl{flex:0 0 auto;text-decoration:none;font-size:18px;padding:4px}
+.grow .ar{flex:0 0 auto;text-decoration:none;color:#fff;background:#1f3442;border-radius:50%;width:34px;height:34px;line-height:34px;text-align:center;font-weight:800}
+.gempty{color:var(--mute);padding:8px 4px}
 </style>
 <script>/* Vercel Web Analytics */if(/vercel\.app$/.test(location.hostname)){window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};var s=document.createElement("script");s.defer=true;s.src="/_vercel/insights/script.js";document.head.appendChild(s)}</script>
 </head>
@@ -40,11 +60,13 @@
 <label class="langsel">🌐 <select id="lang" aria-label="Language · 언어"></select></label>
 </div></header>
 <main>
+<nav class="jump"><a href="#s-drama">🎬 명대사</a><a href="#s-song">🎵 노래 제목</a><a href="#s-gram">✏️ 문법 연습</a><a href="#ml-sub">📩 뉴스레터</a></nav>
 <h2 class="sec">🎬 K-컬처로 배우는 한국어</h2><span class="de" id="dsec"></span>
 <div id="dlist"></div>
-<h2 class="sec">✏️ 문법 연습</h2>
+<h2 class="sec" id="s-gram">✏️ 문법 연습</h2>
 <p id="intro" class="tip" style="margin:0 0 14px"></p>
-<div class="grid" id="list"></div>
+<input class="gsearch" id="gq" type="search" placeholder="🔍 문법 찾기 · Suchen (z. B. 때, wenn, -기)">
+<div class="glist" id="list"></div>
 <div id="ml-sub"></div>
 <p class="soon">다른 문법도 곧 추가돼요. · <span id="soon"></span></p>
 </main>
@@ -73,14 +95,21 @@ Promise.all([fetch('app/ui.json').then(r=>r.json()),fetch('app/grammars.json').t
       <div class="q">“${esc(d.quote)}”</div><span class="lv">${esc(d.grammar)}</span> <span class="lvl ${d.level===2?'l2':''}">${d.level===2?'중급 · '+esc(LV[1]):'초급 · '+esc(LV[0])}</span><br>
       <span class="go">${d.kind==='song'?'노래 제목으로 연습하기 · '+esc(T('song_btn')):'명대사로 연습하기 · '+esc(T('scene_btn'))} →</span></a>`;
     const dramas=DR.filter(d=>d.kind!=='song'), songs=DR.filter(d=>d.kind==='song');
-    document.getElementById('dlist').innerHTML=`<h3 class="sub3">🎬 K-드라마 명대사 · ${esc(GR[0])}</h3><div class="dgrid">${dramas.map(card).join('')}</div><h3 class="sub3">🎵 K-pop 노래 제목 · ${esc(GR[1])}</h3><div class="dgrid">${songs.map(card).join('')}</div>`;
-    document.getElementById('list').innerHTML=GS.map(g=>`<div class="gwrap"><a class="gcard" href="${esc(g.slug)}/#${LANG}">
-      <div class="g">${esc(g.grammar)}</div><div class="lv">${esc(g.level)}</div>
-      <div>${esc(g.desc.ko||'')}</div><div class="de">${esc(g.desc[LANG]||g.desc.de||'')}</div>
-      <span class="go">${esc(T('hub_start'))} →</span></a>${g.blog&&/^https:\/\//.test(g.blog)?`<a class="blog" href="${esc(g.blog)}" target="_blank" rel="noopener">📖 블로그 글 읽기 · ${esc(T('hub_blog'))}</a>`:''}</div>`).join('');
+    const SW={de:'← wischen →',en:'← swipe →',uz:'← suring →',ru:'← листайте →',vi:'← vuốt →',zh:'← 左右滑动 →',ky:'← сүрүңүз →'}[LANG]||'← swipe →';
+    document.getElementById('dlist').innerHTML=`<h3 class="sub3" id="s-drama">🎬 K-드라마 명대사 · ${esc(GR[0])} <span class="hint">(${dramas.length})</span></h3><p class="hint">옆으로 넘겨 보세요 · ${esc(SW)}</p><div class="strip">${dramas.map(card).join('')}</div><h3 class="sub3" id="s-song">🎵 K-pop 노래 제목 · ${esc(GR[1])} <span class="hint">(${songs.length})</span></h3><p class="hint">옆으로 넘겨 보세요 · ${esc(SW)}</p><div class="strip">${songs.map(card).join('')}</div>`;
+    drawList();
+  }
+  function drawList(){
+    const q=(document.getElementById('gq').value||'').trim().toLowerCase();
+    const hit=g=>!q||[g.grammar,g.desc.ko,g.desc[LANG],g.desc.de,g.desc.en].some(x=>String(x||'').toLowerCase().includes(q));
+    const L=GS.filter(hit);
+    document.getElementById('list').innerHTML=L.length?L.map(g=>`<div class="grow"><a class="main" href="${esc(g.slug)}/#${LANG}">
+      <div class="g">${esc(g.grammar)}<span class="lv2">${esc(String(g.level).split(' · ')[0].trim())}</span></div>
+      <div class="d">${esc(g.desc.ko||'')} · <span class="de">${esc(g.desc[LANG]||g.desc.de||'')}</span></div></a>${g.blog&&/^https:\/\//.test(g.blog)?`<a class="bl" href="${esc(g.blog)}" target="_blank" rel="noopener" title="블로그 글 읽기 · ${esc(T('hub_blog'))}" aria-label="블로그 글 읽기">📖</a>`:''}<a class="ar" href="${esc(g.slug)}/#${LANG}" aria-label="${esc(T('hub_start'))}">→</a></div>`).join(''):'<div class="gempty">찾는 문법이 없어요 · —</div>';
   }
   sel.addEventListener('change',e=>{LANG=e.target.value;try{localStorage.setItem('ys-lang',LANG)}catch(err){};if(location.hash.slice(1)!==LANG)location.hash=LANG;draw()});
   window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(LANGS.includes(h)){LANG=h;draw()}});
+  document.getElementById('gq').addEventListener('input',drawList);
   draw();
   if(window.YSsub)YSsub.mount(document.getElementById('ml-sub'));
 }).catch(()=>{document.getElementById('list').textContent='목록을 불러오지 못했어요. 새로고침해 주세요.'});
