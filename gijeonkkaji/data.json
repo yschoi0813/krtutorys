@@ -1,0 +1,1572 @@
+{
+ "meta": {
+  "title": "-기 전까지 워크북 · 초급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "초급 · TOPIK 2급",
+   "cefr": "A2"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-21",
+  "links": {
+   "grammar_post": "https://blog.naver.com/kr-tutor-ys/224515602160",
+   "culture_post": "https://blog.naver.com/kr-tutor-ys/224515611192"
+  },
+  "slug": "gijeonkkaji",
+  "grammar": "-기 전까지",
+  "title_ko": "-기 전까지 연습",
+  "level_ko": "초급 · TOPIK 2급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "초급, TOPIK 2급, A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-gijeonkkaji-basis-v1",
+  "workbook_pdf": true,
+  "quick": [
+   {
+    "label": "-기 전에 vs -기 전까지?",
+    "q": "-기 전에와 -기 전까지는 어떻게 달라요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: -기 전까지",
+  "part_ko": "앞부분",
+  "s3_title_ko": "-기 전까지 + 나의 이야기",
+  "s3_rule_ko": "(-기 전까지: 앞은 기준 시점, 뒤에는 그 시점까지 계속되는 상태나 행동, 또는 그 시점 전까지 할 일이 와야 자연스러움. 과거 시점이면 뒤도 과거형이 자연스러움)",
+  "s3_bad_example": "한국에 오기 전까지 지금 한국어를 잘해요",
+  "selfcheck_form_ko": "동사 + -기 전까지 / 명사 + 전까지를 쓸 수 있다",
+  "culture_label": "한국문화 읽기 #13 · 오일장과 보부상"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "어떤 일이 일어나기 바로 앞의 시간까지 상태나 행동이 계속됨을 말해요.",
+   "de": "„bis (bevor) …“ – ein Zustand oder eine Handlung dauert bis kurz vor einem Zeitpunkt an."
+  },
+  "rules": {
+   "v": {
+    "label": "동사 + -기 전까지",
+    "ko": "받침과 상관없이 동사 어간에 -기 전까지를 붙여요. 불규칙도 그대로예요. (가다 → 가기 전까지, 듣다 → 듣기 전까지)",
+    "de": "Verbstamm + -기 전까지, egal ob Schlusskonsonant – auch unregelmäßige Verben bleiben gleich (가다 → 가기 전까지, 듣다 → 듣기 전까지)."
+   },
+   "n": {
+    "label": "명사 + 전까지",
+    "ko": "명사 뒤에는 -기 없이 바로 전까지를 붙여요. (수업 → 수업 전까지, 회의 → 회의 전까지)",
+    "de": "Nomen: ohne -기, direkt 전까지 (수업 → 수업 전까지, 회의 → 회의 전까지)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "(업|의|험|학|말)기 ?전",
+   "ko": "명사 뒤에는 ‘-기’를 쓰지 않아요. (수업 전까지 O, 수업기 전까지 X)",
+   "de": "Nach einem Nomen steht kein -기 (수업 전까지 ✓, 수업기 전까지 ✗)."
+  },
+  {
+   "pattern": "(았|었|했|왔|됐|났|셨|봤)기",
+   "ko": "‘-기 전까지’ 앞에는 과거형을 쓰지 않아요. (왔기 전까지 ✗ → 오기 전까지 ✓)",
+   "de": "Vor -기 전까지 steht keine Vergangenheitsform (왔기 전까지 ✗ → 오기 전까지 ✓)."
+  },
+  {
+   "pattern": "^전에$",
+   "ko": "‘-기 전에’는 그 전에 한 번 하는 일이에요. 그때까지 계속되면 ‘-기 전까지’를 써요.",
+   "de": "-기 전에 = etwas einmal vorher tun. Dauert es bis dahin an, sagt man -기 전까지."
+  },
+  {
+   "pattern": "^(들|사|돼|해|도착해|시작해)기",
+   "ko": "‘-기’ 앞에서는 어간이 바뀌지 않아요. (듣다 → 듣기, 살다 → 살기, 시작하다 → 시작하기)",
+   "de": "Vor -기 bleibt der Stamm unverändert (듣다 → 듣기, 살다 → 살기, 시작하다 → 시작하기)."
+  },
+  {
+   "pattern": "(는|은) 전까지",
+   "ko": "‘전까지’ 앞에는 ‘-는/-은’이 아니라 ‘-기’를 써요. (오기 전까지)",
+   "de": "Vor 전까지 steht -기, nicht -는/-은 (오기 전까지)."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "가다",
+   "de": "gehen",
+   "answer": "가기 전까지",
+   "accepted": [
+    "가기 전까지"
+   ],
+   "rule": "v",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "오다",
+   "de": "kommen",
+   "answer": "오기 전까지",
+   "rule": "v",
+   "accepted": [
+    "오기 전까지",
+    "오기 전까지는"
+   ],
+   "common_errors": [
+    {
+     "input": "왔기 전까지",
+     "rule": "v"
+    },
+    {
+     "input": "오는 전까지",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "먹다",
+   "de": "essen",
+   "answer": "먹기 전까지",
+   "rule": "v",
+   "accepted": [
+    "먹기 전까지",
+    "먹기 전까지는"
+   ],
+   "common_errors": [
+    {
+     "input": "먹은 전까지",
+     "rule": "v"
+    },
+    {
+     "input": "먹었기 전까지",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "듣다",
+   "de": "hören",
+   "answer": "듣기 전까지",
+   "rule": "v",
+   "accepted": [
+    "듣기 전까지",
+    "듣기 전까지는"
+   ],
+   "common_errors": [
+    {
+     "input": "들기 전까지",
+     "rule": "v"
+    },
+    {
+     "input": "들었기 전까지",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "살다",
+   "de": "leben, wohnen",
+   "answer": "살기 전까지",
+   "rule": "v",
+   "accepted": [
+    "살기 전까지",
+    "살기 전까지는"
+   ],
+   "common_errors": [
+    {
+     "input": "사기 전까지",
+     "rule": "v"
+    },
+    {
+     "input": "살았기 전까지",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "끝나다",
+   "de": "zu Ende gehen",
+   "answer": "끝나기 전까지",
+   "rule": "v",
+   "accepted": [
+    "끝나기 전까지",
+    "끝나기 전까지는"
+   ],
+   "common_errors": [
+    {
+     "input": "끝났기 전까지",
+     "rule": "v"
+    },
+    {
+     "input": "끝나는 전까지",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "도착하다",
+   "de": "ankommen",
+   "answer": "도착하기 전까지",
+   "rule": "v",
+   "accepted": [
+    "도착하기 전까지",
+    "도착하기 전까지는"
+   ],
+   "common_errors": [
+    {
+     "input": "도착해기 전까지",
+     "rule": "v"
+    },
+    {
+     "input": "도착했기 전까지",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "되다",
+   "de": "werden",
+   "answer": "되기 전까지",
+   "rule": "v",
+   "accepted": [
+    "되기 전까지",
+    "되기 전까지는"
+   ],
+   "common_errors": [
+    {
+     "input": "됐기 전까지",
+     "rule": "v"
+    },
+    {
+     "input": "돼기 전까지",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "시작하다",
+   "de": "anfangen",
+   "answer": "시작하기 전까지",
+   "rule": "v",
+   "accepted": [
+    "시작하기 전까지",
+    "시작하기 전까지는"
+   ],
+   "common_errors": [
+    {
+     "input": "시작해기 전까지",
+     "rule": "v"
+    },
+    {
+     "input": "시작했기 전까지",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "수업 (명사)",
+   "de": "Unterricht (Nomen)",
+   "answer": "수업 전까지",
+   "rule": "n",
+   "accepted": [
+    "수업 전까지",
+    "수업 전까지는",
+    "수업하기 전까지"
+   ],
+   "common_errors": [
+    {
+     "input": "수업기 전까지",
+     "rule": "n"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "회의 (명사)",
+   "de": "Meeting (Nomen)",
+   "answer": "회의 전까지",
+   "rule": "n",
+   "accepted": [
+    "회의 전까지",
+    "회의 전까지는",
+    "회의하기 전까지"
+   ],
+   "common_errors": [
+    {
+     "input": "회의기 전까지",
+     "rule": "n"
+    },
+    {
+     "input": "회의를 전까지",
+     "rule": "n"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "B-S1",
+   "source": [
+    "한국에 왔어요.",
+    "그때까지 한국어를 몰랐어요."
+   ],
+   "de": "Ich bin nach Korea gekommen. + Bis dahin konnte ich kein Koreanisch.",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기 전까지 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "한국에 오기 전까지 한국어를 몰랐어요.",
+    "accepted": [
+     "한국에 오기 전까지 한국어를 몰랐어요."
+    ],
+    "target_form": "오기 전까지",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "한국에",
+      "오기",
+      "전까지",
+      "한국어를",
+      "몰랐어요."
+     ],
+     "distractors": [
+      "왔기",
+      "전에"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "오기 전까지"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "작년에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "전혀"
+     }
+    ],
+    "answer": "작년에 한국에 오기 전까지 한국어를 전혀 몰랐어요.",
+    "accepted": [
+     "작년에 한국에 오기 전까지 한국어를 전혀 몰랐어요.",
+     "저는 작년에 한국에 오기 전까지 한국어를 전혀 몰랐어요.",
+     "작년에 한국에 오기 전까지 전혀 한국어를 몰랐어요.",
+     "저는 작년에 한국에 오기 전까지 전혀 한국어를 몰랐어요."
+    ],
+    "check": {
+     "must_contain": [
+      "작년에",
+      "전혀",
+      "오기 전까지"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그때까지 계속된 일이나 그 전에 하고 싶은 일을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was bis dahin andauerte oder was du vorher noch tun möchtest."
+    },
+    "question": {
+     "ko": "한국에 오기 전까지 (또는 한국어를 배우기 전까지) 무엇을 몰랐어요? 지금은 어때요?",
+     "de": "Was wusstest du nicht, bevor du nach Korea kamst (oder Koreanisch gelernt hast)? Und jetzt?"
+    },
+    "frame": "한국에 오기 전까지 ______.",
+    "open_answer": true,
+    "samples": [
+     "한국에 오기 전까지 한글을 전혀 읽을 수 없었지만 지금은 잘 읽어요.",
+     "한국에 오기 전까지 김치를 한 번도 먹어 보지 않았어요."
+    ],
+    "check": {
+     "must_start_with": "한국에 오기 전까지",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "20살이 되었어요.",
+    "그때까지 고향에서 부모님과 살았어요."
+   ],
+   "de": "Ich wurde 20. + Bis dahin habe ich in meiner Heimat bei meinen Eltern gelebt.",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기 전까지 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "20살이 되기 전까지 고향에서 부모님과 살았어요.",
+    "accepted": [
+     "20살이 되기 전까지 고향에서 부모님과 살았어요."
+    ],
+    "target_form": "되기 전까지",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "20살이",
+      "되기",
+      "전까지",
+      "고향에서",
+      "부모님과",
+      "살았어요."
+     ],
+     "distractors": [
+      "됐기",
+      "전에"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "되기 전까지"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "쭉"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "행복하게"
+     }
+    ],
+    "answer": "20살이 되기 전까지 고향에서 부모님과 쭉 행복하게 살았어요.",
+    "accepted": [
+     "20살이 되기 전까지 고향에서 부모님과 쭉 행복하게 살았어요.",
+     "저는 20살이 되기 전까지 고향에서 부모님과 쭉 행복하게 살았어요.",
+     "20살이 되기 전까지 고향에서 부모님과 행복하게 쭉 살았어요.",
+     "저는 20살이 되기 전까지 고향에서 부모님과 행복하게 쭉 살았어요.",
+     "20살이 되기 전까지 쭉 고향에서 부모님과 행복하게 살았어요.",
+     "저는 20살이 되기 전까지 쭉 고향에서 부모님과 행복하게 살았어요."
+    ],
+    "check": {
+     "must_contain": [
+      "쭉",
+      "행복하게",
+      "되기 전까지"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그때까지 계속된 일이나 그 전에 하고 싶은 일을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was bis dahin andauerte oder was du vorher noch tun möchtest."
+    },
+    "question": {
+     "ko": "대학생이 되기 전까지 어디에서 누구와 살았어요?",
+     "de": "Wo und mit wem hast du gelebt, bis du Student wurdest?"
+    },
+    "frame": "대학생이 되기 전까지 ______.",
+    "open_answer": true,
+    "samples": [
+     "대학생이 되기 전까지 고향에서 가족과 함께 살았어요.",
+     "대학생이 되기 전까지 작은 마을에서 할머니와 살았어요."
+    ],
+    "check": {
+     "must_start_with": "대학생이 되기 전까지",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "지하철이 도착해요.",
+    "그때까지 의자에 앉아서 기다려요."
+   ],
+   "de": "Die U-Bahn kommt an. + Bis dahin warte ich auf einem Stuhl.",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기 전까지 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "지하철이 도착하기 전까지 의자에 앉아서 기다려요.",
+    "accepted": [
+     "지하철이 도착하기 전까지 의자에 앉아서 기다려요."
+    ],
+    "target_form": "도착하기 전까지",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "지하철이",
+      "도착하기",
+      "전까지",
+      "의자에",
+      "앉아서",
+      "기다려요."
+     ],
+     "distractors": [
+      "도착해기",
+      "전에"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "도착하기 전까지"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "역에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "편하게"
+     }
+    ],
+    "answer": "역에서 지하철이 도착하기 전까지 의자에 편하게 앉아서 기다려요.",
+    "accepted": [
+     "역에서 지하철이 도착하기 전까지 의자에 편하게 앉아서 기다려요.",
+     "지하철이 도착하기 전까지 역에서 의자에 편하게 앉아서 기다려요.",
+     "지하철이 도착하기 전까지 역에서 편하게 의자에 앉아서 기다려요."
+    ],
+    "check": {
+     "must_contain": [
+      "역에서",
+      "편하게",
+      "도착하기 전까지"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그때까지 계속된 일이나 그 전에 하고 싶은 일을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was bis dahin andauerte oder was du vorher noch tun möchtest."
+    },
+    "question": {
+     "ko": "카페에서 친구를 기다려요. 친구가 오기 전까지 무엇을 해요?",
+     "de": "Du wartest im Café auf einen Freund. Was machst du, bis er kommt?"
+    },
+    "frame": "친구가 오기 전까지 ______.",
+    "open_answer": true,
+    "samples": [
+     "친구가 오기 전까지 커피를 마시면서 책을 읽어요.",
+     "친구가 오기 전까지 스마트폰으로 음악을 들어요."
+    ],
+    "check": {
+     "must_start_with": "친구가 오기 전까지",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "시험이 끝나요.",
+    "그때까지 게임을 안 할 거예요."
+   ],
+   "de": "Die Prüfung ist vorbei. + Bis dahin spiele ich keine Spiele.",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기 전까지 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "시험이 끝나기 전까지 게임을 안 할 거예요.",
+    "accepted": [
+     "시험이 끝나기 전까지 게임을 안 할 거예요."
+    ],
+    "target_form": "끝나기 전까지",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "시험이",
+      "끝나기",
+      "전까지",
+      "게임을",
+      "안",
+      "할",
+      "거예요."
+     ],
+     "distractors": [
+      "끝났기",
+      "전에"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "끝나기 전까지"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "다음 주에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "절대"
+     }
+    ],
+    "answer": "다음 주에 시험이 끝나기 전까지 게임을 절대 안 할 거예요.",
+    "accepted": [
+     "다음 주에 시험이 끝나기 전까지 게임을 절대 안 할 거예요.",
+     "저는 다음 주에 시험이 끝나기 전까지 게임을 절대 안 할 거예요.",
+     "다음 주에 시험이 끝나기 전까지 절대 게임을 안 할 거예요.",
+     "저는 다음 주에 시험이 끝나기 전까지 절대 게임을 안 할 거예요.",
+     "시험이 다음 주에 끝나기 전까지 게임을 절대 안 할 거예요.",
+     "저는 시험이 다음 주에 끝나기 전까지 게임을 절대 안 할 거예요."
+    ],
+    "check": {
+     "must_contain": [
+      "다음 주에",
+      "절대",
+      "끝나기 전까지"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그때까지 계속된 일이나 그 전에 하고 싶은 일을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was bis dahin andauerte oder was du vorher noch tun möchtest."
+    },
+    "question": {
+     "ko": "방학이 끝나기 전까지 무엇을 하고 싶어요?",
+     "de": "Was möchtest du machen, bevor die Ferien zu Ende sind?"
+    },
+    "frame": "방학이 끝나기 전까지 ______.",
+    "open_answer": true,
+    "samples": [
+     "방학이 끝나기 전까지 한국 여행을 많이 하고 싶어요.",
+     "방학이 끝나기 전까지 한국어 책을 한 권 다 읽고 싶어요."
+    ],
+    "check": {
+     "must_start_with": "방학이 끝나기 전까지",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "비가 와요.",
+    "그때까지 공원에서 운동할 거예요."
+   ],
+   "de": "Es regnet. + Bis dahin mache ich im Park Sport.",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기 전까지 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "비가 오기 전까지 공원에서 운동할 거예요.",
+    "accepted": [
+     "비가 오기 전까지 공원에서 운동할 거예요."
+    ],
+    "target_form": "오기 전까지",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "비가",
+      "오기",
+      "전까지",
+      "공원에서",
+      "운동할",
+      "거예요."
+     ],
+     "distractors": [
+      "왔기",
+      "전에"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "오기 전까지"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "오후에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "열심히"
+     }
+    ],
+    "answer": "오후에 비가 오기 전까지 공원에서 열심히 운동할 거예요.",
+    "accepted": [
+     "오후에 비가 오기 전까지 공원에서 열심히 운동할 거예요.",
+     "저는 오후에 비가 오기 전까지 공원에서 열심히 운동할 거예요.",
+     "비가 오후에 오기 전까지 공원에서 열심히 운동할 거예요.",
+     "저는 비가 오후에 오기 전까지 공원에서 열심히 운동할 거예요.",
+     "오후에 비가 오기 전까지 열심히 공원에서 운동할 거예요.",
+     "저는 오후에 비가 오기 전까지 열심히 공원에서 운동할 거예요."
+    ],
+    "check": {
+     "must_contain": [
+      "오후에",
+      "열심히",
+      "오기 전까지"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그때까지 계속된 일이나 그 전에 하고 싶은 일을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was bis dahin andauerte oder was du vorher noch tun möchtest."
+    },
+    "question": {
+     "ko": "고향에 돌아가기 전까지 한국에서 꼭 하고 싶은 일이 있어요?",
+     "de": "Gibt es etwas, das du in Korea unbedingt machen möchtest, bevor du in deine Heimat zurückkehrst?"
+    },
+    "frame": "고향에 돌아가기 전까지 ______.",
+    "open_answer": true,
+    "samples": [
+     "고향에 돌아가기 전까지 제주도에 꼭 가 보고 싶어요.",
+     "고향에 돌아가기 전까지 한국 친구를 많이 사귀고 싶어요."
+    ],
+    "check": {
+     "must_start_with": "고향에 돌아가기 전까지",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "어머니가 집에 오세요.",
+    "그때까지 숙제를 다 끝낼 거예요."
+   ],
+   "de": "Meine Mutter kommt nach Hause. + Bis dahin mache ich meine Hausaufgaben fertig.",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기 전까지 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "어머니가 집에 오시기 전까지 숙제를 다 끝낼 거예요.",
+    "accepted": [
+     "어머니가 집에 오시기 전까지 숙제를 다 끝낼 거예요."
+    ],
+    "target_form": "오시기 전까지",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "어머니가",
+      "집에",
+      "오시기",
+      "전까지",
+      "숙제를",
+      "다",
+      "끝낼",
+      "거예요."
+     ],
+     "distractors": [
+      "오셨기",
+      "전에"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "오시기 전까지"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "저녁에"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "제 방에서"
+     }
+    ],
+    "answer": "저녁에 어머니가 집에 오시기 전까지 제 방에서 숙제를 다 끝낼 거예요.",
+    "accepted": [
+     "저녁에 어머니가 집에 오시기 전까지 제 방에서 숙제를 다 끝낼 거예요.",
+     "저는 저녁에 어머니가 집에 오시기 전까지 제 방에서 숙제를 다 끝낼 거예요.",
+     "어머니가 저녁에 집에 오시기 전까지 제 방에서 숙제를 다 끝낼 거예요.",
+     "저는 어머니가 저녁에 집에 오시기 전까지 제 방에서 숙제를 다 끝낼 거예요.",
+     "저녁에 어머니가 집에 오시기 전까지 숙제를 제 방에서 다 끝낼 거예요.",
+     "저는 저녁에 어머니가 집에 오시기 전까지 숙제를 제 방에서 다 끝낼 거예요."
+    ],
+    "check": {
+     "must_contain": [
+      "저녁에",
+      "제 방에서",
+      "오시기 전까지"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그때까지 계속된 일이나 그 전에 하고 싶은 일을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was bis dahin andauerte oder was du vorher noch tun möchtest."
+    },
+    "question": {
+     "ko": "오늘 자기 전까지 무엇을 끝내야 해요?",
+     "de": "Was musst du heute fertig machen, bevor du schlafen gehst?"
+    },
+    "frame": "오늘 자기 전까지 ______.",
+    "open_answer": true,
+    "samples": [
+     "오늘 자기 전까지 한국어 숙제를 끝내야 해요.",
+     "오늘 자기 전까지 방 청소를 다 해야 해요."
+    ],
+    "check": {
+     "must_start_with": "오늘 자기 전까지",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "전쟁이 일어났어요.",
+    "그때까지 농사가 중심인 사회였어요."
+   ],
+   "de": "Ein Krieg brach aus. + Bis dahin war es eine Agrargesellschaft.",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기 전까지 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "전쟁이 일어나기 전까지 농사가 중심인 사회였어요.",
+    "accepted": [
+     "전쟁이 일어나기 전까지 농사가 중심인 사회였어요."
+    ],
+    "target_form": "일어나기 전까지",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "전쟁이",
+      "일어나기",
+      "전까지",
+      "농사가",
+      "중심인",
+      "사회였어요."
+     ],
+     "distractors": [
+      "일어났기",
+      "전에"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "일어나기 전까지"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "1950년에"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "한국에서는"
+     }
+    ],
+    "answer": "1950년에 전쟁이 일어나기 전까지 한국에서는 농사가 중심인 사회였어요.",
+    "accepted": [
+     "1950년에 전쟁이 일어나기 전까지 한국에서는 농사가 중심인 사회였어요.",
+     "한국에서는 1950년에 전쟁이 일어나기 전까지 농사가 중심인 사회였어요."
+    ],
+    "check": {
+     "must_contain": [
+      "1950년에",
+      "한국에서는",
+      "일어나기 전까지"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그때까지 계속된 일이나 그 전에 하고 싶은 일을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was bis dahin andauerte oder was du vorher noch tun möchtest."
+    },
+    "question": {
+     "ko": "옛날에 큰 마트가 생기기 전까지 사람들은 어디에서 물건을 샀을까요?",
+     "de": "Wo haben die Menschen früher eingekauft, bevor es große Supermärkte gab?"
+    },
+    "frame": "옛날에 큰 마트가 생기기 전까지 ______.",
+    "open_answer": true,
+    "samples": [
+     "옛날에 큰 마트가 생기기 전까지 사람들은 시장에서 물건을 샀어요.",
+     "옛날에 큰 마트가 생기기 전까지 5일마다 열리는 오일장에 갔어요."
+    ],
+    "check": {
+     "must_start_with": "옛날에 큰 마트가 생기기 전까지",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "오일장과 보부상: 큰 마트가 생기기 전까지 한국 사람들은 5일마다 열리는 ‘오일장’에서 물건을 샀어요. ‘보부상’은 전국을 걸어 다니며 물건과 소식을 전한 상인이에요.",
+     "de": "Oiljang und Bobusang: Bis es große Supermärkte gab, kauften die Menschen in Korea auf dem „Oiljang“ ein – einem Markt, der alle fünf Tage stattfand. „Bobusang“ waren Händler, die zu Fuß durchs ganze Land zogen und Waren und Neuigkeiten brachten."
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "회의가 시작해요.",
+    "그때까지 자료를 보내 주세요."
+   ],
+   "de": "Das Meeting beginnt. + Bitte schicken Sie mir bis dahin die Unterlagen.",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기 전까지 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "회의가 시작하기 전까지 자료를 보내 주세요.",
+    "accepted": [
+     "회의가 시작하기 전까지 자료를 보내 주세요."
+    ],
+    "target_form": "시작하기 전까지",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "회의가",
+      "시작하기",
+      "전까지",
+      "자료를",
+      "보내",
+      "주세요."
+     ],
+     "distractors": [
+      "시작해기",
+      "전에"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "시작하기 전까지"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "내일"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "이메일로"
+     }
+    ],
+    "answer": "내일 회의가 시작하기 전까지 자료를 이메일로 보내 주세요.",
+    "accepted": [
+     "내일 회의가 시작하기 전까지 자료를 이메일로 보내 주세요.",
+     "내일 회의가 시작하기 전까지 이메일로 자료를 보내 주세요.",
+     "회의가 내일 시작하기 전까지 자료를 이메일로 보내 주세요."
+    ],
+    "check": {
+     "must_contain": [
+      "내일",
+      "이메일로",
+      "시작하기 전까지"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그때까지 계속된 일이나 그 전에 하고 싶은 일을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was bis dahin andauerte oder was du vorher noch tun möchtest."
+    },
+    "question": {
+     "ko": "동료에게 공손하게 부탁해 보세요. 금요일 오후 5시 전까지 무엇을 해 주세요?",
+     "de": "Bitte eine Kollegin höflich: Was soll sie bis Freitag 17 Uhr tun?"
+    },
+    "frame": "금요일 오후 5시 전까지 ______.",
+    "open_answer": true,
+    "samples": [
+     "금요일 오후 5시 전까지 보고서를 보내 주세요.",
+     "금요일 오후 5시 전까지 회신 부탁드립니다."
+    ],
+    "check": {
+     "must_start_with": "금요일 오후 5시 전까지",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "비즈니스 팁: 회사에서 마감을 안내할 때는 ‘-기 전까지’ 대신 ‘~ 이전까지’, ‘~ 마감 전까지’를 쓰면 더 간결하고 격식 있어요. (회의 시작 이전까지 자료를 제출해 주시기 바랍니다.)",
+     "de": "Business-Tipp: Für Fristen klingt „~ 이전까지“ (bis vor …) oder „~ 마감 전까지“ (bis zum Ablauf der Frist) kürzer und formeller als -기 전까지: 회의 시작 이전까지 자료를 제출해 주시기 바랍니다."
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.v": "Verbstamm + -기 전까지, egal ob Schlusskonsonant – auch unregelmäßige Verben bleiben gleich (가다 → 가기 전까지, 듣다 → 듣기 전까지).",
+   "r.n": "Nomen: ohne -기, direkt 전까지 (수업 → 수업 전까지, 회의 → 회의 전까지).",
+   "ce.0": "Nach einem Nomen steht kein -기 (수업 전까지 ✓, 수업기 전까지 ✗).",
+   "ce.1": "Vor -기 전까지 steht keine Vergangenheitsform (왔기 전까지 ✗ → 오기 전까지 ✓).",
+   "ce.2": "-기 전에 = etwas einmal vorher tun. Dauert es bis dahin an, sagt man -기 전까지.",
+   "ce.3": "Vor -기 bleibt der Stamm unverändert (듣다 → 듣기, 살다 → 살기, 시작하다 → 시작하기).",
+   "ce.4": "Vor 전까지 steht -기, nicht -는/-은 (오기 전까지).",
+   "v.B-V1": "kommen",
+   "v.B-V2": "essen",
+   "v.B-V3": "hören",
+   "v.B-V4": "leben, wohnen",
+   "v.B-V5": "zu Ende gehen",
+   "v.B-V6": "ankommen",
+   "v.B-V7": "werden",
+   "v.B-V8": "anfangen",
+   "v.B-V9": "Unterricht (Nomen)",
+   "v.B-V10": "Meeting (Nomen)",
+   "s.B-S1": "Ich bin nach Korea gekommen. + Bis dahin konnte ich kein Koreanisch.",
+   "q.B-S1": "Was wusstest du nicht, bevor du nach Korea kamst (oder Koreanisch gelernt hast)? Und jetzt?",
+   "s.B-S2": "Ich wurde 20. + Bis dahin habe ich in meiner Heimat bei meinen Eltern gelebt.",
+   "q.B-S2": "Wo und mit wem hast du gelebt, bis du Student wurdest?",
+   "s.B-S3": "Die U-Bahn kommt an. + Bis dahin warte ich auf einem Stuhl.",
+   "q.B-S3": "Du wartest im Café auf einen Freund. Was machst du, bis er kommt?",
+   "s.B-S4": "Die Prüfung ist vorbei. + Bis dahin spiele ich keine Spiele.",
+   "q.B-S4": "Was möchtest du machen, bevor die Ferien zu Ende sind?",
+   "s.B-S5": "Es regnet. + Bis dahin mache ich im Park Sport.",
+   "q.B-S5": "Gibt es etwas, das du in Korea unbedingt machen möchtest, bevor du in deine Heimat zurückkehrst?",
+   "s.B-S6": "Meine Mutter kommt nach Hause. + Bis dahin mache ich meine Hausaufgaben fertig.",
+   "q.B-S6": "Was musst du heute fertig machen, bevor du schlafen gehst?",
+   "s.B-S7": "Ein Krieg brach aus. + Bis dahin war es eine Agrargesellschaft.",
+   "q.B-S7": "Wo haben die Menschen früher eingekauft, bevor es große Supermärkte gab?",
+   "c.B-S7": "Oiljang und Bobusang: Bis es große Supermärkte gab, kauften die Menschen in Korea auf dem „Oiljang“ ein – einem Markt, der alle fünf Tage stattfand. „Bobusang“ waren Händler, die zu Fuß durchs ganze Land zogen und Waren und Neuigkeiten brachten.",
+   "s.B-S8": "Das Meeting beginnt. + Bitte schicken Sie mir bis dahin die Unterlagen.",
+   "q.B-S8": "Bitte eine Kollegin höflich: Was soll sie bis Freitag 17 Uhr tun?",
+   "c.B-S8": "Business-Tipp: Für Fristen klingt „~ 이전까지“ (bis vor …) oder „~ 마감 전까지“ (bis zum Ablauf der Frist) kürzer und formeller als -기 전까지: 회의 시작 이전까지 자료를 제출해 주시기 바랍니다.",
+   "q_rule": "Was ist der Unterschied zwischen „-기 전에“ und „-기 전까지“? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "-기 전에 oder -기 전까지?",
+   "s3_ins": "Der Anfang bleibt – schreib, was bis dahin andauerte oder was du vorher noch tun möchtest."
+  },
+  "en": {
+   "r.v": "Verb stem + -기 전까지, with or without a final consonant – irregular verbs stay the same (가다 → 가기 전까지, 듣다 → 듣기 전까지).",
+   "r.n": "Nouns: no -기, just 전까지 (수업 → 수업 전까지, 회의 → 회의 전까지).",
+   "ce.0": "No -기 after a noun (수업 전까지 ✓, 수업기 전까지 ✗).",
+   "ce.1": "No past tense before -기 전까지 (왔기 전까지 ✗ → 오기 전까지 ✓).",
+   "ce.2": "-기 전에 = doing something once beforehand. If it continues until then, use -기 전까지.",
+   "ce.3": "The stem doesn’t change before -기 (듣다 → 듣기, 살다 → 살기, 시작하다 → 시작하기).",
+   "ce.4": "Use -기 before 전까지, not -는/-은 (오기 전까지).",
+   "v.B-V1": "to come",
+   "v.B-V2": "to eat",
+   "v.B-V3": "to listen",
+   "v.B-V4": "to live",
+   "v.B-V5": "to end",
+   "v.B-V6": "to arrive",
+   "v.B-V7": "to become",
+   "v.B-V8": "to start",
+   "v.B-V9": "class (noun)",
+   "v.B-V10": "meeting (noun)",
+   "s.B-S1": "I came to Korea. + Until then, I didn’t know Korean.",
+   "q.B-S1": "What didn’t you know until you came to Korea (or started learning Korean)? And now?",
+   "s.B-S2": "I turned 20. + Until then, I lived with my parents in my hometown.",
+   "q.B-S2": "Where and with whom did you live until you became a university student?",
+   "s.B-S3": "The subway arrives. + Until then, I wait sitting on a chair.",
+   "q.B-S3": "You’re waiting for a friend at a café. What do you do until they come?",
+   "s.B-S4": "The exam ends. + Until then, I won’t play games.",
+   "q.B-S4": "What would you like to do before the vacation ends?",
+   "s.B-S5": "It rains. + Until then, I’ll exercise in the park.",
+   "q.B-S5": "Is there something you really want to do in Korea before you return home?",
+   "s.B-S6": "My mother comes home. + Until then, I’ll finish all my homework.",
+   "q.B-S6": "What do you have to finish today before you go to bed?",
+   "s.B-S7": "A war broke out. + Until then, it was a farming society.",
+   "q.B-S7": "Where did people shop in the past, before big supermarkets appeared?",
+   "c.B-S7": "Oiljang and bobusang: until big supermarkets appeared, Koreans shopped at the “oiljang”, a market held every five days. “Bobusang” were merchants who walked across the country bringing goods and news.",
+   "s.B-S8": "The meeting starts. + Please send me the materials before then.",
+   "q.B-S8": "Ask a colleague politely: what should they do by Friday 5 p.m.?",
+   "c.B-S8": "Business tip: for deadlines, “~ 이전까지” (by / before …) or “~ 마감 전까지” (before the deadline) sounds shorter and more formal than -기 전까지: 회의 시작 이전까지 자료를 제출해 주시기 바랍니다.",
+   "q_rule": "What is the difference between “-기 전에” and “-기 전까지”? Please explain in English.",
+   "q_rule_label": "-기 전에 or -기 전까지?",
+   "s3_ins": "Keep the beginning and write what continued until then or what you want to do before then."
+  },
+  "uz": {
+   "r.v": "Fe’l o‘zagi + -기 전까지 – noto‘g‘ri fe’llar ham o‘zgarmaydi (가다 → 가기 전까지, 듣다 → 듣기 전까지).",
+   "r.n": "Otlar: -기 siz, to‘g‘ridan-to‘g‘ri 전까지 (수업 → 수업 전까지, 회의 → 회의 전까지).",
+   "ce.0": "Otdan keyin -기 ishlatilmaydi (수업 전까지 ✓, 수업기 전까지 ✗).",
+   "ce.1": "-기 전까지 dan oldin o‘tgan zamon ishlatilmaydi (왔기 전까지 ✗ → 오기 전까지 ✓).",
+   "ce.2": "-기 전에 = oldin bir marta qilish. Ungacha davom etsa, -기 전까지.",
+   "ce.3": "-기 dan oldin o‘zak o‘zgarmaydi (듣다 → 듣기, 살다 → 살기, 시작하다 → 시작하기).",
+   "ce.4": "전까지 dan oldin -는/-은 emas, -기 (오기 전까지).",
+   "v.B-V1": "kelmoq",
+   "v.B-V2": "yemoq",
+   "v.B-V3": "tinglamoq",
+   "v.B-V4": "yashamoq",
+   "v.B-V5": "tugamoq",
+   "v.B-V6": "yetib kelmoq",
+   "v.B-V7": "bo‘lmoq",
+   "v.B-V8": "boshlanmoq",
+   "v.B-V9": "dars (ot)",
+   "v.B-V10": "yig‘ilish (ot)",
+   "s.B-S1": "Koreyaga keldim. + Ungacha koreys tilini bilmasdim.",
+   "q.B-S1": "Koreyaga kelguningizcha (yoki koreys tilini o‘rganguningizcha) nimani bilmagansiz? Hozir-chi?",
+   "s.B-S2": "20 yoshga to‘ldim. + Ungacha ona yurtimda ota-onam bilan yashadim.",
+   "q.B-S2": "Talaba bo‘lguningizcha qayerda va kim bilan yashagansiz?",
+   "s.B-S3": "Metro keladi. + Ungacha stulda o‘tirib kutaman.",
+   "q.B-S3": "Kafeda do‘stingizni kutyapsiz. U kelguncha nima qilasiz?",
+   "s.B-S4": "Imtihon tugaydi. + Ungacha o‘yin o‘ynamayman.",
+   "q.B-S4": "Ta’til tugaguncha nima qilmoqchisiz?",
+   "s.B-S5": "Yomg‘ir yog‘adi. + Ungacha bog‘da sport qilaman.",
+   "q.B-S5": "Vataningizga qaytguncha Koreyada albatta qilmoqchi bo‘lgan ishingiz bormi?",
+   "s.B-S6": "Onam uyga keladi. + Ungacha uy vazifamni tugataman.",
+   "q.B-S6": "Bugun uxlaguningizcha nimani tugatishingiz kerak?",
+   "s.B-S7": "Urush boshlandi. + Ungacha dehqonchilikka asoslangan jamiyat edi.",
+   "q.B-S7": "Qadimda katta supermarketlar paydo bo‘lgunicha odamlar qayerdan xarid qilgan?",
+   "c.B-S7": "Oiljang va bobusang: katta supermarketlar paydo bo‘lgunicha koreyslar har besh kunda ochiladigan „oiljang“ bozoridan xarid qilishgan. „Bobusang“ – butun mamlakat bo‘ylab piyoda yurib, mol va xabar yetkazgan savdogarlar.",
+   "s.B-S8": "Yig‘ilish boshlanadi. + Ungacha hujjatlarni yuboring.",
+   "q.B-S8": "Hamkasbingizdan muloyim so‘rang: juma soat 17:00 gacha nima qilsin?",
+   "c.B-S8": "Biznes maslahat: muddatlar uchun -기 전까지 o‘rniga „~ 이전까지“ (… gacha) yoki „~ 마감 전까지“ (muddat tugaguncha) qisqaroq va rasmiyroq: 회의 시작 이전까지 자료를 제출해 주시기 바랍니다.",
+   "q_rule": "“-기 전에” va “-기 전까지” farqi nimada? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "-기 전에 yoki -기 전까지?",
+   "s3_ins": "Boshlanish qoladi – ungacha nima davom etganini yoki undan oldin nima qilmoqchi ekaningizni yozing."
+  },
+  "ru": {
+   "r.v": "Основа глагола + -기 전까지 – неправильные глаголы не меняются (가다 → 가기 전까지, 듣다 → 듣기 전까지).",
+   "r.n": "Существительные: без -기, сразу 전까지 (수업 → 수업 전까지, 회의 → 회의 전까지).",
+   "ce.0": "После существительного -기 не ставится (수업 전까지 ✓, 수업기 전까지 ✗).",
+   "ce.1": "Перед -기 전까지 нет прошедшего времени (왔기 전까지 ✗ → 오기 전까지 ✓).",
+   "ce.2": "-기 전에 = сделать что-то один раз до этого. Если длится до того момента – -기 전까지.",
+   "ce.3": "Перед -기 основа не меняется (듣다 → 듣기, 살다 → 살기, 시작하다 → 시작하기).",
+   "ce.4": "Перед 전까지 ставится -기, а не -는/-은 (오기 전까지).",
+   "v.B-V1": "прийти",
+   "v.B-V2": "есть",
+   "v.B-V3": "слушать",
+   "v.B-V4": "жить",
+   "v.B-V5": "заканчиваться",
+   "v.B-V6": "прибывать",
+   "v.B-V7": "становиться",
+   "v.B-V8": "начинаться",
+   "v.B-V9": "урок (сущ.)",
+   "v.B-V10": "встреча (сущ.)",
+   "s.B-S1": "Я приехал(а) в Корею. + До этого я не знал(а) корейского.",
+   "q.B-S1": "Чего ты не знал(а) до приезда в Корею (или до начала изучения корейского)? А сейчас?",
+   "s.B-S2": "Мне исполнилось 20. + До этого я жил(а) с родителями на родине.",
+   "q.B-S2": "Где и с кем ты жил(а), пока не стал(а) студентом?",
+   "s.B-S3": "Прибывает метро. + До этого я жду, сидя на стуле.",
+   "q.B-S3": "Ты ждёшь друга в кафе. Что ты делаешь, пока он не пришёл?",
+   "s.B-S4": "Экзамен закончится. + До этого я не буду играть в игры.",
+   "q.B-S4": "Что ты хочешь сделать до конца каникул?",
+   "s.B-S5": "Пойдёт дождь. + До этого я буду заниматься в парке.",
+   "q.B-S5": "Есть ли что-то, что ты обязательно хочешь сделать в Корее до возвращения домой?",
+   "s.B-S6": "Мама придёт домой. + До этого я сделаю всё домашнее задание.",
+   "q.B-S6": "Что тебе нужно закончить сегодня до сна?",
+   "s.B-S7": "Началась война. + До этого общество было аграрным.",
+   "q.B-S7": "Где раньше покупали вещи, пока не появились большие супермаркеты?",
+   "c.B-S7": "Оильчжан и бобусан: до появления больших супермаркетов корейцы делали покупки на «оильчжане» – рынке, который проходил раз в пять дней. «Бобусаны» – торговцы, которые пешком ходили по всей стране, разнося товары и новости.",
+   "s.B-S8": "Начинается встреча. + Пожалуйста, пришлите материалы до этого.",
+   "q.B-S8": "Вежливо попроси коллегу: что нужно сделать до пятницы 17:00?",
+   "c.B-S8": "Деловой совет: для сроков вместо -기 전까지 короче и формальнее «~ 이전까지» (до …) или «~ 마감 전까지» (до окончания срока): 회의 시작 이전까지 자료를 제출해 주시기 바랍니다.",
+   "q_rule": "В чём разница между «-기 전에» и «-기 전까지»? Объясни по-русски.",
+   "q_rule_label": "-기 전에 или -기 전까지?",
+   "s3_ins": "Начало остаётся – напиши, что продолжалось до того момента или что ты хочешь успеть до него."
+  },
+  "vi": {
+   "r.v": "Gốc động từ + -기 전까지 – động từ bất quy tắc cũng giữ nguyên (가다 → 가기 전까지, 듣다 → 듣기 전까지).",
+   "r.n": "Danh từ: không có -기, thêm thẳng 전까지 (수업 → 수업 전까지, 회의 → 회의 전까지).",
+   "ce.0": "Sau danh từ không dùng -기 (수업 전까지 ✓, 수업기 전까지 ✗).",
+   "ce.1": "Trước -기 전까지 không dùng thì quá khứ (왔기 전까지 ✗ → 오기 전까지 ✓).",
+   "ce.2": "-기 전에 = làm một lần trước đó. Nếu kéo dài đến lúc đó thì dùng -기 전까지.",
+   "ce.3": "Trước -기 gốc từ không đổi (듣다 → 듣기, 살다 → 살기, 시작하다 → 시작하기).",
+   "ce.4": "Trước 전까지 dùng -기, không dùng -는/-은 (오기 전까지).",
+   "v.B-V1": "đến",
+   "v.B-V2": "ăn",
+   "v.B-V3": "nghe",
+   "v.B-V4": "sống",
+   "v.B-V5": "kết thúc",
+   "v.B-V6": "đến nơi",
+   "v.B-V7": "trở thành",
+   "v.B-V8": "bắt đầu",
+   "v.B-V9": "giờ học (danh từ)",
+   "v.B-V10": "cuộc họp (danh từ)",
+   "s.B-S1": "Tôi đã đến Hàn Quốc. + Trước đó tôi không biết tiếng Hàn.",
+   "q.B-S1": "Trước khi đến Hàn Quốc (hoặc học tiếng Hàn), bạn không biết gì? Bây giờ thì sao?",
+   "s.B-S2": "Tôi tròn 20 tuổi. + Trước đó tôi sống với bố mẹ ở quê.",
+   "q.B-S2": "Trước khi thành sinh viên, bạn sống ở đâu và với ai?",
+   "s.B-S3": "Tàu điện ngầm đến. + Trước đó tôi ngồi ghế chờ.",
+   "q.B-S3": "Bạn đang đợi bạn ở quán cà phê. Trước khi bạn ấy đến, bạn làm gì?",
+   "s.B-S4": "Kỳ thi kết thúc. + Trước đó tôi sẽ không chơi game.",
+   "q.B-S4": "Bạn muốn làm gì trước khi kỳ nghỉ kết thúc?",
+   "s.B-S5": "Trời mưa. + Trước đó tôi sẽ tập thể dục ở công viên.",
+   "q.B-S5": "Trước khi về nước, có việc gì bạn nhất định muốn làm ở Hàn Quốc không?",
+   "s.B-S6": "Mẹ về nhà. + Trước đó tôi sẽ làm xong bài tập.",
+   "q.B-S6": "Hôm nay trước khi đi ngủ bạn phải làm xong việc gì?",
+   "s.B-S7": "Chiến tranh nổ ra. + Trước đó là xã hội lấy nông nghiệp làm trung tâm.",
+   "q.B-S7": "Ngày xưa, trước khi có siêu thị lớn, người ta mua đồ ở đâu?",
+   "c.B-S7": "Chợ phiên 5 ngày và bobusang: trước khi có siêu thị lớn, người Hàn mua sắm ở “oiljang” – chợ họp 5 ngày một lần. “Bobusang” là những thương nhân đi bộ khắp đất nước mang hàng hóa và tin tức.",
+   "s.B-S8": "Cuộc họp bắt đầu. + Vui lòng gửi tài liệu trước đó.",
+   "q.B-S8": "Hãy nhờ đồng nghiệp lịch sự: trước 5 giờ chiều thứ Sáu, bạn ấy cần làm gì?",
+   "c.B-S8": "Mẹo công sở: khi thông báo hạn chót, “~ 이전까지” (trước …) hoặc “~ 마감 전까지” (trước hạn chót) ngắn gọn và trang trọng hơn -기 전까지: 회의 시작 이전까지 자료를 제출해 주시기 바랍니다.",
+   "q_rule": "“-기 전에” và “-기 전까지” khác nhau thế nào? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "-기 전에 hay -기 전까지?",
+   "s3_ins": "Giữ nguyên phần đầu – viết điều kéo dài đến lúc đó hoặc việc bạn muốn làm trước đó."
+  },
+  "zh": {
+   "r.v": "动词词干 + -기 전까지，不规则动词也不变（가다 → 가기 전까지，듣다 → 듣기 전까지）。",
+   "r.n": "名词：不加 -기，直接加 전까지（수업 → 수업 전까지，회의 → 회의 전까지）。",
+   "ce.0": "名词后面不加 -기（수업 전까지 ✓，수업기 전까지 ✗）。",
+   "ce.1": "-기 전까지 前面不用过去式（왔기 전까지 ✗ → 오기 전까지 ✓）。",
+   "ce.2": "-기 전에 是之前做一次的事。一直持续到那时要用 -기 전까지。",
+   "ce.3": "-기 前面词干不变（듣다 → 듣기，살다 → 살기，시작하다 → 시작하기）。",
+   "ce.4": "전까지 前面用 -기，不用 -는/-은（오기 전까지）。",
+   "v.B-V1": "来",
+   "v.B-V2": "吃",
+   "v.B-V3": "听",
+   "v.B-V4": "生活, 住",
+   "v.B-V5": "结束",
+   "v.B-V6": "到达",
+   "v.B-V7": "成为",
+   "v.B-V8": "开始",
+   "v.B-V9": "课（名词）",
+   "v.B-V10": "会议（名词）",
+   "s.B-S1": "我来到了韩国。+ 在那之前我不会韩语。",
+   "q.B-S1": "来韩国（或学韩语）之前你不知道什么？现在怎么样？",
+   "s.B-S2": "我20岁了。+ 在那之前我在老家和父母一起住。",
+   "q.B-S2": "上大学之前你在哪儿和谁一起住？",
+   "s.B-S3": "地铁到了。+ 在那之前我坐在椅子上等。",
+   "q.B-S3": "你在咖啡馆等朋友。朋友来之前你做什么？",
+   "s.B-S4": "考试结束。+ 在那之前我不玩游戏。",
+   "q.B-S4": "放假结束之前你想做什么？",
+   "s.B-S5": "下雨。+ 在那之前我要在公园运动。",
+   "q.B-S5": "回国之前，你在韩国有一定要做的事吗？",
+   "s.B-S6": "妈妈回家。+ 在那之前我要把作业都做完。",
+   "q.B-S6": "今天睡觉之前你得做完什么？",
+   "s.B-S7": "战争爆发了。+ 在那之前是以农业为中心的社会。",
+   "q.B-S7": "以前在大型超市出现之前，人们在哪儿买东西？",
+   "c.B-S7": "五日集与褓负商：在大型超市出现之前，韩国人在每五天开一次的“五日集”买东西。“褓负商”是走遍全国、传递货物和消息的商人。",
+   "s.B-S8": "会议开始。+ 请在那之前把资料发过来。",
+   "q.B-S8": "礼貌地拜托同事：周五下午5点之前请他做什么？",
+   "c.B-S8": "职场小贴士：通知截止时间时，用“~ 이전까지”（……之前）或“~ 마감 전까지”（截止之前）比 -기 전까지 更简洁正式：회의 시작 이전까지 자료를 제출해 주시기 바랍니다.",
+   "q_rule": "“-기 전에”和“-기 전까지”有什么区别？请用中文解释。",
+   "q_rule_label": "-기 전에 还是 -기 전까지？",
+   "s3_ins": "保留开头，写出到那时一直持续的事，或在那之前想做的事。"
+  },
+  "ky": {
+   "r.v": "Этиш уңгусу + -기 전까지 – туура эмес этиштер да өзгөрбөйт (가다 → 가기 전까지, 듣다 → 듣기 전까지).",
+   "r.n": "Зат атооч: -기 жок, түз 전까지 (수업 → 수업 전까지, 회의 → 회의 전까지).",
+   "ce.0": "Зат атоочтон кийин -기 колдонулбайт (수업 전까지 ✓, 수업기 전까지 ✗).",
+   "ce.1": "-기 전까지 дан мурун өткөн чак колдонулбайт (왔기 전까지 ✗ → 오기 전까지 ✓).",
+   "ce.2": "-기 전에 = мурда бир жолу кылуу. Ага чейин уланса, -기 전까지.",
+   "ce.3": "-기 дан мурун уңгу өзгөрбөйт (듣다 → 듣기, 살다 → 살기, 시작하다 → 시작하기).",
+   "ce.4": "전까지 дан мурун -는/-은 эмес, -기 (오기 전까지).",
+   "v.B-V1": "келүү",
+   "v.B-V2": "жеш",
+   "v.B-V3": "угуу",
+   "v.B-V4": "жашоо",
+   "v.B-V5": "бүтүү",
+   "v.B-V6": "жетүү",
+   "v.B-V7": "болуу",
+   "v.B-V8": "башталуу",
+   "v.B-V9": "сабак (зат атооч)",
+   "v.B-V10": "жыйын (зат атооч)",
+   "s.B-S1": "Кореяга келдим. + Ага чейин корей тилин билчү эмесмин.",
+   "q.B-S1": "Кореяга келгенге (же корей тилин үйрөнгөнгө) чейин эмнени билчү эмессиз? Азыр кандай?",
+   "s.B-S2": "Мен 20 жашка толдум. + Ага чейин мекенимде ата-энем менен жашадым.",
+   "q.B-S2": "Студент болгонго чейин кайда жана ким менен жашадыңыз?",
+   "s.B-S3": "Метро келет. + Ага чейин отургучта отуруп күтөм.",
+   "q.B-S3": "Кафеде досуңузду күтүп жатасыз. Ал келгенге чейин эмне кыласыз?",
+   "s.B-S4": "Сынак бүтөт. + Ага чейин оюн ойнобойм.",
+   "q.B-S4": "Каникул бүткөнгө чейин эмне кылгыңыз келет?",
+   "s.B-S5": "Жамгыр жаайт. + Ага чейин паркта машыгам.",
+   "q.B-S5": "Мекениңизге кайтканга чейин Кореяда сөзсүз кылгыңыз келген иш барбы?",
+   "s.B-S6": "Апам үйгө келет. + Ага чейин үй тапшырмамды бүтүрөм.",
+   "q.B-S6": "Бүгүн уктаганга чейин эмнени бүтүрүшүңүз керек?",
+   "s.B-S7": "Согуш башталды. + Ага чейин дыйканчылыкка негизделген коом болгон.",
+   "q.B-S7": "Илгери чоң супермаркеттер пайда болгонго чейин адамдар кайдан соода кылышкан?",
+   "c.B-S7": "Оилжан жана бобусан: чоң супермаркеттер пайда болгонго чейин корейлер беш күндө бир ачылуучу «оилжан» базарынан соода кылышкан. «Бобусан» – бүт өлкөнү жөө кыдырып, товар жана кабар таркаткан соодагерлер.",
+   "s.B-S8": "Жыйын башталат. + Ага чейин материалдарды жибериңиз.",
+   "q.B-S8": "Кесиптешиңизден сылык сураңыз: жума күнү саат 17:00гө чейин эмне кылсын?",
+   "c.B-S8": "Бизнес кеңеш: мөөнөттөрдү билдиргенде -기 전까지 ордуна «~ 이전까지» (… чейин) же «~ 마감 전까지» (мөөнөт бүткөнгө чейин) кыскараак жана расмийирээк: 회의 시작 이전까지 자료를 제출해 주시기 바랍니다.",
+   "q_rule": "“-기 전에” менен “-기 전까지” айырмасы эмнеде? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "-기 전에 же -기 전까지?",
+   "s3_ins": "Башталыш калат – ага чейин эмне уланганын же андан мурун эмне кылгыңыз келерин жазыңыз."
+  }
+ }
+}

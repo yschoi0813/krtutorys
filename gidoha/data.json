@@ -1,0 +1,1569 @@
+{
+ "meta": {
+  "title": "-기도 하다 워크북 · 초급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "초급 · TOPIK 2급",
+   "cefr": "A2"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-21",
+  "links": {
+   "grammar_post": "https://blog.naver.com/kr-tutor-ys/224515467925",
+   "culture_post": "https://blog.naver.com/kr-tutor-ys/224515460883"
+  },
+  "slug": "gidoha",
+  "grammar": "-기도 하다",
+  "title_ko": "-기도 하다 연습",
+  "level_ko": "초급 · TOPIK 2급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "초급, TOPIK 2급, A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-gidoha-basis-v1",
+  "workbook_pdf": true,
+  "quick": [
+   {
+    "label": "-기도 해요 vs -도 해요?",
+    "q": "‘보기도 해요’와 ‘영화도 봐요’는 어떻게 달라요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: -기도 하다",
+  "part_ko": "앞부분",
+  "s3_title_ko": "-기도 하다 + 나의 이야기",
+  "s3_rule_ko": "(-기도 하다: 앞은 보통 하는 일(-지만), 뒤에는 가끔 하는 다른 행동이 와야 하며 학습자가 직접 V-기도 해요(합니다)를 써야 함. 앞과 같은 행동을 반복하면 어색함)",
+  "s3_bad_example": "저는 주말에 보통 집에서 쉬지만 가끔 집에서 쉬기도 해요",
+  "selfcheck_form_ko": "어간에 -기도 해요를 붙일 수 있다 (불규칙 변화 없음)",
+  "culture_label": "한국문화 읽기 · 옛날 한국의 결혼 이야기"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "평소 하는 일에 가끔 하는 다른 행동이나 경우를 덧붙여 말해요.",
+   "de": "„manchmal auch …“ – fügt zum Üblichen einen weiteren, selteneren Fall hinzu."
+  },
+  "rules": {
+   "v": {
+    "label": "동사 + -기도 해요",
+    "ko": "받침과 상관없이 동사 어간에 -기도 해요를 붙여요. 불규칙도 그대로예요. (타다 → 타기도 해요, 걷다 → 걷기도 해요)",
+    "de": "Verbstamm + -기도 해요, ohne Änderung – auch bei unregelmäßigen Verben (타다 → 타기도 해요, 걷다 → 걷기도 해요)."
+   },
+   "a": {
+    "label": "형용사 + -기도 해요",
+    "ko": "형용사도 어간에 바로 붙여요. (바쁘다 → 바쁘기도 해요, 춥다 → 춥기도 해요)",
+    "de": "Auch Adjektive direkt am Stamm (바쁘다 → 바쁘기도 해요, 춥다 → 춥기도 해요)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "하요$",
+   "ko": "‘하다’는 ‘해요’가 돼요. (-기도 하요 ✗ → -기도 해요 ✓)",
+   "de": "하다 wird zu 해요 (-기도 하요 ✗ → -기도 해요 ✓)."
+  },
+  {
+   "pattern": "^(걸|들|만드|추워|추우|바빠|살|탈|갈|돌려|배달시켜|해|먹어|쉬어|걸어|들어)기도",
+   "ko": "‘-기도’ 앞에서는 어간이 바뀌지 않아요. (걷다 → 걷기도, 만들다 → 만들기도, 사다 → 사기도)",
+   "de": "Vor -기도 bleibt der Stamm unverändert (걷다 → 걷기도, 만들다 → 만들기도, 사다 → 사기도)."
+  },
+  {
+   "pattern": "(고|서|어도)$",
+   "ko": "가끔 하는 다른 행동을 덧붙일 때는 ‘-고’나 ‘-아/어서’가 아니라 ‘-기도 해요’로 끝내요.",
+   "de": "Für eine zusätzliche, seltenere Handlung endet der Satz mit -기도 해요, nicht mit -고 oder -아/어서."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "보다",
+   "de": "sehen, schauen",
+   "answer": "보기도 해요",
+   "accepted": [
+    "보기도 해요"
+   ],
+   "rule": "v",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "타다",
+   "de": "fahren, nehmen (Bus)",
+   "answer": "타기도 해요",
+   "rule": "v",
+   "accepted": [
+    "타기도 해요",
+    "타기도 합니다",
+    "타기도 하다"
+   ],
+   "common_errors": [
+    {
+     "input": "타기도 하요",
+     "rule": "v"
+    },
+    {
+     "input": "탈기도 해요",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "먹다",
+   "de": "essen",
+   "answer": "먹기도 해요",
+   "rule": "v",
+   "accepted": [
+    "먹기도 해요",
+    "먹기도 합니다",
+    "먹기도 하다"
+   ],
+   "common_errors": [
+    {
+     "input": "먹기도 하요",
+     "rule": "v"
+    },
+    {
+     "input": "먹어기도 해요",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "만들다",
+   "de": "machen, kochen",
+   "answer": "만들기도 해요",
+   "rule": "v",
+   "accepted": [
+    "만들기도 해요",
+    "만들기도 합니다",
+    "만들기도 하다"
+   ],
+   "common_errors": [
+    {
+     "input": "만드기도 해요",
+     "rule": "v"
+    },
+    {
+     "input": "만들기도 하요",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "사다",
+   "de": "kaufen",
+   "answer": "사기도 해요",
+   "rule": "v",
+   "accepted": [
+    "사기도 해요",
+    "사기도 합니다",
+    "사기도 하다"
+   ],
+   "common_errors": [
+    {
+     "input": "사기도 하요",
+     "rule": "v"
+    },
+    {
+     "input": "살기도 해요",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "걷다",
+   "de": "gehen, laufen",
+   "answer": "걷기도 해요",
+   "rule": "v",
+   "accepted": [
+    "걷기도 해요",
+    "걷기도 합니다",
+    "걷기도 하다"
+   ],
+   "common_errors": [
+    {
+     "input": "걸기도 해요",
+     "rule": "v"
+    },
+    {
+     "input": "걸어기도 해요",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "배달시키다",
+   "de": "liefern lassen",
+   "answer": "배달시키기도 해요",
+   "rule": "v",
+   "accepted": [
+    "배달시키기도 해요",
+    "배달시키기도 합니다",
+    "배달시키기도 하다"
+   ],
+   "common_errors": [
+    {
+     "input": "배달시켜기도 해요",
+     "rule": "v"
+    },
+    {
+     "input": "배달시키기도 하요",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "듣다",
+   "de": "hören",
+   "answer": "듣기도 해요",
+   "rule": "v",
+   "accepted": [
+    "듣기도 해요",
+    "듣기도 합니다",
+    "듣기도 하다"
+   ],
+   "common_errors": [
+    {
+     "input": "들기도 해요",
+     "rule": "v"
+    },
+    {
+     "input": "들어기도 해요",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "쉬다",
+   "de": "sich ausruhen",
+   "answer": "쉬기도 해요",
+   "rule": "v",
+   "accepted": [
+    "쉬기도 해요",
+    "쉬기도 합니다",
+    "쉬기도 하다"
+   ],
+   "common_errors": [
+    {
+     "input": "쉬기도 하요",
+     "rule": "v"
+    },
+    {
+     "input": "쉬어기도 해요",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "바쁘다",
+   "de": "beschäftigt sein",
+   "answer": "바쁘기도 해요",
+   "rule": "a",
+   "accepted": [
+    "바쁘기도 해요",
+    "바쁘기도 합니다",
+    "바쁘기도 하다"
+   ],
+   "common_errors": [
+    {
+     "input": "바빠기도 해요",
+     "rule": "a"
+    },
+    {
+     "input": "바쁘기도 하요",
+     "rule": "a"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "춥다",
+   "de": "kalt sein",
+   "answer": "춥기도 해요",
+   "rule": "a",
+   "accepted": [
+    "춥기도 해요",
+    "춥기도 합니다",
+    "춥기도 하다"
+   ],
+   "common_errors": [
+    {
+     "input": "추워기도 해요",
+     "rule": "a"
+    },
+    {
+     "input": "추우기도 해요",
+     "rule": "a"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "B-S1",
+   "source": [
+    "저는 보통 버스를 타요.",
+    "가끔 지하철을 타요."
+   ],
+   "de": "Ich nehme normalerweise den Bus. + Manchmal nehme ich die U-Bahn.",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기도 하다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "저는 보통 버스를 타지만 가끔 지하철을 타기도 해요.",
+    "accepted": [
+     "저는 보통 버스를 타지만 가끔 지하철을 타기도 해요."
+    ],
+    "target_form": "타기도 해요",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "저는",
+      "보통",
+      "버스를",
+      "타지만",
+      "가끔",
+      "지하철을",
+      "타기도",
+      "해요."
+     ],
+     "distractors": [
+      "타고",
+      "타서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "타기도 해요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "출근할 때"
+     },
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "비가 오는 날에는"
+     }
+    ],
+    "answer": "저는 출근할 때 보통 버스를 타지만 비가 오는 날에는 가끔 지하철을 타기도 해요.",
+    "accepted": [
+     "저는 출근할 때 보통 버스를 타지만 비가 오는 날에는 가끔 지하철을 타기도 해요.",
+     "출근할 때 저는 보통 버스를 타지만 비가 오는 날에는 가끔 지하철을 타기도 해요.",
+     "저는 출근할 때 보통 버스를 타지만 가끔 비가 오는 날에는 지하철을 타기도 해요.",
+     "출근할 때 저는 보통 버스를 타지만 가끔 비가 오는 날에는 지하철을 타기도 해요."
+    ],
+    "check": {
+     "must_contain": [
+      "출근할 때",
+      "비가 오는 날에는",
+      "타기도 해요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 가끔 하는 행동을 -기도 해요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -기도 해요, was du manchmal machst."
+    },
+    "question": {
+     "ko": "주말에는 보통 무엇을 해요? 가끔 하는 일도 말해 보세요.",
+     "de": "Was machst du normalerweise am Wochenende? Erzähl auch, was du manchmal machst."
+    },
+    "frame": "저는 주말에 보통 집에서 쉬지만 ______.",
+    "open_answer": true,
+    "samples": [
+     "저는 주말에 보통 집에서 쉬지만 가끔 친구와 영화를 보기도 해요.",
+     "저는 주말에 보통 집에서 쉬지만 가끔 등산을 하기도 해요."
+    ],
+    "check": {
+     "must_start_with": "저는 주말에 보통 집에서 쉬지만",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "평일에는 밖에서 사 먹어요.",
+    "주말에는 가끔 집에서 음식을 만들어요."
+   ],
+   "de": "Unter der Woche esse ich auswärts. + Am Wochenende koche ich manchmal zu Hause.",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기도 하다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "평일에는 밖에서 사 먹지만 주말에는 가끔 집에서 음식을 만들기도 해요.",
+    "accepted": [
+     "평일에는 밖에서 사 먹지만 주말에는 가끔 집에서 음식을 만들기도 해요."
+    ],
+    "target_form": "만들기도 해요",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "평일에는",
+      "밖에서",
+      "사",
+      "먹지만",
+      "주말에는",
+      "가끔",
+      "집에서",
+      "음식을",
+      "만들기도",
+      "해요."
+     ],
+     "distractors": [
+      "만드기도",
+      "만들고"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "만들기도 해요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "바빠서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "직접"
+     }
+    ],
+    "answer": "평일에는 바빠서 밖에서 사 먹지만 주말에는 가끔 집에서 직접 음식을 만들기도 해요.",
+    "accepted": [
+     "평일에는 바빠서 밖에서 사 먹지만 주말에는 가끔 집에서 직접 음식을 만들기도 해요.",
+     "저는 평일에는 바빠서 밖에서 사 먹지만 주말에는 가끔 집에서 직접 음식을 만들기도 해요.",
+     "평일에는 바빠서 밖에서 사 먹지만 주말에는 가끔 집에서 음식을 직접 만들기도 해요.",
+     "저는 평일에는 바빠서 밖에서 사 먹지만 주말에는 가끔 집에서 음식을 직접 만들기도 해요."
+    ],
+    "check": {
+     "must_contain": [
+      "바빠서",
+      "직접",
+      "만들기도 해요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 가끔 하는 행동을 -기도 해요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -기도 해요, was du manchmal machst."
+    },
+    "question": {
+     "ko": "보통 어떤 음식을 먹어요? 가끔 먹는 음식도 말해 보세요.",
+     "de": "Was isst du normalerweise? Erzähl auch, was du manchmal isst."
+    },
+    "frame": "저는 보통 한국 음식을 먹지만 ______.",
+    "open_answer": true,
+    "samples": [
+     "저는 보통 한국 음식을 먹지만 가끔 고향 음식을 만들어 먹기도 해요.",
+     "저는 보통 한국 음식을 먹지만 가끔 피자를 시켜 먹기도 해요."
+    ],
+    "check": {
+     "must_start_with": "저는 보통 한국 음식을 먹지만",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "보통 가게에서 옷을 사요.",
+    "가끔 인터넷으로 옷을 사요."
+   ],
+   "de": "Normalerweise kaufe ich Kleidung im Laden. + Manchmal kaufe ich online.",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기도 하다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "보통 가게에서 옷을 사지만 가끔 인터넷으로 옷을 사기도 해요.",
+    "accepted": [
+     "보통 가게에서 옷을 사지만 가끔 인터넷으로 옷을 사기도 해요."
+    ],
+    "target_form": "사기도 해요",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "보통",
+      "가게에서",
+      "옷을",
+      "사지만",
+      "가끔",
+      "인터넷으로",
+      "옷을",
+      "사기도",
+      "해요."
+     ],
+     "distractors": [
+      "살기도",
+      "사고"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "사기도 해요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "세일할 때"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "싸게"
+     }
+    ],
+    "answer": "보통 가게에서 옷을 사지만 가끔 세일할 때 인터넷으로 옷을 싸게 사기도 해요.",
+    "accepted": [
+     "보통 가게에서 옷을 사지만 가끔 세일할 때 인터넷으로 옷을 싸게 사기도 해요.",
+     "저는 보통 가게에서 옷을 사지만 가끔 세일할 때 인터넷으로 옷을 싸게 사기도 해요.",
+     "보통 가게에서 옷을 사지만 가끔 세일할 때 인터넷으로 싸게 옷을 사기도 해요.",
+     "저는 보통 가게에서 옷을 사지만 가끔 세일할 때 인터넷으로 싸게 옷을 사기도 해요.",
+     "보통 가게에서 옷을 사지만 세일할 때 가끔 인터넷으로 옷을 싸게 사기도 해요.",
+     "저는 보통 가게에서 옷을 사지만 세일할 때 가끔 인터넷으로 옷을 싸게 사기도 해요."
+    ],
+    "check": {
+     "must_contain": [
+      "세일할 때",
+      "싸게",
+      "사기도 해요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 가끔 하는 행동을 -기도 해요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -기도 해요, was du manchmal machst."
+    },
+    "question": {
+     "ko": "보통 어떻게 공부해요? 가끔 하는 방법도 말해 보세요.",
+     "de": "Wie lernst du normalerweise? Erzähl auch, wie du manchmal lernst."
+    },
+    "frame": "저는 보통 혼자 공부하지만 ______.",
+    "open_answer": true,
+    "samples": [
+     "저는 보통 혼자 공부하지만 가끔 친구와 같이 공부하기도 해요.",
+     "저는 보통 혼자 공부하지만 가끔 카페에서 한국 드라마를 보기도 해요."
+    ],
+    "check": {
+     "must_start_with": "저는 보통 혼자 공부하지만",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "요즘은 집에서 음식을 안 만들어요.",
+    "배달시켜요."
+   ],
+   "de": "Heutzutage koche ich nicht zu Hause. + Ich lasse Essen liefern.",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기도 하다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "요즘은 집에서 음식을 안 만들고 배달시키기도 해요.",
+    "accepted": [
+     "요즘은 집에서 음식을 안 만들고 배달시키기도 해요."
+    ],
+    "target_form": "배달시키기도 해요",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "요즘은",
+      "집에서",
+      "음식을",
+      "안",
+      "만들고",
+      "배달시키기도",
+      "해요."
+     ],
+     "distractors": [
+      "배달시켜기도",
+      "배달시키고"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "배달시키기도 해요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "바쁠 때는"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "앱으로"
+     }
+    ],
+    "answer": "요즘은 바쁠 때는 집에서 음식을 안 만들고 앱으로 배달시키기도 해요.",
+    "accepted": [
+     "요즘은 바쁠 때는 집에서 음식을 안 만들고 앱으로 배달시키기도 해요.",
+     "저는 요즘은 바쁠 때는 집에서 음식을 안 만들고 앱으로 배달시키기도 해요.",
+     "바쁠 때는 요즘은 집에서 음식을 안 만들고 앱으로 배달시키기도 해요.",
+     "저는 바쁠 때는 요즘은 집에서 음식을 안 만들고 앱으로 배달시키기도 해요."
+    ],
+    "check": {
+     "must_contain": [
+      "바쁠 때는",
+      "앱으로",
+      "배달시키기도 해요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 가끔 하는 행동을 -기도 해요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -기도 해요, was du manchmal machst."
+    },
+    "question": {
+     "ko": "한국이나 여러분 나라에서 사람들이 가끔 하는 일을 말해 보세요.",
+     "de": "Erzähl, was Menschen in Korea oder in deinem Land manchmal machen."
+    },
+    "frame": "한국에서는 요즘 ______.",
+    "open_answer": true,
+    "samples": [
+     "한국에서는 요즘 밤늦게 치킨을 배달시키기도 해요.",
+     "한국에서는 요즘 편의점에서 밥을 먹기도 해요."
+    ],
+    "check": {
+     "must_start_with": "한국에서는 요즘",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "저는 보통 아침에 운동해요.",
+    "가끔 저녁에 걸어요."
+   ],
+   "de": "Ich mache normalerweise morgens Sport. + Manchmal gehe ich abends spazieren.",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기도 하다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "저는 보통 아침에 운동하지만 가끔 저녁에 걷기도 해요.",
+    "accepted": [
+     "저는 보통 아침에 운동하지만 가끔 저녁에 걷기도 해요."
+    ],
+    "target_form": "걷기도 해요",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "저는",
+      "보통",
+      "아침에",
+      "운동하지만",
+      "가끔",
+      "저녁에",
+      "걷기도",
+      "해요."
+     ],
+     "distractors": [
+      "걸기도",
+      "걸어도"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "걷기도 해요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "공원에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "천천히"
+     }
+    ],
+    "answer": "저는 보통 아침에 운동하지만 가끔 저녁에 공원에서 천천히 걷기도 해요.",
+    "accepted": [
+     "저는 보통 아침에 운동하지만 가끔 저녁에 공원에서 천천히 걷기도 해요.",
+     "저는 보통 아침에 운동하지만 가끔 저녁에 천천히 공원에서 걷기도 해요.",
+     "저는 보통 아침에 운동하지만 저녁에 가끔 공원에서 천천히 걷기도 해요."
+    ],
+    "check": {
+     "must_contain": [
+      "공원에서",
+      "천천히",
+      "걷기도 해요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 가끔 하는 행동을 -기도 해요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -기도 해요, was du manchmal machst."
+    },
+    "question": {
+     "ko": "기분이 안 좋을 때 무엇을 해요? 가끔 하는 일도 말해 보세요.",
+     "de": "Was machst du, wenn du schlechte Laune hast? Erzähl auch, was du manchmal machst."
+    },
+    "frame": "저는 기분이 안 좋을 때 보통 음악을 듣지만 ______.",
+    "open_answer": true,
+    "samples": [
+     "저는 기분이 안 좋을 때 보통 음악을 듣지만 가끔 친구에게 전화하기도 해요.",
+     "저는 기분이 안 좋을 때 보통 음악을 듣지만 가끔 맛있는 음식을 먹기도 해요."
+    ],
+    "check": {
+     "must_start_with": "저는 기분이 안 좋을 때 보통 음악을 듣지만",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "주말에는 보통 쉬어요.",
+    "가끔 친구와 노래방에 가요."
+   ],
+   "de": "Am Wochenende ruhe ich mich normalerweise aus. + Manchmal gehe ich mit Freunden ins Noraebang.",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기도 하다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "주말에는 보통 쉬지만 가끔 친구와 노래방에 가기도 해요.",
+    "accepted": [
+     "주말에는 보통 쉬지만 가끔 친구와 노래방에 가기도 해요."
+    ],
+    "target_form": "가기도 해요",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "주말에는",
+      "보통",
+      "쉬지만",
+      "가끔",
+      "친구와",
+      "노래방에",
+      "가기도",
+      "해요."
+     ],
+     "distractors": [
+      "갈기도",
+      "가고"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "가기도 해요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "집에서"
+     },
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "토요일 밤에는"
+     }
+    ],
+    "answer": "주말에는 보통 집에서 쉬지만 가끔 토요일 밤에는 친구와 노래방에 가기도 해요.",
+    "accepted": [
+     "주말에는 보통 집에서 쉬지만 가끔 토요일 밤에는 친구와 노래방에 가기도 해요.",
+     "주말에는 보통 집에서 쉬지만 토요일 밤에는 가끔 친구와 노래방에 가기도 해요."
+    ],
+    "check": {
+     "must_contain": [
+      "집에서",
+      "토요일 밤에는",
+      "가기도 해요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 가끔 하는 행동을 -기도 해요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -기도 해요, was du manchmal machst."
+    },
+    "question": {
+     "ko": "보통 무엇을 마셔요? 가끔 마시는 것도 말해 보세요.",
+     "de": "Was trinkst du normalerweise? Erzähl auch, was du manchmal trinkst."
+    },
+    "frame": "저는 보통 커피를 마시지만 ______.",
+    "open_answer": true,
+    "samples": [
+     "저는 보통 커피를 마시지만 가끔 녹차를 마시기도 해요.",
+     "저는 보통 커피를 마시지만 가끔 친구와 맥주를 마시기도 해요."
+    ],
+    "check": {
+     "must_start_with": "저는 보통 커피를 마시지만",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "신혼여행을 다녀왔어요.",
+    "결혼식 답례품을 돌려요."
+   ],
+   "de": "Man kommt aus den Flitterwochen zurück. + Man verteilt Hochzeitsgeschenke.",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기도 하다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "신혼여행을 다녀온 후에 결혼식 답례품을 돌리기도 해요.",
+    "accepted": [
+     "신혼여행을 다녀온 후에 결혼식 답례품을 돌리기도 해요."
+    ],
+    "target_form": "돌리기도 해요",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "신혼여행을",
+      "다녀온",
+      "후에",
+      "결혼식",
+      "답례품을",
+      "돌리기도",
+      "해요."
+     ],
+     "distractors": [
+      "돌려기도",
+      "돌리고"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "돌리기도 해요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "회사에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "직접"
+     }
+    ],
+    "answer": "신혼여행을 다녀온 후에 회사에서 결혼식 답례품을 직접 돌리기도 해요.",
+    "accepted": [
+     "신혼여행을 다녀온 후에 회사에서 결혼식 답례품을 직접 돌리기도 해요.",
+     "신혼여행을 다녀온 후에 회사에서 직접 결혼식 답례품을 돌리기도 해요.",
+     "신혼여행을 다녀온 후에 결혼식 답례품을 회사에서 직접 돌리기도 해요."
+    ],
+    "check": {
+     "must_contain": [
+      "회사에서",
+      "직접",
+      "돌리기도 해요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 가끔 하는 행동을 -기도 해요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -기도 해요, was du manchmal machst."
+    },
+    "question": {
+     "ko": "여러분 나라에서는 결혼식 후에 무엇을 해요? 가끔 하는 일도 말해 보세요.",
+     "de": "Was macht man in deinem Land nach der Hochzeit? Erzähl auch, was man manchmal macht."
+    },
+    "frame": "우리나라에서는 결혼식 후에 ______.",
+    "open_answer": true,
+    "samples": [
+     "우리나라에서는 결혼식 후에 밤까지 파티를 하기도 해요.",
+     "우리나라에서는 결혼식 후에 가족과 함께 여행을 가기도 해요."
+    ],
+    "check": {
+     "must_start_with": "우리나라에서는 결혼식 후에",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "요즘 한국의 결혼: 요즘은 웨딩홀이나 호텔에서 결혼식을 하고, 신혼여행을 다녀온 후에 회사나 친구들에게 작은 선물(답례품)을 돌리기도 해요.",
+     "de": "Hochzeiten in Korea heute: Man heiratet meist in einer Hochzeitshalle oder einem Hotel. Nach den Flitterwochen verteilt man manchmal kleine Dankesgeschenke an Kollegen und Freunde."
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "보통 회사에서 일해요.",
+    "바쁠 때는 재택근무를 해요."
+   ],
+   "de": "Normalerweise arbeite ich im Büro. + Wenn viel los ist, arbeite ich im Homeoffice.",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기도 하다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "보통 회사에서 일하지만 바쁠 때는 재택근무를 하기도 해요.",
+    "accepted": [
+     "보통 회사에서 일하지만 바쁠 때는 재택근무를 하기도 해요."
+    ],
+    "target_form": "하기도 해요",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "보통",
+      "회사에서",
+      "일하지만",
+      "바쁠",
+      "때는",
+      "재택근무를",
+      "하기도",
+      "해요."
+     ],
+     "distractors": [
+      "해기도",
+      "하고"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "하기도 해요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "일주일에 한 번"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "집에서"
+     }
+    ],
+    "answer": "보통 회사에서 일하지만 바쁠 때는 일주일에 한 번 집에서 재택근무를 하기도 해요.",
+    "accepted": [
+     "보통 회사에서 일하지만 바쁠 때는 일주일에 한 번 집에서 재택근무를 하기도 해요.",
+     "저는 보통 회사에서 일하지만 바쁠 때는 일주일에 한 번 집에서 재택근무를 하기도 해요.",
+     "보통 회사에서 일하지만 바쁠 때는 집에서 일주일에 한 번 재택근무를 하기도 해요.",
+     "저는 보통 회사에서 일하지만 바쁠 때는 집에서 일주일에 한 번 재택근무를 하기도 해요."
+    ],
+    "check": {
+     "must_contain": [
+      "일주일에 한 번",
+      "집에서",
+      "하기도 해요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 가끔 하는 행동을 -기도 해요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -기도 해요, was du manchmal machst."
+    },
+    "question": {
+     "ko": "동료에게 공손하게 우리 팀의 회사 생활을 소개해 보세요.",
+     "de": "Stell einem Kollegen höflich den Arbeitsalltag deines Teams vor."
+    },
+    "frame": "저희 팀은 보통 회의실에서 회의하지만 ______.",
+    "open_answer": true,
+    "samples": [
+     "저희 팀은 보통 회의실에서 회의하지만 가끔 온라인으로 회의를 하기도 합니다.",
+     "저희 팀은 보통 회의실에서 회의하지만 가끔 카페에서 이야기하기도 합니다."
+    ],
+    "check": {
+     "must_start_with": "저희 팀은 보통 회의실에서 회의하지만",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "비즈니스 팁: 보고서나 발표에서는 ‘-기도 해요’ 대신 ‘-기도 합니다’, ‘-는 경우도 있습니다’를 쓰면 더 객관적이에요. (비대면 회의를 진행하는 경우도 있습니다.)",
+     "de": "Business-Tipp: In Berichten und Präsentationen klingt „-기도 합니다“ oder „-는 경우도 있습니다“ (es kommt auch vor, dass …) sachlicher: 비대면 회의를 진행하는 경우도 있습니다. (Manchmal finden Meetings auch online statt.)"
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.v": "Verbstamm + -기도 해요, ohne Änderung – auch bei unregelmäßigen Verben (타다 → 타기도 해요, 걷다 → 걷기도 해요).",
+   "r.a": "Auch Adjektive direkt am Stamm (바쁘다 → 바쁘기도 해요, 춥다 → 춥기도 해요).",
+   "ce.0": "하다 wird zu 해요 (-기도 하요 ✗ → -기도 해요 ✓).",
+   "ce.1": "Vor -기도 bleibt der Stamm unverändert (걷다 → 걷기도, 만들다 → 만들기도, 사다 → 사기도).",
+   "ce.2": "Für eine zusätzliche, seltenere Handlung endet der Satz mit -기도 해요, nicht mit -고 oder -아/어서.",
+   "v.B-V1": "fahren, nehmen (Bus)",
+   "v.B-V2": "essen",
+   "v.B-V3": "machen, kochen",
+   "v.B-V4": "kaufen",
+   "v.B-V5": "gehen, laufen",
+   "v.B-V6": "liefern lassen",
+   "v.B-V7": "hören",
+   "v.B-V8": "sich ausruhen",
+   "v.B-V9": "beschäftigt sein",
+   "v.B-V10": "kalt sein",
+   "s.B-S1": "Ich nehme normalerweise den Bus. + Manchmal nehme ich die U-Bahn.",
+   "q.B-S1": "Was machst du normalerweise am Wochenende? Erzähl auch, was du manchmal machst.",
+   "s.B-S2": "Unter der Woche esse ich auswärts. + Am Wochenende koche ich manchmal zu Hause.",
+   "q.B-S2": "Was isst du normalerweise? Erzähl auch, was du manchmal isst.",
+   "s.B-S3": "Normalerweise kaufe ich Kleidung im Laden. + Manchmal kaufe ich online.",
+   "q.B-S3": "Wie lernst du normalerweise? Erzähl auch, wie du manchmal lernst.",
+   "s.B-S4": "Heutzutage koche ich nicht zu Hause. + Ich lasse Essen liefern.",
+   "q.B-S4": "Erzähl, was Menschen in Korea oder in deinem Land manchmal machen.",
+   "s.B-S5": "Ich mache normalerweise morgens Sport. + Manchmal gehe ich abends spazieren.",
+   "q.B-S5": "Was machst du, wenn du schlechte Laune hast? Erzähl auch, was du manchmal machst.",
+   "s.B-S6": "Am Wochenende ruhe ich mich normalerweise aus. + Manchmal gehe ich mit Freunden ins Noraebang.",
+   "q.B-S6": "Was trinkst du normalerweise? Erzähl auch, was du manchmal trinkst.",
+   "s.B-S7": "Man kommt aus den Flitterwochen zurück. + Man verteilt Hochzeitsgeschenke.",
+   "q.B-S7": "Was macht man in deinem Land nach der Hochzeit? Erzähl auch, was man manchmal macht.",
+   "c.B-S7": "Hochzeiten in Korea heute: Man heiratet meist in einer Hochzeitshalle oder einem Hotel. Nach den Flitterwochen verteilt man manchmal kleine Dankesgeschenke an Kollegen und Freunde.",
+   "s.B-S8": "Normalerweise arbeite ich im Büro. + Wenn viel los ist, arbeite ich im Homeoffice.",
+   "q.B-S8": "Stell einem Kollegen höflich den Arbeitsalltag deines Teams vor.",
+   "c.B-S8": "Business-Tipp: In Berichten und Präsentationen klingt „-기도 합니다“ oder „-는 경우도 있습니다“ (es kommt auch vor, dass …) sachlicher: 비대면 회의를 진행하는 경우도 있습니다. (Manchmal finden Meetings auch online statt.)",
+   "q_rule": "Warum heißt es „걷기도 해요“ und nicht „걸기도 해요“? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "걷기도 oder 걸기도?",
+   "s3_ins": "Der Anfang bleibt – schreib mit -기도 해요, was du manchmal machst."
+  },
+  "en": {
+   "r.v": "Verb stem + -기도 해요, no change – even for irregular verbs (타다 → 타기도 해요, 걷다 → 걷기도 해요).",
+   "r.a": "Adjectives also attach directly to the stem (바쁘다 → 바쁘기도 해요, 춥다 → 춥기도 해요).",
+   "ce.0": "하다 becomes 해요 (-기도 하요 ✗ → -기도 해요 ✓).",
+   "ce.1": "The stem doesn’t change before -기도 (걷다 → 걷기도, 만들다 → 만들기도, 사다 → 사기도).",
+   "ce.2": "To add another, occasional action, end with -기도 해요, not -고 or -아/어서.",
+   "v.B-V1": "to ride, to take (a bus)",
+   "v.B-V2": "to eat",
+   "v.B-V3": "to make",
+   "v.B-V4": "to buy",
+   "v.B-V5": "to walk",
+   "v.B-V6": "to order delivery",
+   "v.B-V7": "to listen",
+   "v.B-V8": "to rest",
+   "v.B-V9": "to be busy",
+   "v.B-V10": "to be cold",
+   "s.B-S1": "I usually take the bus. + Sometimes I take the subway.",
+   "q.B-S1": "What do you usually do on weekends? Also tell what you sometimes do.",
+   "s.B-S2": "On weekdays I eat out. + On weekends I sometimes cook at home.",
+   "q.B-S2": "What do you usually eat? Also tell what you sometimes eat.",
+   "s.B-S3": "I usually buy clothes in stores. + Sometimes I buy them online.",
+   "q.B-S3": "How do you usually study? Also tell how you sometimes study.",
+   "s.B-S4": "These days I don’t cook at home. + I order delivery.",
+   "q.B-S4": "Tell what people in Korea or your country sometimes do.",
+   "s.B-S5": "I usually exercise in the morning. + Sometimes I walk in the evening.",
+   "q.B-S5": "What do you do when you’re in a bad mood? Also tell what you sometimes do.",
+   "s.B-S6": "On weekends I usually rest. + Sometimes I go to a karaoke room with friends.",
+   "q.B-S6": "What do you usually drink? Also tell what you sometimes drink.",
+   "s.B-S7": "They come back from the honeymoon. + They hand out wedding gifts.",
+   "q.B-S7": "What do people do after a wedding in your country? Also tell what they sometimes do.",
+   "c.B-S7": "Weddings in Korea today: people usually marry in a wedding hall or hotel. After the honeymoon, they sometimes hand out small thank-you gifts to colleagues and friends.",
+   "s.B-S8": "I usually work at the office. + When I’m busy, I work from home.",
+   "q.B-S8": "Politely introduce your team’s work life to a colleague.",
+   "c.B-S8": "Business tip: in reports and presentations, “-기도 합니다” or “-는 경우도 있습니다” (there are also cases where …) sounds more objective: 비대면 회의를 진행하는 경우도 있습니다. (Meetings are sometimes held online.)",
+   "q_rule": "Why is it “걷기도 해요” and not “걸기도 해요”? Please explain in English.",
+   "q_rule_label": "걷기도 or 걸기도?",
+   "s3_ins": "Keep the beginning and write what you sometimes do with -기도 해요."
+  },
+  "uz": {
+   "r.v": "Fe’l o‘zagi + -기도 해요, o‘zgarishsiz – noto‘g‘ri fe’llarda ham (타다 → 타기도 해요, 걷다 → 걷기도 해요).",
+   "r.a": "Sifatlar ham to‘g‘ridan-to‘g‘ri o‘zakka (바쁘다 → 바쁘기도 해요, 춥다 → 춥기도 해요).",
+   "ce.0": "하다 – 해요 bo‘ladi (-기도 하요 ✗ → -기도 해요 ✓).",
+   "ce.1": "-기도 dan oldin o‘zak o‘zgarmaydi (걷다 → 걷기도, 만들다 → 만들기도, 사다 → 사기도).",
+   "ce.2": "Ba’zan bo‘ladigan qo‘shimcha harakat uchun gap -고 yoki -아/어서 bilan emas, -기도 해요 bilan tugaydi.",
+   "v.B-V1": "minmoq (avtobusga)",
+   "v.B-V2": "yemoq",
+   "v.B-V3": "tayyorlamoq",
+   "v.B-V4": "sotib olmoq",
+   "v.B-V5": "yurmoq",
+   "v.B-V6": "yetkazib berishga buyurtma qilmoq",
+   "v.B-V7": "tinglamoq",
+   "v.B-V8": "dam olmoq",
+   "v.B-V9": "band bo‘lmoq",
+   "v.B-V10": "sovuq bo‘lmoq",
+   "s.B-S1": "Men odatda avtobusga o‘tiraman. + Ba’zan metroga o‘tiraman.",
+   "q.B-S1": "Dam olish kunlari odatda nima qilasiz? Ba’zan nima qilishingizni ham ayting.",
+   "s.B-S2": "Ish kunlari tashqarida ovqatlanaman. + Dam olish kunlari ba’zan uyda ovqat tayyorlayman.",
+   "q.B-S2": "Odatda nima yeysiz? Ba’zan nima yeyishingizni ham ayting.",
+   "s.B-S3": "Odatda kiyimni do‘kondan olaman. + Ba’zan internetdan olaman.",
+   "q.B-S3": "Odatda qanday o‘qiysiz? Ba’zan qanday o‘qishingizni ham ayting.",
+   "s.B-S4": "Hozir uyda ovqat tayyorlamayman. + Yetkazib berishga buyurtma qilaman.",
+   "q.B-S4": "Koreyada yoki mamlakatingizda odamlar ba’zan nima qilishini ayting.",
+   "s.B-S5": "Odatda ertalab sport qilaman. + Ba’zan kechqurun yuraman.",
+   "q.B-S5": "Kayfiyatingiz yomon bo‘lganda nima qilasiz? Ba’zan nima qilishingizni ham ayting.",
+   "s.B-S6": "Dam olish kunlari odatda dam olaman. + Ba’zan do‘stlarim bilan noraebangga boraman.",
+   "q.B-S6": "Odatda nima ichasiz? Ba’zan nima ichishingizni ham ayting.",
+   "s.B-S7": "Asal oyidan qaytishadi. + To‘y sovg‘alarini tarqatishadi.",
+   "q.B-S7": "Mamlakatingizda to‘ydan keyin nima qilinadi? Ba’zan nima qilinishini ham ayting.",
+   "c.B-S7": "Bugungi Koreyada to‘y: odatda to‘yxona yoki mehmonxonada nikoh o‘tkaziladi. Asal oyidan keyin hamkasblar va do‘stlarga ba’zan kichik minnatdorchilik sovg‘alari tarqatiladi.",
+   "s.B-S8": "Odatda ofisda ishlayman. + Band bo‘lganda uydan ishlayman.",
+   "q.B-S8": "Hamkasbingizga jamoangizning ish hayotini muloyim tanishtiring.",
+   "c.B-S8": "Biznes maslahat: hisobot va taqdimotlarda „-기도 합니다“ yoki „-는 경우도 있습니다“ (… holatlar ham bor) xolisroq: 비대면 회의를 진행하는 경우도 있습니다. (Ba’zan yig‘ilishlar onlayn o‘tkaziladi.)",
+   "q_rule": "Nega “걸기도 해요” emas, “걷기도 해요”? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "걷기도 yoki 걸기도?",
+   "s3_ins": "Boshlanish qoladi – ba’zan nima qilishingizni -기도 해요 bilan yozing."
+  },
+  "ru": {
+   "r.v": "Основа глагола + -기도 해요, без изменений – даже у неправильных (타다 → 타기도 해요, 걷다 → 걷기도 해요).",
+   "r.a": "Прилагательные тоже прямо к основе (바쁘다 → 바쁘기도 해요, 춥다 → 춥기도 해요).",
+   "ce.0": "하다 становится 해요 (-기도 하요 ✗ → -기도 해요 ✓).",
+   "ce.1": "Перед -기도 основа не меняется (걷다 → 걷기도, 만들다 → 만들기도, 사다 → 사기도).",
+   "ce.2": "Чтобы добавить другое, редкое действие, заканчивай на -기도 해요, а не на -고 или -아/어서.",
+   "v.B-V1": "ехать (на автобусе)",
+   "v.B-V2": "есть",
+   "v.B-V3": "делать, готовить",
+   "v.B-V4": "покупать",
+   "v.B-V5": "ходить пешком",
+   "v.B-V6": "заказывать доставку",
+   "v.B-V7": "слушать",
+   "v.B-V8": "отдыхать",
+   "v.B-V9": "быть занятым",
+   "v.B-V10": "быть холодным",
+   "s.B-S1": "Обычно я езжу на автобусе. + Иногда езжу на метро.",
+   "q.B-S1": "Что ты обычно делаешь в выходные? Расскажи и о том, что делаешь иногда.",
+   "s.B-S2": "В будни я ем вне дома. + В выходные иногда готовлю дома.",
+   "q.B-S2": "Что ты обычно ешь? Расскажи и о том, что ешь иногда.",
+   "s.B-S3": "Обычно я покупаю одежду в магазине. + Иногда покупаю в интернете.",
+   "q.B-S3": "Как ты обычно учишься? Расскажи и о том, как учишься иногда.",
+   "s.B-S4": "Сейчас я не готовлю дома. + Я заказываю доставку.",
+   "q.B-S4": "Расскажи, что люди в Корее или в твоей стране иногда делают.",
+   "s.B-S5": "Обычно я занимаюсь спортом утром. + Иногда гуляю вечером.",
+   "q.B-S5": "Что ты делаешь, когда у тебя плохое настроение? Расскажи и о том, что делаешь иногда.",
+   "s.B-S6": "В выходные я обычно отдыхаю. + Иногда хожу с друзьями в караоке.",
+   "q.B-S6": "Что ты обычно пьёшь? Расскажи и о том, что пьёшь иногда.",
+   "s.B-S7": "Возвращаются из медового месяца. + Раздают свадебные подарки.",
+   "q.B-S7": "Что делают в твоей стране после свадьбы? Расскажи и о том, что делают иногда.",
+   "c.B-S7": "Свадьбы в Корее сегодня: обычно женятся в свадебном зале или отеле. После медового месяца иногда раздают небольшие подарки-благодарности коллегам и друзьям.",
+   "s.B-S8": "Обычно я работаю в офисе. + Когда занят(а), работаю из дома.",
+   "q.B-S8": "Вежливо расскажи коллеге о рабочих буднях своей команды.",
+   "c.B-S8": "Деловой совет: в отчётах и презентациях «-기도 합니다» или «-는 경우도 있습니다» (бывают и случаи, когда …) звучит объективнее: 비대면 회의를 진행하는 경우도 있습니다. (Иногда встречи проходят онлайн.)",
+   "q_rule": "Почему «걷기도 해요», а не «걸기도 해요»? Объясни по-русски.",
+   "q_rule_label": "걷기도 или 걸기도?",
+   "s3_ins": "Начало остаётся – напиши с -기도 해요, что ты делаешь иногда."
+  },
+  "vi": {
+   "r.v": "Gốc động từ + -기도 해요, không đổi – kể cả bất quy tắc (타다 → 타기도 해요, 걷다 → 걷기도 해요).",
+   "r.a": "Tính từ cũng gắn thẳng vào gốc (바쁘다 → 바쁘기도 해요, 춥다 → 춥기도 해요).",
+   "ce.0": "하다 thành 해요 (-기도 하요 ✗ → -기도 해요 ✓).",
+   "ce.1": "Trước -기도 gốc từ không đổi (걷다 → 걷기도, 만들다 → 만들기도, 사다 → 사기도).",
+   "ce.2": "Để thêm một hành động thỉnh thoảng, kết thúc bằng -기도 해요, không phải -고 hay -아/어서.",
+   "v.B-V1": "đi (xe)",
+   "v.B-V2": "ăn",
+   "v.B-V3": "làm, nấu",
+   "v.B-V4": "mua",
+   "v.B-V5": "đi bộ",
+   "v.B-V6": "gọi giao đồ",
+   "v.B-V7": "nghe",
+   "v.B-V8": "nghỉ ngơi",
+   "v.B-V9": "bận",
+   "v.B-V10": "lạnh",
+   "s.B-S1": "Tôi thường đi xe buýt. + Thỉnh thoảng tôi đi tàu điện ngầm.",
+   "q.B-S1": "Cuối tuần bạn thường làm gì? Hãy kể cả việc thỉnh thoảng bạn làm.",
+   "s.B-S2": "Ngày thường tôi ăn ngoài. + Cuối tuần thỉnh thoảng tôi nấu ở nhà.",
+   "q.B-S2": "Bạn thường ăn gì? Hãy kể cả món thỉnh thoảng bạn ăn.",
+   "s.B-S3": "Tôi thường mua quần áo ở cửa hàng. + Thỉnh thoảng tôi mua trên mạng.",
+   "q.B-S3": "Bạn thường học thế nào? Hãy kể cả cách thỉnh thoảng bạn học.",
+   "s.B-S4": "Dạo này tôi không nấu ở nhà. + Tôi gọi đồ ăn giao.",
+   "q.B-S4": "Hãy kể những việc người Hàn hoặc người nước bạn thỉnh thoảng làm.",
+   "s.B-S5": "Tôi thường tập thể dục buổi sáng. + Thỉnh thoảng tôi đi bộ buổi tối.",
+   "q.B-S5": "Khi tâm trạng không tốt, bạn làm gì? Hãy kể cả việc thỉnh thoảng bạn làm.",
+   "s.B-S6": "Cuối tuần tôi thường nghỉ ngơi. + Thỉnh thoảng tôi đi hát karaoke với bạn.",
+   "q.B-S6": "Bạn thường uống gì? Hãy kể cả thứ thỉnh thoảng bạn uống.",
+   "s.B-S7": "Đi tuần trăng mật về. + Tặng quà cưới.",
+   "q.B-S7": "Ở nước bạn, sau đám cưới người ta làm gì? Hãy kể cả việc thỉnh thoảng họ làm.",
+   "c.B-S7": "Đám cưới ở Hàn Quốc ngày nay: thường tổ chức ở nhà hàng tiệc cưới hoặc khách sạn. Sau tuần trăng mật, đôi khi cô dâu chú rể tặng quà cảm ơn nhỏ cho đồng nghiệp và bạn bè.",
+   "s.B-S8": "Tôi thường làm việc ở công ty. + Khi bận, tôi làm việc tại nhà.",
+   "q.B-S8": "Hãy giới thiệu lịch sự với đồng nghiệp về công việc của nhóm bạn.",
+   "c.B-S8": "Mẹo công sở: trong báo cáo và thuyết trình, “-기도 합니다” hoặc “-는 경우도 있습니다” (cũng có trường hợp …) khách quan hơn: 비대면 회의를 진행하는 경우도 있습니다. (Đôi khi họp trực tuyến.)",
+   "q_rule": "Tại sao là “걷기도 해요” mà không phải “걸기도 해요”? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "걷기도 hay 걸기도?",
+   "s3_ins": "Giữ nguyên phần đầu – viết việc thỉnh thoảng bạn làm bằng -기도 해요."
+  },
+  "zh": {
+   "r.v": "动词词干 + -기도 해요，不变化，不规则动词也一样（타다 → 타기도 해요，걷다 → 걷기도 해요）。",
+   "r.a": "形容词也直接加在词干后（바쁘다 → 바쁘기도 해요，춥다 → 춥기도 해요）。",
+   "ce.0": "하다 变成 해요（-기도 하요 ✗ → -기도 해요 ✓）。",
+   "ce.1": "-기도 前面词干不变（걷다 → 걷기도，만들다 → 만들기도，사다 → 사기도）。",
+   "ce.2": "要补充偶尔做的事，句子用 -기도 해요 结尾，不用 -고 或 -아/어서。",
+   "v.B-V1": "坐（车）",
+   "v.B-V2": "吃",
+   "v.B-V3": "做",
+   "v.B-V4": "买",
+   "v.B-V5": "走路",
+   "v.B-V6": "叫外卖",
+   "v.B-V7": "听",
+   "v.B-V8": "休息",
+   "v.B-V9": "忙",
+   "v.B-V10": "冷",
+   "s.B-S1": "我一般坐公交车。+ 有时坐地铁。",
+   "q.B-S1": "周末你一般做什么？也说说有时做的事。",
+   "s.B-S2": "平时我在外面吃。+ 周末有时在家做饭。",
+   "q.B-S2": "你一般吃什么？也说说有时吃的东西。",
+   "s.B-S3": "我一般在商店买衣服。+ 有时在网上买。",
+   "q.B-S3": "你一般怎么学习？也说说有时的学习方法。",
+   "s.B-S4": "最近我不在家做饭。+ 叫外卖。",
+   "q.B-S4": "说说在韩国或你们国家人们有时会做的事。",
+   "s.B-S5": "我一般早上运动。+ 有时晚上散步。",
+   "q.B-S5": "心情不好的时候你做什么？也说说有时做的事。",
+   "s.B-S6": "周末我一般休息。+ 有时和朋友去练歌房。",
+   "q.B-S6": "你一般喝什么？也说说有时喝的东西。",
+   "s.B-S7": "度完蜜月回来。+ 分发婚礼回礼。",
+   "q.B-S7": "在你们国家，婚礼后做什么？也说说有时做的事。",
+   "c.B-S7": "如今韩国的婚礼：一般在婚礼堂或酒店举行。度完蜜月后，有时会给同事和朋友送小礼物（回礼）。",
+   "s.B-S8": "我一般在公司上班。+ 忙的时候居家办公。",
+   "q.B-S8": "礼貌地向同事介绍你们团队的工作生活。",
+   "c.B-S8": "职场小贴士：在报告和发表中，用“-기도 합니다”或“-는 경우도 있습니다”（也有……的情况）更客观：비대면 회의를 진행하는 경우도 있습니다.（有时也会开线上会议。）",
+   "q_rule": "为什么是“걷기도 해요”而不是“걸기도 해요”？请用中文解释。",
+   "q_rule_label": "걷기도 还是 걸기도？",
+   "s3_ins": "保留开头，用 -기도 해요 写出你有时做的事。"
+  },
+  "ky": {
+   "r.v": "Этиш уңгусу + -기도 해요, өзгөрүүсүз – туура эмес этиштерде да (타다 → 타기도 해요, 걷다 → 걷기도 해요).",
+   "r.a": "Сын атоочтор да уңгуга түз (바쁘다 → 바쁘기도 해요, 춥다 → 춥기도 해요).",
+   "ce.0": "하다 – 해요 болот (-기도 하요 ✗ → -기도 해요 ✓).",
+   "ce.1": "-기도 дан мурун уңгу өзгөрбөйт (걷다 → 걷기도, 만들다 → 만들기도, 사다 → 사기도).",
+   "ce.2": "Кээде болуучу кошумча аракет үчүн сүйлөм -고 же -아/어서 менен эмес, -기도 해요 менен бүтөт.",
+   "v.B-V1": "минүү (автобуска)",
+   "v.B-V2": "жеш",
+   "v.B-V3": "жасоо",
+   "v.B-V4": "сатып алуу",
+   "v.B-V5": "басуу",
+   "v.B-V6": "жеткирүүгө буйрутма берүү",
+   "v.B-V7": "угуу",
+   "v.B-V8": "эс алуу",
+   "v.B-V9": "бош эмес болуу",
+   "v.B-V10": "суук болуу",
+   "s.B-S1": "Мен адатта автобуска түшөм. + Кээде метрого түшөм.",
+   "q.B-S1": "Дем алыш күндөрү адатта эмне кыласыз? Кээде эмне кыларыңызды да айтыңыз.",
+   "s.B-S2": "Иш күндөрү сыртта тамактанам. + Дем алышта кээде үйдө тамак жасайм.",
+   "q.B-S2": "Адатта эмне жейсиз? Кээде эмне жегениңизди да айтыңыз.",
+   "s.B-S3": "Адатта кийимди дүкөндөн алам. + Кээде интернеттен алам.",
+   "q.B-S3": "Адатта кантип окуйсуз? Кээде кантип окуганыңызды да айтыңыз.",
+   "s.B-S4": "Азыр үйдө тамак жасабайм. + Жеткирүүгө буйрутма берем.",
+   "q.B-S4": "Кореяда же өлкөңүздө адамдар кээде эмне кыларын айтыңыз.",
+   "s.B-S5": "Адатта эртең менен спорт менен машыгам. + Кээде кечинде басам.",
+   "q.B-S5": "Көңүлүңүз жок болгондо эмне кыласыз? Кээде эмне кыларыңызды да айтыңыз.",
+   "s.B-S6": "Дем алышта адатта эс алам. + Кээде достор менен караокеге барам.",
+   "q.B-S6": "Адатта эмне ичесиз? Кээде эмне ичкениңизди да айтыңыз.",
+   "s.B-S7": "Бал айынан кайтышат. + Той белектерин таратышат.",
+   "q.B-S7": "Өлкөңүздө тойдон кийин эмне кылышат? Кээде эмне кыларын да айтыңыз.",
+   "c.B-S7": "Азыркы Кореядагы той: көбүнчө той залында же мейманканада үйлөнүшөт. Бал айынан кийин кесиптештерге жана досторго кээде кичинекей ыраазычылык белектерин таратышат.",
+   "s.B-S8": "Адатта кеңседе иштейм. + Бош эмес болгондо үйдөн иштейм.",
+   "q.B-S8": "Кесиптешиңизге командаңыздын жумуш жашоосун сылык тааныштырыңыз.",
+   "c.B-S8": "Бизнес кеңеш: отчетто жана презентацияда «-기도 합니다» же «-는 경우도 있습니다» (… учурлар да болот) объективдүүрөөк: 비대면 회의를 진행하는 경우도 있습니다. (Кээде жыйындар онлайн өтөт.)",
+   "q_rule": "Эмне үчүн “걸기도 해요” эмес, “걷기도 해요”? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "걷기도 же 걸기도?",
+   "s3_ins": "Башталыш калат – кээде эмне кыларыңызды -기도 해요 менен жазыңыз."
+  }
+ }
+}

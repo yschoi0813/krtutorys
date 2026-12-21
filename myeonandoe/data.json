@@ -1,0 +1,1601 @@
+{
+ "meta": {
+  "title": "-(으)면 안 되다 워크북 · 초급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "초급 · TOPIK 2급",
+   "cefr": "A2"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-21",
+  "links": {
+   "grammar_post": "https://blog.naver.com/kr-tutor-ys/224515488854",
+   "culture_post": "https://blog.naver.com/kr-tutor-ys/224515492778"
+  },
+  "slug": "myeonandoe",
+  "grammar": "-(으)면 안 되다",
+  "title_ko": "-(으)면 안 되다 연습",
+  "level_ko": "초급 · TOPIK 2급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "초급, TOPIK 2급, A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-myeonandoe-basis-v1",
+  "workbook_pdf": true,
+  "quick": [
+   {
+    "label": "돼요 vs 되요?",
+    "q": "‘안 돼요’와 ‘안 되요’ 중에서 무엇이 맞아요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: -(으)면 안 되다",
+  "part_ko": "앞부분",
+  "s3_title_ko": "-(으)면 안 되다 + 나의 이야기",
+  "s3_rule_ko": "(-(으)면 안 되다: 앞의 장소·상황에서 하면 안 되는 행동을 학습자가 직접 V-(으)면 안 돼요(됩니다)로 써야 함. 받침 O -으면 / 받침 X·ㄹ -면 형태가 맞아야 함. ‘안 되요’는 맞춤법 오류(→ 안 돼요))",
+  "s3_bad_example": "도서관에서는 조용히 책을 읽으면 안 돼요",
+  "selfcheck_form_ko": "받침에 맞게 -면 안 돼요 / -으면 안 돼요를 쓸 수 있다 (돼요 O, 되요 X)",
+  "culture_label": "한국문화 읽기 #10 · 존댓말과 ‘이모·우리’"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "허락되지 않거나 위험·무례한 행동이라서 하지 말아야 한다고 말해요.",
+   "de": "„man darf nicht …“ – ein Verbot: etwas ist nicht erlaubt, gefährlich oder unhöflich."
+  },
+  "rules": {
+   "v": {
+    "label": "받침 X + -면 안 돼요",
+    "ko": "받침이 없으면 -면 안 돼요를 붙여요. (가다 → 가면 안 돼요, 쓰다 → 쓰면 안 돼요)",
+    "de": "Ohne Schlusskonsonant: -면 안 돼요 (가다 → 가면 안 돼요, 쓰다 → 쓰면 안 돼요)."
+   },
+   "r": {
+    "label": "ㄹ 받침 + -면 안 돼요",
+    "ko": "ㄹ 받침은 -으면이 아니라 -면 안 돼요를 붙여요. (만들다 → 만들면 안 돼요, 열다 → 열면 안 돼요)",
+    "de": "Stamm auf ㄹ: -면 안 돼요, nicht -으면 (만들다 → 만들면 안 돼요, 열다 → 열면 안 돼요)."
+   },
+   "c": {
+    "label": "받침 O + -으면 안 돼요",
+    "ko": "받침이 있으면 -으면 안 돼요를 붙여요. (앉다 → 앉으면 안 돼요, 먹다 → 먹으면 안 돼요)",
+    "de": "Mit Schlusskonsonant: -으면 안 돼요 (앉다 → 앉으면 안 돼요, 먹다 → 먹으면 안 돼요)."
+   },
+   "d": {
+    "label": "ㄷ 불규칙",
+    "ko": "ㄷ이 ㄹ로 바뀌고 -으면 안 돼요를 붙여요. (듣다 → 들으면 안 돼요, 걷다 → 걸으면 안 돼요)",
+    "de": "ㄷ wird zu ㄹ, dann -으면 안 돼요 (듣다 → 들으면 안 돼요, 걷다 → 걸으면 안 돼요)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "되요",
+   "ko": "‘되어요’는 줄여서 ‘돼요’로 써요. (안 되요 ✗ → 안 돼요 ✓)",
+   "de": "되어요 wird zu 돼요 verkürzt (안 되요 ✗ → 안 돼요 ✓)."
+  },
+  {
+   "pattern": "(열|떠들|만들|놀|팔)으면",
+   "ko": "ㄹ 받침 뒤에는 ‘-으면’이 아니라 ‘-면’을 써요. (열다 → 열면, 떠들다 → 떠들면)",
+   "de": "Nach ㄹ steht -면, nicht -으면 (열다 → 열면, 떠들다 → 떠들면)."
+  },
+  {
+   "pattern": "^듣(으)?면",
+   "ko": "‘듣다’는 ㄷ 불규칙이에요. (듣다 → 들으면)",
+   "de": "듣다 ist ㄷ-unregelmäßig (듣다 → 들으면)."
+  },
+  {
+   "pattern": "(앉|늦|먹|찍|받|읽)면",
+   "ko": "받침이 있으면 ‘-으면’을 써요. (먹다 → 먹으면, 앉다 → 앉으면)",
+   "de": "Mit Schlusskonsonant steht -으면 (먹다 → 먹으면, 앉다 → 앉으면)."
+  },
+  {
+   "pattern": "(쓰|보|버리|가)으면",
+   "ko": "받침이 없으면 ‘-면’을 써요. (쓰다 → 쓰면, 보다 → 보면)",
+   "de": "Ohne Schlusskonsonant steht -면 (쓰다 → 쓰면, 보다 → 보면)."
+  },
+  {
+   "pattern": "서$",
+   "ko": "‘-아/어서’는 이유예요. 금지는 ‘-(으)면 안 돼요’로 말해요.",
+   "de": "-아/어서 nennt einen Grund. Ein Verbot heißt -(으)면 안 돼요."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "가다",
+   "de": "gehen",
+   "answer": "가면 안 돼요",
+   "accepted": [
+    "가면 안 돼요"
+   ],
+   "rule": "v",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "앉다",
+   "de": "sich setzen",
+   "answer": "앉으면 안 돼요",
+   "rule": "c",
+   "accepted": [
+    "앉으면 안 돼요",
+    "앉으면 안 됩니다",
+    "앉으면 안 되다"
+   ],
+   "common_errors": [
+    {
+     "input": "앉면 안 돼요",
+     "rule": "c"
+    },
+    {
+     "input": "앉으면 안 되요",
+     "rule": "c"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "쓰다",
+   "de": "benutzen, schreiben",
+   "answer": "쓰면 안 돼요",
+   "rule": "v",
+   "accepted": [
+    "쓰면 안 돼요",
+    "쓰면 안 됩니다",
+    "쓰면 안 되다"
+   ],
+   "common_errors": [
+    {
+     "input": "쓰으면 안 돼요",
+     "rule": "v"
+    },
+    {
+     "input": "쓰면 안 되요",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "버리다",
+   "de": "wegwerfen",
+   "answer": "버리면 안 돼요",
+   "rule": "v",
+   "accepted": [
+    "버리면 안 돼요",
+    "버리면 안 됩니다",
+    "버리면 안 되다"
+   ],
+   "common_errors": [
+    {
+     "input": "버리으면 안 돼요",
+     "rule": "v"
+    },
+    {
+     "input": "버려면 안 돼요",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "만들다",
+   "de": "machen",
+   "answer": "만들면 안 돼요",
+   "rule": "r",
+   "accepted": [
+    "만들면 안 돼요",
+    "만들면 안 됩니다",
+    "만들면 안 되다"
+   ],
+   "common_errors": [
+    {
+     "input": "만들으면 안 돼요",
+     "rule": "r"
+    },
+    {
+     "input": "만드면 안 돼요",
+     "rule": "r"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "늦다",
+   "de": "spät sein",
+   "answer": "늦으면 안 돼요",
+   "rule": "c",
+   "accepted": [
+    "늦으면 안 돼요",
+    "늦으면 안 됩니다",
+    "늦으면 안 되다"
+   ],
+   "common_errors": [
+    {
+     "input": "늦면 안 돼요",
+     "rule": "c"
+    },
+    {
+     "input": "늦어면 안 돼요",
+     "rule": "c"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "먹다",
+   "de": "essen",
+   "answer": "먹으면 안 돼요",
+   "rule": "c",
+   "accepted": [
+    "먹으면 안 돼요",
+    "먹으면 안 됩니다",
+    "먹으면 안 되다"
+   ],
+   "common_errors": [
+    {
+     "input": "먹면 안 돼요",
+     "rule": "c"
+    },
+    {
+     "input": "먹어면 안 돼요",
+     "rule": "c"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "찍다",
+   "de": "(Fotos) machen",
+   "answer": "찍으면 안 돼요",
+   "rule": "c",
+   "accepted": [
+    "찍으면 안 돼요",
+    "찍으면 안 됩니다",
+    "찍으면 안 되다"
+   ],
+   "common_errors": [
+    {
+     "input": "찍면 안 돼요",
+     "rule": "c"
+    },
+    {
+     "input": "찍어면 안 돼요",
+     "rule": "c"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "열다",
+   "de": "öffnen",
+   "answer": "열면 안 돼요",
+   "rule": "r",
+   "accepted": [
+    "열면 안 돼요",
+    "열면 안 됩니다",
+    "열면 안 되다"
+   ],
+   "common_errors": [
+    {
+     "input": "열으면 안 돼요",
+     "rule": "r"
+    },
+    {
+     "input": "여면 안 돼요",
+     "rule": "r"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "떠들다",
+   "de": "laut sein, lärmen",
+   "answer": "떠들면 안 돼요",
+   "rule": "r",
+   "accepted": [
+    "떠들면 안 돼요",
+    "떠들면 안 됩니다",
+    "떠들면 안 되다"
+   ],
+   "common_errors": [
+    {
+     "input": "떠들으면 안 돼요",
+     "rule": "r"
+    },
+    {
+     "input": "떠드면 안 돼요",
+     "rule": "r"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "듣다",
+   "de": "hören",
+   "answer": "들으면 안 돼요",
+   "rule": "d",
+   "accepted": [
+    "들으면 안 돼요",
+    "들으면 안 됩니다",
+    "들으면 안 되다"
+   ],
+   "common_errors": [
+    {
+     "input": "듣으면 안 돼요",
+     "rule": "d"
+    },
+    {
+     "input": "듣면 안 돼요",
+     "rule": "d"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "B-S1",
+   "source": [
+    "수업 시간에 늦어요.",
+    "안 돼요."
+   ],
+   "de": "Man kommt zu spät zum Unterricht. + Das geht nicht.",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)면 안 되다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "수업 시간에 늦으면 안 돼요.",
+    "accepted": [
+     "수업 시간에 늦으면 안 돼요."
+    ],
+    "target_form": "늦으면 안 돼요",
+    "rule": "c",
+    "tiles": {
+     "tokens": [
+      "수업",
+      "시간에",
+      "늦으면",
+      "안",
+      "돼요."
+     ],
+     "distractors": [
+      "늦면",
+      "늦어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "늦으면 안 돼요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "중요한 발표가 있는 날에는"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "절대"
+     }
+    ],
+    "answer": "중요한 발표가 있는 날에는 수업 시간에 절대 늦으면 안 돼요.",
+    "accepted": [
+     "중요한 발표가 있는 날에는 수업 시간에 절대 늦으면 안 돼요.",
+     "중요한 발표가 있는 날에는 절대 수업 시간에 늦으면 안 돼요."
+    ],
+    "check": {
+     "must_contain": [
+      "중요한 발표가 있는 날에는",
+      "절대",
+      "늦으면 안 돼요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그곳에서 하면 안 되는 일을 -(으)면 안 돼요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -(으)면 안 돼요, was man dort nicht tun darf."
+    },
+    "question": {
+     "ko": "수업 시간에 하면 안 되는 일은 뭐예요?",
+     "de": "Was darf man im Unterricht nicht tun?"
+    },
+    "frame": "수업 시간에 ______.",
+    "open_answer": true,
+    "samples": [
+     "수업 시간에 휴대폰으로 게임을 하면 안 돼요.",
+     "수업 시간에 친구와 떠들면 안 돼요."
+    ],
+    "check": {
+     "must_start_with": "수업 시간에",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "길거리에 쓰레기를 버려요.",
+    "안 돼요."
+   ],
+   "de": "Man wirft Müll auf die Straße. + Das geht nicht.",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)면 안 되다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "길거리에 쓰레기를 버리면 안 돼요.",
+    "accepted": [
+     "길거리에 쓰레기를 버리면 안 돼요."
+    ],
+    "target_form": "버리면 안 돼요",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "길거리에",
+      "쓰레기를",
+      "버리면",
+      "안",
+      "돼요."
+     ],
+     "distractors": [
+      "버리으면",
+      "버려서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "버리면 안 돼요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "여행할 때도"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "함부로"
+     }
+    ],
+    "answer": "여행할 때도 길거리에 쓰레기를 함부로 버리면 안 돼요.",
+    "accepted": [
+     "여행할 때도 길거리에 쓰레기를 함부로 버리면 안 돼요.",
+     "여행할 때도 쓰레기를 길거리에 함부로 버리면 안 돼요.",
+     "여행할 때도 길거리에 함부로 쓰레기를 버리면 안 돼요."
+    ],
+    "check": {
+     "must_contain": [
+      "여행할 때도",
+      "함부로",
+      "버리면 안 돼요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그곳에서 하면 안 되는 일을 -(으)면 안 돼요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -(으)면 안 돼요, was man dort nicht tun darf."
+    },
+    "question": {
+     "ko": "공원에서 하면 안 되는 일은 뭐예요?",
+     "de": "Was darf man im Park nicht tun?"
+    },
+    "frame": "공원에서는 ______.",
+    "open_answer": true,
+    "samples": [
+     "공원에서는 큰 소리로 음악을 들으면 안 돼요.",
+     "공원에서는 꽃을 함부로 꺾으면 안 돼요."
+    ],
+    "check": {
+     "must_start_with": "공원에서는",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "도서관에서 떠들어요.",
+    "안 돼요."
+   ],
+   "de": "Man ist laut in der Bibliothek. + Das geht nicht.",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)면 안 되다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "도서관에서 떠들면 안 돼요.",
+    "accepted": [
+     "도서관에서 떠들면 안 돼요."
+    ],
+    "target_form": "떠들면 안 돼요",
+    "rule": "r",
+    "tiles": {
+     "tokens": [
+      "도서관에서",
+      "떠들면",
+      "안",
+      "돼요."
+     ],
+     "distractors": [
+      "떠들으면",
+      "떠들어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "떠들면 안 돼요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "시험 기간에는"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "큰 소리로"
+     }
+    ],
+    "answer": "시험 기간에는 도서관에서 큰 소리로 떠들면 안 돼요.",
+    "accepted": [
+     "시험 기간에는 도서관에서 큰 소리로 떠들면 안 돼요.",
+     "도서관에서 시험 기간에는 큰 소리로 떠들면 안 돼요."
+    ],
+    "check": {
+     "must_contain": [
+      "시험 기간에는",
+      "큰 소리로",
+      "떠들면 안 돼요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그곳에서 하면 안 되는 일을 -(으)면 안 돼요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -(으)면 안 돼요, was man dort nicht tun darf."
+    },
+    "question": {
+     "ko": "도서관에서 하면 안 되는 일은 뭐예요?",
+     "de": "Was darf man in der Bibliothek nicht tun?"
+    },
+    "frame": "도서관에서는 ______.",
+    "open_answer": true,
+    "samples": [
+     "도서관에서는 음식을 먹으면 안 돼요.",
+     "도서관에서는 전화를 받으면 안 돼요."
+    ],
+    "check": {
+     "must_start_with": "도서관에서는",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "운전할 때 휴대폰을 봐요.",
+    "안 돼요."
+   ],
+   "de": "Man schaut beim Autofahren aufs Handy. + Das geht nicht.",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)면 안 되다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "운전할 때 휴대폰을 보면 안 돼요.",
+    "accepted": [
+     "운전할 때 휴대폰을 보면 안 돼요."
+    ],
+    "target_form": "보면 안 돼요",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "운전할",
+      "때",
+      "휴대폰을",
+      "보면",
+      "안",
+      "돼요."
+     ],
+     "distractors": [
+      "보으면",
+      "봐서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "보면 안 돼요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "고속도로에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "잠깐도"
+     }
+    ],
+    "answer": "운전할 때 고속도로에서 잠깐도 휴대폰을 보면 안 돼요.",
+    "accepted": [
+     "운전할 때 고속도로에서 잠깐도 휴대폰을 보면 안 돼요.",
+     "고속도로에서 운전할 때 잠깐도 휴대폰을 보면 안 돼요.",
+     "운전할 때 고속도로에서 휴대폰을 잠깐도 보면 안 돼요.",
+     "고속도로에서 운전할 때 휴대폰을 잠깐도 보면 안 돼요."
+    ],
+    "check": {
+     "must_contain": [
+      "고속도로에서",
+      "잠깐도",
+      "보면 안 돼요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그곳에서 하면 안 되는 일을 -(으)면 안 돼요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -(으)면 안 돼요, was man dort nicht tun darf."
+    },
+    "question": {
+     "ko": "운전할 때 하면 안 되는 일은 뭐예요?",
+     "de": "Was darf man beim Autofahren nicht tun?"
+    },
+    "frame": "운전할 때 ______.",
+    "open_answer": true,
+    "samples": [
+     "운전할 때 술을 마시면 안 돼요.",
+     "운전할 때 너무 빨리 달리면 안 돼요."
+    ],
+    "check": {
+     "must_start_with": "운전할 때",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "미술관에서 사진을 찍어요.",
+    "안 돼요."
+   ],
+   "de": "Man fotografiert im Museum. + Das geht nicht.",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)면 안 되다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "미술관에서 사진을 찍으면 안 돼요.",
+    "accepted": [
+     "미술관에서 사진을 찍으면 안 돼요."
+    ],
+    "target_form": "찍으면 안 돼요",
+    "rule": "c",
+    "tiles": {
+     "tokens": [
+      "미술관에서",
+      "사진을",
+      "찍으면",
+      "안",
+      "돼요."
+     ],
+     "distractors": [
+      "찍면",
+      "찍어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "찍으면 안 돼요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "전시를 볼 때"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "마음대로"
+     }
+    ],
+    "answer": "전시를 볼 때 미술관에서 사진을 마음대로 찍으면 안 돼요.",
+    "accepted": [
+     "전시를 볼 때 미술관에서 사진을 마음대로 찍으면 안 돼요.",
+     "미술관에서 전시를 볼 때 사진을 마음대로 찍으면 안 돼요.",
+     "미술관에서 전시를 볼 때 마음대로 사진을 찍으면 안 돼요.",
+     "전시를 볼 때 미술관에서 마음대로 사진을 찍으면 안 돼요."
+    ],
+    "check": {
+     "must_contain": [
+      "전시를 볼 때",
+      "마음대로",
+      "찍으면 안 돼요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그곳에서 하면 안 되는 일을 -(으)면 안 돼요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -(으)면 안 돼요, was man dort nicht tun darf."
+    },
+    "question": {
+     "ko": "비행기 안에서 하면 안 되는 일은 뭐예요?",
+     "de": "Was darf man im Flugzeug nicht tun?"
+    },
+    "frame": "비행기 안에서는 ______.",
+    "open_answer": true,
+    "samples": [
+     "비행기 안에서는 담배를 피우면 안 돼요.",
+     "비행기 안에서는 큰 소리로 떠들면 안 돼요."
+    ],
+    "check": {
+     "must_start_with": "비행기 안에서는",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "지하철에서 음식을 먹어요.",
+    "안 돼요."
+   ],
+   "de": "Man isst in der U-Bahn. + Das geht nicht.",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)면 안 되다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "지하철에서 음식을 먹으면 안 돼요.",
+    "accepted": [
+     "지하철에서 음식을 먹으면 안 돼요."
+    ],
+    "target_form": "먹으면 안 돼요",
+    "rule": "c",
+    "tiles": {
+     "tokens": [
+      "지하철에서",
+      "음식을",
+      "먹으면",
+      "안",
+      "돼요."
+     ],
+     "distractors": [
+      "먹면",
+      "먹어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "먹으면 안 돼요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "출근 시간에는"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "함부로"
+     }
+    ],
+    "answer": "출근 시간에는 지하철에서 음식을 함부로 먹으면 안 돼요.",
+    "accepted": [
+     "출근 시간에는 지하철에서 음식을 함부로 먹으면 안 돼요.",
+     "지하철에서 출근 시간에는 음식을 함부로 먹으면 안 돼요.",
+     "출근 시간에는 지하철에서 함부로 음식을 먹으면 안 돼요."
+    ],
+    "check": {
+     "must_contain": [
+      "출근 시간에는",
+      "함부로",
+      "먹으면 안 돼요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그곳에서 하면 안 되는 일을 -(으)면 안 돼요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -(으)면 안 돼요, was man dort nicht tun darf."
+    },
+    "question": {
+     "ko": "한국이나 여러분 나라에서 밥을 먹을 때 하면 안 되는 일이 있어요?",
+     "de": "Gibt es in Korea oder in deinem Land etwas, das man beim Essen nicht tun darf?"
+    },
+    "frame": "한국에서는 밥을 먹을 때 ______.",
+    "open_answer": true,
+    "samples": [
+     "한국에서는 밥을 먹을 때 어른보다 먼저 먹으면 안 돼요.",
+     "한국에서는 밥을 먹을 때 숟가락을 밥에 꽂으면 안 돼요."
+    ],
+    "check": {
+     "must_start_with": "한국에서는 밥을 먹을 때",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "처음 만난 사람에게 반말을 써요.",
+    "안 돼요."
+   ],
+   "de": "Man spricht mit jemandem, den man gerade kennengelernt hat, informell. + Das geht nicht.",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)면 안 되다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "처음 만난 사람에게 반말을 쓰면 안 돼요.",
+    "accepted": [
+     "처음 만난 사람에게 반말을 쓰면 안 돼요."
+    ],
+    "target_form": "쓰면 안 돼요",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "처음",
+      "만난",
+      "사람에게",
+      "반말을",
+      "쓰면",
+      "안",
+      "돼요."
+     ],
+     "distractors": [
+      "쓰으면",
+      "써서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "쓰면 안 돼요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "회사에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "절대"
+     }
+    ],
+    "answer": "회사에서 처음 만난 사람에게 반말을 절대 쓰면 안 돼요.",
+    "accepted": [
+     "회사에서 처음 만난 사람에게 반말을 절대 쓰면 안 돼요.",
+     "회사에서 처음 만난 사람에게 절대 반말을 쓰면 안 돼요.",
+     "처음 만난 사람에게 회사에서 반말을 절대 쓰면 안 돼요."
+    ],
+    "check": {
+     "must_contain": [
+      "회사에서",
+      "절대",
+      "쓰면 안 돼요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그곳에서 하면 안 되는 일을 -(으)면 안 돼요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -(으)면 안 돼요, was man dort nicht tun darf."
+    },
+    "question": {
+     "ko": "처음 만난 한국 사람에게 하면 안 되는 일은 뭐예요?",
+     "de": "Was darf man bei einem Koreaner, den man zum ersten Mal trifft, nicht tun?"
+    },
+    "frame": "처음 만난 한국 사람에게 ______.",
+    "open_answer": true,
+    "samples": [
+     "처음 만난 한국 사람에게 이름만 부르면 안 돼요.",
+     "처음 만난 한국 사람에게 반말로 질문하면 안 돼요."
+    ],
+    "check": {
+     "must_start_with": "처음 만난 한국 사람에게",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "존댓말과 호칭: 한국에서는 나이, 직급, 친한 정도에 따라 말을 다르게 써요. 처음 만난 사람에게는 나이가 어려도 반말을 쓰면 안 돼요. 식당 아주머니를 ‘이모’라고 부르기도 해요.",
+     "de": "Höflichkeitsformen und Anreden: In Korea spricht man je nach Alter, Position und Nähe unterschiedlich. Jemandem, den man zum ersten Mal trifft, darf man keine informelle Sprache (반말) verwenden – auch wenn die Person jünger ist. Die Frau im Restaurant nennt man oft „이모“ (Tante)."
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "회의 중에 전화를 받아요.",
+    "안 돼요."
+   ],
+   "de": "Man nimmt während des Meetings Anrufe an. + Das geht nicht.",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)면 안 되다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "회의 중에 전화를 받으면 안 돼요.",
+    "accepted": [
+     "회의 중에 전화를 받으면 안 돼요."
+    ],
+    "target_form": "받으면 안 돼요",
+    "rule": "c",
+    "tiles": {
+     "tokens": [
+      "회의",
+      "중에",
+      "전화를",
+      "받으면",
+      "안",
+      "돼요."
+     ],
+     "distractors": [
+      "받면",
+      "받아서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "받으면 안 돼요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "회의실에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "큰 소리로"
+     }
+    ],
+    "answer": "회의 중에 회의실에서 큰 소리로 전화를 받으면 안 돼요.",
+    "accepted": [
+     "회의 중에 회의실에서 큰 소리로 전화를 받으면 안 돼요.",
+     "회의실에서 회의 중에 큰 소리로 전화를 받으면 안 돼요.",
+     "회의 중에 회의실에서 전화를 큰 소리로 받으면 안 돼요."
+    ],
+    "check": {
+     "must_contain": [
+      "회의실에서",
+      "큰 소리로",
+      "받으면 안 돼요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그곳에서 하면 안 되는 일을 -(으)면 안 돼요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -(으)면 안 돼요, was man dort nicht tun darf."
+    },
+    "question": {
+     "ko": "동료에게 공손하게 회사 규칙을 안내해 보세요.",
+     "de": "Erkläre einer Kollegin höflich eine Regel in der Firma."
+    },
+    "frame": "회의 중에는 ______.",
+    "open_answer": true,
+    "samples": [
+     "회의 중에는 휴대폰을 사용하시면 안 됩니다.",
+     "회의 중에는 자리를 오래 비우시면 안 됩니다."
+    ],
+    "check": {
+     "must_start_with": "회의 중에는",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "비즈니스 팁: 회사에서는 직접적인 금지 대신 ‘-지 않으시도록 주의해 주세요’, ‘-을/를 삼가 주시기 바랍니다’를 쓰면 더 정중해요. (회의 중에는 휴대폰 통화를 삼가 주시기 바랍니다.)",
+     "de": "Business-Tipp: Im Büro klingt statt eines direkten Verbots „-지 않으시도록 주의해 주세요“ (bitte achten Sie darauf, nicht …) oder „-을/를 삼가 주시기 바랍니다“ (bitte verzichten Sie auf …) höflicher: 회의 중에는 휴대폰 통화를 삼가 주시기 바랍니다."
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.v": "Ohne Schlusskonsonant: -면 안 돼요 (가다 → 가면 안 돼요, 쓰다 → 쓰면 안 돼요).",
+   "r.r": "Stamm auf ㄹ: -면 안 돼요, nicht -으면 (만들다 → 만들면 안 돼요, 열다 → 열면 안 돼요).",
+   "r.c": "Mit Schlusskonsonant: -으면 안 돼요 (앉다 → 앉으면 안 돼요, 먹다 → 먹으면 안 돼요).",
+   "r.d": "ㄷ wird zu ㄹ, dann -으면 안 돼요 (듣다 → 들으면 안 돼요, 걷다 → 걸으면 안 돼요).",
+   "ce.0": "되어요 wird zu 돼요 verkürzt (안 되요 ✗ → 안 돼요 ✓).",
+   "ce.1": "Nach ㄹ steht -면, nicht -으면 (열다 → 열면, 떠들다 → 떠들면).",
+   "ce.2": "듣다 ist ㄷ-unregelmäßig (듣다 → 들으면).",
+   "ce.3": "Mit Schlusskonsonant steht -으면 (먹다 → 먹으면, 앉다 → 앉으면).",
+   "ce.4": "Ohne Schlusskonsonant steht -면 (쓰다 → 쓰면, 보다 → 보면).",
+   "ce.5": "-아/어서 nennt einen Grund. Ein Verbot heißt -(으)면 안 돼요.",
+   "v.B-V1": "sich setzen",
+   "v.B-V2": "benutzen, schreiben",
+   "v.B-V3": "wegwerfen",
+   "v.B-V4": "machen",
+   "v.B-V5": "spät sein",
+   "v.B-V6": "essen",
+   "v.B-V7": "(Fotos) machen",
+   "v.B-V8": "öffnen",
+   "v.B-V9": "laut sein, lärmen",
+   "v.B-V10": "hören",
+   "s.B-S1": "Man kommt zu spät zum Unterricht. + Das geht nicht.",
+   "q.B-S1": "Was darf man im Unterricht nicht tun?",
+   "s.B-S2": "Man wirft Müll auf die Straße. + Das geht nicht.",
+   "q.B-S2": "Was darf man im Park nicht tun?",
+   "s.B-S3": "Man ist laut in der Bibliothek. + Das geht nicht.",
+   "q.B-S3": "Was darf man in der Bibliothek nicht tun?",
+   "s.B-S4": "Man schaut beim Autofahren aufs Handy. + Das geht nicht.",
+   "q.B-S4": "Was darf man beim Autofahren nicht tun?",
+   "s.B-S5": "Man fotografiert im Museum. + Das geht nicht.",
+   "q.B-S5": "Was darf man im Flugzeug nicht tun?",
+   "s.B-S6": "Man isst in der U-Bahn. + Das geht nicht.",
+   "q.B-S6": "Gibt es in Korea oder in deinem Land etwas, das man beim Essen nicht tun darf?",
+   "s.B-S7": "Man spricht mit jemandem, den man gerade kennengelernt hat, informell. + Das geht nicht.",
+   "q.B-S7": "Was darf man bei einem Koreaner, den man zum ersten Mal trifft, nicht tun?",
+   "c.B-S7": "Höflichkeitsformen und Anreden: In Korea spricht man je nach Alter, Position und Nähe unterschiedlich. Jemandem, den man zum ersten Mal trifft, darf man keine informelle Sprache (반말) verwenden – auch wenn die Person jünger ist. Die Frau im Restaurant nennt man oft „이모“ (Tante).",
+   "s.B-S8": "Man nimmt während des Meetings Anrufe an. + Das geht nicht.",
+   "q.B-S8": "Erkläre einer Kollegin höflich eine Regel in der Firma.",
+   "c.B-S8": "Business-Tipp: Im Büro klingt statt eines direkten Verbots „-지 않으시도록 주의해 주세요“ (bitte achten Sie darauf, nicht …) oder „-을/를 삼가 주시기 바랍니다“ (bitte verzichten Sie auf …) höflicher: 회의 중에는 휴대폰 통화를 삼가 주시기 바랍니다.",
+   "q_rule": "Warum schreibt man „안 돼요“ und nicht „안 되요“? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "돼요 oder 되요?",
+   "s3_ins": "Der Anfang bleibt – schreib mit -(으)면 안 돼요, was man dort nicht tun darf."
+  },
+  "en": {
+   "r.v": "No final consonant: -면 안 돼요 (가다 → 가면 안 돼요, 쓰다 → 쓰면 안 돼요).",
+   "r.r": "Stem ending in ㄹ: -면 안 돼요, not -으면 (만들다 → 만들면 안 돼요, 열다 → 열면 안 돼요).",
+   "r.c": "With a final consonant: -으면 안 돼요 (앉다 → 앉으면 안 돼요, 먹다 → 먹으면 안 돼요).",
+   "r.d": "ㄷ changes to ㄹ, then -으면 안 돼요 (듣다 → 들으면 안 돼요, 걷다 → 걸으면 안 돼요).",
+   "ce.0": "되어요 is shortened to 돼요 (안 되요 ✗ → 안 돼요 ✓).",
+   "ce.1": "After ㄹ use -면, not -으면 (열다 → 열면, 떠들다 → 떠들면).",
+   "ce.2": "듣다 is ㄷ-irregular (듣다 → 들으면).",
+   "ce.3": "With a final consonant use -으면 (먹다 → 먹으면, 앉다 → 앉으면).",
+   "ce.4": "Without a final consonant use -면 (쓰다 → 쓰면, 보다 → 보면).",
+   "ce.5": "-아/어서 gives a reason. A prohibition is -(으)면 안 돼요.",
+   "v.B-V1": "to sit down",
+   "v.B-V2": "to use, to write",
+   "v.B-V3": "to throw away",
+   "v.B-V4": "to make",
+   "v.B-V5": "to be late",
+   "v.B-V6": "to eat",
+   "v.B-V7": "to take (photos)",
+   "v.B-V8": "to open",
+   "v.B-V9": "to be noisy",
+   "v.B-V10": "to listen",
+   "s.B-S1": "You’re late for class. + That’s not allowed.",
+   "q.B-S1": "What mustn’t you do in class?",
+   "s.B-S2": "You throw trash on the street. + That’s not allowed.",
+   "q.B-S2": "What mustn’t you do in a park?",
+   "s.B-S3": "You make noise in the library. + That’s not allowed.",
+   "q.B-S3": "What mustn’t you do in the library?",
+   "s.B-S4": "You look at your phone while driving. + That’s not allowed.",
+   "q.B-S4": "What mustn’t you do while driving?",
+   "s.B-S5": "You take photos in the art museum. + That’s not allowed.",
+   "q.B-S5": "What mustn’t you do on a plane?",
+   "s.B-S6": "You eat food on the subway. + That’s not allowed.",
+   "q.B-S6": "Is there anything you mustn’t do while eating in Korea or your country?",
+   "s.B-S7": "You use casual speech with someone you just met. + That’s not allowed.",
+   "q.B-S7": "What mustn’t you do with a Korean you meet for the first time?",
+   "c.B-S7": "Honorifics and forms of address: in Korea, speech changes with age, position and closeness. You mustn’t use casual speech (반말) with someone you just met, even if they’re younger. People often call a restaurant lady “이모” (auntie).",
+   "s.B-S8": "You answer the phone during a meeting. + That’s not allowed.",
+   "q.B-S8": "Politely explain a company rule to a colleague.",
+   "c.B-S8": "Business tip: at work, instead of a direct prohibition, “-지 않으시도록 주의해 주세요” (please be careful not to …) or “-을/를 삼가 주시기 바랍니다” (please refrain from …) sounds more polite: 회의 중에는 휴대폰 통화를 삼가 주시기 바랍니다.",
+   "q_rule": "Why is it “안 돼요” and not “안 되요”? Please explain in English.",
+   "q_rule_label": "돼요 or 되요?",
+   "s3_ins": "Keep the beginning and write what you mustn’t do there with -(으)면 안 돼요."
+  },
+  "uz": {
+   "r.v": "Unli bilan tugasa: -면 안 돼요 (가다 → 가면 안 돼요, 쓰다 → 쓰면 안 돼요).",
+   "r.r": "ㄹ bilan tugasa: -으면 emas, -면 안 돼요 (만들다 → 만들면 안 돼요, 열다 → 열면 안 돼요).",
+   "r.c": "Undosh bilan tugasa: -으면 안 돼요 (앉다 → 앉으면 안 돼요, 먹다 → 먹으면 안 돼요).",
+   "r.d": "ㄷ ㄹ ga aylanadi, keyin -으면 안 돼요 (듣다 → 들으면 안 돼요, 걷다 → 걸으면 안 돼요).",
+   "ce.0": "되어요 qisqarib 돼요 bo‘ladi (안 되요 ✗ → 안 돼요 ✓).",
+   "ce.1": "ㄹ dan keyin -으면 emas, -면 (열다 → 열면, 떠들다 → 떠들면).",
+   "ce.2": "듣다 ㄷ-noto‘g‘ri (듣다 → 들으면).",
+   "ce.3": "Undosh bilan tugasa -으면 (먹다 → 먹으면, 앉다 → 앉으면).",
+   "ce.4": "Unli bilan tugasa -면 (쓰다 → 쓰면, 보다 → 보면).",
+   "ce.5": "-아/어서 sababni bildiradi. Taqiq – -(으)면 안 돼요.",
+   "v.B-V1": "o‘tirmoq",
+   "v.B-V2": "ishlatmoq, yozmoq",
+   "v.B-V3": "tashlamoq",
+   "v.B-V4": "yasamoq",
+   "v.B-V5": "kechikmoq",
+   "v.B-V6": "yemoq",
+   "v.B-V7": "(surat) olmoq",
+   "v.B-V8": "ochmoq",
+   "v.B-V9": "shovqin qilmoq",
+   "v.B-V10": "tinglamoq",
+   "s.B-S1": "Darsga kechikish. + Mumkin emas.",
+   "q.B-S1": "Dars paytida nima qilish mumkin emas?",
+   "s.B-S2": "Ko‘chaga axlat tashlash. + Mumkin emas.",
+   "q.B-S2": "Bog‘da nima qilish mumkin emas?",
+   "s.B-S3": "Kutubxonada shovqin qilish. + Mumkin emas.",
+   "q.B-S3": "Kutubxonada nima qilish mumkin emas?",
+   "s.B-S4": "Mashina haydayotganda telefonga qarash. + Mumkin emas.",
+   "q.B-S4": "Mashina haydayotganda nima qilish mumkin emas?",
+   "s.B-S5": "Muzeyda surat olish. + Mumkin emas.",
+   "q.B-S5": "Samolyotda nima qilish mumkin emas?",
+   "s.B-S6": "Metroda ovqat yeyish. + Mumkin emas.",
+   "q.B-S6": "Koreyada yoki mamlakatingizda ovqatlanayotganda qilish mumkin bo‘lmagan narsa bormi?",
+   "s.B-S7": "Endi tanishgan odam bilan norasmiy gapirish. + Mumkin emas.",
+   "q.B-S7": "Birinchi marta uchratgan koreys bilan nima qilish mumkin emas?",
+   "c.B-S7": "Hurmat shakllari va murojaat: Koreyada yosh, lavozim va yaqinlikka qarab turlicha gapiriladi. Birinchi marta uchratgan odamga, hatto yoshroq bo‘lsa ham, norasmiy nutq (반말) ishlatish mumkin emas. Restorandagi ayolni ko‘pincha „이모“ (xola) deyishadi.",
+   "s.B-S8": "Yig‘ilish paytida telefonga javob berish. + Mumkin emas.",
+   "q.B-S8": "Hamkasbingizga ishxona qoidasini muloyim tushuntiring.",
+   "c.B-S8": "Biznes maslahat: ishxonada to‘g‘ridan-to‘g‘ri taqiq o‘rniga „-지 않으시도록 주의해 주세요“ (… qilmaslikka e’tibor bering) yoki „-을/를 삼가 주시기 바랍니다“ (… dan saqlaning) muloyimroq: 회의 중에는 휴대폰 통화를 삼가 주시기 바랍니다.",
+   "q_rule": "Nega “안 되요” emas, “안 돼요”? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "돼요 yoki 되요?",
+   "s3_ins": "Boshlanish qoladi – u yerda nima qilish mumkin emasligini -(으)면 안 돼요 bilan yozing."
+  },
+  "ru": {
+   "r.v": "Без конечной согласной: -면 안 돼요 (가다 → 가면 안 돼요, 쓰다 → 쓰면 안 돼요).",
+   "r.r": "Основа на ㄹ: -면 안 돼요, а не -으면 (만들다 → 만들면 안 돼요, 열다 → 열면 안 돼요).",
+   "r.c": "С конечной согласной: -으면 안 돼요 (앉다 → 앉으면 안 돼요, 먹다 → 먹으면 안 돼요).",
+   "r.d": "ㄷ → ㄹ, затем -으면 안 돼요 (듣다 → 들으면 안 돼요, 걷다 → 걸으면 안 돼요).",
+   "ce.0": "되어요 сокращается до 돼요 (안 되요 ✗ → 안 돼요 ✓).",
+   "ce.1": "После ㄹ ставится -면, а не -으면 (열다 → 열면, 떠들다 → 떠들면).",
+   "ce.2": "듣다 – ㄷ-неправильный (듣다 → 들으면).",
+   "ce.3": "С конечной согласной – -으면 (먹다 → 먹으면, 앉다 → 앉으면).",
+   "ce.4": "Без конечной согласной – -면 (쓰다 → 쓰면, 보다 → 보면).",
+   "ce.5": "-아/어서 – это причина. Запрет – -(으)면 안 돼요.",
+   "v.B-V1": "садиться",
+   "v.B-V2": "использовать, писать",
+   "v.B-V3": "выбрасывать",
+   "v.B-V4": "делать",
+   "v.B-V5": "опаздывать",
+   "v.B-V6": "есть",
+   "v.B-V7": "фотографировать",
+   "v.B-V8": "открывать",
+   "v.B-V9": "шуметь",
+   "v.B-V10": "слушать",
+   "s.B-S1": "Опаздывать на урок. + Нельзя.",
+   "q.B-S1": "Что нельзя делать на уроке?",
+   "s.B-S2": "Бросать мусор на улице. + Нельзя.",
+   "q.B-S2": "Что нельзя делать в парке?",
+   "s.B-S3": "Шуметь в библиотеке. + Нельзя.",
+   "q.B-S3": "Что нельзя делать в библиотеке?",
+   "s.B-S4": "Смотреть в телефон за рулём. + Нельзя.",
+   "q.B-S4": "Что нельзя делать за рулём?",
+   "s.B-S5": "Фотографировать в музее. + Нельзя.",
+   "q.B-S5": "Что нельзя делать в самолёте?",
+   "s.B-S6": "Есть в метро. + Нельзя.",
+   "q.B-S6": "Есть ли в Корее или в твоей стране что-то, чего нельзя делать за едой?",
+   "s.B-S7": "Говорить на «ты» с человеком, которого видишь впервые. + Нельзя.",
+   "q.B-S7": "Что нельзя делать при первой встрече с корейцем?",
+   "c.B-S7": "Вежливая речь и обращения: в Корее речь меняется в зависимости от возраста, должности и близости. С человеком, которого видишь впервые, нельзя говорить на «ты» (반말), даже если он младше. Женщину в ресторане часто называют «이모» (тётя).",
+   "s.B-S8": "Отвечать на звонки во время встречи. + Нельзя.",
+   "q.B-S8": "Вежливо объясни коллеге правило компании.",
+   "c.B-S8": "Деловой совет: на работе вместо прямого запрета вежливее «-지 않으시도록 주의해 주세요» (пожалуйста, постарайтесь не …) или «-을/를 삼가 주시기 바랍니다» (просим воздержаться от …): 회의 중에는 휴대폰 통화를 삼가 주시기 바랍니다.",
+   "q_rule": "Почему пишут «안 돼요», а не «안 되요»? Объясни по-русски.",
+   "q_rule_label": "돼요 или 되요?",
+   "s3_ins": "Начало остаётся – напиши с -(으)면 안 돼요, что там нельзя делать."
+  },
+  "vi": {
+   "r.v": "Không có patchim: -면 안 돼요 (가다 → 가면 안 돼요, 쓰다 → 쓰면 안 돼요).",
+   "r.r": "Gốc có ㄹ: -면 안 돼요, không phải -으면 (만들다 → 만들면 안 돼요, 열다 → 열면 안 돼요).",
+   "r.c": "Có patchim: -으면 안 돼요 (앉다 → 앉으면 안 돼요, 먹다 → 먹으면 안 돼요).",
+   "r.d": "ㄷ đổi thành ㄹ rồi thêm -으면 안 돼요 (듣다 → 들으면 안 돼요, 걷다 → 걸으면 안 돼요).",
+   "ce.0": "되어요 rút gọn thành 돼요 (안 되요 ✗ → 안 돼요 ✓).",
+   "ce.1": "Sau ㄹ dùng -면, không dùng -으면 (열다 → 열면, 떠들다 → 떠들면).",
+   "ce.2": "듣다 là bất quy tắc ㄷ (듣다 → 들으면).",
+   "ce.3": "Có patchim thì dùng -으면 (먹다 → 먹으면, 앉다 → 앉으면).",
+   "ce.4": "Không có patchim thì dùng -면 (쓰다 → 쓰면, 보다 → 보면).",
+   "ce.5": "-아/어서 chỉ lý do. Câu cấm dùng -(으)면 안 돼요.",
+   "v.B-V1": "ngồi",
+   "v.B-V2": "dùng, viết",
+   "v.B-V3": "vứt",
+   "v.B-V4": "làm",
+   "v.B-V5": "muộn",
+   "v.B-V6": "ăn",
+   "v.B-V7": "chụp (ảnh)",
+   "v.B-V8": "mở",
+   "v.B-V9": "làm ồn",
+   "v.B-V10": "nghe",
+   "s.B-S1": "Đi học muộn. + Không được.",
+   "q.B-S1": "Trong giờ học không được làm gì?",
+   "s.B-S2": "Vứt rác ra đường. + Không được.",
+   "q.B-S2": "Ở công viên không được làm gì?",
+   "s.B-S3": "Làm ồn trong thư viện. + Không được.",
+   "q.B-S3": "Trong thư viện không được làm gì?",
+   "s.B-S4": "Xem điện thoại khi lái xe. + Không được.",
+   "q.B-S4": "Khi lái xe không được làm gì?",
+   "s.B-S5": "Chụp ảnh trong bảo tàng mỹ thuật. + Không được.",
+   "q.B-S5": "Trên máy bay không được làm gì?",
+   "s.B-S6": "Ăn uống trên tàu điện ngầm. + Không được.",
+   "q.B-S6": "Ở Hàn Quốc hay nước bạn, khi ăn có điều gì không được làm không?",
+   "s.B-S7": "Nói trống không với người mới gặp. + Không được.",
+   "q.B-S7": "Với người Hàn mới gặp lần đầu, không được làm gì?",
+   "c.B-S7": "Kính ngữ và cách xưng hô: ở Hàn Quốc, cách nói thay đổi theo tuổi, chức vụ và độ thân thiết. Với người mới gặp lần đầu, dù họ nhỏ tuổi hơn cũng không được nói trống không (반말). Người ta hay gọi cô ở quán ăn là “이모” (dì).",
+   "s.B-S8": "Nghe điện thoại trong cuộc họp. + Không được.",
+   "q.B-S8": "Hãy lịch sự giải thích một quy định của công ty cho đồng nghiệp.",
+   "c.B-S8": "Mẹo công sở: ở công ty, thay vì cấm trực tiếp, dùng “-지 않으시도록 주의해 주세요” (xin lưu ý không …) hoặc “-을/를 삼가 주시기 바랍니다” (xin vui lòng hạn chế …) lịch sự hơn: 회의 중에는 휴대폰 통화를 삼가 주시기 바랍니다.",
+   "q_rule": "Tại sao viết “안 돼요” mà không phải “안 되요”? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "돼요 hay 되요?",
+   "s3_ins": "Giữ nguyên phần đầu – viết điều không được làm ở đó bằng -(으)면 안 돼요."
+  },
+  "zh": {
+   "r.v": "没有收音：-면 안 돼요（가다 → 가면 안 돼요，쓰다 → 쓰면 안 돼요）。",
+   "r.r": "以 ㄹ 收音：-면 안 돼요，不用 -으면（만들다 → 만들면 안 돼요，열다 → 열면 안 돼요）。",
+   "r.c": "有收音：-으면 안 돼요（앉다 → 앉으면 안 돼요，먹다 → 먹으면 안 돼요）。",
+   "r.d": "ㄷ 变成 ㄹ，再加 -으면 안 돼요（듣다 → 들으면 안 돼요，걷다 → 걸으면 안 돼요）。",
+   "ce.0": "되어요 缩写成 돼요（안 되요 ✗ → 안 돼요 ✓）。",
+   "ce.1": "ㄹ 收音后用 -면，不用 -으면（열다 → 열면，떠들다 → 떠들면）。",
+   "ce.2": "듣다 是 ㄷ 不规则（듣다 → 들으면）。",
+   "ce.3": "有收音时用 -으면（먹다 → 먹으면，앉다 → 앉으면）。",
+   "ce.4": "没有收音时用 -면（쓰다 → 쓰면，보다 → 보면）。",
+   "ce.5": "-아/어서 表示原因。禁止要用 -(으)면 안 돼요。",
+   "v.B-V1": "坐",
+   "v.B-V2": "用, 写",
+   "v.B-V3": "扔",
+   "v.B-V4": "做",
+   "v.B-V5": "迟到",
+   "v.B-V6": "吃",
+   "v.B-V7": "拍（照）",
+   "v.B-V8": "打开",
+   "v.B-V9": "吵闹",
+   "v.B-V10": "听",
+   "s.B-S1": "上课迟到。+ 不行。",
+   "q.B-S1": "上课时不可以做什么？",
+   "s.B-S2": "在街上扔垃圾。+ 不行。",
+   "q.B-S2": "在公园里不可以做什么？",
+   "s.B-S3": "在图书馆吵闹。+ 不行。",
+   "q.B-S3": "在图书馆不可以做什么？",
+   "s.B-S4": "开车时看手机。+ 不行。",
+   "q.B-S4": "开车时不可以做什么？",
+   "s.B-S5": "在美术馆拍照。+ 不行。",
+   "q.B-S5": "在飞机上不可以做什么？",
+   "s.B-S6": "在地铁里吃东西。+ 不行。",
+   "q.B-S6": "在韩国或你们国家，吃饭时有不可以做的事吗？",
+   "s.B-S7": "对第一次见面的人说半语。+ 不行。",
+   "q.B-S7": "对第一次见面的韩国人，不可以做什么？",
+   "c.B-S7": "敬语和称呼：在韩国，说话方式会因年龄、职位和亲疏关系而不同。对第一次见面的人，即使对方年纪小也不可以说半语（반말）。人们常把餐厅的阿姨叫做“이모”（姨妈）。",
+   "s.B-S8": "开会时接电话。+ 不行。",
+   "q.B-S8": "礼貌地向同事说明公司的规定。",
+   "c.B-S8": "职场小贴士：在公司里，比起直接禁止，用“-지 않으시도록 주의해 주세요”（请注意不要……）或“-을/를 삼가 주시기 바랍니다”（请避免……）更礼貌：회의 중에는 휴대폰 통화를 삼가 주시기 바랍니다.",
+   "q_rule": "为什么写“안 돼요”而不是“안 되요”？请用中文解释。",
+   "q_rule_label": "돼요 还是 되요？",
+   "s3_ins": "保留开头，用 -(으)면 안 돼요 写出在那里不可以做的事。"
+  },
+  "ky": {
+   "r.v": "Үнсүз менен бүтпөсө: -면 안 돼요 (가다 → 가면 안 돼요, 쓰다 → 쓰면 안 돼요).",
+   "r.r": "ㄹ менен бүтсө: -으면 эмес, -면 안 돼요 (만들다 → 만들면 안 돼요, 열다 → 열면 안 돼요).",
+   "r.c": "Үнсүз менен бүтсө: -으면 안 돼요 (앉다 → 앉으면 안 돼요, 먹다 → 먹으면 안 돼요).",
+   "r.d": "ㄷ ㄹге айланат, анан -으면 안 돼요 (듣다 → 들으면 안 돼요, 걷다 → 걸으면 안 돼요).",
+   "ce.0": "되어요 кыскарып 돼요 болот (안 되요 ✗ → 안 돼요 ✓).",
+   "ce.1": "ㄹ дан кийин -으면 эмес, -면 (열다 → 열면, 떠들다 → 떠들면).",
+   "ce.2": "듣다 ㄷ-туура эмес (듣다 → 들으면).",
+   "ce.3": "Үнсүз менен бүтсө -으면 (먹다 → 먹으면, 앉다 → 앉으면).",
+   "ce.4": "Үнсүз менен бүтпөсө -면 (쓰다 → 쓰면, 보다 → 보면).",
+   "ce.5": "-아/어서 себепти билдирет. Тыюу – -(으)면 안 돼요.",
+   "v.B-V1": "отуруу",
+   "v.B-V2": "колдонуу, жазуу",
+   "v.B-V3": "ыргытуу",
+   "v.B-V4": "жасоо",
+   "v.B-V5": "кечигүү",
+   "v.B-V6": "жеш",
+   "v.B-V7": "(сүрөт) тартуу",
+   "v.B-V8": "ачуу",
+   "v.B-V9": "ызы-чуу кылуу",
+   "v.B-V10": "угуу",
+   "s.B-S1": "Сабакка кечигүү. + Болбойт.",
+   "q.B-S1": "Сабак учурунда эмне кылууга болбойт?",
+   "s.B-S2": "Көчөгө таштанды ыргытуу. + Болбойт.",
+   "q.B-S2": "Паркта эмне кылууга болбойт?",
+   "s.B-S3": "Китепканада ызы-чуу кылуу. + Болбойт.",
+   "q.B-S3": "Китепканада эмне кылууга болбойт?",
+   "s.B-S4": "Унаа айдап баратканда телефонду кароо. + Болбойт.",
+   "q.B-S4": "Унаа айдап баратканда эмне кылууга болбойт?",
+   "s.B-S5": "Музейде сүрөткө тартуу. + Болбойт.",
+   "q.B-S5": "Учакта эмне кылууга болбойт?",
+   "s.B-S6": "Метродо тамак жеш. + Болбойт.",
+   "q.B-S6": "Кореяда же өлкөңүздө тамактанып жатканда кылууга болбой турган нерсе барбы?",
+   "s.B-S7": "Жаңы тааныш адамга жөнөкөй сүйлөө. + Болбойт.",
+   "q.B-S7": "Биринчи жолу жолуккан корей адамга эмне кылууга болбойт?",
+   "c.B-S7": "Сылык сөз жана кайрылуу: Кореяда жашка, кызматка жана жакындыкка жараша ар башка сүйлөшөт. Биринчи жолу жолуккан адамга, жашы кичүү болсо да, жөнөкөй сөз (반말) колдонууга болбойт. Ресторандагы аялды көбүнчө «이모» (таеже) деп чакырышат.",
+   "s.B-S8": "Жыйын учурунда телефонго жооп берүү. + Болбойт.",
+   "q.B-S8": "Кесиптешиңизге компаниянын эрежесин сылык түшүндүрүңүз.",
+   "c.B-S8": "Бизнес кеңеш: жумушта түз тыюунун ордуна «-지 않으시도록 주의해 주세요» (… кылбооого көңүл буруңуз) же «-을/를 삼가 주시기 바랍니다» (… дан сактаныңыз) сылыгыраак: 회의 중에는 휴대폰 통화를 삼가 주시기 바랍니다.",
+   "q_rule": "Эмне үчүн “안 되요” эмес, “안 돼요” деп жазылат? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "돼요 же 되요?",
+   "s3_ins": "Башталыш калат – ал жерде эмне кылууга болбосун -(으)면 안 돼요 менен жазыңыз."
+  }
+ }
+}

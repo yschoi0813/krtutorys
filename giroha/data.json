@@ -1,0 +1,1585 @@
+{
+ "meta": {
+  "title": "-기로 하다 워크북 · 초급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "초급 · TOPIK 2급",
+   "cefr": "A2"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-21",
+  "links": {
+   "grammar_post": "https://blog.naver.com/kr-tutor-ys/224515475029",
+   "culture_post": "https://blog.naver.com/kr-tutor-ys/224515478074"
+  },
+  "slug": "giroha",
+  "grammar": "-기로 하다",
+  "title_ko": "-기로 하다 연습",
+  "level_ko": "초급 · TOPIK 2급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "초급, TOPIK 2급, A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-giroha-basis-v1",
+  "workbook_pdf": true,
+  "quick": [
+   {
+    "label": "-기로 했어요 vs -(으)려고 해요?",
+    "q": "-기로 했어요와 -(으)려고 해요는 어떻게 달라요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: -기로 하다",
+  "part_ko": "앞부분",
+  "s3_title_ko": "-기로 하다 + 나의 이야기",
+  "s3_rule_ko": "(-기로 하다: 앞은 이유나 상황, 뒤에는 그래서 결심·약속한 일이 와야 하며 학습자가 직접 V-기로 했어요(했습니다)를 써야 함. 이유와 결심이 자연스럽게 이어져야 함)",
+  "s3_bad_example": "요즘 너무 피곤해서 밤새 게임을 하기로 했어요",
+  "selfcheck_form_ko": "어간에 -기로 했어요를 붙일 수 있다 (불규칙 변화 없음)",
+  "culture_label": "한국문화 읽기 #09 · 세종대왕과 한글 이야기"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "어떤 일을 하기로 스스로 결심하거나 다른 사람과 약속했을 때 써요. 보통 -기로 했어요로 말해요.",
+   "de": "„beschließen / sich vornehmen, etwas zu tun“ – für Entscheidungen und Verabredungen, meist als -기로 했어요."
+  },
+  "rules": {
+   "v": {
+    "label": "어간 + -기로 했어요",
+    "ko": "받침과 상관없이 동사 어간에 -기로 하다를 붙여요. 결심·약속은 보통 과거형 -기로 했어요로 말해요. (가다 → 가기로 했어요, 읽다 → 읽기로 했어요)",
+    "de": "Verbstamm + -기로 하다, egal ob Schlusskonsonant. Meist im Präteritum: -기로 했어요 (가다 → 가기로 했어요, 읽다 → 읽기로 했어요)."
+   },
+   "irr": {
+    "label": "불규칙도 그대로",
+    "ko": "불규칙 동사도 어간이 바뀌지 않아요. (걷다 → 걷기로, 듣다 → 듣기로, 만들다 → 만들기로)",
+    "de": "Auch unregelmäßige Verben ändern den Stamm nicht (걷다 → 걷기로, 듣다 → 듣기로, 만들다 → 만들기로)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "려고",
+   "ko": "‘-(으)려고’는 의도예요. 이미 결심하거나 약속한 일은 ‘-기로 했어요’로 말해요.",
+   "de": "-(으)려고 drückt eine Absicht aus. Für einen festen Entschluss oder eine Verabredung sagt man -기로 했어요."
+  },
+  {
+   "pattern": "기를",
+   "ko": "‘-기를’이 아니라 ‘-기로’예요. (먹기로 했어요)",
+   "de": "Nicht -기를, sondern -기로 (먹기로 했어요)."
+  },
+  {
+   "pattern": "^(만드|걸|들|살|외워|공부해|해|쉬어|청소해)기로",
+   "ko": "‘-기로’ 앞에서는 어간이 바뀌지 않아요. (걷다 → 걷기로, 만들다 → 만들기로, 사다 → 사기로)",
+   "de": "Vor -기로 bleibt der Stamm unverändert (걷다 → 걷기로, 만들다 → 만들기로, 사다 → 사기로)."
+  },
+  {
+   "pattern": "하요$",
+   "ko": "‘하다’의 과거는 ‘했어요’예요. (-기로 했어요)",
+   "de": "Die Vergangenheit von 하다 ist 했어요 (-기로 했어요)."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "가다",
+   "de": "gehen",
+   "answer": "가기로 했어요",
+   "accepted": [
+    "가기로 했어요"
+   ],
+   "rule": "v",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "만들다",
+   "de": "machen",
+   "answer": "만들기로 했어요",
+   "rule": "irr",
+   "accepted": [
+    "만들기로 했어요",
+    "만들기로 했습니다",
+    "만들기로 했다",
+    "만들기로 하다"
+   ],
+   "common_errors": [
+    {
+     "input": "만드기로 했어요",
+     "rule": "irr"
+    },
+    {
+     "input": "만들려고 했어요",
+     "rule": "irr"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "읽다",
+   "de": "lesen",
+   "answer": "읽기로 했어요",
+   "rule": "v",
+   "accepted": [
+    "읽기로 했어요",
+    "읽기로 했습니다",
+    "읽기로 했다",
+    "읽기로 하다"
+   ],
+   "common_errors": [
+    {
+     "input": "읽으려고 했어요",
+     "rule": "v"
+    },
+    {
+     "input": "읽기를 했어요",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "걷다",
+   "de": "gehen, laufen",
+   "answer": "걷기로 했어요",
+   "rule": "irr",
+   "accepted": [
+    "걷기로 했어요",
+    "걷기로 했습니다",
+    "걷기로 했다",
+    "걷기로 하다"
+   ],
+   "common_errors": [
+    {
+     "input": "걸기로 했어요",
+     "rule": "irr"
+    },
+    {
+     "input": "걸으려고 했어요",
+     "rule": "irr"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "외우다",
+   "de": "auswendig lernen",
+   "answer": "외우기로 했어요",
+   "rule": "v",
+   "accepted": [
+    "외우기로 했어요",
+    "외우기로 했습니다",
+    "외우기로 했다",
+    "외우기로 하다"
+   ],
+   "common_errors": [
+    {
+     "input": "외워기로 했어요",
+     "rule": "v"
+    },
+    {
+     "input": "외우려고 했어요",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "공부하다",
+   "de": "lernen",
+   "answer": "공부하기로 했어요",
+   "rule": "v",
+   "accepted": [
+    "공부하기로 했어요",
+    "공부하기로 했습니다",
+    "공부하기로 했다",
+    "공부하기로 하다"
+   ],
+   "common_errors": [
+    {
+     "input": "공부해기로 했어요",
+     "rule": "v"
+    },
+    {
+     "input": "공부하기로 하요",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "사다",
+   "de": "kaufen",
+   "answer": "사기로 했어요",
+   "rule": "v",
+   "accepted": [
+    "사기로 했어요",
+    "사기로 했습니다",
+    "사기로 했다",
+    "사기로 하다"
+   ],
+   "common_errors": [
+    {
+     "input": "살기로 했어요",
+     "rule": "v"
+    },
+    {
+     "input": "사려고 했어요",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "만나다",
+   "de": "treffen",
+   "answer": "만나기로 했어요",
+   "rule": "v",
+   "accepted": [
+    "만나기로 했어요",
+    "만나기로 했습니다",
+    "만나기로 했다",
+    "만나기로 하다"
+   ],
+   "common_errors": [
+    {
+     "input": "만나려고 했어요",
+     "rule": "v"
+    },
+    {
+     "input": "만나기를 했어요",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "듣다",
+   "de": "hören",
+   "answer": "듣기로 했어요",
+   "rule": "irr",
+   "accepted": [
+    "듣기로 했어요",
+    "듣기로 했습니다",
+    "듣기로 했다",
+    "듣기로 하다"
+   ],
+   "common_errors": [
+    {
+     "input": "들기로 했어요",
+     "rule": "irr"
+    },
+    {
+     "input": "들으려고 했어요",
+     "rule": "irr"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "쉬다",
+   "de": "sich ausruhen",
+   "answer": "쉬기로 했어요",
+   "rule": "v",
+   "accepted": [
+    "쉬기로 했어요",
+    "쉬기로 했습니다",
+    "쉬기로 했다",
+    "쉬기로 하다"
+   ],
+   "common_errors": [
+    {
+     "input": "쉬어기로 했어요",
+     "rule": "v"
+    },
+    {
+     "input": "쉬려고 했어요",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "끊다",
+   "de": "aufhören (mit)",
+   "answer": "끊기로 했어요",
+   "rule": "v",
+   "accepted": [
+    "끊기로 했어요",
+    "끊기로 했습니다",
+    "끊기로 했다",
+    "끊기로 하다"
+   ],
+   "common_errors": [
+    {
+     "input": "끊으려고 했어요",
+     "rule": "v"
+    },
+    {
+     "input": "끊기를 했어요",
+     "rule": "v"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "B-S1",
+   "source": [
+    "한국어 실력을 키우고 싶어요.",
+    "단어를 외워요. (결심)"
+   ],
+   "de": "Ich möchte mein Koreanisch verbessern. + Ich lerne Wörter auswendig. (Entschluss)",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기로 하다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "한국어 실력을 키우고 싶어서 단어를 외우기로 했어요.",
+    "accepted": [
+     "한국어 실력을 키우고 싶어서 단어를 외우기로 했어요."
+    ],
+    "target_form": "외우기로 했어요",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "한국어",
+      "실력을",
+      "키우고",
+      "싶어서",
+      "단어를",
+      "외우기로",
+      "했어요."
+     ],
+     "distractors": [
+      "외우려고",
+      "외우기를"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "외우기로 했어요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "매일"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "10개씩"
+     }
+    ],
+    "answer": "한국어 실력을 키우고 싶어서 매일 단어를 10개씩 외우기로 했어요.",
+    "accepted": [
+     "한국어 실력을 키우고 싶어서 매일 단어를 10개씩 외우기로 했어요.",
+     "저는 한국어 실력을 키우고 싶어서 매일 단어를 10개씩 외우기로 했어요.",
+     "한국어 실력을 키우고 싶어서 매일 10개씩 단어를 외우기로 했어요.",
+     "저는 한국어 실력을 키우고 싶어서 매일 10개씩 단어를 외우기로 했어요."
+    ],
+    "check": {
+     "must_contain": [
+      "매일",
+      "10개씩",
+      "외우기로 했어요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 결심하거나 약속한 일을 -기로 했어요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -기로 했어요, was du beschlossen oder ausgemacht hast."
+    },
+    "question": {
+     "ko": "한국어를 더 잘하고 싶어요. 어떤 결심을 했어요?",
+     "de": "Du möchtest besser Koreanisch können. Was hast du beschlossen?"
+    },
+    "frame": "요즘 한국 드라마를 볼 때 모르는 단어가 많아서 ______.",
+    "open_answer": true,
+    "samples": [
+     "요즘 한국 드라마를 볼 때 모르는 단어가 많아서 매일 아침 새 단어를 외우기로 했어요.",
+     "요즘 한국 드라마를 볼 때 모르는 단어가 많아서 한국어 자막으로 보기로 했어요."
+    ],
+    "check": {
+     "must_start_with": "요즘 한국 드라마를 볼 때 모르는 단어가 많아서",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "시험이 있어요.",
+    "도서관에서 공부해요. (결심)"
+   ],
+   "de": "Ich habe eine Prüfung. + Ich lerne in der Bibliothek. (Entschluss)",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기로 하다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "시험이 있어서 도서관에서 공부하기로 했어요.",
+    "accepted": [
+     "시험이 있어서 도서관에서 공부하기로 했어요."
+    ],
+    "target_form": "공부하기로 했어요",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "시험이",
+      "있어서",
+      "도서관에서",
+      "공부하기로",
+      "했어요."
+     ],
+     "distractors": [
+      "공부하려고",
+      "공부하기를"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "공부하기로 했어요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "주말에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "친구와 같이"
+     }
+    ],
+    "answer": "시험이 있어서 주말에 도서관에서 친구와 같이 공부하기로 했어요.",
+    "accepted": [
+     "시험이 있어서 주말에 도서관에서 친구와 같이 공부하기로 했어요.",
+     "저는 시험이 있어서 주말에 도서관에서 친구와 같이 공부하기로 했어요.",
+     "시험이 있어서 주말에 친구와 같이 도서관에서 공부하기로 했어요.",
+     "저는 시험이 있어서 주말에 친구와 같이 도서관에서 공부하기로 했어요.",
+     "주말에 시험이 있어서 도서관에서 친구와 같이 공부하기로 했어요.",
+     "저는 주말에 시험이 있어서 도서관에서 친구와 같이 공부하기로 했어요."
+    ],
+    "check": {
+     "must_contain": [
+      "주말에",
+      "친구와 같이",
+      "공부하기로 했어요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 결심하거나 약속한 일을 -기로 했어요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -기로 했어요, was du beschlossen oder ausgemacht hast."
+    },
+    "question": {
+     "ko": "다음 주에 시험이 있어요. 무엇을 하기로 했어요?",
+     "de": "Nächste Woche hast du eine Prüfung. Was hast du beschlossen?"
+    },
+    "frame": "다음 주에 시험이 있어서 ______.",
+    "open_answer": true,
+    "samples": [
+     "다음 주에 시험이 있어서 이번 주말에는 게임을 안 하기로 했어요.",
+     "다음 주에 시험이 있어서 매일 두 시간씩 복습하기로 했어요."
+    ],
+    "check": {
+     "must_start_with": "다음 주에 시험이 있어서",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "건강이 중요해요.",
+    "매일 걸어요. (결심)"
+   ],
+   "de": "Gesundheit ist wichtig. + Ich gehe jeden Tag spazieren. (Entschluss)",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기로 하다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "건강이 중요해서 매일 걷기로 했어요.",
+    "accepted": [
+     "건강이 중요해서 매일 걷기로 했어요."
+    ],
+    "target_form": "걷기로 했어요",
+    "rule": "irr",
+    "tiles": {
+     "tokens": [
+      "건강이",
+      "중요해서",
+      "매일",
+      "걷기로",
+      "했어요."
+     ],
+     "distractors": [
+      "걸기로",
+      "걸으려고"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "걷기로 했어요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "아침에"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "공원에서"
+     }
+    ],
+    "answer": "건강이 중요해서 매일 아침에 공원에서 걷기로 했어요.",
+    "accepted": [
+     "건강이 중요해서 매일 아침에 공원에서 걷기로 했어요.",
+     "저는 건강이 중요해서 매일 아침에 공원에서 걷기로 했어요.",
+     "건강이 중요해서 매일 공원에서 아침에 걷기로 했어요.",
+     "저는 건강이 중요해서 매일 공원에서 아침에 걷기로 했어요.",
+     "건강이 중요해서 아침에 매일 공원에서 걷기로 했어요.",
+     "저는 건강이 중요해서 아침에 매일 공원에서 걷기로 했어요."
+    ],
+    "check": {
+     "must_contain": [
+      "아침에",
+      "공원에서",
+      "걷기로 했어요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 결심하거나 약속한 일을 -기로 했어요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -기로 했어요, was du beschlossen oder ausgemacht hast."
+    },
+    "question": {
+     "ko": "건강을 위해서 어떤 결심을 했어요?",
+     "de": "Was hast du für deine Gesundheit beschlossen?"
+    },
+    "frame": "건강을 위해서 ______.",
+    "open_answer": true,
+    "samples": [
+     "건강을 위해서 단 음식을 덜 먹기로 했어요.",
+     "건강을 위해서 밤 11시 전에 자기로 했어요."
+    ],
+    "check": {
+     "must_start_with": "건강을 위해서",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "다음 주에 친구의 생일이 있어요.",
+    "예쁜 선물을 사요. (결심)"
+   ],
+   "de": "Nächste Woche hat ein Freund Geburtstag. + Ich kaufe ein schönes Geschenk. (Entschluss)",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기로 하다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "다음 주에 친구의 생일이 있어서 예쁜 선물을 사기로 했어요.",
+    "accepted": [
+     "다음 주에 친구의 생일이 있어서 예쁜 선물을 사기로 했어요."
+    ],
+    "target_form": "사기로 했어요",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "다음",
+      "주에",
+      "친구의",
+      "생일이",
+      "있어서",
+      "예쁜",
+      "선물을",
+      "사기로",
+      "했어요."
+     ],
+     "distractors": [
+      "살기로",
+      "사려고"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "사기로 했어요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "백화점에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "다른 친구들과 같이"
+     }
+    ],
+    "answer": "다음 주에 친구의 생일이 있어서 다른 친구들과 같이 백화점에서 예쁜 선물을 사기로 했어요.",
+    "accepted": [
+     "다음 주에 친구의 생일이 있어서 다른 친구들과 같이 백화점에서 예쁜 선물을 사기로 했어요.",
+     "저는 다음 주에 친구의 생일이 있어서 다른 친구들과 같이 백화점에서 예쁜 선물을 사기로 했어요.",
+     "다음 주에 친구의 생일이 있어서 백화점에서 다른 친구들과 같이 예쁜 선물을 사기로 했어요.",
+     "저는 다음 주에 친구의 생일이 있어서 백화점에서 다른 친구들과 같이 예쁜 선물을 사기로 했어요."
+    ],
+    "check": {
+     "must_contain": [
+      "백화점에서",
+      "다른 친구들과 같이",
+      "사기로 했어요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 결심하거나 약속한 일을 -기로 했어요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -기로 했어요, was du beschlossen oder ausgemacht hast."
+    },
+    "question": {
+     "ko": "친구 생일에 무엇을 하기로 했어요?",
+     "de": "Was hast du zum Geburtstag deines Freundes beschlossen?"
+    },
+    "frame": "친구 생일에 ______.",
+    "open_answer": true,
+    "samples": [
+     "친구 생일에 같이 맛있는 저녁을 먹기로 했어요.",
+     "친구 생일에 케이크를 직접 만들기로 했어요."
+    ],
+    "check": {
+     "must_start_with": "친구 생일에",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "친구와 약속했어요.",
+    "오늘 같이 한국 음식을 먹어요."
+   ],
+   "de": "Ich habe mich mit einem Freund verabredet. + Wir essen heute zusammen koreanisch.",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기로 하다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "친구와 오늘 같이 한국 음식을 먹기로 했어요.",
+    "accepted": [
+     "친구와 오늘 같이 한국 음식을 먹기로 했어요."
+    ],
+    "target_form": "먹기로 했어요",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "친구와",
+      "오늘",
+      "같이",
+      "한국",
+      "음식을",
+      "먹기로",
+      "했어요."
+     ],
+     "distractors": [
+      "먹으려고",
+      "먹기를"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "먹기로 했어요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "저녁 7시에"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "명동에서"
+     }
+    ],
+    "answer": "친구와 오늘 저녁 7시에 명동에서 같이 한국 음식을 먹기로 했어요.",
+    "accepted": [
+     "친구와 오늘 저녁 7시에 명동에서 같이 한국 음식을 먹기로 했어요.",
+     "친구와 오늘 저녁 7시에 같이 명동에서 한국 음식을 먹기로 했어요.",
+     "오늘 저녁 7시에 친구와 명동에서 같이 한국 음식을 먹기로 했어요.",
+     "저는 친구와 오늘 저녁 7시에 명동에서 같이 한국 음식을 먹기로 했어요."
+    ],
+    "check": {
+     "must_contain": [
+      "저녁 7시에",
+      "명동에서",
+      "먹기로 했어요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 결심하거나 약속한 일을 -기로 했어요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -기로 했어요, was du beschlossen oder ausgemacht hast."
+    },
+    "question": {
+     "ko": "이번 주말에 친구와 무엇을 하기로 했어요?",
+     "de": "Was hast du mit einem Freund für dieses Wochenende ausgemacht?"
+    },
+    "frame": "이번 주말에 친구와 ______.",
+    "open_answer": true,
+    "samples": [
+     "이번 주말에 친구와 같이 영화를 보기로 했어요.",
+     "이번 주말에 친구와 한강에서 자전거를 타기로 했어요."
+    ],
+    "check": {
+     "must_start_with": "이번 주말에 친구와",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "방이 너무 더러워요.",
+    "방을 청소해요. (결심)"
+   ],
+   "de": "Das Zimmer ist sehr schmutzig. + Ich räume das Zimmer auf. (Entschluss)",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기로 하다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "방이 너무 더러워서 방을 청소하기로 했어요.",
+    "accepted": [
+     "방이 너무 더러워서 방을 청소하기로 했어요."
+    ],
+    "target_form": "청소하기로 했어요",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "방이",
+      "너무",
+      "더러워서",
+      "방을",
+      "청소하기로",
+      "했어요."
+     ],
+     "distractors": [
+      "청소하려고",
+      "청소해기로"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "청소하기로 했어요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "오늘"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "깨끗하게"
+     }
+    ],
+    "answer": "방이 너무 더러워서 오늘 방을 깨끗하게 청소하기로 했어요.",
+    "accepted": [
+     "방이 너무 더러워서 오늘 방을 깨끗하게 청소하기로 했어요.",
+     "저는 방이 너무 더러워서 오늘 방을 깨끗하게 청소하기로 했어요.",
+     "방이 너무 더러워서 오늘 깨끗하게 방을 청소하기로 했어요.",
+     "저는 방이 너무 더러워서 오늘 깨끗하게 방을 청소하기로 했어요.",
+     "오늘 방이 너무 더러워서 방을 깨끗하게 청소하기로 했어요.",
+     "저는 오늘 방이 너무 더러워서 방을 깨끗하게 청소하기로 했어요."
+    ],
+    "check": {
+     "must_contain": [
+      "오늘",
+      "깨끗하게",
+      "청소하기로 했어요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 결심하거나 약속한 일을 -기로 했어요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -기로 했어요, was du beschlossen oder ausgemacht hast."
+    },
+    "question": {
+     "ko": "요즘 피곤해요? 어떤 결심을 했어요?",
+     "de": "Bist du in letzter Zeit müde? Was hast du beschlossen?"
+    },
+    "frame": "요즘 너무 피곤해서 ______.",
+    "open_answer": true,
+    "samples": [
+     "요즘 너무 피곤해서 오늘은 일찍 자기로 했어요.",
+     "요즘 너무 피곤해서 주말에는 집에서 푹 쉬기로 했어요."
+    ],
+    "check": {
+     "must_start_with": "요즘 너무 피곤해서",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "세종대왕은 백성을 사랑했어요.",
+    "새로운 글자를 만들어요. (결심)"
+   ],
+   "de": "König Sejong liebte sein Volk. + Er schafft eine neue Schrift. (Entschluss)",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기로 하다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "세종대왕은 백성을 사랑해서 새로운 글자를 만들기로 했어요.",
+    "accepted": [
+     "세종대왕은 백성을 사랑해서 새로운 글자를 만들기로 했어요."
+    ],
+    "target_form": "만들기로 했어요",
+    "rule": "irr",
+    "tiles": {
+     "tokens": [
+      "세종대왕은",
+      "백성을",
+      "사랑해서",
+      "새로운",
+      "글자를",
+      "만들기로",
+      "했어요."
+     ],
+     "distractors": [
+      "만드기로",
+      "만들려고"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "만들기로 했어요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "조선 시대에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "학자들과 함께"
+     }
+    ],
+    "answer": "조선 시대에 세종대왕은 백성을 사랑해서 학자들과 함께 새로운 글자를 만들기로 했어요.",
+    "accepted": [
+     "조선 시대에 세종대왕은 백성을 사랑해서 학자들과 함께 새로운 글자를 만들기로 했어요.",
+     "세종대왕은 조선 시대에 백성을 사랑해서 학자들과 함께 새로운 글자를 만들기로 했어요."
+    ],
+    "check": {
+     "must_contain": [
+      "조선 시대에",
+      "학자들과 함께",
+      "만들기로 했어요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 결심하거나 약속한 일을 -기로 했어요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -기로 했어요, was du beschlossen oder ausgemacht hast."
+    },
+    "question": {
+     "ko": "여러분은 한국어 공부를 위해 어떤 결심을 했어요?",
+     "de": "Was hast du für dein Koreanischlernen beschlossen?"
+    },
+    "frame": "저는 한국어를 더 잘하고 싶어서 ______.",
+    "open_answer": true,
+    "samples": [
+     "저는 한국어를 더 잘하고 싶어서 한글로 일기를 쓰기로 했어요.",
+     "저는 한국어를 더 잘하고 싶어서 한국 친구를 사귀기로 했어요."
+    ],
+    "check": {
+     "must_start_with": "저는 한국어를 더 잘하고 싶어서",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "세종대왕과 한글: 조선 시대 백성들은 어려운 한자 때문에 글을 읽지 못했어요. 세종대왕은 백성을 위해 새로운 글자 ‘훈민정음(한글)’을 만들기로 하고, 1443년에 완성했어요.",
+     "de": "König Sejong und Hangeul: In der Joseon-Zeit konnten viele Menschen wegen der schwierigen chinesischen Schriftzeichen nicht lesen. König Sejong beschloss, für sein Volk eine neue Schrift („Hunminjeongeum“, Hangeul) zu schaffen, und vollendete sie 1443."
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "팀장님과 이야기했어요.",
+    "다음 주 월요일에 회의를 해요. (결정)"
+   ],
+   "de": "Ich habe mit der Teamleitung gesprochen. + Wir haben nächsten Montag ein Meeting. (Entscheidung)",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기로 하다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "팀장님과 이야기해서 다음 주 월요일에 회의를 하기로 했어요.",
+    "accepted": [
+     "팀장님과 이야기해서 다음 주 월요일에 회의를 하기로 했어요."
+    ],
+    "target_form": "하기로 했어요",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "팀장님과",
+      "이야기해서",
+      "다음",
+      "주",
+      "월요일에",
+      "회의를",
+      "하기로",
+      "했어요."
+     ],
+     "distractors": [
+      "하려고",
+      "해기로"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "하기로 했어요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "오전 10시에"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "3층 회의실에서"
+     }
+    ],
+    "answer": "팀장님과 이야기해서 다음 주 월요일 오전 10시에 3층 회의실에서 회의를 하기로 했어요.",
+    "accepted": [
+     "팀장님과 이야기해서 다음 주 월요일 오전 10시에 3층 회의실에서 회의를 하기로 했어요.",
+     "팀장님과 이야기해서 다음 주 월요일 오전 10시에 회의를 3층 회의실에서 하기로 했어요.",
+     "팀장님과 이야기해서 다음 주 월요일 오전 10시에 3층 회의실에서 회의하기로 했어요."
+    ],
+    "check": {
+     "must_contain": [
+      "오전 10시에",
+      "3층 회의실에서",
+      "하기로 했어요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 결심하거나 약속한 일을 -기로 했어요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -기로 했어요, was du beschlossen oder ausgemacht hast."
+    },
+    "question": {
+     "ko": "동료에게 공손하게 회의에서 결정한 것을 알려 주세요.",
+     "de": "Teile einer Kollegin höflich mit, was im Meeting beschlossen wurde."
+    },
+    "frame": "회의에서 ______.",
+    "open_answer": true,
+    "samples": [
+     "회의에서 신제품 출시 날짜를 다음 달로 바꾸기로 했습니다.",
+     "회의에서 매주 금요일에 보고서를 보내기로 했습니다."
+    ],
+    "check": {
+     "must_start_with": "회의에서",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "비즈니스 팁: 회사의 공식 결정을 알릴 때는 ‘-기로 했습니다’ 대신 ‘-기로 결정되었습니다’, ‘-(으)ㄹ 예정입니다’를 써요. (다음 주 월요일에 회의를 진행하기로 결정되었습니다.)",
+     "de": "Business-Tipp: Für offizielle Firmenentscheidungen sagt man statt -기로 했습니다 lieber „-기로 결정되었습니다“ (es wurde beschlossen, …) oder „-(으)ㄹ 예정입니다“ (… ist geplant): 다음 주 월요일에 회의를 진행하기로 결정되었습니다."
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.v": "Verbstamm + -기로 하다, egal ob Schlusskonsonant. Meist im Präteritum: -기로 했어요 (가다 → 가기로 했어요, 읽다 → 읽기로 했어요).",
+   "r.irr": "Auch unregelmäßige Verben ändern den Stamm nicht (걷다 → 걷기로, 듣다 → 듣기로, 만들다 → 만들기로).",
+   "ce.0": "-(으)려고 drückt eine Absicht aus. Für einen festen Entschluss oder eine Verabredung sagt man -기로 했어요.",
+   "ce.1": "Nicht -기를, sondern -기로 (먹기로 했어요).",
+   "ce.2": "Vor -기로 bleibt der Stamm unverändert (걷다 → 걷기로, 만들다 → 만들기로, 사다 → 사기로).",
+   "ce.3": "Die Vergangenheit von 하다 ist 했어요 (-기로 했어요).",
+   "v.B-V1": "machen",
+   "v.B-V2": "lesen",
+   "v.B-V3": "gehen, laufen",
+   "v.B-V4": "auswendig lernen",
+   "v.B-V5": "lernen",
+   "v.B-V6": "kaufen",
+   "v.B-V7": "treffen",
+   "v.B-V8": "hören",
+   "v.B-V9": "sich ausruhen",
+   "v.B-V10": "aufhören (mit)",
+   "s.B-S1": "Ich möchte mein Koreanisch verbessern. + Ich lerne Wörter auswendig. (Entschluss)",
+   "q.B-S1": "Du möchtest besser Koreanisch können. Was hast du beschlossen?",
+   "s.B-S2": "Ich habe eine Prüfung. + Ich lerne in der Bibliothek. (Entschluss)",
+   "q.B-S2": "Nächste Woche hast du eine Prüfung. Was hast du beschlossen?",
+   "s.B-S3": "Gesundheit ist wichtig. + Ich gehe jeden Tag spazieren. (Entschluss)",
+   "q.B-S3": "Was hast du für deine Gesundheit beschlossen?",
+   "s.B-S4": "Nächste Woche hat ein Freund Geburtstag. + Ich kaufe ein schönes Geschenk. (Entschluss)",
+   "q.B-S4": "Was hast du zum Geburtstag deines Freundes beschlossen?",
+   "s.B-S5": "Ich habe mich mit einem Freund verabredet. + Wir essen heute zusammen koreanisch.",
+   "q.B-S5": "Was hast du mit einem Freund für dieses Wochenende ausgemacht?",
+   "s.B-S6": "Das Zimmer ist sehr schmutzig. + Ich räume das Zimmer auf. (Entschluss)",
+   "q.B-S6": "Bist du in letzter Zeit müde? Was hast du beschlossen?",
+   "s.B-S7": "König Sejong liebte sein Volk. + Er schafft eine neue Schrift. (Entschluss)",
+   "q.B-S7": "Was hast du für dein Koreanischlernen beschlossen?",
+   "c.B-S7": "König Sejong und Hangeul: In der Joseon-Zeit konnten viele Menschen wegen der schwierigen chinesischen Schriftzeichen nicht lesen. König Sejong beschloss, für sein Volk eine neue Schrift („Hunminjeongeum“, Hangeul) zu schaffen, und vollendete sie 1443.",
+   "s.B-S8": "Ich habe mit der Teamleitung gesprochen. + Wir haben nächsten Montag ein Meeting. (Entscheidung)",
+   "q.B-S8": "Teile einer Kollegin höflich mit, was im Meeting beschlossen wurde.",
+   "c.B-S8": "Business-Tipp: Für offizielle Firmenentscheidungen sagt man statt -기로 했습니다 lieber „-기로 결정되었습니다“ (es wurde beschlossen, …) oder „-(으)ㄹ 예정입니다“ (… ist geplant): 다음 주 월요일에 회의를 진행하기로 결정되었습니다.",
+   "q_rule": "Was ist der Unterschied zwischen „-기로 했어요“ und „-(으)려고 해요“? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "-기로 했어요 oder -(으)려고 해요?",
+   "s3_ins": "Der Anfang bleibt – schreib mit -기로 했어요, was du beschlossen oder ausgemacht hast."
+  },
+  "en": {
+   "r.v": "Verb stem + -기로 하다, with or without a final consonant. Usually past: -기로 했어요 (가다 → 가기로 했어요, 읽다 → 읽기로 했어요).",
+   "r.irr": "Irregular verbs don’t change their stem either (걷다 → 걷기로, 듣다 → 듣기로, 만들다 → 만들기로).",
+   "ce.0": "-(으)려고 expresses an intention. For a firm decision or a promise, say -기로 했어요.",
+   "ce.1": "Not -기를 but -기로 (먹기로 했어요).",
+   "ce.2": "The stem doesn’t change before -기로 (걷다 → 걷기로, 만들다 → 만들기로, 사다 → 사기로).",
+   "ce.3": "The past of 하다 is 했어요 (-기로 했어요).",
+   "v.B-V1": "to make",
+   "v.B-V2": "to read",
+   "v.B-V3": "to walk",
+   "v.B-V4": "to memorize",
+   "v.B-V5": "to study",
+   "v.B-V6": "to buy",
+   "v.B-V7": "to meet",
+   "v.B-V8": "to listen",
+   "v.B-V9": "to rest",
+   "v.B-V10": "to quit",
+   "s.B-S1": "I want to improve my Korean. + I memorize words. (decision)",
+   "q.B-S1": "You want to get better at Korean. What have you decided?",
+   "s.B-S2": "I have an exam. + I study at the library. (decision)",
+   "q.B-S2": "You have an exam next week. What have you decided to do?",
+   "s.B-S3": "Health is important. + I walk every day. (decision)",
+   "q.B-S3": "What have you decided to do for your health?",
+   "s.B-S4": "My friend’s birthday is next week. + I buy a nice present. (decision)",
+   "q.B-S4": "What have you decided to do for your friend’s birthday?",
+   "s.B-S5": "I made plans with a friend. + We eat Korean food together today.",
+   "q.B-S5": "What have you planned with a friend for this weekend?",
+   "s.B-S6": "The room is very dirty. + I clean the room. (decision)",
+   "q.B-S6": "Are you tired lately? What have you decided?",
+   "s.B-S7": "King Sejong loved his people. + He creates new letters. (decision)",
+   "q.B-S7": "What have you decided to do for your Korean studies?",
+   "c.B-S7": "King Sejong and Hangeul: in the Joseon era, many people couldn’t read because Chinese characters were difficult. King Sejong decided to create a new script for his people (“Hunminjeongeum”, Hangeul) and completed it in 1443.",
+   "s.B-S8": "I talked with the team leader. + We hold a meeting next Monday. (decision)",
+   "q.B-S8": "Politely tell a colleague what was decided in the meeting.",
+   "c.B-S8": "Business tip: for official company decisions, use “-기로 결정되었습니다” (it has been decided to …) or “-(으)ㄹ 예정입니다” (… is scheduled) instead of -기로 했습니다: 다음 주 월요일에 회의를 진행하기로 결정되었습니다.",
+   "q_rule": "What is the difference between “-기로 했어요” and “-(으)려고 해요”? Please explain in English.",
+   "q_rule_label": "-기로 했어요 or -(으)려고 해요?",
+   "s3_ins": "Keep the beginning and write what you decided or agreed on with -기로 했어요."
+  },
+  "uz": {
+   "r.v": "Fe’l o‘zagi + -기로 하다. Odatda o‘tgan zamonda: -기로 했어요 (가다 → 가기로 했어요, 읽다 → 읽기로 했어요).",
+   "r.irr": "Noto‘g‘ri fe’llarda ham o‘zak o‘zgarmaydi (걷다 → 걷기로, 듣다 → 듣기로, 만들다 → 만들기로).",
+   "ce.0": "-(으)려고 niyatni bildiradi. Qat’iy qaror yoki kelishuv uchun -기로 했어요.",
+   "ce.1": "-기를 emas, -기로 (먹기로 했어요).",
+   "ce.2": "-기로 dan oldin o‘zak o‘zgarmaydi (걷다 → 걷기로, 만들다 → 만들기로, 사다 → 사기로).",
+   "ce.3": "하다 ning o‘tgan zamoni – 했어요 (-기로 했어요).",
+   "v.B-V1": "yasamoq",
+   "v.B-V2": "o‘qimoq",
+   "v.B-V3": "yurmoq",
+   "v.B-V4": "yod olmoq",
+   "v.B-V5": "o‘qimoq",
+   "v.B-V6": "sotib olmoq",
+   "v.B-V7": "uchrashmoq",
+   "v.B-V8": "tinglamoq",
+   "v.B-V9": "dam olmoq",
+   "v.B-V10": "tashlamoq",
+   "s.B-S1": "Koreys tilimni yaxshilamoqchiman. + So‘z yod olaman. (qaror)",
+   "q.B-S1": "Koreys tilini yaxshiroq bilmoqchisiz. Qanday qaror qildingiz?",
+   "s.B-S2": "Imtihonim bor. + Kutubxonada o‘qiyman. (qaror)",
+   "q.B-S2": "Keyingi hafta imtihoningiz bor. Nima qilishga qaror qildingiz?",
+   "s.B-S3": "Sog‘liq muhim. + Har kuni yuraman. (qaror)",
+   "q.B-S3": "Sog‘lig‘ingiz uchun qanday qaror qildingiz?",
+   "s.B-S4": "Keyingi hafta do‘stimning tug‘ilgan kuni. + Chiroyli sovg‘a olaman. (qaror)",
+   "q.B-S4": "Do‘stingizning tug‘ilgan kunida nima qilishga qaror qildingiz?",
+   "s.B-S5": "Do‘stim bilan kelishdim. + Bugun birga koreys taomi yeymiz.",
+   "q.B-S5": "Bu dam olish kunlari do‘stingiz bilan nima qilishga kelishdingiz?",
+   "s.B-S6": "Xona juda iflos. + Xonani tozalayman. (qaror)",
+   "q.B-S6": "So‘nggi paytda charchayapsizmi? Qanday qaror qildingiz?",
+   "s.B-S7": "Sejong qirol xalqini sevgan. + Yangi yozuv yaratadi. (qaror)",
+   "q.B-S7": "Koreys tilini o‘rganish uchun qanday qaror qildingiz?",
+   "c.B-S7": "Sejong qirol va Hangeul: Joseon davrida ko‘p odamlar murakkab xitoy ieroglifi tufayli o‘qiy olmagan. Sejong qirol xalqi uchun yangi yozuv („Hunminjeongeum“, Hangeul) yaratishga qaror qildi va uni 1443-yilda tugatdi.",
+   "s.B-S8": "Jamoa rahbari bilan gaplashdim. + Keyingi dushanba yig‘ilish o‘tkazamiz. (qaror)",
+   "q.B-S8": "Hamkasbingizga yig‘ilishda nima qaror qilinganini muloyim ayting.",
+   "c.B-S8": "Biznes maslahat: kompaniyaning rasmiy qarorlari uchun -기로 했습니다 o‘rniga „-기로 결정되었습니다“ (… qaror qilindi) yoki „-(으)ㄹ 예정입니다“ (… rejalashtirilgan): 다음 주 월요일에 회의를 진행하기로 결정되었습니다.",
+   "q_rule": "“-기로 했어요” va “-(으)려고 해요” farqi nimada? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "-기로 했어요 yoki -(으)려고 해요?",
+   "s3_ins": "Boshlanish qoladi – nimaga qaror qilganingiz yoki kelishganingizni -기로 했어요 bilan yozing."
+  },
+  "ru": {
+   "r.v": "Основа глагола + -기로 하다. Обычно в прошедшем: -기로 했어요 (가다 → 가기로 했어요, 읽다 → 읽기로 했어요).",
+   "r.irr": "Неправильные глаголы тоже не меняют основу (걷다 → 걷기로, 듣다 → 듣기로, 만들다 → 만들기로).",
+   "ce.0": "-(으)려고 – это намерение. Для твёрдого решения или договорённости – -기로 했어요.",
+   "ce.1": "Не -기를, а -기로 (먹기로 했어요).",
+   "ce.2": "Перед -기로 основа не меняется (걷다 → 걷기로, 만들다 → 만들기로, 사다 → 사기로).",
+   "ce.3": "Прошедшее время 하다 – 했어요 (-기로 했어요).",
+   "v.B-V1": "делать",
+   "v.B-V2": "читать",
+   "v.B-V3": "ходить пешком",
+   "v.B-V4": "заучивать",
+   "v.B-V5": "учиться",
+   "v.B-V6": "покупать",
+   "v.B-V7": "встречаться",
+   "v.B-V8": "слушать",
+   "v.B-V9": "отдыхать",
+   "v.B-V10": "бросить",
+   "s.B-S1": "Я хочу улучшить корейский. + Учу слова. (решение)",
+   "q.B-S1": "Ты хочешь лучше знать корейский. Что ты решил(а)?",
+   "s.B-S2": "У меня экзамен. + Занимаюсь в библиотеке. (решение)",
+   "q.B-S2": "На следующей неделе у тебя экзамен. Что ты решил(а) делать?",
+   "s.B-S3": "Здоровье важно. + Хожу пешком каждый день. (решение)",
+   "q.B-S3": "Что ты решил(а) делать ради здоровья?",
+   "s.B-S4": "На следующей неделе день рождения друга. + Куплю красивый подарок. (решение)",
+   "q.B-S4": "Что ты решил(а) сделать на день рождения друга?",
+   "s.B-S5": "Я договорился(-ась) с другом. + Сегодня вместе едим корейскую еду.",
+   "q.B-S5": "О чём ты договорился(-ась) с другом на эти выходные?",
+   "s.B-S6": "В комнате очень грязно. + Убираю комнату. (решение)",
+   "q.B-S6": "Ты в последнее время устаёшь? Что ты решил(а)?",
+   "s.B-S7": "Король Седжон любил свой народ. + Он создаёт новую письменность. (решение)",
+   "q.B-S7": "Что ты решил(а) делать для изучения корейского?",
+   "c.B-S7": "Король Седжон и хангыль: в эпоху Чосон многие не умели читать из-за сложных иероглифов. Король Седжон решил создать для народа новую письменность («Хунмин чоным», хангыль) и завершил её в 1443 году.",
+   "s.B-S8": "Я поговорил(а) с руководителем. + В следующий понедельник проводим встречу. (решение)",
+   "q.B-S8": "Вежливо сообщи коллеге, что решили на встрече.",
+   "c.B-S8": "Деловой совет: для официальных решений компании вместо -기로 했습니다 пишут «-기로 결정되었습니다» (было решено …) или «-(으)ㄹ 예정입니다» (запланировано): 다음 주 월요일에 회의를 진행하기로 결정되었습니다.",
+   "q_rule": "В чём разница между «-기로 했어요» и «-(으)려고 해요»? Объясни по-русски.",
+   "q_rule_label": "-기로 했어요 или -(으)려고 해요?",
+   "s3_ins": "Начало остаётся – напиши с -기로 했어요, что ты решил(а) или о чём договорился(-ась)."
+  },
+  "vi": {
+   "r.v": "Gốc động từ + -기로 하다. Thường dùng quá khứ: -기로 했어요 (가다 → 가기로 했어요, 읽다 → 읽기로 했어요).",
+   "r.irr": "Động từ bất quy tắc cũng không đổi gốc (걷다 → 걷기로, 듣다 → 듣기로, 만들다 → 만들기로).",
+   "ce.0": "-(으)려고 chỉ ý định. Với quyết định chắc chắn hay lời hẹn, dùng -기로 했어요.",
+   "ce.1": "Không phải -기를 mà là -기로 (먹기로 했어요).",
+   "ce.2": "Trước -기로 gốc từ không đổi (걷다 → 걷기로, 만들다 → 만들기로, 사다 → 사기로).",
+   "ce.3": "Quá khứ của 하다 là 했어요 (-기로 했어요).",
+   "v.B-V1": "làm",
+   "v.B-V2": "đọc",
+   "v.B-V3": "đi bộ",
+   "v.B-V4": "học thuộc",
+   "v.B-V5": "học",
+   "v.B-V6": "mua",
+   "v.B-V7": "gặp",
+   "v.B-V8": "nghe",
+   "v.B-V9": "nghỉ ngơi",
+   "v.B-V10": "bỏ (thói quen)",
+   "s.B-S1": "Tôi muốn giỏi tiếng Hàn hơn. + Tôi học thuộc từ. (quyết tâm)",
+   "q.B-S1": "Bạn muốn giỏi tiếng Hàn hơn. Bạn đã quyết tâm điều gì?",
+   "s.B-S2": "Tôi có kỳ thi. + Tôi học ở thư viện. (quyết định)",
+   "q.B-S2": "Tuần sau bạn có kỳ thi. Bạn đã quyết định làm gì?",
+   "s.B-S3": "Sức khỏe quan trọng. + Tôi đi bộ mỗi ngày. (quyết tâm)",
+   "q.B-S3": "Bạn đã quyết tâm điều gì vì sức khỏe?",
+   "s.B-S4": "Tuần sau là sinh nhật bạn tôi. + Tôi mua một món quà đẹp. (quyết định)",
+   "q.B-S4": "Vào sinh nhật bạn, bạn đã quyết định làm gì?",
+   "s.B-S5": "Tôi đã hẹn với bạn. + Hôm nay chúng tôi cùng ăn món Hàn.",
+   "q.B-S5": "Cuối tuần này bạn đã hẹn làm gì với bạn?",
+   "s.B-S6": "Phòng rất bẩn. + Tôi dọn phòng. (quyết định)",
+   "q.B-S6": "Dạo này bạn mệt không? Bạn đã quyết định gì?",
+   "s.B-S7": "Vua Sejong yêu dân. + Ông tạo ra chữ viết mới. (quyết định)",
+   "q.B-S7": "Bạn đã quyết tâm điều gì cho việc học tiếng Hàn?",
+   "c.B-S7": "Vua Sejong và Hangeul: thời Joseon, nhiều người dân không đọc được vì chữ Hán quá khó. Vua Sejong quyết định tạo ra chữ viết mới cho dân (“Huấn dân chính âm”, Hangeul) và hoàn thành năm 1443.",
+   "s.B-S8": "Tôi đã nói chuyện với trưởng nhóm. + Thứ Hai tuần sau họp. (quyết định)",
+   "q.B-S8": "Hãy lịch sự báo cho đồng nghiệp điều đã quyết định trong cuộc họp.",
+   "c.B-S8": "Mẹo công sở: với quyết định chính thức của công ty, dùng “-기로 결정되었습니다” (đã quyết định …) hoặc “-(으)ㄹ 예정입니다” (dự kiến …) thay cho -기로 했습니다: 다음 주 월요일에 회의를 진행하기로 결정되었습니다.",
+   "q_rule": "“-기로 했어요” và “-(으)려고 해요” khác nhau thế nào? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "-기로 했어요 hay -(으)려고 해요?",
+   "s3_ins": "Giữ nguyên phần đầu – viết điều bạn đã quyết định hoặc hẹn bằng -기로 했어요."
+  },
+  "zh": {
+   "r.v": "动词词干 + -기로 하다，一般用过去式 -기로 했어요（가다 → 가기로 했어요，읽다 → 읽기로 했어요）。",
+   "r.irr": "不规则动词词干也不变（걷다 → 걷기로，듣다 → 듣기로，만들다 → 만들기로）。",
+   "ce.0": "-(으)려고 表示意图。已经决定或约好的事用 -기로 했어요。",
+   "ce.1": "不是 -기를，而是 -기로（먹기로 했어요）。",
+   "ce.2": "-기로 前面词干不变（걷다 → 걷기로，만들다 → 만들기로，사다 → 사기로）。",
+   "ce.3": "하다 的过去式是 했어요（-기로 했어요）。",
+   "v.B-V1": "做",
+   "v.B-V2": "读",
+   "v.B-V3": "走路",
+   "v.B-V4": "背",
+   "v.B-V5": "学习",
+   "v.B-V6": "买",
+   "v.B-V7": "见面",
+   "v.B-V8": "听",
+   "v.B-V9": "休息",
+   "v.B-V10": "戒",
+   "s.B-S1": "我想提高韩语水平。+ 背单词。（决心）",
+   "q.B-S1": "你想把韩语学得更好。你下了什么决心？",
+   "s.B-S2": "我有考试。+ 在图书馆学习。（决定）",
+   "q.B-S2": "下周你有考试。你决定做什么？",
+   "s.B-S3": "健康很重要。+ 每天走路。（决心）",
+   "q.B-S3": "为了健康你下了什么决心？",
+   "s.B-S4": "下周是朋友的生日。+ 买一个漂亮的礼物。（决定）",
+   "q.B-S4": "朋友生日那天你们决定做什么？",
+   "s.B-S5": "我和朋友约好了。+ 今天一起吃韩国菜。",
+   "q.B-S5": "这个周末你和朋友约好做什么？",
+   "s.B-S6": "房间太脏了。+ 打扫房间。（决定）",
+   "q.B-S6": "最近累吗？你决定了什么？",
+   "s.B-S7": "世宗大王爱百姓。+ 创造新文字。（决心）",
+   "q.B-S7": "为了学韩语，你下了什么决心？",
+   "c.B-S7": "世宗大王与韩文：朝鲜时代很多百姓因为汉字难而不识字。世宗大王决定为百姓创造新文字“训民正音（韩文）”，并于1443年完成。",
+   "s.B-S8": "我和组长谈了。+ 下周一开会。（决定）",
+   "q.B-S8": "礼貌地告诉同事会议上决定的事情。",
+   "c.B-S8": "职场小贴士：通知公司正式决定时，用“-기로 결정되었습니다”（已决定……）或“-(으)ㄹ 예정입니다”（预计……）代替 -기로 했습니다：다음 주 월요일에 회의를 진행하기로 결정되었습니다.",
+   "q_rule": "“-기로 했어요”和“-(으)려고 해요”有什么区别？请用中文解释。",
+   "q_rule_label": "-기로 했어요 还是 -(으)려고 해요？",
+   "s3_ins": "保留开头，用 -기로 했어요 写出你决定或约好的事。"
+  },
+  "ky": {
+   "r.v": "Этиш уңгусу + -기로 하다. Көбүнчө өткөн чакта: -기로 했어요 (가다 → 가기로 했어요, 읽다 → 읽기로 했어요).",
+   "r.irr": "Туура эмес этиштерде да уңгу өзгөрбөйт (걷다 → 걷기로, 듣다 → 듣기로, 만들다 → 만들기로).",
+   "ce.0": "-(으)려고 ниетти билдирет. Бекем чечим же макулдашуу үчүн -기로 했어요.",
+   "ce.1": "-기를 эмес, -기로 (먹기로 했어요).",
+   "ce.2": "-기로 дан мурун уңгу өзгөрбөйт (걷다 → 걷기로, 만들다 → 만들기로, 사다 → 사기로).",
+   "ce.3": "하다 нын өткөн чагы – 했어요 (-기로 했어요).",
+   "v.B-V1": "жасоо",
+   "v.B-V2": "окуу",
+   "v.B-V3": "басуу",
+   "v.B-V4": "жаттоо",
+   "v.B-V5": "окуу",
+   "v.B-V6": "сатып алуу",
+   "v.B-V7": "жолугушуу",
+   "v.B-V8": "угуу",
+   "v.B-V9": "эс алуу",
+   "v.B-V10": "таштоо",
+   "s.B-S1": "Корей тилимди жакшырткым келет. + Сөз жаттайм. (чечим)",
+   "q.B-S1": "Корей тилин жакшыраак билгиңиз келет. Эмне чечтиңиз?",
+   "s.B-S2": "Сынагым бар. + Китепканада окуйм. (чечим)",
+   "q.B-S2": "Кийинки жумада сынагыңыз бар. Эмне кылууну чечтиңиз?",
+   "s.B-S3": "Ден соолук маанилүү. + Күн сайын басам. (чечим)",
+   "q.B-S3": "Ден соолугуңуз үчүн эмне чечтиңиз?",
+   "s.B-S4": "Кийинки жумада досумдун туулган күнү. + Кооз белек сатып алам. (чечим)",
+   "q.B-S4": "Досуңуздун туулган күнүндө эмне кылууну чечтиңиз?",
+   "s.B-S5": "Досум менен макулдаштым. + Бүгүн бирге корей тамагын жейбиз.",
+   "q.B-S5": "Ушул дем алышта досуңуз менен эмне кылууга макулдаштыңыз?",
+   "s.B-S6": "Бөлмө абдан кир. + Бөлмөнү тазалайм. (чечим)",
+   "q.B-S6": "Акыркы убакта чарчап жүрөсүзбү? Эмне чечтиңиз?",
+   "s.B-S7": "Сежон падыша элин сүйгөн. + Жаңы жазуу түзөт. (чечим)",
+   "q.B-S7": "Корей тилин үйрөнүү үчүн эмне чечтиңиз?",
+   "c.B-S7": "Сежон падыша жана хангыл: Чосон доорунда көп адамдар татаал кытай иероглифтеринен улам окуй алган эмес. Сежон падыша эли үчүн жаңы жазуу («Хунмин чоным», хангыл) түзүүнү чечип, аны 1443-жылы бүтүргөн.",
+   "s.B-S8": "Команда жетекчиси менен сүйлөштүм. + Кийинки дүйшөмбүдө жыйын өткөрөбүз. (чечим)",
+   "q.B-S8": "Кесиптешиңизге жыйында эмне чечилгенин сылык айтыңыз.",
+   "c.B-S8": "Бизнес кеңеш: компаниянын расмий чечимдери үчүн -기로 했습니다 ордуна «-기로 결정되었습니다» (… чечилди) же «-(으)ㄹ 예정입니다» (… пландалган) колдонулат: 다음 주 월요일에 회의를 진행하기로 결정되었습니다.",
+   "q_rule": "“-기로 했어요” менен “-(으)려고 해요” айырмасы эмнеде? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "-기로 했어요 же -(으)려고 해요?",
+   "s3_ins": "Башталыш калат – эмне чечкениңизди же макулдашканыңызды -기로 했어요 менен жазыңыз."
+  }
+ }
+}
