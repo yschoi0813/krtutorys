@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "-(으)로 인해 워크북 · 초급",
+  "title": "-(으)로 인해 워크북 · 중급",
   "brand": "차곡차곡 한국어 노트 · Tutor YS",
   "level": {
-   "ko": "초급 · TOPIK 2~3급",
-   "cefr": "A2~B1"
+   "ko": "중급 · TOPIK 3급",
+   "cefr": "B1"
   },
   "languages": [
    "ko",
@@ -25,8 +25,8 @@
   "slug": "euroinhae",
   "grammar": "-(으)로 인해",
   "title_ko": "-(으)로 인해 연습",
-  "level_ko": "초급 · TOPIK 2~3급 · 어휘 바꾸기 + 문장 확장 3단계",
-  "level_ai": "초급, TOPIK 2급, A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "level_ko": "중급 · TOPIK 3급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "중급, TOPIK 3급, B1 (쉬운 어휘와 짧은 문장으로 답할 것)",
   "storage_key": "ys-euroinhae-basis-v1",
   "workbook_pdf": true,
   "quick": [

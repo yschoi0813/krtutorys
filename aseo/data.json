@@ -3,8 +3,8 @@
   "title": "-아/어서 워크북 · 초급",
   "brand": "차곡차곡 한국어 노트 · Tutor YS",
   "level": {
-   "ko": "초급 2A · TOPIK 2급",
-   "cefr": "A1~A2"
+   "ko": "초급 · TOPIK 2급",
+   "cefr": "A2"
   },
   "languages": [
    "ko",
@@ -25,7 +25,7 @@
   "slug": "aseo",
   "grammar": "-아/어서",
   "title_ko": "-아/어서 연습",
-  "level_ko": "초급 2A · TOPIK 2급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ko": "초급 · TOPIK 2급 · 어휘 바꾸기 + 문장 확장 3단계",
   "level_ai": "초급 2A, TOPIK 2급, A1~A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
   "storage_key": "ys-aseo-basis-v1",
   "quick": [

@@ -3,8 +3,8 @@
   "title": "-아/어도 워크북 · 기초",
   "brand": "차곡차곡 한국어 노트 · Tutor YS",
   "level": {
-   "ko": "TOPIK 2~3급",
-   "cefr": "A2~B1"
+   "ko": "초급 · TOPIK 2급",
+   "cefr": "A2"
   },
   "languages": [
    "ko",
@@ -25,7 +25,7 @@
   "slug": "aado",
   "grammar": "-아/어도",
   "title_ko": "-아/어도 연습",
-  "level_ko": "기초 · TOPIK 2~3급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ko": "초급 · TOPIK 2급 · 어휘 바꾸기 + 문장 확장 3단계",
   "level_ai": "TOPIK 2~3급, A2~B1",
   "storage_key": "ys-aado-basis-v1",
   "quick": [

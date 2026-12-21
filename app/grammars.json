@@ -2,7 +2,7 @@
  {
   "slug": "eumeuro",
   "grammar": "-(으)므로",
-  "level": "TOPIK 2 · A2",
+  "level": "초급 · TOPIK 2 · A2",
   "desc": {
    "ko": "이유를 정중하게 말하기",
    "de": "Gründe formell ausdrücken",
@@ -18,7 +18,7 @@
  {
   "slug": "aseo",
   "grammar": "-아/어서",
-  "level": "초급 2A · A1~A2",
+  "level": "초급 · TOPIK 2 · A2",
   "desc": {
    "ko": "이유와 순서 연결하기",
    "de": "weil … / und dann …",
@@ -34,7 +34,7 @@
  {
   "slug": "aado",
   "grammar": "-아/어도",
-  "level": "TOPIK 2~3 · A2~B1",
+  "level": "초급 · TOPIK 2 · A2",
   "desc": {
    "ko": "예상과 다른 상황 말하기",
    "de": "Auch wenn … / dürfen",
@@ -146,7 +146,7 @@
  {
   "slug": "eulkkabwa",
   "grammar": "-(으)ㄹ까 봐",
-  "level": "초·중급 · TOPIK 2~3 · A2~B1",
+  "level": "중급 · TOPIK 3 · B1",
   "desc": {
    "ko": "걱정과 대비 행동 말하기",
    "de": "aus Angst, dass … / falls …",
@@ -162,7 +162,7 @@
  {
   "slug": "jianhdorok",
   "grammar": "-지 않도록",
-  "level": "초·중급 · TOPIK 2~3 · A2~B1",
+  "level": "중급 · TOPIK 3 · B1",
   "desc": {
    "ko": "나쁜 일을 막는 대비 말하기",
    "de": "damit … nicht",
@@ -178,7 +178,7 @@
  {
   "slug": "euroinhae",
   "grammar": "-(으)로 인해",
-  "level": "초·중급 · TOPIK 2~3 · A2~B1",
+  "level": "중급 · TOPIK 3 · B1",
   "desc": {
    "ko": "원인을 격식 있게 말하기",
    "de": "aufgrund … / durch …",

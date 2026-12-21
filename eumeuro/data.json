@@ -3,7 +3,7 @@
   "title": "-(으)므로 워크북 · 기초",
   "brand": "차곡차곡 한국어 노트 · Tutor YS",
   "level": {
-   "ko": "TOPIK 2급 전후",
+   "ko": "초급 · TOPIK 2급",
    "cefr": "A2"
   },
   "languages": [
@@ -19,7 +19,7 @@
   "slug": "eumeuro",
   "grammar": "-(으)므로",
   "title_ko": "-(으)므로 연습",
-  "level_ko": "기초 · TOPIK 2급 전후 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ko": "초급 · TOPIK 2급 · 어휘 바꾸기 + 문장 확장 3단계",
   "level_ai": "TOPIK 2급, A2",
   "storage_key": "ys-eumeuro-basis-v2",
   "quick": [
