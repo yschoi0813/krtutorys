@@ -8,7 +8,7 @@ Promise.all([fetch(new URL(SLUG+'/data.json',ROOT)).then(r=>r.json()),fetch(new 
 const I18N={langs:UI.langs,t:Object.fromEntries(UI.langs.map(l=>[l,Object.assign({},UI.t[l],(D.tr||{})[l])]))};
 const G=D.meta.grammar, PART=D.meta.part_ko||'이유';
 const WA=(()=>{const h=[...PART].reverse().find(c=>/[가-힣]/.test(c));return h&&((h.charCodeAt(0)-0xAC00)%28)?'과':'와'})();
-document.title=(D.meta.title_ko||G+' 연습')+' · 차곡차곡 한국어 노트';
+if(!window.YS_KEEP_TITLE)document.title=(D.meta.title_ko||G+' 연습')+' · 차곡차곡 한국어 노트';
 document.body.insertAdjacentHTML('afterbegin',`<header><div class="in">
 <a class="home" href="${HOME}">← 차곡차곡 연습실 · <span id="hhome"></span></a>
 <div class="brand">차곡차곡 한국어 노트 · Tutor YS</div>
@@ -44,13 +44,13 @@ const ruleFb=r=>[R[r].ko,T('r.'+r)];
 const FL=D.feedback_levels;
 const LANGS=I18N.langs;
 const T=(k,x)=>{let v=(I18N.t[LANG]||{})[k]??I18N.t.de[k]??'';v=v.split('{g}').join(G);return x!=null?v.split('{x}').join(x):v};
-let LANG=(()=>{const h=location.hash.slice(1);if(LANGS.includes(h))return h;try{const s=localStorage.getItem('ys-lang');if(LANGS.includes(s))return s}catch(e){}
+let LANG=(()=>{const h=location.hash.slice(1);if(LANGS.includes(h))return h;if(LANGS.includes(window.YS_PAGE_LANG))return window.YS_PAGE_LANG;try{const s=localStorage.getItem('ys-lang');if(LANGS.includes(s))return s}catch(e){}
   const n=(navigator.language||'').slice(0,2).toLowerCase();return LANGS.includes(n)?n:'de'})();
 function setLang(l){if(!LANGS.includes(l))return;LANG=l;try{localStorage.setItem('ys-lang',l)}catch(e){};if(location.hash.slice(1)!==l)location.hash=l;render()}
 function applyStatic(){const q=id=>document.getElementById(id);q('hhome').textContent=T('home');const qr=q('qrule');if(!T('q_rule'))qr.hidden=true;
   q('hsub').textContent=T('sub');q('tsub').textContent=T('tutor_sub');q('thello').textContent=T('tutor_hello');q('qtip').textContent=T('tip');
   q('qrule').textContent=T('q_rule_label');q('qrule').dataset.q=T('q_rule');q('tin').placeholder='질문을 쓰세요 · '+T('ask_ph');
-  const sel=q('lang');if(!sel.options.length)sel.innerHTML=LANGS.map(l=>`<option value="${l}">${esc(I18N.t[l]._name)}</option>`).join('');sel.value=LANG;document.documentElement.setAttribute('data-lang',LANG);const wb=q('wbdl');if(wb){wb.href=`workbook-${LANG}.pdf`;wb.setAttribute('download',`YS_Workbook_${D.meta.slug}_KR-${LANG.toUpperCase()}.pdf`);q('wbdlt').textContent=T('wb_dl')}const sb=q('scenebtn');if(sb){sb.href=`${D.meta.scene_url}#${LANG}`;q('scenet').textContent=T('scene_btn')}}
+  const sel=q('lang');if(!sel.options.length)sel.innerHTML=LANGS.map(l=>`<option value="${l}">${esc(I18N.t[l]._name)}</option>`).join('');sel.value=LANG;document.documentElement.setAttribute('data-lang',LANG);const wb=q('wbdl');if(wb){wb.href=new URL(`${SLUG}/workbook-${LANG}.pdf`,ROOT).href;wb.setAttribute('download',`YS_Workbook_${D.meta.slug}_KR-${LANG.toUpperCase()}.pdf`);q('wbdlt').textContent=T('wb_dl')}const sb=q('scenebtn');if(sb){sb.href=new URL(`${SLUG}/${D.meta.scene_url}`,ROOT).href+`#${LANG}`;q('scenet').textContent=T('scene_btn')}}
 document.getElementById('lang').addEventListener('change',e=>setLang(e.target.value));
 window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(LANGS.includes(h)&&h!==LANG)setLang(h)});
 const qko=s=>s.stage3.question.ko.replace(/독일/g,T('_country_q'));
