@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>명대사로 배우는 -(으)ㄹ 때 · 차곡차곡 연습실</title>
+<link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" rel="stylesheet">
+<link href="../../app/app.css" rel="stylesheet">
+<style>
+.hero h1{font-size:clamp(24px,5vw,38px)}
+.quote{font-size:clamp(19px,4.4vw,25px);font-weight:800;color:var(--navy);line-height:1.55;letter-spacing:-.01em;margin:6px 0}
+.quote b{color:var(--coral)}
+.who{display:inline-block;min-width:2.6em;font-size:14px;font-weight:700;color:var(--mute);margin-right:6px}
+.dlg{display:grid;gap:4px;margin:6px 0}
+.src{font-size:13px;color:var(--mute)}
+.vwrap{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000;margin:12px 0 6px}.vwrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vbtn{display:inline-flex;align-items:center;gap:6px;margin-top:12px;min-height:44px;padding:8px 18px;line-height:1.3;border-radius:22px;background:#c4302b;color:#fff;font-weight:700;text-decoration:none}
+.qz{display:grid;gap:10px;margin-top:10px}.qz label{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:17px}
+.qz input,.my input{height:44px;border:1.5px solid var(--line);border-radius:10px;padding:0 12px;font-size:17px;min-width:0}
+.qz input{width:9em}.my{display:grid;gap:8px;margin-top:10px}.my .row2{display:flex;align-items:center;gap:8px}.my .row2 input{flex:1}
+.result{font-size:20px;font-weight:800;color:var(--navy);margin-top:12px;line-height:1.5}
+.links{display:flex;flex-wrap:wrap;gap:10px}.links a{display:inline-flex;align-items:center;height:44px;padding:0 16px;border-radius:22px;background:#1f3442;color:#fff;font-weight:700;text-decoration:none}
+.links a.c{background:var(--coral)}.links a.g{background:transparent;color:var(--navy);border:1.5px solid var(--line)}
+html[data-lang=zh] .de{font-style:normal}
+.vwrap.cover{background:#000 center/cover no-repeat;cursor:pointer;border:0;padding:0;display:block}.cover .ov{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#fff;text-align:center;padding:12px;background:linear-gradient(rgba(10,10,25,.25),rgba(10,10,25,.55))}.cover .qt{font-weight:800;font-size:clamp(19px,5vw,30px);line-height:1.3;text-shadow:0 2px 10px rgba(0,0,0,.7)}.cover .pl{width:68px;height:68px;border-radius:50%;background:rgba(196,48,43,.95);display:grid;place-items:center;font-size:26px;box-shadow:0 4px 18px rgba(0,0,0,.4);transition:transform .15s}.cover:hover .pl{transform:scale(1.08)}.cover .lb{font-size:13px;font-weight:700;opacity:.9;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+</style>
+<script>/* Vercel Web Analytics */if(/vercel\.app$|ktutorin-ys\.com$/.test(location.hostname)){window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};var s=document.createElement("script");s.defer=true;s.src="/_vercel/insights/script.js";document.head.appendChild(s)}</script>
+</head>
+<body>
+<header class="hero"><div class="in">
+<div class="brand"><a href="../../" style="color:inherit;text-decoration:none">차곡차곡 한국어 노트 · Tutor YS</a></div>
+<h1>🎬 명대사로 배우는 -(으)ㄹ 때</h1>
+<p><span class="de" id="hsub"></span></p>
+<label class="langsel">🌐 <select id="lang" aria-label="Language · 언어"></select></label>
+</div></header>
+<main id="m"></main>
+<script src="../../app/subscribe.js"></script>
+<script>
+{
+/* ▼ 영상: 유튜브 주소에서 v= 뒤의 글자를 VID에, 장면이 시작하는 초를 START에 넣으세요. VID가 비어 있으면 그림만 보여요. */
+const VID='7gv0Y3hdoDg',START=512;  /* tvN DRAMA 공식 16화 하이라이트 · 8:32부터 */
+const FB='gX32uLTD7TY',FB_START=0;  /* Netflix K-Content 공식 클립 (16화의 다른 이별 장면, 명대사는 안 나와요) */  /* 해외에서 재생이 막히면 대신 틀 공식 영상 (없으면 비워 두기) */
+const VIDEO=VID?`https://www.youtube.com/watch?v=${VID}&t=${START}s`:'';
+const CLOCK=VID?` · ${Math.floor(START/60)}:${String(START%60).padStart(2,'0')}~`:'';
+const BLOG='';  /* 이 명대사 블로그 글 */
+const TT={"de": {"sub": "-(으)ㄹ 때 mit einem berühmten Drama-Zitat lernen", "s1": "Das Zitat des Tages", "q0": "„Ich wollte dir nichts vorjammern.“", "q1": "„Verstehst du es nicht? Wir sind nur Liebe, wenn es gut läuft. Wenn es schwer ist, sind wir eine Last.“", "video": "Die Szene ansehen", "geo": "Falls das Video in deinem Land nicht abspielbar ist, lies einfach den Dialog oben – die Übung funktioniert trotzdem.", "s2": "Bilde die -(으)ㄹ 때-Formen", "q_ins": "Bilde selbst die Form mit -(으)ㄹ 때.", "check": "Prüfen", "right": "Richtig!", "h_eul": "Stamm mit Endkonsonant → -을 때 (작 + 을)", "h_l": "Stamm ohne Endkonsonant → -ㄹ 때 (보 + ㄹ → 볼)", "h_ha": "Stamm auf ㄹ bleibt gleich, nur ein ㄹ (만들 + 때)", "s3": "Die versteckte Bedeutung", "mean": "Yi-jin hatte es schwer, wollte Hee-do aber nicht damit belasten und hat nichts gesagt. Hee-do wollte auch die schweren Zeiten mit ihm teilen. 좋을 때만 heißt „nur wenn es gut läuft“, 힘들 땐 „wenn es schwer ist“. 짐 ist eigentlich „Gepäck“ – hier eine Last für das Herz.", "style": "좋다 → 좋을 때 (mit Endkonsonant), 힘들다 → 힘들 때 (Stamm auf ㄹ). 땐 ist die Kurzform von 때는, 때만 heißt „nur wenn“.", "s4": "Noch ein Beispiel aus der K-Kultur", "b_tr": "„Wenn es regnet, esse ich Pajeon.“", "b_ex": "In Korea denken viele bei Regen an Pajeon (Pfannkuchen mit Frühlingszwiebeln). Manche sagen, das Brutzeln in der Pfanne klingt wie Regen. 오다 → 올 때.", "s5": "Dein eigenes Kultzitat", "m_ins": "Erstes Feld: eine Situation mit -(으)ㄹ 때. Zweites Feld: Was machst du dann?", "e_empty": "Bitte fülle beide Felder aus.", "e_do": "Das erste Feld soll mit -(으)ㄹ 때 enden (z. B. 힘들 때).", "e_do2": "Vor 때 steht -(으)ㄹ, nicht -는 oder -(으)ㄴ (z. B. 좋은 때 → 좋을 때).", "ok": "Ein tolles Zitat! 🎬", "ai_wait": "KI-Tutor YS liest …", "s6": "Weiter geht’s", "practice": "-(으)ㄹ 때: 8 Sätze üben", "wb": "Arbeitsblatt (PDF)", "blog": "Blogartikel lesen", "next": "Zum Zitat „날이 좋아서“ (Goblin)", "fbnote": "Ist das Video in deinem Land gesperrt, läuft ein offizieller Netflix-Clip: eine andere Abschiedsszene aus Folge 16. Das Zitat kannst du oben lesen.", "p1": "nur wenn", "p2": "wenn (betont)"}, "en": {"sub": "Learn -(으)ㄹ 때 with a famous drama line", "s1": "Today’s line", "q0": "“I didn’t want to whine to you.”", "q1": "“Don’t you get it? We’re only love when things are good. When things are hard, we’re a burden.”", "video": "Watch the scene", "geo": "If the video can’t be played in your country, just read the dialogue above – the exercises still work.", "s2": "Make the -(으)ㄹ 때 forms", "q_ins": "Make the -(으)ㄹ 때 form yourself.", "check": "Check", "right": "Correct!", "h_eul": "stem with a final consonant → -을 때 (작 + 을)", "h_l": "stem without a final consonant → -ㄹ 때 (보 + ㄹ → 볼)", "h_ha": "a stem ending in ㄹ stays the same, only one ㄹ (만들 + 때)", "s3": "The hidden meaning", "mean": "Yi-jin was having a hard time, but he didn’t want to worry Hee-do, so he said nothing. Hee-do wanted to share the hard times, too. 좋을 때만 means “only when things are good”, 힘들 땐 “when things are hard”. 짐 literally means “luggage” – here it is a weight on the heart.", "style": "좋다 → 좋을 때 (final consonant), 힘들다 → 힘들 때 (stem ending in ㄹ). 땐 is short for 때는, and 때만 means “only when”.", "s4": "One more example from K-culture", "b_tr": "“When it rains, I eat pajeon.”", "b_ex": "In Korea, many people think of pajeon (green onion pancakes) when it rains. Some say the sizzling in the pan sounds like rain. 오다 → 올 때.", "s5": "Make your own famous line", "m_ins": "First box: a situation with -(으)ㄹ 때. Second box: what do you do then?", "e_empty": "Please fill in both boxes.", "e_do": "The first box should end in -(으)ㄹ 때 (e.g. 힘들 때).", "e_do2": "Before 때 use -(으)ㄹ, not -는 or -(으)ㄴ (e.g. 좋은 때 → 좋을 때).", "ok": "A great line! 🎬", "ai_wait": "AI Tutor YS is reading …", "s6": "Next steps", "practice": "-(으)ㄹ 때: practice 8 sentences", "wb": "Worksheet (PDF)", "blog": "Read the blog post", "next": "Go to the line “날이 좋아서” (Goblin)", "fbnote": "If the video is blocked in your country, an official Netflix clip plays instead: another farewell scene from episode 16. You can read the line above.", "p1": "only when", "p2": "when (emphasis)"}, "uz": {"sub": "Mashhur drama iborasi bilan -(으)ㄹ 때 ni o‘rganing", "s1": "Bugungi ibora", "q0": "“Senga nolishni xohlamadim.”", "q1": "“Tushunmayapsanmi? Biz faqat yaxshi paytlarda sevgimiz. Qiyin paytlarda esa yukmiz.”", "video": "Sahnani ko‘rish", "geo": "Agar video sizning mamlakatingizda ochilmasa, yuqoridagi dialogni o‘qing – mashqlar baribir ishlaydi.", "s2": "-(으)ㄹ 때 shaklini yasang", "q_ins": "-(으)ㄹ 때 shaklini o‘zingiz yasang.", "check": "Tekshirish", "right": "To‘g‘ri!", "h_eul": "o‘zak undosh bilan tugasa → -을 때 (작 + 을)", "h_l": "o‘zak unli bilan tugasa → -ㄹ 때 (보 + ㄹ → 볼)", "h_ha": "o‘zak ㄹ bilan tugasa, o‘zgarmaydi, faqat bitta ㄹ (만들 + 때)", "s3": "Yashirin ma’no", "mean": "Ijinga qiyin edi, lekin u Hidoni xavotirga solishni istamay, hech narsa demadi. Hido esa qiyin paytlarni ham birga o‘tkazishni xohlardi. 좋을 때만 – “faqat yaxshi paytda”, 힘들 땐 – “qiyin paytda”. 짐 aslida “yuk” degani, bu yerda – yurakdagi og‘irlik.", "style": "좋다 → 좋을 때 (undosh bilan tugaydi), 힘들다 → 힘들 때 (ㄹ bilan tugaydi). 땐 – 때는 ning qisqa shakli, 때만 – “faqat …ganda”.", "s4": "K-madaniyatdan yana bir misol", "b_tr": "“Yomg‘ir yoqqanda pajon yeyman.”", "b_ex": "Koreyada yomg‘ir yoqqanda ko‘pchilik pajonni (ko‘k piyozli quymoq) eslaydi. Ba’zilar tovadagi jizillash yomg‘ir ovoziga o‘xshaydi, deyishadi. 오다 → 올 때.", "s5": "O‘z mashhur iborangizni yarating", "m_ins": "Birinchi katak: -(으)ㄹ 때 bilan vaziyat. Ikkinchi katak: o‘shanda nima qilasiz?", "e_empty": "Ikkala katakni to‘ldiring.", "e_do": "Birinchi katak -(으)ㄹ 때 bilan tugasin (masalan: 힘들 때).", "e_do2": "때 dan oldin -는 yoki -(으)ㄴ emas, -(으)ㄹ keladi (masalan: 좋은 때 → 좋을 때).", "ok": "Ajoyib ibora! 🎬", "ai_wait": "AI tutor YS o‘qiyapti …", "s6": "Keyingi qadam", "practice": "-(으)ㄹ 때: 8 ta gapni mashq qilish", "wb": "Ish varag‘i (PDF)", "blog": "Blog maqolasini o‘qish", "next": "“날이 좋아서” iborasiga o‘tish (Goblin)", "fbnote": "Agar video mamlakatingizda bloklangan bo‘lsa, Netflixning rasmiy klipi – 16-qismdagi boshqa xayrlashuv sahnasi ijro etiladi. Iborani yuqorida o‘qing.", "p1": "faqat …ganda", "p2": "…ganda (ta’kid)"}, "ru": {"sub": "Учим -(으)ㄹ 때 по знаменитой фразе из дорамы", "s1": "Фраза дня", "q0": "«Я не хотел тебе жаловаться.»", "q1": "«Разве ты не понимаешь? Мы – любовь, только когда всё хорошо. А когда трудно, мы – обуза.»", "video": "Смотреть сцену", "geo": "Если видео недоступно в твоей стране, просто прочитай диалог выше – упражнения всё равно работают.", "s2": "Образуй формы -(으)ㄹ 때", "q_ins": "Образуй форму -(으)ㄹ 때 сам(а).", "check": "Проверить", "right": "Верно!", "h_eul": "основа на согласную → -을 때 (작 + 을)", "h_l": "основа на гласную → -ㄹ 때 (보 + ㄹ → 볼)", "h_ha": "основа на ㄹ не меняется, ㄹ только одна (만들 + 때)", "s3": "Скрытый смысл", "mean": "Иджину было тяжело, но он не хотел беспокоить Хидо и ничего не сказал. А Хидо хотела делить с ним и трудные времена. 좋을 때만 – «только когда хорошо», 힘들 땐 – «когда трудно». 짐 буквально «багаж», здесь – груз на сердце.", "style": "좋다 → 좋을 때 (основа на согласную), 힘들다 → 힘들 때 (основа на ㄹ). 땐 – краткая форма от 때는, 때만 – «только когда».", "s4": "Ещё один пример из K-культуры", "b_tr": "«Когда идёт дождь, я ем паджон.»", "b_ex": "В Корее в дождь многие вспоминают о паджоне (блин с зелёным луком). Говорят, шипение на сковороде похоже на шум дождя. 오다 → 올 때.", "s5": "Придумай свою знаменитую фразу", "m_ins": "Первое поле: ситуация с -(으)ㄹ 때. Второе поле: что ты тогда делаешь?", "e_empty": "Заполни оба поля.", "e_do": "Первое поле должно заканчиваться на -(으)ㄹ 때 (например: 힘들 때).", "e_do2": "Перед 때 стоит -(으)ㄹ, а не -는 или -(으)ㄴ (например: 좋은 때 → 좋을 때).", "ok": "Отличная фраза! 🎬", "ai_wait": "AI-тьютор YS читает …", "s6": "Дальше", "practice": "-(으)ㄹ 때: потренировать 8 предложений", "wb": "Рабочий лист (PDF)", "blog": "Читать статью в блоге", "next": "К фразе «날이 좋아서» («Гоблин»)", "fbnote": "Если видео недоступно в твоей стране, включится официальный клип Netflix – другая сцена прощания из 16-й серии. Саму фразу можно прочитать выше.", "p1": "только когда", "p2": "когда (с акцентом)"}, "vi": {"sub": "Học -(으)ㄹ 때 qua câu thoại nổi tiếng", "s1": "Câu thoại hôm nay", "q0": "“Anh không muốn than vãn với em.”", "q1": "“Anh không hiểu sao? Chúng ta chỉ là tình yêu khi mọi thứ tốt đẹp. Còn khi khó khăn thì là gánh nặng.”", "video": "Xem cảnh phim", "geo": "Nếu video không xem được ở nước bạn, hãy đọc đoạn hội thoại ở trên – bài tập vẫn dùng được.", "s2": "Tạo dạng -(으)ㄹ 때", "q_ins": "Hãy tự tạo dạng -(으)ㄹ 때.", "check": "Kiểm tra", "right": "Đúng rồi!", "h_eul": "gốc có phụ âm cuối → -을 때 (작 + 을)", "h_l": "gốc không có phụ âm cuối → -ㄹ 때 (보 + ㄹ → 볼)", "h_ha": "gốc kết thúc bằng ㄹ giữ nguyên, chỉ một ㄹ (만들 + 때)", "s3": "Ý nghĩa ẩn", "mean": "Yi-jin gặp khó khăn nhưng không muốn Hee-do lo lắng nên đã không nói gì. Còn Hee-do muốn cùng anh vượt qua cả những lúc khó khăn. 좋을 때만 là “chỉ khi tốt đẹp”, 힘들 땐 là “khi khó khăn”. 짐 nghĩa gốc là “hành lý”, ở đây là gánh nặng trong lòng.", "style": "좋다 → 좋을 때 (có phụ âm cuối), 힘들다 → 힘들 때 (gốc kết thúc bằng ㄹ). 땐 là dạng rút gọn của 때는, 때만 nghĩa là “chỉ khi”.", "s4": "Thêm một ví dụ về văn hóa Hàn", "b_tr": "“Khi trời mưa, tôi ăn pajeon.”", "b_ex": "Ở Hàn Quốc, khi trời mưa nhiều người nghĩ đến pajeon (bánh hành). Có người nói tiếng xèo xèo trên chảo giống tiếng mưa. 오다 → 올 때.", "s5": "Tạo câu thoại của riêng bạn", "m_ins": "Ô thứ nhất: một tình huống với -(으)ㄹ 때. Ô thứ hai: khi đó bạn làm gì?", "e_empty": "Hãy điền cả hai ô.", "e_do": "Ô đầu tiên nên kết thúc bằng -(으)ㄹ 때 (ví dụ: 힘들 때).", "e_do2": "Trước 때 dùng -(으)ㄹ, không dùng -는 hay -(으)ㄴ (ví dụ: 좋은 때 → 좋을 때).", "ok": "Câu thoại tuyệt vời! 🎬", "ai_wait": "Gia sư AI YS đang đọc …", "s6": "Bước tiếp theo", "practice": "-(으)ㄹ 때: luyện 8 câu", "wb": "Bài tập (PDF)", "blog": "Đọc bài blog", "next": "Đến câu thoại “날이 좋아서” (Goblin)", "fbnote": "Nếu video bị chặn ở nước bạn, clip chính thức của Netflix sẽ được phát: một cảnh chia tay khác trong tập 16. Bạn có thể đọc câu thoại ở trên.", "p1": "chỉ khi", "p2": "khi (nhấn mạnh)"}, "zh": {"sub": "跟着经典台词学 -(으)ㄹ 때", "s1": "今日台词", "q0": "“我不想跟你诉苦。”", "q1": "“你还不明白吗？我们只有在好的时候才是爱情，辛苦的时候就是负担。”", "video": "观看剧中片段", "geo": "如果你所在的国家无法播放视频，读上面的对话就好——练习照样可以做。", "s2": "写出 -(으)ㄹ 때 形式", "q_ins": "自己写出 -(으)ㄹ 때 形式。", "check": "检查", "right": "正确！", "h_eul": "词干有收音 → -을 때（작 + 을）", "h_l": "词干没有收音 → -ㄹ 때（보 + ㄹ → 볼）", "h_ha": "以 ㄹ 结尾的词干不变，只写一个 ㄹ（만들 + 때）", "s3": "隐藏的含义", "mean": "易辰过得很辛苦，但不想让希度担心，所以什么也没说。希度却希望辛苦的时候也能一起面对。좋을 때만 是“只有好的时候”，힘들 땐 是“辛苦的时候”。짐 本来是“行李”，这里指心里的负担。", "style": "좋다 → 좋을 때（有收音），힘들다 → 힘들 때（ㄹ 收音）。땐 是 때는 的缩写，때만 是“只有……的时候”。", "s4": "再看一个韩流例句", "b_tr": "“下雨的时候，我吃葱煎饼。”", "b_ex": "在韩国，一下雨很多人就会想到葱煎饼（파전）。有人说煎饼的滋滋声很像雨声。오다 → 올 때。", "s5": "写出你自己的名台词", "m_ins": "第一个空：用 -(으)ㄹ 때 写一个情况。第二个空：那时候你做什么？", "e_empty": "请把两个空都填上。", "e_do": "第一个空要以 -(으)ㄹ 때 结尾（例：힘들 때）。", "e_do2": "때 前面用 -(으)ㄹ，不用 -는 或 -(으)ㄴ（例：좋은 때 → 좋을 때）。", "ok": "很棒的台词！🎬", "ai_wait": "AI 老师 YS 正在看……", "s6": "下一步", "practice": "-(으)ㄹ 때：练习8个句子", "wb": "练习册（PDF）", "blog": "阅读博客文章", "next": "去看“날이 좋아서”的台词（鬼怪）", "fbnote": "如果你所在的国家无法播放，将自动播放 Netflix 官方片段（第16集的另一个告别场面）。台词请看上面。", "p1": "只有……的时候", "p2": "……的时候（强调）"}, "ky": {"sub": "Атактуу драма сөзү менен -(으)ㄹ 때 үйрөнүү", "s1": "Бүгүнкү сөз", "q0": "«Сага даттангым келген жок.»", "q1": "«Түшүнбөй жатасыңбы? Биз жакшы кезде гана сүйүүбүз. Кыйын кезде болсо жүкпүз.»", "video": "Көрүнүштү көрүү", "geo": "Эгер видео сиздин өлкөдө ачылбаса, жогорудагы диалогду окуңуз – көнүгүүлөр баары бир иштейт.", "s2": "-(으)ㄹ 때 формасын жасаңыз", "q_ins": "-(으)ㄹ 때 формасын өзүңүз жасаңыз.", "check": "Текшерүү", "right": "Туура!", "h_eul": "уңгу үнсүз менен бүтсө → -을 때 (작 + 을)", "h_l": "уңгу үндүү менен бүтсө → -ㄹ 때 (보 + ㄹ → 볼)", "h_ha": "уңгу ㄹ менен бүтсө, өзгөрбөйт, бир гана ㄹ (만들 + 때)", "s3": "Жашыруун маани", "mean": "Ижинге кыйын болчу, бирок Хидону тынчсыздандыргысы келбей, эч нерсе айткан жок. Хидо болсо кыйын учурларды да чогуу өткөргүсү келген. 좋을 때만 – «жакшы кезде гана», 힘들 땐 – «кыйын кезде». 짐 түз мааниси «жүк», бул жерде – жүрөктөгү оордук.", "style": "좋다 → 좋을 때 (үнсүз менен бүтөт), 힘들다 → 힘들 때 (ㄹ менен бүтөт). 땐 – 때는 дын кыска формасы, 때만 – «…ганда гана».", "s4": "K-маданияттан дагы бир мисал", "b_tr": "«Жаан жааганда пажон жейм.»", "b_ex": "Кореяда жаан жааганда көптөр пажонду (көк пияз кошулган куймак) эстешет. Айрымдар табадагы чыжылдаган үн жаандын үнүнө окшойт дешет. 오다 → 올 때.", "s5": "Өз атактуу сөзүңүздү түзүңүз", "m_ins": "Биринчи кутуча: -(으)ㄹ 때 менен кырдаал. Экинчи кутуча: ошондо эмне кыласыз?", "e_empty": "Эки кутучаны тең толтуруңуз.", "e_do": "Биринчи кутуча -(으)ㄹ 때 менен бүтсүн (мисалы: 힘들 때).", "e_do2": "때 дан мурун -는 же -(으)ㄴ эмес, -(으)ㄹ келет (мисалы: 좋은 때 → 좋을 때).", "ok": "Сонун сөз! 🎬", "ai_wait": "AI тьютор YS окуп жатат …", "s6": "Кийинки кадам", "practice": "-(으)ㄹ 때: 8 сүйлөмдү машыгуу", "wb": "Иш баракчасы (PDF)", "blog": "Блогдогу макаланы окуу", "next": "«날이 좋아서» сөзүнө өтүү (Goblin)", "fbnote": "Эгер видео сиздин өлкөдө бөгөттөлсө, Netflixтин расмий клиби – 16-бөлүмдөгү башка коштошуу көрүнүшү ойнотулат. Сөздү жогорудан окуңуз.", "p1": "…ганда гана", "p2": "…ганда (басым менен)"}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+fetch('../../app/ui.json').then(r=>r.json()).then(UI=>{
+  const LANGS=UI.langs;
+  let L=(()=>{const h=location.hash.slice(1);if(LANGS.includes(h))return h;try{const s=localStorage.getItem('ys-lang');if(LANGS.includes(s))return s}catch(e){}const n=(navigator.language||'').slice(0,2);return LANGS.includes(n)?n:'de'})();
+  const t=k=>TT[L][k], st={play:false,q:['','',''],qr:null,my:['',''],mr:null,busy:false};
+  let ai=null;
+  fetch('/api/ai').then(r=>r.ok?r.json():null).then(j=>{if(j&&j.ok)ai=true}).catch(()=>{});
+  const sel=document.getElementById('lang');
+  sel.innerHTML=LANGS.map(l=>`<option value="${l}">${esc(UI.t[l]._name)}</option>`).join('');
+  sel.addEventListener('change',e=>{L=e.target.value;try{localStorage.setItem('ys-lang',L)}catch(x){};history.replaceState(null,'','#'+L);draw()});
+  const ANS=[['작다','작을','h_eul'],['보다','볼','h_l'],['만들다','만들','h_ha']];
+  function draw(){
+    sel.value=L;document.documentElement.setAttribute('data-lang',L);
+    document.getElementById('hsub').textContent=t('sub');
+    const qr=st.qr;
+    const keep=document.getElementById('vbox');
+    document.getElementById('m').innerHTML=`
+<div class="card"><h3 class="title">💬 오늘의 명대사 · ${esc(t('s1'))}</h3>
+ <div class="dlg">
+  <p class="quote" style="font-size:clamp(16px,3.8vw,19px);font-weight:600;color:var(--mute)"><span class="who">이진</span>징징거리고 싶지 않았어.</p>
+  <p class="de">${esc(t('q0'))}</p>
+  <p class="quote"><span class="who">희도</span>모르겠어? 우리는 <b style="font-size:1.2em">좋을 때</b>만 사랑이야.<br><b style="font-size:1.2em">힘들 땐</b> 짐이고.</p>
+  <p class="de">${esc(t('q1'))}</p>
+ </div>
+ ${st.play?`<div class="vwrap" id="vbox"><div id="ytp"></div></div>`:VID?`<button class="vwrap cover" id="vplay" style="background-image:url(cover.jpg)" aria-label="▶ Play"><span class="ov"><span class="qt">“좋을 때만 사랑이야. 힘들 땐 짐이고.”</span><span class="pl">▶</span><span class="lb">드라마 한 장면 보기 · ${esc(t('video'))}</span></span></button>`:`<div class="vwrap cover" style="background-image:url(cover.jpg);cursor:default"><span class="ov"><span class="qt">“좋을 때만 사랑이야. 힘들 땐 짐이고.”</span></span></div>`}
+ <p class="src">드라마 〈스물다섯 스물하나〉 16화 (tvN, 2022) · 나희도(김태리)·백이진(남주혁) · Drama “Twenty-Five Twenty-One”${CLOCK}</p>
+ ${VID&&FB?`<p class="src" style="font-size:12px;margin-top:2px">(해외에서 재생이 안 되면 같은 16화의 다른 이별 장면이 나와요. 명대사는 위에서 읽어 보세요 · ${esc(t('fbnote'))})</p>`:''}
+ ${FB?`<p class="src" style="font-size:12px">🌍 <a href="https://www.youtube.com/watch?v=${FB}&t=${FB_START}s" target="_blank" rel="noopener">해외 시청용 Netflix 공식 클립: 16화의 다른 이별 장면 · Another farewell scene, EP.16 (EN SUB)</a></p>`:''}
+ <div style="display:flex;flex-wrap:wrap;gap:8px">${VID?`<a class="vbtn" href="${VIDEO}" target="_blank" rel="noopener">▶ 드라마 한 장면 보기 · ${esc(t('video'))}</a>`:''}${BLOG?`<a class="vbtn" style="background:#03c75a" href="${BLOG}" target="_blank" rel="noopener">📖 블로그 글 보기 · ${esc(t('blog'))}</a>`:''}</div></div>
+
+<div class="card"><h3 class="title">🔍 -(으)ㄹ 때 만들기 · ${esc(t('s2'))}</h3>
+ <p class="tip">-(으)ㄹ 때 형태를 직접 만들어 보세요. · ${esc(t('q_ins'))}</p>
+ <div class="qz">${ANS.map((a,i)=>`<label>${a[0]} → <input id="q${i}" value="${esc(st.q[i])}" autocomplete="off" aria-label="${a[0]}"> 때 ${qr?(qr[i]?'✅':'❌ <span class="tip">'+esc(t(a[2]))+'</span>'):''}</label>`).join('')}</div>
+ <div class="row" style="margin-top:10px"><button class="btn" id="qchk">확인 · ${esc(t('check'))}</button></div>
+ ${qr&&qr.every(Boolean)?`<div class="fb ok">정답! 🎉 ${esc(t('right'))}<span class="de">작다 → 작을 때 · 보다 → 볼 때 · 만들다 → 만들 때</span></div>`:''}</div>
+
+<div class="card"><h3 class="title">💡 숨은 뜻 · ${esc(t('s3'))}</h3>
+ <p>이진은 많이 힘들었지만 희도를 걱정시키고 싶지 않아서 말하지 않았어요. 희도는 힘들 때도 함께하고 싶었어요. ‘좋을 때만’은 ‘좋은 시간에만’, ‘힘들 땐’은 ‘힘든 시간에는’이라는 뜻이에요. ‘짐’은 원래 무거운 물건이지만, 여기서는 마음을 무겁게 하는 것이에요.</p>
+ <p class="de">${esc(t('mean'))}</p>
+ <p class="quote" style="font-size:19px">좋<b>을 때</b> + 만 → 좋<b>을 때</b>만 <span class="de" style="font-size:15px;font-weight:400">${esc(t('p1'))}</span><br>힘들 <b>때</b> + 는 → 힘들 때는 → 힘들 <b>땐</b> <span class="de" style="font-size:15px;font-weight:400">${esc(t('p2'))}</span></p>
+ <p class="tip">받침이 있으면 ‘-을 때’, 받침이 없으면 ‘-ㄹ 때’, ㄹ 받침은 그대로 ‘때’를 써요. ‘때’ 뒤에는 ‘만’, ‘는’ 같은 조사를 붙일 수 있어요. ‘땐’은 ‘때는’을 줄인 말이에요. · ${esc(t('style'))}</p></div>
+
+<div class="card"><h3 class="title">➕ 한 걸음 더 · ${esc(t('s4'))}</h3>
+ <p class="quote" style="font-size:21px">비가 <b>올 때</b> 파전을 먹어요.</p>
+ <p class="de">${esc(t('b_tr'))}</p>
+ <p>한국에서는 비가 오면 파전을 떠올리는 사람이 많아요. 파전을 부치는 소리가 빗소리와 비슷하다는 이야기도 있어요. 오다 → 올 때.</p>
+ <p class="de">${esc(t('b_ex'))}</p>
+ <div class="links" style="margin-top:8px"><a class="g" href="../../aseo/drama/#${L}">🕯️ ${esc(t('next'))}</a></div></div>
+
+<div class="card"><h3 class="title">✍️ 나만의 명대사 만들기 · ${esc(t('s5'))}</h3>
+ <p class="tip">첫 칸은 ‘-(으)ㄹ 때’로 끝내고, 두 번째 칸에는 그때 무엇을 하는지 써 보세요. · ${esc(t('m_ins'))}</p>
+ <div class="my"><div class="row2"><input id="m0" placeholder="예: 힘들 때" value="${esc(st.my[0])}" autocomplete="off" aria-label="1"></div>
+ <div class="row2"><input id="m1" placeholder="예: 친구에게 전화해요" value="${esc(st.my[1])}" autocomplete="off" aria-label="2">.</div></div>
+ <div class="row" style="margin-top:10px"><button class="btn coral" id="mchk" ${st.busy?'disabled':''}>${st.busy?esc(t('ai_wait')):'완성하기 · '+esc(t('check'))}</button></div>
+ ${st.mr?st.mr:''}</div>
+
+<div class="card"><h3 class="title">👣 다음 단계 · ${esc(t('s6'))}</h3>
+ <div class="links"><a class="c" href="../#${L}">✏️ ${esc(t('practice'))}</a><a href="../workbook-${L}.pdf" target="_blank" rel="noopener">📄 ${esc(t('wb'))}</a>${BLOG?`<a class="g" href="${BLOG}" target="_blank" rel="noopener">📖 명대사 블로그 글 · ${esc(t('blog'))}</a>`:''}<a class="g" href="https://blog.naver.com/kr-tutor-ys/224515647038" target="_blank" rel="noopener">📖 -(으)ㄹ 때 ${esc(UI.t[L].hub_blog||'Blog')}</a></div></div>
+<div id="ml-sub"></div>`;
+    {const vp=document.getElementById('vplay');if(vp)vp.onclick=()=>{st.play=true;draw()}}
+    if(st.play){const ph=document.getElementById('vbox');if(keep&&keep!==ph&&ph)ph.replaceWith(keep);else if(!keep)initPlayer()}
+    document.getElementById('qchk').onclick=()=>{st.q=ANS.map((a,i)=>document.getElementById('q'+i).value.trim());st.qr=ANS.map((a,i)=>st.q[i].replace(/\s/g,'').replace(/때$/,'')===a[1]);draw()};
+    document.getElementById('mchk').onclick=checkMy;
+    if(window.YSsub)YSsub.mount(document.getElementById('ml-sub'));
+  }
+  function initPlayer(){
+    const mk=()=>{new YT.Player('ytp',{host:'https://www.youtube-nocookie.com',videoId:VID,playerVars:{start:START,rel:0,autoplay:1,playsinline:1},
+      events:{onError:e=>{if(FB&&!st.fb){st.fb=true;e.target.loadVideoById({videoId:FB,startSeconds:FB_START})}}}})};
+    if(window.YT&&YT.Player)mk();else{window.onYouTubeIframeAPIReady=mk;const sc=document.createElement('script');sc.src='https://www.youtube.com/iframe_api';document.head.appendChild(sc)}
+  }
+  function fb(cls,ko,tr){return `<div class="fb ${cls}">${ko}<span class="de">${esc(tr)}</span></div>`}
+  async function checkMy(){
+    st.my=[0,1].map(i=>document.getElementById('m'+i).value.trim().replace(/[,.?!]+$/,''));
+    if(st.my.some(x=>!x)){st.mr=fb('retry','두 칸을 모두 채워 주세요.',t('e_empty'));return draw()}
+    const w=(st.my[0].match(/(.)\s*(?:때|때는|땐|때만|때마다)$/)||[])[1]||'', c=w.charCodeAt(0)-44032, jong=c>=0&&c<11172?c%28:-1;
+    const noun=/(방학|시험|휴가|명절|추석|크리스마스|점심|저녁|점심시간|고등학교|대학교|중학교|초등학교)\s*(때|때는|땐|때만|때마다)$/.test(st.my[0]);
+    if(jong===4&&!noun){st.mr=fb('retry','‘때’ 앞에는 ‘-는’이나 ‘-(으)ㄴ’이 아니라 ‘-(으)ㄹ’을 써요. (예: 좋은 때 → 좋을 때)',t('e_do2'));return draw()}
+    if(jong!==8&&!noun){st.mr=fb('retry','첫 칸은 ‘-(으)ㄹ 때’로 끝나게 써 주세요. (예: 힘들 때)',t('e_do'));return draw()}
+    const line=st.my[0]+' '+st.my[1]+'.';
+    const show=`<p class="result">🎬 ${esc(line)}</p>`;
+    if(!ai){st.mr=show+fb('ok','멋진 명대사예요! 🎬',t('ok'));return draw()}
+    st.busy=true;st.mr=show;draw();
+    try{
+      const prompt=`당신은 한국어 튜터 YS입니다. 초급 학습자(모국어: ${UI.t[L]._langko||L})가 드라마 〈스물다섯 스물하나〉 명대사 "모르겠어? 우리는 좋을 때만 사랑이야. 힘들 땐 짐이고."를 따라 -(으)ㄹ 때 문장을 만들었습니다: "${line}"
+점검: ① 형태가 맞는지(받침 O -을 때: 좋을 때 / 받침 X -ㄹ 때: 갈 때 / ㄹ 받침 그대로: 힘들 때, 만들 때 / 명사 + 때: 방학 때) ② 앞의 시간·상황과 뒤의 행동이 자연스럽게 이어지는지. 칭찬을 먼저 하고 아주 짧게.
+JSON만 출력: {"ok":true/false,"ko":"쉬운 한국어 피드백 1~2문장","tr":"같은 내용을 학습자 모국어로","fixed":"고친 문장(고칠 것 없으면 원문)"}`;
+      const r=await fetch('/api/ai',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({messages:[{role:'user',content:prompt}]})});
+      const {text}=await r.json();const j=JSON.parse((String(text).match(/\{[\s\S]*\}/)||[text])[0]);
+      st.mr=show+fb(j.ok?'ok':'almost','🤖 AI 튜터 YS: '+esc(j.ko||''),j.tr||'')+(j.fixed&&j.fixed.replace(/\s/g,'')!==line.replace(/\s/g,'')?`<p class="tip">✏️ ${esc(j.fixed)}</p>`:'');
+    }catch(e){st.mr=show+fb('ok','멋진 명대사예요! 🎬',t('ok'))}
+    st.busy=false;draw();
+  }
+  window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(LANGS.includes(h)){L=h;draw()}});
+  draw();
+});
+}
+</script>
+</body>
+</html>
