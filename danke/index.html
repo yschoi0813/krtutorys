@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bestätigt! · K-Tutorin YS</title>
+<meta name="robots" content="noindex">
+<style>
+body{margin:0;font-family:"Pretendard","Noto Sans KR",system-ui,sans-serif;background:#faf6ef;color:#1f3442}
+main{max-width:520px;margin:0 auto;padding:36px 20px 56px;text-align:center}
+.brand{color:#c0674a;font-weight:700;font-size:12.5px;letter-spacing:.12em}
+.ok{width:76px;height:76px;border-radius:50%;background:#1f3442;color:#ffd166;font-size:40px;line-height:76px;margin:20px auto 10px;animation:pop .5s ease-out}
+@keyframes pop{0%{transform:scale(.3);opacity:0}70%{transform:scale(1.12)}100%{transform:scale(1);opacity:1}}
+h1{font-size:26px;margin:6px 0 4px}
+.ko{color:#c0674a;font-weight:700;margin:0 0 14px}
+p{color:#4f6d7a;line-height:1.55;margin:6px 0}
+.card{background:#fff;border:2px solid #e2dccf;border-radius:18px;padding:20px 16px;margin-top:20px}
+.card h2{font-size:17px;margin:0 0 4px}
+a.dl{display:block;background:#c0674a;color:#fff;text-decoration:none;font-weight:700;font-size:17px;border-radius:14px;padding:15px 12px;margin-top:14px}
+a.dl:hover{background:#a4512f}
+.note{font-size:13px;color:#6b655c;margin-top:10px}
+.langs{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:14px}
+.langs button{border:1.5px solid #e2dccf;background:#faf6ef;border-radius:999px;padding:5px 11px;font-size:13px;color:#1f3442;cursor:pointer}
+.langs button.me{border-color:#c0674a;background:#fff4ef;font-weight:700}
+.next{display:grid;gap:10px;margin-top:20px}
+.next a{display:block;border:2px solid #1f3442;border-radius:14px;padding:12px;text-decoration:none;color:#1f3442;font-weight:700}
+.next a.ig{border-color:#e2dccf;background:#fff}
+.sig{margin-top:26px;font-size:13px;color:#8a847a}
+</style></head><body><main>
+<div class="brand">차곡차곡 한국어 노트 · K-TUTORIN YS</div>
+<div class="ok">✓</div>
+<h1 id="h"></h1>
+<p class="ko">구독이 확인됐어요! 환영해요 🎉</p>
+<p id="p"></p>
+<div class="card">
+ <h2>🎁 차곡차곡 문법 한눈에 보기 · 20</h2>
+ <p id="sub" style="font-size:14px"></p>
+ <a class="dl" id="dl" href="#"></a>
+ <div class="langs" id="langs"></div>
+ <p class="note" id="note"></p>
+</div>
+<div class="next">
+ <a id="app" href="../"></a>
+ <a class="ig" id="ig" href="https://www.instagram.com/k_tutorin_ys/" target="_blank" rel="noopener"></a>
+</div>
+<div class="sig">차곡차곡 – Schritt für Schritt · YS</div>
+</main>
+<script>
+var T={
+de:{n:'Deutsch',h:'Bestätigt – willkommen!',p:'Schön, dass du dabei bist. Dein Bonus ist schon fertig – du musst nicht auf die E-Mail warten.',sub:'20 Grammatikmuster auf einen Blick (PDF)',dl:'📥 Bonus-PDF jetzt herunterladen',note:'Eine Kopie kommt auch per E-Mail. (Gmail: manchmal im Tab „Werbung“.)',app:'✏️ Jetzt mit der interaktiven App üben →',ig:'📸 Neue Reels Mo–Fr: @k_tutorin_ys'},
+en:{n:'English',h:'Confirmed – welcome!',p:'Great to have you here. Your bonus is ready right now – no need to wait for the email.',sub:'20 grammar patterns at a glance (PDF)',dl:'📥 Download the bonus PDF now',note:'A copy is also on its way by email. (Gmail: sometimes in the “Promotions” tab.)',app:'✏️ Practice now with the interactive app →',ig:'📸 New reels Mon–Fri: @k_tutorin_ys'},
+uz:{n:'Oʻzbekcha',h:'Tasdiqlandi – xush kelibsiz!',p:'Siz bilan birga ekanimizdan xursandmiz. Bonusingiz tayyor – emailni kutishingiz shart emas.',sub:'20 ta grammatik shakl bir qarashda (PDF)',dl:'📥 Bonus PDF ni hozir yuklab olish',note:'Nusxasi emailga ham keladi. (Gmail: ba’zan “Promotions” bo‘limida.)',app:'✏️ Interaktiv ilovada mashq qilish →',ig:'📸 Dushanba–juma yangi reels: @k_tutorin_ys'},
+ru:{n:'Русский',h:'Подтверждено – добро пожаловать!',p:'Рада, что ты с нами. Бонус уже готов – не нужно ждать письма.',sub:'20 грамматических конструкций в одной таблице (PDF)',dl:'📥 Скачать бонус (PDF) сейчас',note:'Копия придёт и на email. (Gmail: иногда во вкладке «Промоакции».)',app:'✏️ Практиковаться в интерактивном приложении →',ig:'📸 Новые рилс пн–пт: @k_tutorin_ys'},
+vi:{n:'Tiếng Việt',h:'Đã xác nhận – chào mừng bạn!',p:'Rất vui vì bạn đã tham gia. Quà tặng đã sẵn sàng – không cần chờ email.',sub:'20 mẫu ngữ pháp trong một bảng (PDF)',dl:'📥 Tải PDF quà tặng ngay',note:'Một bản cũng sẽ được gửi qua email. (Gmail: đôi khi ở tab “Quảng cáo”.)',app:'✏️ Luyện tập ngay với ứng dụng tương tác →',ig:'📸 Reels mới từ thứ 2 đến thứ 6: @k_tutorin_ys'},
+zh:{n:'中文',h:'已确认——欢迎你！',p:'很高兴你加入。福利已经准备好了，不用等邮件。',sub:'一表看懂20个语法（PDF）',dl:'📥 立即下载福利 PDF',note:'邮件里也会发一份。（Gmail 有时在“推广”标签里。）',app:'✏️ 现在就用互动应用练习 →',ig:'📸 周一至周五更新 Reels：@k_tutorin_ys'},
+ky:{n:'Кыргызча',h:'Тастыкталды – кош келиңиз!',p:'Биз менен болгонуңузга кубанычтабыз. Бонус даяр – катты күтүүнүн кереги жок.',sub:'20 грамматикалык үлгү бир карашта (PDF)',dl:'📥 Бонус PDF азыр жүктөп алуу',note:'Көчүрмөсү email’ге да келет. (Gmail: кээде “Promotions” бөлүмүндө.)',app:'✏️ Интерактивдүү колдонмодо машыгуу →',ig:'📸 Дүйшөмбү–жума жаңы reels: @k_tutorin_ys'}};
+var ORDER=['de','en','uz','ru','vi','zh','ky'];
+function pick(){var q=(new URLSearchParams(location.search).get('l')||'').toLowerCase().slice(0,2);if(T[q])return q;
+ var n=(navigator.languages||[navigator.language||'']);for(var i=0;i<n.length;i++){var c=String(n[i]).toLowerCase().slice(0,2);if(T[c])return c}return 'de'}
+function set(l){var t=T[l];document.documentElement.lang=l;
+ ['h','p','sub','dl','note','app','ig'].forEach(function(k){document.getElementById(k).textContent=t[k]});
+ document.getElementById('dl').href='../bonus/cheatsheet-'+l+'.pdf';
+ document.getElementById('app').href='../#'+l;
+ [].forEach.call(document.querySelectorAll('.langs button'),function(b){b.className=b.dataset.l===l?'me':''})}
+var box=document.getElementById('langs');
+ORDER.forEach(function(l){var b=document.createElement('button');b.type='button';b.dataset.l=l;b.textContent=T[l].n;b.onclick=function(){set(l)};box.appendChild(b)});
+set(pick());
+</script>
+</body></html>
