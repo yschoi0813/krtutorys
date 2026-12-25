@@ -1,0 +1,1570 @@
+{
+ "meta": {
+  "title": "N처럼 워크북 · 초급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "초급 · TOPIK 2급",
+   "cefr": "A2"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-21",
+  "links": {
+   "grammar_post": "",
+   "culture_post": ""
+  },
+  "slug": "cheoreom",
+  "grammar": "N처럼",
+  "title_ko": "N처럼 연습",
+  "level_ko": "초급 · TOPIK 2급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "초급, TOPIK 2급, A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-cheoreom-basis-v1",
+  "workbook_pdf": true,
+  "quick": [
+   {
+    "label": "처럼 vs 같이?",
+    "q": "‘친구처럼’과 ‘친구같이’는 어떻게 달라요?"
+   },
+   {
+    "label": "처럼 vs 같은?",
+    "q": "‘천사처럼’과 ‘천사 같은’은 어떻게 달라요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: N처럼",
+  "part_ko": "앞부분",
+  "s3_title_ko": "N처럼 + 나의 이야기",
+  "s3_rule_ko": "(N처럼: 명사 바로 뒤에 붙여 쓰고(띄어 쓰지 않음), 뒤에는 동사나 형용사가 와서 무엇과 비슷하게 하는지 말해야 함. 학습자가 직접 N처럼을 써야 함. ‘N 같은’은 명사 앞에서만 쓰므로 동사·형용사 앞에 쓰면 어색함)",
+  "s3_bad_example": "제 친구는 가족 같은 저를 도와줘요",
+  "selfcheck_form_ko": "명사 뒤에 처럼을 붙여 쓸 수 있다 (받침 상관없음, 띄어 쓰기 ✗)",
+  "culture_label": "노래 제목으로 배우기 · 마지막처럼",
+  "scene_url": "../song/aslast/",
+  "scene_ko": "노래 제목으로 연습하기"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "명사 뒤에 붙여서 ‘무엇과 비슷하게’ 하는지 말해요. 독일어 wie와 뜻은 같지만, 처럼은 명사 뒤에 와요.",
+   "de": "„wie …“ – Vergleich. Anders als „wie“ steht 처럼 HINTER dem Nomen: wie ein Traum → 꿈처럼."
+  },
+  "rules": {
+   "n": {
+    "label": "명사 + 처럼",
+    "ko": "받침과 상관없이 명사 뒤에 바로 붙여 써요. (가수 → 가수처럼, 꿈 → 꿈처럼)",
+    "de": "Nomen + 처럼, direkt angehängt, egal ob mit oder ohne Schlusskonsonant (가수 → 가수처럼, 꿈 → 꿈처럼)."
+   },
+   "order": {
+    "label": "순서: N + 처럼",
+    "ko": "독일어 wie는 명사 앞에 오지만, 처럼은 명사 뒤에 와요. (wie ein Traum → 꿈처럼)",
+    "de": "Reihenfolge: „wie“ steht vor dem Nomen, 처럼 dahinter (wie ein Traum → 꿈처럼)."
+   },
+   "gati": {
+    "label": "N처럼 = N같이 · N 같은 + N",
+    "ko": "N같이와 뜻이 같아요. 명사 앞에서는 ‘N 같은’을 써요. (천사처럼 웃어요 · 천사 같은 아이)",
+    "de": "N같이 bedeutet dasselbe. Vor einem Nomen sagt man „N 같은“ (천사처럼 웃어요 – lacht wie ein Engel · 천사 같은 아이 – ein Kind wie ein Engel)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "\\s처럼",
+   "ko": "처럼은 앞 명사에 붙여 써요. (가수 처럼 ✗ → 가수처럼 ✓)",
+   "de": "처럼 wird ohne Leerzeichen an das Nomen gehängt (가수 처럼 ✗ → 가수처럼 ✓).",
+   "strict": true
+  },
+  {
+   "pattern": "(^|\\s)처럼\\s?[가-힣]",
+   "ko": "처럼은 명사 뒤에 와요. 독일어 wie와 순서가 반대예요. (처럼 꿈 ✗ → 꿈처럼 ✓)",
+   "de": "처럼 steht HINTER dem Nomen – umgekehrt wie „wie“ (처럼 꿈 ✗ → 꿈처럼 ✓)."
+  },
+  {
+   "pattern": "같은\\s?(노래|웃|친해|추워|예뻐|춤|빨리|잘|저를)",
+   "ko": "동사·형용사 앞에서는 ‘N 같은’이 아니라 ‘N처럼’을 써요. ‘N 같은’ 뒤에는 명사가 와요. (천사 같은 웃어요 ✗ → 천사처럼 웃어요 ✓)",
+   "de": "Vor Verben und Adjektiven sagt man „N처럼“, nicht „N 같은“. Nach „N 같은“ kommt ein Nomen (천사 같은 웃어요 ✗ → 천사처럼 웃어요 ✓)."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "꿈",
+   "de": "Traum",
+   "answer": "꿈처럼",
+   "accepted": [
+    "꿈처럼"
+   ],
+   "rule": "n",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "가수",
+   "de": "Sänger(in)",
+   "answer": "가수처럼",
+   "rule": "n",
+   "accepted": [
+    "가수처럼",
+    "가수같이"
+   ],
+   "common_errors": [
+    {
+     "input": "가수 처럼",
+     "rule": "n"
+    },
+    {
+     "input": "처럼 가수",
+     "rule": "n"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "한국 사람",
+   "de": "Koreaner(in)",
+   "answer": "한국 사람처럼",
+   "rule": "n",
+   "accepted": [
+    "한국 사람처럼",
+    "한국 사람같이",
+    "한국사람처럼"
+   ],
+   "common_errors": [
+    {
+     "input": "한국 사람 처럼",
+     "rule": "n"
+    },
+    {
+     "input": "한국사람 처럼",
+     "rule": "n"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "친구",
+   "de": "Freund(in)",
+   "answer": "친구처럼",
+   "rule": "n",
+   "accepted": [
+    "친구처럼",
+    "친구같이"
+   ],
+   "common_errors": [
+    {
+     "input": "친구 처럼",
+     "rule": "n"
+    },
+    {
+     "input": "친구같은",
+     "rule": "n"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "가족",
+   "de": "Familie",
+   "answer": "가족처럼",
+   "rule": "n",
+   "accepted": [
+    "가족처럼",
+    "가족같이"
+   ],
+   "common_errors": [
+    {
+     "input": "가족 처럼",
+     "rule": "n"
+    },
+    {
+     "input": "가족같은",
+     "rule": "n"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "아이",
+   "de": "Kind",
+   "answer": "아이처럼",
+   "rule": "n",
+   "accepted": [
+    "아이처럼",
+    "아이같이"
+   ],
+   "common_errors": [
+    {
+     "input": "아이 처럼",
+     "rule": "n"
+    },
+    {
+     "input": "아이같은",
+     "rule": "n"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "천사",
+   "de": "Engel",
+   "answer": "천사처럼",
+   "rule": "n",
+   "accepted": [
+    "천사처럼",
+    "천사같이"
+   ],
+   "common_errors": [
+    {
+     "input": "천사 처럼",
+     "rule": "n"
+    },
+    {
+     "input": "천사같은",
+     "rule": "n"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "바람",
+   "de": "Wind",
+   "answer": "바람처럼",
+   "rule": "n",
+   "accepted": [
+    "바람처럼",
+    "바람같이"
+   ],
+   "common_errors": [
+    {
+     "input": "바람 처럼",
+     "rule": "n"
+    },
+    {
+     "input": "처럼 바람",
+     "rule": "n"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "봄",
+   "de": "Frühling",
+   "answer": "봄처럼",
+   "rule": "n",
+   "accepted": [
+    "봄처럼",
+    "봄같이"
+   ],
+   "common_errors": [
+    {
+     "input": "봄 처럼",
+     "rule": "n"
+    },
+    {
+     "input": "봄같은",
+     "rule": "n"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "영화",
+   "de": "Film",
+   "answer": "영화처럼",
+   "rule": "n",
+   "accepted": [
+    "영화처럼",
+    "영화같이"
+   ],
+   "common_errors": [
+    {
+     "input": "영화 처럼",
+     "rule": "n"
+    },
+    {
+     "input": "처럼 영화",
+     "rule": "n"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "마지막",
+   "de": "das letzte Mal",
+   "answer": "마지막처럼",
+   "rule": "n",
+   "accepted": [
+    "마지막처럼",
+    "마지막같이"
+   ],
+   "common_errors": [
+    {
+     "input": "마지막 처럼",
+     "rule": "n"
+    },
+    {
+     "input": "마지막같은",
+     "rule": "n"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "B-S1",
+   "source": [
+    "제 친구는 노래를 잘해요.",
+    "가수 같아요."
+   ],
+   "de": "Mein Freund singt gut. + Wie ein Sänger.",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N처럼 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "제 친구는 가수처럼 노래를 잘해요.",
+    "accepted": [
+     "제 친구는 가수처럼 노래를 잘해요."
+    ],
+    "target_form": "가수처럼",
+    "rule": "n",
+    "tiles": {
+     "tokens": [
+      "제",
+      "친구는",
+      "가수처럼",
+      "노래를",
+      "잘해요."
+     ],
+     "distractors": [
+      "가수같은",
+      "가수도"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "가수처럼"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "노래방에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "정말"
+     }
+    ],
+    "answer": "제 친구는 노래방에서 가수처럼 노래를 정말 잘해요.",
+    "accepted": [
+     "제 친구는 노래방에서 가수처럼 노래를 정말 잘해요.",
+     "노래방에서 제 친구는 가수처럼 노래를 정말 잘해요.",
+     "제 친구는 노래방에서 정말 가수처럼 노래를 잘해요.",
+     "제 친구는 노래방에서 가수처럼 정말 노래를 잘해요.",
+     "노래방에서 제 친구는 정말 가수처럼 노래를 잘해요."
+    ],
+    "check": {
+     "must_contain": [
+      "노래방에서",
+      "정말",
+      "가수처럼"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, N처럼을 넣어 문장을 끝까지 쓰세요.",
+     "de": "Der Anfang bleibt – schreib den Satz mit N처럼 zu Ende."
+    },
+    "question": {
+     "ko": "여러분의 친구는 어떤 사람이에요? 처럼을 써서 소개해 보세요.",
+     "de": "Was für ein Mensch ist dein Freund / deine Freundin? Stell ihn/sie mit 처럼 vor."
+    },
+    "frame": "제 친구는 ______.",
+    "open_answer": true,
+    "samples": [
+     "제 친구는 가족처럼 저를 잘 도와줘요.",
+     "제 친구는 아이처럼 잘 웃어요."
+    ],
+    "check": {
+     "must_start_with": "제 친구는",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "그 사람은 한국어를 잘해요.",
+    "한국 사람 같아요."
+   ],
+   "de": "Die Person spricht gut Koreanisch. + Wie eine Koreanerin.",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N처럼 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "그 사람은 한국 사람처럼 한국어를 잘해요.",
+    "accepted": [
+     "그 사람은 한국 사람처럼 한국어를 잘해요."
+    ],
+    "target_form": "한국 사람처럼",
+    "rule": "n",
+    "tiles": {
+     "tokens": [
+      "그",
+      "사람은",
+      "한국",
+      "사람처럼",
+      "한국어를",
+      "잘해요."
+     ],
+     "distractors": [
+      "사람같은",
+      "한국처럼"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "한국 사람처럼"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "매일 드라마를 봐서"
+     },
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "이제는"
+     }
+    ],
+    "answer": "그 사람은 매일 드라마를 봐서 이제는 한국 사람처럼 한국어를 잘해요.",
+    "accepted": [
+     "그 사람은 매일 드라마를 봐서 이제는 한국 사람처럼 한국어를 잘해요.",
+     "매일 드라마를 봐서 그 사람은 이제는 한국 사람처럼 한국어를 잘해요.",
+     "그 사람은 매일 드라마를 봐서 한국 사람처럼 이제는 한국어를 잘해요.",
+     "그 사람은 이제는 매일 드라마를 봐서 한국 사람처럼 한국어를 잘해요."
+    ],
+    "check": {
+     "must_contain": [
+      "매일 드라마를 봐서",
+      "이제는",
+      "한국 사람처럼"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, N처럼을 넣어 문장을 끝까지 쓰세요.",
+     "de": "Der Anfang bleibt – schreib den Satz mit N처럼 zu Ende."
+    },
+    "question": {
+     "ko": "한국어를 어떻게 하고 싶어요? 처럼을 써서 꿈을 말해 보세요.",
+     "de": "Wie möchtest du Koreanisch sprechen? Erzähl deinen Traum mit 처럼."
+    },
+    "frame": "저도 언젠가 ______.",
+    "open_answer": true,
+    "samples": [
+     "저도 언젠가 한국 사람처럼 한국어를 말하고 싶어요.",
+     "저도 언젠가 드라마 배우처럼 자연스럽게 말하고 싶어요."
+    ],
+    "check": {
+     "must_start_with": "저도 언젠가",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "오늘 밖이 추워요.",
+    "겨울 같아요."
+   ],
+   "de": "Heute ist es draußen kalt. + Wie im Winter.",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N처럼 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "오늘 밖이 겨울처럼 추워요.",
+    "accepted": [
+     "오늘 밖이 겨울처럼 추워요."
+    ],
+    "target_form": "겨울처럼",
+    "rule": "n",
+    "tiles": {
+     "tokens": [
+      "오늘",
+      "밖이",
+      "겨울처럼",
+      "추워요."
+     ],
+     "distractors": [
+      "겨울같은",
+      "겨울에"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "겨울처럼"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "아침에는"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "정말"
+     }
+    ],
+    "answer": "오늘 아침에는 밖이 겨울처럼 정말 추워요.",
+    "accepted": [
+     "오늘 아침에는 밖이 겨울처럼 정말 추워요.",
+     "오늘 아침에는 밖이 정말 겨울처럼 추워요.",
+     "아침에는 오늘 밖이 겨울처럼 정말 추워요.",
+     "오늘 밖이 아침에는 겨울처럼 정말 추워요."
+    ],
+    "check": {
+     "must_contain": [
+      "아침에는",
+      "정말",
+      "겨울처럼"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, N처럼을 넣어 문장을 끝까지 쓰세요.",
+     "de": "Der Anfang bleibt – schreib den Satz mit N처럼 zu Ende."
+    },
+    "question": {
+     "ko": "오늘 날씨는 어때요? 처럼을 써서 말해 보세요.",
+     "de": "Wie ist das Wetter heute? Sag es mit 처럼."
+    },
+    "frame": "오늘 날씨가 ______.",
+    "open_answer": true,
+    "samples": [
+     "오늘 날씨가 봄처럼 따뜻해요.",
+     "오늘 날씨가 여름처럼 더워요."
+    ],
+    "check": {
+     "must_start_with": "오늘 날씨가",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "우리 회사 동료들은 친해요.",
+    "가족 같아요."
+   ],
+   "de": "Die Kollegen in unserer Firma stehen sich nahe. + Wie eine Familie.",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N처럼 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "우리 회사 동료들은 가족처럼 친해요.",
+    "accepted": [
+     "우리 회사 동료들은 가족처럼 친해요."
+    ],
+    "target_form": "가족처럼",
+    "rule": "n",
+    "tiles": {
+     "tokens": [
+      "우리",
+      "회사",
+      "동료들은",
+      "가족처럼",
+      "친해요."
+     ],
+     "distractors": [
+      "가족같은",
+      "가족도"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "가족처럼"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "오래 같이 일해서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "정말"
+     }
+    ],
+    "answer": "우리 회사 동료들은 오래 같이 일해서 가족처럼 정말 친해요.",
+    "accepted": [
+     "우리 회사 동료들은 오래 같이 일해서 가족처럼 정말 친해요.",
+     "우리 회사 동료들은 오래 같이 일해서 정말 가족처럼 친해요.",
+     "오래 같이 일해서 우리 회사 동료들은 가족처럼 정말 친해요.",
+     "오래 같이 일해서 우리 회사 동료들은 정말 가족처럼 친해요."
+    ],
+    "check": {
+     "must_contain": [
+      "오래 같이 일해서",
+      "정말",
+      "가족처럼"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, N처럼을 넣어 문장을 끝까지 쓰세요.",
+     "de": "Der Anfang bleibt – schreib den Satz mit N처럼 zu Ende."
+    },
+    "question": {
+     "ko": "동료에게 공손하게 우리 팀을 소개해 보세요.",
+     "de": "Stell einem Kollegen höflich dein Team vor."
+    },
+    "frame": "저희 팀은 ______.",
+    "open_answer": true,
+    "samples": [
+     "저희 팀은 가족처럼 서로 잘 도와줍니다.",
+     "저희 팀은 친구처럼 편하게 의견을 말합니다."
+    ],
+    "check": {
+     "must_start_with": "저희 팀은",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "비즈니스 팁: 이메일이나 보고서에서는 ‘처럼’ 대신 ‘N과/와 같이’를 자주 써요. (다음과 같이 보내 드립니다. 위와 같이 진행하겠습니다.)",
+     "de": "Business-Tipp: In E-Mails und Berichten schreibt man statt 처럼 oft „N과/와 같이“: 다음과 같이 보내 드립니다. (Ich sende es Ihnen wie folgt.) 위와 같이 진행하겠습니다. (Wir machen es wie oben beschrieben.)"
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "우리는 춤을 춰요.",
+    "마지막인 것 같아요."
+   ],
+   "de": "Wir tanzen. + Als wäre es das letzte Mal.",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N처럼 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "우리는 마지막처럼 춤을 춰요.",
+    "accepted": [
+     "우리는 마지막처럼 춤을 춰요."
+    ],
+    "target_form": "마지막처럼",
+    "rule": "n",
+    "tiles": {
+     "tokens": [
+      "우리는",
+      "마지막처럼",
+      "춤을",
+      "춰요."
+     ],
+     "distractors": [
+      "마지막같은",
+      "마지막에"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "마지막처럼"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "무대에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "신나게"
+     }
+    ],
+    "answer": "우리는 무대에서 마지막처럼 신나게 춤을 춰요.",
+    "accepted": [
+     "우리는 무대에서 마지막처럼 신나게 춤을 춰요.",
+     "무대에서 우리는 마지막처럼 신나게 춤을 춰요.",
+     "우리는 무대에서 신나게 마지막처럼 춤을 춰요.",
+     "우리는 무대에서 마지막처럼 춤을 신나게 춰요."
+    ],
+    "check": {
+     "must_contain": [
+      "무대에서",
+      "신나게",
+      "마지막처럼"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, N처럼을 넣어 문장을 끝까지 쓰세요.",
+     "de": "Der Anfang bleibt – schreib den Satz mit N처럼 zu Ende."
+    },
+    "question": {
+     "ko": "오늘 하루를 어떻게 보내고 싶어요? 처럼을 써서 말해 보세요.",
+     "de": "Wie möchtest du den heutigen Tag verbringen? Sag es mit 처럼."
+    },
+    "frame": "오늘을 ______.",
+    "open_answer": true,
+    "samples": [
+     "오늘을 마지막처럼 즐겁게 보내고 싶어요.",
+     "오늘을 선물처럼 소중하게 보내고 싶어요."
+    ],
+    "check": {
+     "must_start_with": "오늘을",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "K-Pop: 블랙핑크의 노래 「마지막처럼」은 ‘마지막인 것처럼’을 줄인 말이에요. 지금 이 순간을 마지막인 것처럼 뜨겁게 즐기자는 뜻이에요.",
+     "de": "K-Pop: Der BLACKPINK-Song „마지막처럼“ ist die Kurzform von „마지막인 것처럼“ – als wäre es das letzte Mal. Gemeint ist: Genieß diesen Moment, als wäre es der letzte!"
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "한국 크리스마스 마켓도 예뻐요.",
+    "독일 크리스마스 마켓 같아요."
+   ],
+   "de": "Auch der koreanische Weihnachtsmarkt ist schön. + Wie der deutsche Weihnachtsmarkt.",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N처럼 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "독일 크리스마스 마켓처럼 한국 크리스마스 마켓도 예뻐요.",
+    "accepted": [
+     "독일 크리스마스 마켓처럼 한국 크리스마스 마켓도 예뻐요."
+    ],
+    "target_form": "독일 크리스마스 마켓처럼",
+    "rule": "n",
+    "tiles": {
+     "tokens": [
+      "독일",
+      "크리스마스",
+      "마켓처럼",
+      "한국",
+      "크리스마스",
+      "마켓도",
+      "예뻐요."
+     ],
+     "distractors": [
+      "마켓같은",
+      "마켓은"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "독일 크리스마스 마켓처럼"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "밤에는"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "정말"
+     }
+    ],
+    "answer": "독일 크리스마스 마켓처럼 한국 크리스마스 마켓도 밤에는 정말 예뻐요.",
+    "accepted": [
+     "독일 크리스마스 마켓처럼 한국 크리스마스 마켓도 밤에는 정말 예뻐요.",
+     "밤에는 독일 크리스마스 마켓처럼 한국 크리스마스 마켓도 정말 예뻐요.",
+     "독일 크리스마스 마켓처럼 밤에는 한국 크리스마스 마켓도 정말 예뻐요."
+    ],
+    "check": {
+     "must_contain": [
+      "밤에는",
+      "정말",
+      "독일 크리스마스 마켓처럼"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, N처럼을 넣어 문장을 끝까지 쓰세요.",
+     "de": "Der Anfang bleibt – schreib den Satz mit N처럼 zu Ende."
+    },
+    "question": {
+     "ko": "여러분 나라와 한국의 비슷한 점을 처럼을 써서 말해 보세요.",
+     "de": "Was ist in deinem Land und in Korea ähnlich? Sag es mit 처럼."
+    },
+    "frame": "우리나라처럼 한국에서도 ______.",
+    "open_answer": true,
+    "samples": [
+     "우리나라처럼 한국에서도 크리스마스에 선물을 줘요.",
+     "우리나라처럼 한국에서도 겨울에 따뜻한 음료를 많이 마셔요."
+    ],
+    "check": {
+     "must_start_with": "우리나라처럼 한국에서도",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "한국의 크리스마스: 한국에서도 크리스마스는 공휴일이에요. 하지만 가족보다 연인이나 친구와 함께 보내는 사람이 많아요.",
+     "de": "Weihnachten in Korea: Auch in Korea ist Weihnachten ein Feiertag. Viele verbringen ihn aber eher mit dem Partner oder mit Freunden als mit der Familie."
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "아이가 웃어요.",
+    "천사 같아요."
+   ],
+   "de": "Das Kind lacht. + Wie ein Engel.",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N처럼 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "아이가 천사처럼 웃어요.",
+    "accepted": [
+     "아이가 천사처럼 웃어요."
+    ],
+    "target_form": "천사처럼",
+    "rule": "n",
+    "tiles": {
+     "tokens": [
+      "아이가",
+      "천사처럼",
+      "웃어요."
+     ],
+     "distractors": [
+      "천사같은",
+      "천사가"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "천사처럼"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "공원에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "환하게"
+     }
+    ],
+    "answer": "아이가 공원에서 천사처럼 환하게 웃어요.",
+    "accepted": [
+     "아이가 공원에서 천사처럼 환하게 웃어요.",
+     "공원에서 아이가 천사처럼 환하게 웃어요.",
+     "아이가 공원에서 환하게 천사처럼 웃어요."
+    ],
+    "check": {
+     "must_contain": [
+      "공원에서",
+      "환하게",
+      "천사처럼"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, N처럼을 넣어 문장을 끝까지 쓰세요.",
+     "de": "Der Anfang bleibt – schreib den Satz mit N처럼 zu Ende."
+    },
+    "question": {
+     "ko": "가족 중 한 사람을 처럼을 써서 소개해 보세요.",
+     "de": "Stell ein Familienmitglied mit 처럼 vor."
+    },
+    "frame": "우리 엄마는 ______.",
+    "open_answer": true,
+    "samples": [
+     "우리 엄마는 친구처럼 제 이야기를 잘 들어줘요.",
+     "우리 엄마는 요리사처럼 요리를 잘해요."
+    ],
+    "check": {
+     "must_start_with": "우리 엄마는",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "시간이 빨리 지나가요.",
+    "바람 같아요."
+   ],
+   "de": "Die Zeit vergeht schnell. + Wie der Wind.",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N처럼 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "시간이 바람처럼 빨리 지나가요.",
+    "accepted": [
+     "시간이 바람처럼 빨리 지나가요."
+    ],
+    "target_form": "바람처럼",
+    "rule": "n",
+    "tiles": {
+     "tokens": [
+      "시간이",
+      "바람처럼",
+      "빨리",
+      "지나가요."
+     ],
+     "distractors": [
+      "바람같은",
+      "바람이"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "바람처럼"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "방학에는"
+     },
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "재미있어서"
+     }
+    ],
+    "answer": "방학에는 재미있어서 시간이 바람처럼 빨리 지나가요.",
+    "accepted": [
+     "방학에는 재미있어서 시간이 바람처럼 빨리 지나가요.",
+     "재미있어서 방학에는 시간이 바람처럼 빨리 지나가요.",
+     "방학에는 시간이 재미있어서 바람처럼 빨리 지나가요."
+    ],
+    "check": {
+     "must_contain": [
+      "방학에는",
+      "재미있어서",
+      "바람처럼"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, N처럼을 넣어 문장을 끝까지 쓰세요.",
+     "de": "Der Anfang bleibt – schreib den Satz mit N처럼 zu Ende."
+    },
+    "question": {
+     "ko": "올해는 어땠어요? 처럼을 써서 말해 보세요.",
+     "de": "Wie war dieses Jahr für dich? Sag es mit 처럼."
+    },
+    "frame": "올해는 ______.",
+    "open_answer": true,
+    "samples": [
+     "올해는 꿈처럼 빨리 지나갔어요.",
+     "올해는 롤러코스터처럼 일이 많았어요."
+    ],
+    "check": {
+     "must_start_with": "올해는",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.n": "Nomen + 처럼, direkt angehängt, egal ob mit oder ohne Schlusskonsonant (가수 → 가수처럼, 꿈 → 꿈처럼).",
+   "r.order": "Reihenfolge: „wie“ steht vor dem Nomen, 처럼 dahinter (wie ein Traum → 꿈처럼).",
+   "r.gati": "N같이 bedeutet dasselbe. Vor einem Nomen sagt man „N 같은“ (천사처럼 웃어요 – lacht wie ein Engel · 천사 같은 아이 – ein Kind wie ein Engel).",
+   "ce.0": "처럼 wird ohne Leerzeichen an das Nomen gehängt (가수 처럼 ✗ → 가수처럼 ✓).",
+   "ce.1": "처럼 steht HINTER dem Nomen – umgekehrt wie „wie“ (처럼 꿈 ✗ → 꿈처럼 ✓).",
+   "ce.2": "Vor Verben und Adjektiven sagt man „N처럼“, nicht „N 같은“. Nach „N 같은“ kommt ein Nomen (천사 같은 웃어요 ✗ → 천사처럼 웃어요 ✓).",
+   "v.B-V1": "Sänger(in)",
+   "v.B-V2": "Koreaner(in)",
+   "v.B-V3": "Freund(in)",
+   "v.B-V4": "Familie",
+   "v.B-V5": "Kind",
+   "v.B-V6": "Engel",
+   "v.B-V7": "Wind",
+   "v.B-V8": "Frühling",
+   "v.B-V9": "Film",
+   "v.B-V10": "das letzte Mal",
+   "s.B-S1": "Mein Freund singt gut. + Wie ein Sänger.",
+   "q.B-S1": "Was für ein Mensch ist dein Freund / deine Freundin? Stell ihn/sie mit 처럼 vor.",
+   "s.B-S2": "Die Person spricht gut Koreanisch. + Wie eine Koreanerin.",
+   "q.B-S2": "Wie möchtest du Koreanisch sprechen? Erzähl deinen Traum mit 처럼.",
+   "s.B-S3": "Heute ist es draußen kalt. + Wie im Winter.",
+   "q.B-S3": "Wie ist das Wetter heute? Sag es mit 처럼.",
+   "s.B-S4": "Die Kollegen in unserer Firma stehen sich nahe. + Wie eine Familie.",
+   "q.B-S4": "Stell einem Kollegen höflich dein Team vor.",
+   "c.B-S4": "Business-Tipp: In E-Mails und Berichten schreibt man statt 처럼 oft „N과/와 같이“: 다음과 같이 보내 드립니다. (Ich sende es Ihnen wie folgt.) 위와 같이 진행하겠습니다. (Wir machen es wie oben beschrieben.)",
+   "s.B-S5": "Wir tanzen. + Als wäre es das letzte Mal.",
+   "q.B-S5": "Wie möchtest du den heutigen Tag verbringen? Sag es mit 처럼.",
+   "c.B-S5": "K-Pop: Der BLACKPINK-Song „마지막처럼“ ist die Kurzform von „마지막인 것처럼“ – als wäre es das letzte Mal. Gemeint ist: Genieß diesen Moment, als wäre es der letzte!",
+   "s.B-S6": "Auch der koreanische Weihnachtsmarkt ist schön. + Wie der deutsche Weihnachtsmarkt.",
+   "q.B-S6": "Was ist in deinem Land und in Korea ähnlich? Sag es mit 처럼.",
+   "c.B-S6": "Weihnachten in Korea: Auch in Korea ist Weihnachten ein Feiertag. Viele verbringen ihn aber eher mit dem Partner oder mit Freunden als mit der Familie.",
+   "s.B-S7": "Das Kind lacht. + Wie ein Engel.",
+   "q.B-S7": "Stell ein Familienmitglied mit 처럼 vor.",
+   "s.B-S8": "Die Zeit vergeht schnell. + Wie der Wind.",
+   "q.B-S8": "Wie war dieses Jahr für dich? Sag es mit 처럼.",
+   "q_rule": "Warum heißt es „꿈처럼“ und nicht „처럼 꿈“? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "꿈처럼 oder 처럼 꿈?",
+   "s3_ins": "Der Anfang bleibt – schreib den Satz mit N처럼 zu Ende.",
+   "scene_btn": "Mit dem Songtitel üben"
+  },
+  "en": {
+   "r.n": "Noun + 처럼, attached directly, with or without a final consonant (가수 → 가수처럼, 꿈 → 꿈처럼).",
+   "r.order": "Word order: “like” comes before the noun, 처럼 comes after it (like a dream → 꿈처럼).",
+   "r.gati": "N같이 means the same. Before a noun, use “N 같은” (천사처럼 웃어요 – smiles like an angel · 천사 같은 아이 – an angel-like child).",
+   "ce.0": "처럼 is attached to the noun without a space (가수 처럼 ✗ → 가수처럼 ✓).",
+   "ce.1": "처럼 comes AFTER the noun – the opposite of “like” (처럼 꿈 ✗ → 꿈처럼 ✓).",
+   "ce.2": "Before verbs and adjectives, use “N처럼”, not “N 같은”. “N 같은” is followed by a noun (천사 같은 웃어요 ✗ → 천사처럼 웃어요 ✓).",
+   "v.B-V1": "singer",
+   "v.B-V2": "Korean person",
+   "v.B-V3": "friend",
+   "v.B-V4": "family",
+   "v.B-V5": "child",
+   "v.B-V6": "angel",
+   "v.B-V7": "wind",
+   "v.B-V8": "spring",
+   "v.B-V9": "movie",
+   "v.B-V10": "the last time",
+   "s.B-S1": "My friend sings well. + Like a singer.",
+   "q.B-S1": "What kind of person is your friend? Introduce them with 처럼.",
+   "s.B-S2": "That person speaks Korean well. + Like a Korean.",
+   "q.B-S2": "How would you like to speak Korean? Tell your dream with 처럼.",
+   "s.B-S3": "It’s cold outside today. + Like winter.",
+   "q.B-S3": "How is the weather today? Say it with 처럼.",
+   "s.B-S4": "The colleagues at our company are close. + Like a family.",
+   "q.B-S4": "Politely introduce your team to a colleague.",
+   "c.B-S4": "Business tip: in emails and reports, people often write “N과/와 같이” instead of 처럼: 다음과 같이 보내 드립니다. (I’m sending it as follows.) 위와 같이 진행하겠습니다. (We’ll proceed as described above.)",
+   "s.B-S5": "We dance. + As if it were the last time.",
+   "q.B-S5": "How would you like to spend today? Say it with 처럼.",
+   "c.B-S5": "K-pop: BLACKPINK’s song “마지막처럼” is short for “마지막인 것처럼” – as if it were the last time. The idea: enjoy this moment as if it were your last!",
+   "s.B-S6": "The Korean Christmas market is pretty too. + Like the German Christmas market.",
+   "q.B-S6": "What is similar in your country and in Korea? Say it with 처럼.",
+   "c.B-S6": "Christmas in Korea: Christmas is a public holiday in Korea too. But many people spend it with a partner or friends rather than with family.",
+   "s.B-S7": "The child smiles. + Like an angel.",
+   "q.B-S7": "Introduce a family member with 처럼.",
+   "s.B-S8": "Time passes quickly. + Like the wind.",
+   "q.B-S8": "How was this year for you? Say it with 처럼.",
+   "q_rule": "Why is it “꿈처럼” and not “처럼 꿈”? Please explain in English.",
+   "q_rule_label": "꿈처럼 or 처럼 꿈?",
+   "s3_ins": "Keep the beginning and finish the sentence with N처럼.",
+   "scene_btn": "Practice with the song title"
+  },
+  "uz": {
+   "r.n": "Ot + 처럼, to‘g‘ridan-to‘g‘ri qo‘shiladi, oxirgi undoshdan qat’i nazar (가수 → 가수처럼, 꿈 → 꿈처럼).",
+   "r.order": "Tartib: 처럼 otdan keyin keladi (tushdek → 꿈처럼).",
+   "r.gati": "N같이 ham shu ma’noda. Ot oldidan „N 같은“ ishlatiladi (천사처럼 웃어요 – farishtadek kuladi · 천사 같은 아이 – farishtadek bola).",
+   "ce.0": "처럼 otga bo‘shliqsiz qo‘shiladi (가수 처럼 ✗ → 가수처럼 ✓).",
+   "ce.1": "처럼 otdan KEYIN keladi (처럼 꿈 ✗ → 꿈처럼 ✓).",
+   "ce.2": "Fe’l va sifatlardan oldin „N 같은“ emas, „N처럼“ ishlatiladi. „N 같은“ dan keyin ot keladi (천사 같은 웃어요 ✗ → 천사처럼 웃어요 ✓).",
+   "v.B-V1": "qo‘shiqchi",
+   "v.B-V2": "koreys",
+   "v.B-V3": "do‘st",
+   "v.B-V4": "oila",
+   "v.B-V5": "bola",
+   "v.B-V6": "farishta",
+   "v.B-V7": "shamol",
+   "v.B-V8": "bahor",
+   "v.B-V9": "film",
+   "v.B-V10": "oxirgi marta",
+   "s.B-S1": "Do‘stim yaxshi qo‘shiq aytadi. + Qo‘shiqchidek.",
+   "q.B-S1": "Do‘stingiz qanday odam? 처럼 bilan tanishtiring.",
+   "s.B-S2": "U odam koreyschani yaxshi biladi. + Koreysdek.",
+   "q.B-S2": "Koreyschani qanday gapirmoqchisiz? Orzuingizni 처럼 bilan ayting.",
+   "s.B-S3": "Bugun tashqari sovuq. + Qishdek.",
+   "q.B-S3": "Bugun ob-havo qanday? 처럼 bilan ayting.",
+   "s.B-S4": "Kompaniyamizdagi hamkasblar yaqin. + Oiladek.",
+   "q.B-S4": "Hamkasbingizga jamoangizni muloyim tanishtiring.",
+   "c.B-S4": "Biznes maslahat: e-pochta va hisobotlarda 처럼 o‘rniga ko‘pincha „N과/와 같이“ yoziladi: 다음과 같이 보내 드립니다. (Quyidagicha yuboraman.) 위와 같이 진행하겠습니다. (Yuqoridagidek davom etamiz.)",
+   "s.B-S5": "Biz raqsga tushamiz. + Go‘yo oxirgi martadek.",
+   "q.B-S5": "Bugungi kunni qanday o‘tkazmoqchisiz? 처럼 bilan ayting.",
+   "c.B-S5": "K-pop: BLACKPINKning „마지막처럼“ qo‘shig‘i „마지막인 것처럼“ ning qisqasi – go‘yo oxirgi martadek. Ma’nosi: bu lahzadan go‘yo oxirgisidek zavqlan!",
+   "s.B-S6": "Koreya Rojdestvo bozori ham chiroyli. + Nemis Rojdestvo bozoridek.",
+   "q.B-S6": "Mamlakatingiz va Koreyada nima o‘xshash? 처럼 bilan ayting.",
+   "c.B-S6": "Koreyada Rojdestvo: Koreyada ham Rojdestvo bayram kuni. Lekin ko‘pchilik uni oila bilan emas, sevgilisi yoki do‘stlari bilan o‘tkazadi.",
+   "s.B-S7": "Bola kuladi. + Farishtadek.",
+   "q.B-S7": "Oila a’zolaringizdan birini 처럼 bilan tanishtiring.",
+   "s.B-S8": "Vaqt tez o‘tadi. + Shamoldek.",
+   "q.B-S8": "Bu yil siz uchun qanday o‘tdi? 처럼 bilan ayting.",
+   "q_rule": "Nega “처럼 꿈” emas, “꿈처럼”? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "꿈처럼 yoki 처럼 꿈?",
+   "s3_ins": "Boshlanish qoladi – gapni N처럼 bilan tugating.",
+   "scene_btn": "Qo‘shiq nomi bilan mashq"
+  },
+  "ru": {
+   "r.n": "Сущ. + 처럼, пишется слитно, с конечной согласной или без (가수 → 가수처럼, 꿈 → 꿈처럼).",
+   "r.order": "Порядок: «как» стоит перед существительным, 처럼 – после (как сон → 꿈처럼).",
+   "r.gati": "N같이 значит то же самое. Перед существительным – «N 같은» (천사처럼 웃어요 – улыбается как ангел · 천사 같은 아이 – ребёнок как ангел).",
+   "ce.0": "처럼 пишется слитно с существительным (가수 처럼 ✗ → 가수처럼 ✓).",
+   "ce.1": "처럼 стоит ПОСЛЕ существительного – наоборот, чем «как» (처럼 꿈 ✗ → 꿈처럼 ✓).",
+   "ce.2": "Перед глаголом и прилагательным – «N처럼», а не «N 같은». После «N 같은» идёт существительное (천사 같은 웃어요 ✗ → 천사처럼 웃어요 ✓).",
+   "v.B-V1": "певец, певица",
+   "v.B-V2": "кореец, кореянка",
+   "v.B-V3": "друг, подруга",
+   "v.B-V4": "семья",
+   "v.B-V5": "ребёнок",
+   "v.B-V6": "ангел",
+   "v.B-V7": "ветер",
+   "v.B-V8": "весна",
+   "v.B-V9": "фильм",
+   "v.B-V10": "последний раз",
+   "s.B-S1": "Мой друг хорошо поёт. + Как певец.",
+   "q.B-S1": "Какой человек твой друг? Расскажи о нём с 처럼.",
+   "s.B-S2": "Этот человек хорошо говорит по-корейски. + Как кореец.",
+   "q.B-S2": "Как ты хочешь говорить по-корейски? Расскажи о мечте с 처럼.",
+   "s.B-S3": "Сегодня на улице холодно. + Как зимой.",
+   "q.B-S3": "Какая сегодня погода? Скажи с 처럼.",
+   "s.B-S4": "Коллеги в нашей компании дружные. + Как семья.",
+   "q.B-S4": "Вежливо представь коллеге свою команду.",
+   "c.B-S4": "Деловой совет: в письмах и отчётах вместо 처럼 часто пишут «N과/와 같이»: 다음과 같이 보내 드립니다. (Отправляю следующим образом.) 위와 같이 진행하겠습니다. (Будем действовать, как указано выше.)",
+   "s.B-S5": "Мы танцуем. + Как будто в последний раз.",
+   "q.B-S5": "Как ты хочешь провести сегодняшний день? Скажи с 처럼.",
+   "c.B-S5": "K-pop: песня BLACKPINK «마지막처럼» – это сокращение от «마지막인 것처럼», «как будто в последний раз». Смысл: наслаждайся моментом, как будто он последний!",
+   "s.B-S6": "Корейская рождественская ярмарка тоже красивая. + Как немецкая.",
+   "q.B-S6": "Что похоже в твоей стране и в Корее? Скажи с 처럼.",
+   "c.B-S6": "Рождество в Корее: в Корее Рождество тоже выходной. Но многие проводят его скорее с парой или друзьями, чем с семьёй.",
+   "s.B-S7": "Ребёнок улыбается. + Как ангел.",
+   "q.B-S7": "Расскажи о члене семьи с 처럼.",
+   "s.B-S8": "Время летит быстро. + Как ветер.",
+   "q.B-S8": "Каким был для тебя этот год? Скажи с 처럼.",
+   "q_rule": "Почему «꿈처럼», а не «처럼 꿈»? Объясни по-русски.",
+   "q_rule_label": "꿈처럼 или 처럼 꿈?",
+   "s3_ins": "Начало остаётся – закончи предложение с N처럼.",
+   "scene_btn": "Практика с названием песни"
+  },
+  "vi": {
+   "r.n": "Danh từ + 처럼, viết liền, dù có patchim hay không (가수 → 가수처럼, 꿈 → 꿈처럼).",
+   "r.order": "Trật tự: “như” đứng trước danh từ, còn 처럼 đứng sau (như giấc mơ → 꿈처럼).",
+   "r.gati": "N같이 cùng nghĩa. Trước danh từ dùng “N 같은” (천사처럼 웃어요 – cười như thiên thần · 천사 같은 아이 – đứa trẻ như thiên thần).",
+   "ce.0": "처럼 viết liền với danh từ, không cách (가수 처럼 ✗ → 가수처럼 ✓).",
+   "ce.1": "처럼 đứng SAU danh từ – ngược với “như” (처럼 꿈 ✗ → 꿈처럼 ✓).",
+   "ce.2": "Trước động từ, tính từ dùng “N처럼”, không dùng “N 같은”. Sau “N 같은” là danh từ (천사 같은 웃어요 ✗ → 천사처럼 웃어요 ✓).",
+   "v.B-V1": "ca sĩ",
+   "v.B-V2": "người Hàn",
+   "v.B-V3": "bạn",
+   "v.B-V4": "gia đình",
+   "v.B-V5": "đứa trẻ",
+   "v.B-V6": "thiên thần",
+   "v.B-V7": "gió",
+   "v.B-V8": "mùa xuân",
+   "v.B-V9": "phim",
+   "v.B-V10": "lần cuối",
+   "s.B-S1": "Bạn tôi hát hay. + Như ca sĩ.",
+   "q.B-S1": "Bạn của bạn là người thế nào? Hãy giới thiệu bằng 처럼.",
+   "s.B-S2": "Người đó nói tiếng Hàn giỏi. + Như người Hàn.",
+   "q.B-S2": "Bạn muốn nói tiếng Hàn thế nào? Hãy nói ước mơ bằng 처럼.",
+   "s.B-S3": "Hôm nay ngoài trời lạnh. + Như mùa đông.",
+   "q.B-S3": "Hôm nay thời tiết thế nào? Hãy nói bằng 처럼.",
+   "s.B-S4": "Đồng nghiệp ở công ty tôi thân nhau. + Như gia đình.",
+   "q.B-S4": "Hãy giới thiệu lịch sự nhóm của bạn với đồng nghiệp.",
+   "c.B-S4": "Mẹo công sở: trong email và báo cáo, người ta hay viết “N과/와 같이” thay cho 처럼: 다음과 같이 보내 드립니다. (Tôi xin gửi như sau.) 위와 같이 진행하겠습니다. (Chúng tôi sẽ tiến hành như trên.)",
+   "s.B-S5": "Chúng tôi nhảy. + Như thể là lần cuối.",
+   "q.B-S5": "Bạn muốn trải qua hôm nay thế nào? Hãy nói bằng 처럼.",
+   "c.B-S5": "K-pop: bài hát “마지막처럼” của BLACKPINK là dạng rút gọn của “마지막인 것처럼” – như thể là lần cuối. Ý là: hãy tận hưởng khoảnh khắc này như thể là lần cuối!",
+   "s.B-S6": "Chợ Giáng sinh ở Hàn cũng đẹp. + Như chợ Giáng sinh ở Đức.",
+   "q.B-S6": "Nước bạn và Hàn Quốc có điểm gì giống nhau? Hãy nói bằng 처럼.",
+   "c.B-S6": "Giáng sinh ở Hàn Quốc: ở Hàn, Giáng sinh cũng là ngày nghỉ lễ. Nhưng nhiều người đón cùng người yêu hoặc bạn bè hơn là gia đình.",
+   "s.B-S7": "Đứa trẻ cười. + Như thiên thần.",
+   "q.B-S7": "Hãy giới thiệu một người trong gia đình bằng 처럼.",
+   "s.B-S8": "Thời gian trôi nhanh. + Như cơn gió.",
+   "q.B-S8": "Năm nay của bạn thế nào? Hãy nói bằng 처럼.",
+   "q_rule": "Tại sao là “꿈처럼” mà không phải “처럼 꿈”? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "꿈처럼 hay 처럼 꿈?",
+   "s3_ins": "Giữ nguyên phần đầu – viết tiếp câu bằng N처럼.",
+   "scene_btn": "Luyện với tên bài hát"
+  },
+  "zh": {
+   "r.n": "名词 + 처럼，直接连写，不管有没有收音（가수 → 가수처럼，꿈 → 꿈처럼）。",
+   "r.order": "语序：처럼 放在名词后面（像梦一样 → 꿈처럼）。",
+   "r.gati": "N같이 意思一样。名词前面用“N 같은”（천사처럼 웃어요 – 笑得像天使 · 천사 같은 아이 – 天使般的孩子）。",
+   "ce.0": "처럼 要和名词连写，不空格（가수 처럼 ✗ → 가수처럼 ✓）。",
+   "ce.1": "처럼 放在名词后面（처럼 꿈 ✗ → 꿈처럼 ✓）。",
+   "ce.2": "动词、形容词前面用“N처럼”，不用“N 같은”。“N 같은”后面接名词（천사 같은 웃어요 ✗ → 천사처럼 웃어요 ✓）。",
+   "v.B-V1": "歌手",
+   "v.B-V2": "韩国人",
+   "v.B-V3": "朋友",
+   "v.B-V4": "家人",
+   "v.B-V5": "孩子",
+   "v.B-V6": "天使",
+   "v.B-V7": "风",
+   "v.B-V8": "春天",
+   "v.B-V9": "电影",
+   "v.B-V10": "最后一次",
+   "s.B-S1": "我朋友唱歌很好。+ 像歌手一样。",
+   "q.B-S1": "你的朋友是什么样的人？用 처럼 介绍一下。",
+   "s.B-S2": "那个人韩语说得很好。+ 像韩国人一样。",
+   "q.B-S2": "你想怎样说韩语？用 처럼 说说你的梦想。",
+   "s.B-S3": "今天外面很冷。+ 像冬天一样。",
+   "q.B-S3": "今天天气怎么样？用 처럼 说一说。",
+   "s.B-S4": "我们公司的同事很亲近。+ 像家人一样。",
+   "q.B-S4": "礼貌地向同事介绍你们的团队。",
+   "c.B-S4": "职场小贴士：在邮件和报告里，常用“N과/와 같이”代替 처럼：다음과 같이 보내 드립니다.（现发送如下。）위와 같이 진행하겠습니다.（将按上述进行。）",
+   "s.B-S5": "我们跳舞。+ 像最后一次一样。",
+   "q.B-S5": "你想怎样度过今天？用 처럼 说一说。",
+   "c.B-S5": "K-pop：BLACKPINK 的歌《마지막처럼》是“마지막인 것처럼”的缩写——就像最后一次一样。意思是：像最后一次那样尽情享受此刻！",
+   "s.B-S6": "韩国的圣诞市集也很漂亮。+ 像德国的圣诞市集一样。",
+   "q.B-S6": "你们国家和韩国有什么相似的地方？用 처럼 说一说。",
+   "c.B-S6": "韩国的圣诞节：在韩国，圣诞节也是公休日。但很多人更愿意和恋人或朋友一起过，而不是和家人。",
+   "s.B-S7": "孩子在笑。+ 像天使一样。",
+   "q.B-S7": "用 처럼 介绍一位家人。",
+   "s.B-S8": "时间过得很快。+ 像风一样。",
+   "q.B-S8": "今年对你来说怎么样？用 처럼 说一说。",
+   "q_rule": "为什么是“꿈처럼”而不是“처럼 꿈”？请用中文解释。",
+   "q_rule_label": "꿈처럼 还是 처럼 꿈？",
+   "s3_ins": "保留开头，用 N처럼 把句子写完。",
+   "scene_btn": "用歌名练习"
+  },
+  "ky": {
+   "r.n": "Зат атооч + 처럼, түз жалганат, акыркы үнсүзгө карабай (가수 → 가수처럼, 꿈 → 꿈처럼).",
+   "r.order": "Тартип: 처럼 зат атоочтон кийин келет (түштөй → 꿈처럼).",
+   "r.gati": "N같이 ошол эле мааниде. Зат атоочтун алдында «N 같은» колдонулат (천사처럼 웃어요 – периштедей күлөт · 천사 같은 아이 – периштедей бала).",
+   "ce.0": "처럼 зат атоочко боштуксуз жазылат (가수 처럼 ✗ → 가수처럼 ✓).",
+   "ce.1": "처럼 зат атоочтон КИЙИН келет (처럼 꿈 ✗ → 꿈처럼 ✓).",
+   "ce.2": "Этиш жана сын атоочтун алдында «N 같은» эмес, «N처럼» колдонулат. «N 같은» дан кийин зат атооч келет (천사 같은 웃어요 ✗ → 천사처럼 웃어요 ✓).",
+   "v.B-V1": "ырчы",
+   "v.B-V2": "корейлик",
+   "v.B-V3": "дос",
+   "v.B-V4": "үй-бүлө",
+   "v.B-V5": "бала",
+   "v.B-V6": "периште",
+   "v.B-V7": "шамал",
+   "v.B-V8": "жаз",
+   "v.B-V9": "кино",
+   "v.B-V10": "акыркы жолу",
+   "s.B-S1": "Досум жакшы ырдайт. + Ырчыдай.",
+   "q.B-S1": "Досуңуз кандай адам? 처럼 менен тааныштырыңыз.",
+   "s.B-S2": "Ал адам корейче жакшы сүйлөйт. + Корейликтей.",
+   "q.B-S2": "Корейче кантип сүйлөгүңүз келет? Кыялыңызды 처럼 менен айтыңыз.",
+   "s.B-S3": "Бүгүн сыртта суук. + Кыштай.",
+   "q.B-S3": "Бүгүн аба ырайы кандай? 처럼 менен айтыңыз.",
+   "s.B-S4": "Компаниябыздагы кесиптештер жакын. + Үй-бүлөдөй.",
+   "q.B-S4": "Кесиптешиңизге командаңызды сылык тааныштырыңыз.",
+   "c.B-S4": "Бизнес кеңеш: каттарда жана отчеттордо 처럼 ордуна көбүнчө «N과/와 같이» жазылат: 다음과 같이 보내 드립니다. (Төмөнкүдөй жөнөтөм.) 위와 같이 진행하겠습니다. (Жогоркудай улантабыз.)",
+   "s.B-S5": "Биз бийлейбиз. + Акыркы жолкудай.",
+   "q.B-S5": "Бүгүнкү күндү кантип өткөргүңүз келет? 처럼 менен айтыңыз.",
+   "c.B-S5": "K-pop: BLACKPINKтин «마지막처럼» ыры «마지막인 것처럼» сөзүнүн кыскасы – акыркы жолкудай. Мааниси: бул учурду акыркыдай ырахаттан!",
+   "s.B-S6": "Кореянын Рождество базары да кооз. + Германиянын Рождество базарындай.",
+   "q.B-S6": "Өлкөңүз менен Кореяда эмне окшош? 처럼 менен айтыңыз.",
+   "c.B-S6": "Кореядагы Рождество: Кореяда да Рождество майрам күнү. Бирок көптөр аны үй-бүлөсү менен эмес, сүйгөнү же достору менен өткөрүшөт.",
+   "s.B-S7": "Бала күлөт. + Периштедей.",
+   "q.B-S7": "Үй-бүлөңүздөн бирөөнү 처럼 менен тааныштырыңыз.",
+   "s.B-S8": "Убакыт тез өтөт. + Шамалдай.",
+   "q.B-S8": "Бул жыл сиз үчүн кандай болду? 처럼 менен айтыңыз.",
+   "q_rule": "Эмне үчүн «처럼 꿈» эмес, «꿈처럼»? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "꿈처럼 же 처럼 꿈?",
+   "s3_ins": "Башталыш калат – сүйлөмдү N처럼 менен бүтүрүңүз.",
+   "scene_btn": "Ырдын аталышы менен машыгуу"
+  }
+ }
+}

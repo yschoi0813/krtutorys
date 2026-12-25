@@ -16,7 +16,7 @@ document.body.insertAdjacentHTML('afterbegin',`<header><div class="in">
 <p>${esc(D.meta.level_ko||'')}<br><span class="de" id="hsub"></span></p>
 <label class="langsel">🌐 <select id="lang" aria-label="Language · 언어"></select></label>
 ${D.meta.workbook_pdf?`<a class="wbdl" id="wbdl" target="_blank" rel="noopener">📄 <span>워크북 PDF</span> · <span id="wbdlt"></span></a>`:''}
-${D.meta.scene_url?`<a class="wbdl scene" id="scenebtn">🎬 <span>명대사로 연습하기</span> · <span id="scenet"></span></a>`:''}
+${D.meta.scene_url?`<a class="wbdl scene" id="scenebtn">🎬 <span>${esc(D.meta.scene_ko||'명대사로 연습하기')}</span> · <span id="scenet"></span></a>`:''}
 </div></header>
 <nav aria-label="단계"><div class="in" id="nav"></div></nav>
 <main id="app"></main>
@@ -227,9 +227,12 @@ function render(){
 
 function attempt(id){st.att[id]=(st.att[id]||0)+1}
 
+const preCE=val=>(D.connector_errors||[]).find(e=>e.strict&&new RegExp(e.pattern).test(norm(val)));
+const preFb=(id,val)=>{const e=preCE(val);if(!e)return '';attempt(id);return fbBox('almost',e.ko,T('ce.'+D.connector_errors.indexOf(e)))};
 function checkVocab(){
   const v=V[st.vi], val=document.getElementById('vin').value; st.inp[v.id]=val;
   let html;
+  const pf=preFb(v.id,val);if(pf){st.inp['fb_'+v.id]=pf;render();document.getElementById('vin').focus();return}
   if(v.accepted.some(a=>tight(a)===tight(val))){st.res[v.id]='ok';html=fbBox('ok',FL.correct.ko,T('correct'))}
   else{attempt(v.id);const [ko,de]=ruleFb(v.rule);
     const known=(v.common_errors||[]).some(e=>tight(e.input)===tight(val));
@@ -258,6 +261,7 @@ function check1(s){
 function check2(s){
   const id=s.id+'-2', val=document.getElementById('t2').value; st.inp[id]=val; const c=s.stage2;
   let html;
+  const pf2=preFb(id,val);if(pf2){st.inp['fb_'+id]=pf2+askBtn(2);render();return}
   const opt=c.optional_chip?c.optional_chip.text:'';
   if((c.accepted_with_optional||[]).some(a=>tight(a)===tight(val))){st.res[id]='ok';html=fbBox('ok','정답이에요! ‘어떻게’ 카드까지 넣어서 문장이 더 풍부해졌어요. 👏',T('s2_opt_ok'))}
   else if(c.accepted.some(a=>tight(a)===tight(val))){st.res[id]='ok';html=fbBox('ok',FL.correct.ko+(opt?` 다음에는 ‘${opt}’ 카드도 넣어 보세요.`:''),T('correct')+(opt?' '+T('s2_try_opt',opt):''))}

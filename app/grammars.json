@@ -302,5 +302,21 @@
    "ky": "… чейин"
   },
   "blog": "https://blog.naver.com/kr-tutor-ys/224515602160"
+ },
+ {
+  "slug": "cheoreom",
+  "grammar": "N처럼",
+  "level": "초급 · TOPIK 2 · A2",
+  "desc": {
+   "ko": "무엇과 비슷한지 말하기",
+   "de": "wie … (aber hinten!)",
+   "en": "like … (but at the end!)",
+   "uz": "… kabi, … dek",
+   "ru": "как … (но в конце!)",
+   "vi": "như … (nhưng đứng sau!)",
+   "zh": "像……一样",
+   "ky": "… сыяктуу, … дай"
+  },
+  "blog": ""
  }
 ]

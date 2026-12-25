@@ -85,7 +85,7 @@ fetch('../../app/ui.json').then(r=>r.json()).then(UI=>{
  ${st.mr?st.mr:''}</div>
 
 <div class="card"><h3 class="title">👣 다음 단계 · ${esc(t('s6'))}</h3>
- <div class="links"><a class="c" href="../../#${L}">🎬 ${esc(t('more'))}</a>${BLOG?`<a class="g2" href="${BLOG}" target="_blank" rel="noopener">📖 블로그 글</a>`:''}</div></div>
+ <div class="links"><a class="c" href="../../#${L}">🎬 ${esc(t('more'))}</a><a class="g2" href="../../cheoreom/#${L}">✏️ N처럼 연습 · ${esc(({de:'Mehr Übungen: N처럼',en:'More practice: N처럼',uz:'Ko‘proq mashq: N처럼',ru:'Больше практики: N처럼',vi:'Luyện thêm: N처럼',zh:'更多练习：N처럼',ky:'Көбүрөөк машыгуу: N처럼'})[L]||'')}</a>${BLOG?`<a class="g2" href="${BLOG}" target="_blank" rel="noopener">📖 블로그 글</a>`:''}</div></div>
 <div id="ml-sub"></div>`;
     document.getElementById('qchk').onclick=()=>{st.q=S.quiz.map((a,i)=>document.getElementById('q'+i).value.trim());st.qr=S.quiz.map((a,i)=>norm(st.q[i])===norm(a[1]));draw()};
     document.getElementById('mchk').onclick=checkMy;
