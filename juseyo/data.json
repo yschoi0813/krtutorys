@@ -1,0 +1,1614 @@
+{
+ "meta": {
+  "title": "-아/어 주세요 워크북 · 초급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "초급 · TOPIK 2급",
+   "cefr": "A2"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-27",
+  "links": {
+   "grammar_post": "",
+   "culture_post": ""
+  },
+  "slug": "juseyo",
+  "grammar": "-아/어 주세요",
+  "title_ko": "-아/어 주세요 연습",
+  "level_ko": "초급 · TOPIK 2급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "초급, TOPIK 2급, A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-juseyo-basis-v1",
+  "workbook_pdf": false,
+  "quick": [
+   {
+    "label": "물 주세요 vs 멈춰 주세요?",
+    "q": "‘물 주세요’와 ‘멈춰 주세요’는 어떻게 달라요?"
+   },
+   {
+    "label": "-(으)세요 vs -아/어 주세요?",
+    "q": "‘기다리세요’와 ‘기다려 주세요’는 어떻게 달라요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: -아/어 주세요",
+  "part_ko": "앞부분",
+  "s3_title_ko": "-아/어 주세요 + 나의 이야기",
+  "s3_rule_ko": "(-아/어 주세요: 앞은 부탁하는 이유 -(으)니까, 뒤에는 그 이유 때문에 상대방에게 부탁하는 말이 와야 하며 학습자가 직접 V-아/어 주세요를 써야 함. 더 공손한 -아/어 주시겠어요?와 -아/어 주십시오도 정답. 이유와 부탁이 자연스럽게 이어져야 함)",
+  "s3_bad_example": "지금 회의 중이니까 큰 소리로 노래해 주세요",
+  "selfcheck_form_ko": "동사에 -아/어 주세요를 붙일 수 있다 (ㅏ·ㅗ → 아 주세요, 그 밖 → 어 주세요, 하다 → 해 주세요)",
+  "culture_label": ""
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "다른 사람에게 어떤 행동을 공손하게 부탁할 때 써요. 부탁하는 이유는 앞에 -(으)니까로 말해요.",
+   "de": "„Bitte …“ – man bittet jemanden höflich, etwas zu tun. Den Grund nennt man vorher mit -(으)니까."
+  },
+  "rules": {
+   "a": {
+    "label": "ㅏ, ㅗ + -아 주세요",
+    "ko": "어간의 마지막 모음이 ㅏ, ㅗ이면 -아 주세요를 붙여요. (찾다 → 찾아 주세요, 오다 → 와 주세요)",
+    "de": "Letzter Stammvokal ㅏ oder ㅗ: -아 주세요 (찾다 → 찾아 주세요, 오다 → 와 주세요)."
+   },
+   "eo": {
+    "label": "그 밖의 모음 + -어 주세요",
+    "ko": "ㅏ, ㅗ가 아니면 -어 주세요를 붙여요. (적다 → 적어 주세요, 기다리다 → 기다려 주세요, 멈추다 → 멈춰 주세요)",
+    "de": "Andere Vokale: -어 주세요 (적다 → 적어 주세요, 기다리다 → 기다려 주세요, 멈추다 → 멈춰 주세요)."
+   },
+   "ha": {
+    "label": "하다 → 해 주세요",
+    "ko": "하다로 끝나는 동사는 해 주세요가 돼요. (확인하다 → 확인해 주세요)",
+    "de": "Verben auf 하다: 해 주세요 (확인하다 → 확인해 주세요)."
+   },
+   "irr": {
+    "label": "으 탈락 · 르 불규칙",
+    "ko": "쓰다는 으가 없어지고, 부르다는 ㄹㄹ로 바뀌어요. (쓰다 → 써 주세요, 부르다 → 불러 주세요)",
+    "de": "Unregelmäßig: Bei 쓰다 fällt ㅡ weg, bei 부르다 wird 르 zu ㄹㄹ (쓰다 → 써 주세요, 부르다 → 불러 주세요)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "(아|어|해|와|워|라|나)서$",
+   "ko": "부탁하는 이유는 ‘-아/어서’가 아니라 ‘-(으)니까’로 말해요. (추우니까 문을 닫아 주세요)",
+   "de": "Vor einer Bitte nennt man den Grund mit -(으)니까, nicht mit -아/어서 (추우니까 문을 닫아 주세요)."
+  },
+  {
+   "pattern": "고( ?주세요)?$",
+   "ko": "‘-고 주세요’가 아니라 ‘-아/어 주세요’예요. (보내 주세요)",
+   "de": "Nicht -고 주세요, sondern -아/어 주세요 (보내 주세요)."
+  },
+  {
+   "pattern": "^(멈추|기다리|적|찾|닫|오|확인하|설명하|쓰|부르|가르치|만들|보내지)( ?주세요)?$",
+   "ko": "어간에 바로 ‘주세요’를 붙이지 않아요. 먼저 -아/어를 붙이세요. (멈추다 → 멈춰 주세요)",
+   "de": "주세요 kommt nicht direkt an den Stamm. Erst -아/어 anhängen (멈추다 → 멈춰 주세요)."
+  },
+  {
+   "pattern": "주새요|주셰요|주쎄요",
+   "ko": "맞춤법을 확인하세요. ‘주세요’예요.",
+   "de": "Achte auf die Schreibung: 주세요."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "보내다",
+   "de": "schicken",
+   "answer": "보내 주세요",
+   "accepted": [
+    "보내 주세요"
+   ],
+   "rule": "eo",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "멈추다",
+   "de": "anhalten, stoppen",
+   "answer": "멈춰 주세요",
+   "rule": "eo",
+   "accepted": [
+    "멈춰 주세요",
+    "멈추어 주세요",
+    "멈춰 주십시오",
+    "멈춰 주시겠어요?"
+   ],
+   "common_errors": [
+    {
+     "input": "멈추 주세요",
+     "rule": "eo"
+    },
+    {
+     "input": "멈처 주세요",
+     "rule": "eo"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "찾다",
+   "de": "suchen, finden",
+   "answer": "찾아 주세요",
+   "rule": "a",
+   "accepted": [
+    "찾아 주세요",
+    "찾아 주십시오",
+    "찾아 주시겠어요?"
+   ],
+   "common_errors": [
+    {
+     "input": "찾어 주세요",
+     "rule": "a"
+    },
+    {
+     "input": "찾 주세요",
+     "rule": "a"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "확인하다",
+   "de": "prüfen",
+   "answer": "확인해 주세요",
+   "rule": "ha",
+   "accepted": [
+    "확인해 주세요",
+    "확인하여 주세요",
+    "확인해 주십시오",
+    "확인해 주시겠어요?"
+   ],
+   "common_errors": [
+    {
+     "input": "확인하 주세요",
+     "rule": "ha"
+    },
+    {
+     "input": "확인하아 주세요",
+     "rule": "ha"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "기다리다",
+   "de": "warten",
+   "answer": "기다려 주세요",
+   "rule": "eo",
+   "accepted": [
+    "기다려 주세요",
+    "기다려 주십시오",
+    "기다려 주시겠어요?"
+   ],
+   "common_errors": [
+    {
+     "input": "기다리 주세요",
+     "rule": "eo"
+    },
+    {
+     "input": "기다려요 주세요",
+     "rule": "eo"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "닫다",
+   "de": "zumachen",
+   "answer": "닫아 주세요",
+   "rule": "a",
+   "accepted": [
+    "닫아 주세요",
+    "닫아 주십시오",
+    "닫아 주시겠어요?"
+   ],
+   "common_errors": [
+    {
+     "input": "닫어 주세요",
+     "rule": "a"
+    },
+    {
+     "input": "닫 주세요",
+     "rule": "a"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "적다",
+   "de": "aufschreiben",
+   "answer": "적어 주세요",
+   "rule": "eo",
+   "accepted": [
+    "적어 주세요",
+    "적어 주십시오",
+    "적어 주시겠어요?"
+   ],
+   "common_errors": [
+    {
+     "input": "적아 주세요",
+     "rule": "eo"
+    },
+    {
+     "input": "적 주세요",
+     "rule": "eo"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "쓰다",
+   "de": "schreiben",
+   "answer": "써 주세요",
+   "rule": "irr",
+   "accepted": [
+    "써 주세요",
+    "써 주십시오",
+    "써 주시겠어요?"
+   ],
+   "common_errors": [
+    {
+     "input": "쓰어 주세요",
+     "rule": "irr"
+    },
+    {
+     "input": "쓰 주세요",
+     "rule": "irr"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "오다",
+   "de": "kommen",
+   "answer": "와 주세요",
+   "rule": "a",
+   "accepted": [
+    "와 주세요",
+    "와 주십시오",
+    "와 주시겠어요?"
+   ],
+   "common_errors": [
+    {
+     "input": "오 주세요",
+     "rule": "a"
+    },
+    {
+     "input": "오어 주세요",
+     "rule": "a"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "설명하다",
+   "de": "erklären",
+   "answer": "설명해 주세요",
+   "rule": "ha",
+   "accepted": [
+    "설명해 주세요",
+    "설명하여 주세요",
+    "설명해 주십시오",
+    "설명해 주시겠어요?"
+   ],
+   "common_errors": [
+    {
+     "input": "설명하 주세요",
+     "rule": "ha"
+    },
+    {
+     "input": "설명하어 주세요",
+     "rule": "ha"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "부르다",
+   "de": "rufen",
+   "answer": "불러 주세요",
+   "rule": "irr",
+   "accepted": [
+    "불러 주세요",
+    "불러 주십시오",
+    "불러 주시겠어요?"
+   ],
+   "common_errors": [
+    {
+     "input": "부르 주세요",
+     "rule": "irr"
+    },
+    {
+     "input": "부르어 주세요",
+     "rule": "irr"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "B-S1",
+   "source": [
+    "다른 팀이 내용을 확인하고 있어요.",
+    "이 업무를 잠시 멈춰요. (부탁)"
+   ],
+   "de": "Ein anderes Team prüft gerade den Inhalt. + Diese Arbeit kurz pausieren. (Bitte)",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어 주세요 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "다른 팀이 내용을 확인하고 있으니까 이 업무를 잠시 멈춰 주세요.",
+    "accepted": [
+     "다른 팀이 내용을 확인하고 있으니까 이 업무를 잠시 멈춰 주세요."
+    ],
+    "target_form": "멈춰 주세요",
+    "rule": "eo",
+    "tiles": {
+     "tokens": [
+      "다른",
+      "팀이",
+      "내용을",
+      "확인하고",
+      "있으니까",
+      "이",
+      "업무를",
+      "잠시",
+      "멈춰",
+      "주세요."
+     ],
+     "distractors": [
+      "멈추",
+      "있어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "멈춰 주세요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "지금"
+     },
+     {
+      "type_ko": "누가",
+      "type_de": "wer",
+      "text": "디자인팀도"
+     }
+    ],
+    "answer": "다른 팀이 지금 내용을 확인하고 있으니까 디자인팀도 이 업무를 잠시 멈춰 주세요.",
+    "accepted": [
+     "다른 팀이 지금 내용을 확인하고 있으니까 디자인팀도 이 업무를 잠시 멈춰 주세요.",
+     "지금 다른 팀이 내용을 확인하고 있으니까 디자인팀도 이 업무를 잠시 멈춰 주세요.",
+     "다른 팀이 내용을 지금 확인하고 있으니까 디자인팀도 이 업무를 잠시 멈춰 주세요.",
+     "다른 팀이 내용을 확인하고 있으니까 디자인팀도 지금 이 업무를 잠시 멈춰 주세요.",
+     "다른 팀이 내용을 확인하고 있으니까 지금 디자인팀도 이 업무를 잠시 멈춰 주세요."
+    ],
+    "check": {
+     "must_contain": [
+      "지금",
+      "디자인팀도",
+      "멈춰 주세요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 부탁하는 말을 -아/어 주세요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib deine Bitte mit -아/어 주세요."
+    },
+    "question": {
+     "ko": "지금 회의 중이에요. 큰 소리로 전화하는 동료에게 부탁해 보세요.",
+     "de": "Du bist gerade im Meeting. Bitte einen Kollegen, der laut telefoniert, um etwas."
+    },
+    "frame": "지금 회의 중이니까 ______.",
+    "open_answer": true,
+    "samples": [
+     "지금 회의 중이니까 조금 조용히 말해 주세요.",
+     "지금 회의 중이니까 밖에서 전화해 주세요."
+    ],
+    "check": {
+     "must_start_with": "지금 회의 중이니까",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "비즈니스 팁: 한국 회사에서는 ‘잠시 멈춰 주세요’ 대신 ‘홀딩해 주세요’라고도 말해요. 영어 holding에 ‘하다’를 붙인 말이고, 들고 있으라는 뜻이 아니에요.",
+     "de": "Business-Tipp: In koreanischen Firmen sagt man statt „잠시 멈춰 주세요“ auch „홀딩해 주세요“. Das ist englisch „holding“ + 하다 und heißt nicht „festhalten“, sondern „kurz pausieren“."
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "자료가 필요해요.",
+    "이메일로 보내요. (부탁)"
+   ],
+   "de": "Ich brauche die Unterlagen. + Per E-Mail schicken. (Bitte)",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어 주세요 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "자료가 필요하니까 이메일로 보내 주세요.",
+    "accepted": [
+     "자료가 필요하니까 이메일로 보내 주세요."
+    ],
+    "target_form": "보내 주세요",
+    "rule": "eo",
+    "tiles": {
+     "tokens": [
+      "자료가",
+      "필요하니까",
+      "이메일로",
+      "보내",
+      "주세요."
+     ],
+     "distractors": [
+      "보내고",
+      "필요해서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "보내 주세요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "오늘 오후까지"
+     },
+     {
+      "type_ko": "누구에게",
+      "type_de": "wem",
+      "text": "저에게"
+     }
+    ],
+    "answer": "자료가 필요하니까 오늘 오후까지 저에게 이메일로 보내 주세요.",
+    "accepted": [
+     "자료가 필요하니까 오늘 오후까지 저에게 이메일로 보내 주세요.",
+     "자료가 필요하니까 오늘 오후까지 이메일로 저에게 보내 주세요.",
+     "자료가 필요하니까 저에게 오늘 오후까지 이메일로 보내 주세요.",
+     "자료가 필요하니까 저에게 이메일로 오늘 오후까지 보내 주세요.",
+     "자료가 필요하니까 이메일로 오늘 오후까지 저에게 보내 주세요.",
+     "자료가 필요하니까 이메일로 저에게 오늘 오후까지 보내 주세요."
+    ],
+    "check": {
+     "must_contain": [
+      "오늘 오후까지",
+      "저에게",
+      "보내 주세요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 부탁하는 말을 -아/어 주세요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib deine Bitte mit -아/어 주세요."
+    },
+    "question": {
+     "ko": "동료가 보낸 파일이 안 열려요. 동료에게 어떻게 부탁해요?",
+     "de": "Die Datei von deiner Kollegin lässt sich nicht öffnen. Worum bittest du sie?"
+    },
+    "frame": "파일이 안 열리니까 ______.",
+    "open_answer": true,
+    "samples": [
+     "파일이 안 열리니까 다시 보내 주세요.",
+     "파일이 안 열리니까 PDF로 바꿔 주세요."
+    ],
+    "check": {
+     "must_start_with": "파일이 안 열리니까",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "글씨가 작아요.",
+    "크게 써요. (부탁)"
+   ],
+   "de": "Die Schrift ist klein. + Groß schreiben. (Bitte)",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어 주세요 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "글씨가 작으니까 크게 써 주세요.",
+    "accepted": [
+     "글씨가 작으니까 크게 써 주세요."
+    ],
+    "target_form": "써 주세요",
+    "rule": "irr",
+    "tiles": {
+     "tokens": [
+      "글씨가",
+      "작으니까",
+      "크게",
+      "써",
+      "주세요."
+     ],
+     "distractors": [
+      "쓰어",
+      "작아서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "써 주세요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디에",
+      "type_de": "wohin",
+      "text": "칠판에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "조금 더"
+     }
+    ],
+    "answer": "글씨가 작으니까 칠판에 조금 더 크게 써 주세요.",
+    "accepted": [
+     "글씨가 작으니까 칠판에 조금 더 크게 써 주세요.",
+     "글씨가 작으니까 조금 더 크게 칠판에 써 주세요."
+    ],
+    "check": {
+     "must_contain": [
+      "칠판에",
+      "조금 더",
+      "써 주세요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 부탁하는 말을 -아/어 주세요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib deine Bitte mit -아/어 주세요."
+    },
+    "question": {
+     "ko": "단어가 어려워요. 선생님께 어떻게 부탁해요?",
+     "de": "Das Wort ist schwierig. Worum bittest du deine Lehrerin?"
+    },
+    "frame": "단어가 어려우니까 ______.",
+    "open_answer": true,
+    "samples": [
+     "단어가 어려우니까 천천히 설명해 주세요.",
+     "단어가 어려우니까 한 번 더 말해 주세요."
+    ],
+    "check": {
+     "must_start_with": "단어가 어려우니까",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "여기를 잘 몰라요.",
+    "지하철역까지 가는 길을 가르쳐요. (부탁)"
+   ],
+   "de": "Ich kenne mich hier nicht gut aus. + Den Weg zur U-Bahn-Station erklären. (Bitte)",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어 주세요 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "여기를 잘 모르니까 지하철역까지 가는 길을 가르쳐 주세요.",
+    "accepted": [
+     "여기를 잘 모르니까 지하철역까지 가는 길을 가르쳐 주세요."
+    ],
+    "target_form": "가르쳐 주세요",
+    "rule": "eo",
+    "tiles": {
+     "tokens": [
+      "여기를",
+      "잘",
+      "모르니까",
+      "지하철역까지",
+      "가는",
+      "길을",
+      "가르쳐",
+      "주세요."
+     ],
+     "distractors": [
+      "가르치",
+      "몰라서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "가르쳐 주세요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "누구에게",
+      "type_de": "wem",
+      "text": "저에게"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "천천히"
+     }
+    ],
+    "answer": "여기를 잘 모르니까 저에게 지하철역까지 가는 길을 천천히 가르쳐 주세요.",
+    "accepted": [
+     "여기를 잘 모르니까 저에게 지하철역까지 가는 길을 천천히 가르쳐 주세요.",
+     "여기를 잘 모르니까 저에게 천천히 지하철역까지 가는 길을 가르쳐 주세요.",
+     "여기를 잘 모르니까 지하철역까지 가는 길을 저에게 천천히 가르쳐 주세요.",
+     "여기를 잘 모르니까 지하철역까지 가는 길을 천천히 저에게 가르쳐 주세요.",
+     "여기를 잘 모르니까 천천히 저에게 지하철역까지 가는 길을 가르쳐 주세요.",
+     "여기를 잘 모르니까 천천히 지하철역까지 가는 길을 저에게 가르쳐 주세요."
+    ],
+    "check": {
+     "must_contain": [
+      "저에게",
+      "천천히",
+      "가르쳐 주세요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 부탁하는 말을 -아/어 주세요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib deine Bitte mit -아/어 주세요."
+    },
+    "question": {
+     "ko": "한국 식당에 처음 왔어요. 직원에게 무엇을 부탁해요?",
+     "de": "Du bist zum ersten Mal in diesem koreanischen Restaurant. Worum bittest du?"
+    },
+    "frame": "이 식당에 처음 왔으니까 ______.",
+    "open_answer": true,
+    "samples": [
+     "이 식당에 처음 왔으니까 맛있는 메뉴를 추천해 주세요.",
+     "이 식당에 처음 왔으니까 먹는 방법을 알려 주세요."
+    ],
+    "check": {
+     "must_start_with": "이 식당에 처음 왔으니까",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "밖이 추워요.",
+    "문을 닫아요. (부탁)"
+   ],
+   "de": "Draußen ist es kalt. + Die Tür zumachen. (Bitte)",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어 주세요 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "밖이 추우니까 문을 닫아 주세요.",
+    "accepted": [
+     "밖이 추우니까 문을 닫아 주세요."
+    ],
+    "target_form": "닫아 주세요",
+    "rule": "a",
+    "tiles": {
+     "tokens": [
+      "밖이",
+      "추우니까",
+      "문을",
+      "닫아",
+      "주세요."
+     ],
+     "distractors": [
+      "닫어",
+      "추워서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "닫아 주세요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "들어올 때"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "꼭"
+     }
+    ],
+    "answer": "밖이 추우니까 들어올 때 문을 꼭 닫아 주세요.",
+    "accepted": [
+     "밖이 추우니까 들어올 때 문을 꼭 닫아 주세요.",
+     "밖이 추우니까 들어올 때 꼭 문을 닫아 주세요.",
+     "밖이 추우니까 문을 들어올 때 꼭 닫아 주세요."
+    ],
+    "check": {
+     "must_contain": [
+      "들어올 때",
+      "꼭",
+      "닫아 주세요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 부탁하는 말을 -아/어 주세요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib deine Bitte mit -아/어 주세요."
+    },
+    "question": {
+     "ko": "방이 너무 더워요. 옆에 있는 친구에게 부탁해 보세요.",
+     "de": "Im Zimmer ist es zu heiß. Bitte den Freund neben dir um etwas."
+    },
+    "frame": "방이 너무 더우니까 ______.",
+    "open_answer": true,
+    "samples": [
+     "방이 너무 더우니까 창문을 열어 주세요.",
+     "방이 너무 더우니까 에어컨을 켜 주세요."
+    ],
+    "check": {
+     "must_start_with": "방이 너무 더우니까",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "비가 와요.",
+    "역 안에서 기다려요. (부탁)"
+   ],
+   "de": "Es regnet. + Im Bahnhof warten. (Bitte)",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어 주세요 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "비가 오니까 역 안에서 기다려 주세요.",
+    "accepted": [
+     "비가 오니까 역 안에서 기다려 주세요."
+    ],
+    "target_form": "기다려 주세요",
+    "rule": "eo",
+    "tiles": {
+     "tokens": [
+      "비가",
+      "오니까",
+      "역",
+      "안에서",
+      "기다려",
+      "주세요."
+     ],
+     "distractors": [
+      "기다리",
+      "와서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "기다려 주세요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디에",
+      "type_de": "wohin",
+      "text": "밖에"
+     },
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie lange",
+      "text": "10분만"
+     }
+    ],
+    "answer": "밖에 비가 오니까 역 안에서 10분만 기다려 주세요.",
+    "accepted": [
+     "밖에 비가 오니까 역 안에서 10분만 기다려 주세요.",
+     "밖에 비가 오니까 10분만 역 안에서 기다려 주세요."
+    ],
+    "check": {
+     "must_contain": [
+      "밖에",
+      "10분만",
+      "기다려 주세요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 부탁하는 말을 -아/어 주세요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib deine Bitte mit -아/어 주세요."
+    },
+    "question": {
+     "ko": "친구와의 약속에 늦을 것 같아요. 친구에게 부탁해 보세요.",
+     "de": "Du kommst wohl zu spät zu einer Verabredung. Bitte deinen Freund um etwas."
+    },
+    "frame": "조금 늦을 것 같으니까 ______.",
+    "open_answer": true,
+    "samples": [
+     "조금 늦을 것 같으니까 카페에서 기다려 주세요.",
+     "조금 늦을 것 같으니까 먼저 주문해 주세요."
+    ],
+    "check": {
+     "must_start_with": "조금 늦을 것 같으니까",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "매운 음식을 못 먹어요.",
+    "안 맵게 만들어요. (부탁)"
+   ],
+   "de": "Ich kann nichts Scharfes essen. + Nicht scharf zubereiten. (Bitte)",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어 주세요 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "매운 음식을 못 먹으니까 안 맵게 만들어 주세요.",
+    "accepted": [
+     "매운 음식을 못 먹으니까 안 맵게 만들어 주세요."
+    ],
+    "target_form": "만들어 주세요",
+    "rule": "eo",
+    "tiles": {
+     "tokens": [
+      "매운",
+      "음식을",
+      "못",
+      "먹으니까",
+      "안",
+      "맵게",
+      "만들어",
+      "주세요."
+     ],
+     "distractors": [
+      "만들",
+      "먹어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "만들어 주세요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "누가",
+      "type_de": "wer",
+      "text": "아이가"
+     },
+     {
+      "type_ko": "무엇을",
+      "type_de": "was",
+      "text": "김치찌개를"
+     }
+    ],
+    "answer": "아이가 매운 음식을 못 먹으니까 김치찌개를 안 맵게 만들어 주세요.",
+    "accepted": [
+     "아이가 매운 음식을 못 먹으니까 김치찌개를 안 맵게 만들어 주세요.",
+     "아이가 매운 음식을 못 먹으니까 안 맵게 김치찌개를 만들어 주세요.",
+     "매운 음식을 아이가 못 먹으니까 김치찌개를 안 맵게 만들어 주세요."
+    ],
+    "check": {
+     "must_contain": [
+      "아이가",
+      "김치찌개를",
+      "만들어 주세요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 부탁하는 말을 -아/어 주세요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib deine Bitte mit -아/어 주세요."
+    },
+    "question": {
+     "ko": "식당에서 음식이 남았어요. 직원에게 무엇을 부탁해요?",
+     "de": "Im Restaurant ist Essen übrig. Worum bittest du die Bedienung?"
+    },
+    "frame": "음식이 조금 남았으니까 ______.",
+    "open_answer": true,
+    "samples": [
+     "음식이 조금 남았으니까 포장해 주세요.",
+     "음식이 조금 남았으니까 작은 봉투에 넣어 주세요."
+    ],
+    "check": {
+     "must_start_with": "음식이 조금 남았으니까",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "물 주세요와 멈춰 주세요: 물건이 필요하면 ‘물 주세요’처럼 명사 뒤에 주세요를 써요. 행동을 부탁하면 ‘만들어 주세요’처럼 동사에 -아/어 주세요를 써요.",
+     "de": "물 주세요 oder 만들어 주세요? Möchte man eine Sache, steht 주세요 nach dem Nomen (물 주세요 = Wasser, bitte). Bittet man um eine Handlung, steht -아/어 주세요 am Verb (만들어 주세요 = Bitte machen Sie …)."
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "회의가 끝났어요.",
+    "할 일을 적어요. (부탁)"
+   ],
+   "de": "Das Meeting ist zu Ende. + Die Aufgaben aufschreiben. (Bitte)",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어 주세요 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "회의가 끝났으니까 할 일을 적어 주세요.",
+    "accepted": [
+     "회의가 끝났으니까 할 일을 적어 주세요."
+    ],
+    "target_form": "적어 주세요",
+    "rule": "eo",
+    "tiles": {
+     "tokens": [
+      "회의가",
+      "끝났으니까",
+      "할",
+      "일을",
+      "적어",
+      "주세요."
+     ],
+     "distractors": [
+      "적아",
+      "끝나서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "적어 주세요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "오늘까지"
+     },
+     {
+      "type_ko": "어디에",
+      "type_de": "wohin",
+      "text": "회의록에"
+     }
+    ],
+    "answer": "회의가 끝났으니까 오늘까지 회의록에 할 일을 적어 주세요.",
+    "accepted": [
+     "회의가 끝났으니까 오늘까지 회의록에 할 일을 적어 주세요.",
+     "회의가 끝났으니까 오늘까지 할 일을 회의록에 적어 주세요.",
+     "회의가 끝났으니까 회의록에 오늘까지 할 일을 적어 주세요.",
+     "회의가 끝났으니까 회의록에 할 일을 오늘까지 적어 주세요.",
+     "회의가 끝났으니까 할 일을 오늘까지 회의록에 적어 주세요.",
+     "회의가 끝났으니까 할 일을 회의록에 오늘까지 적어 주세요."
+    ],
+    "check": {
+     "must_contain": [
+      "오늘까지",
+      "회의록에",
+      "적어 주세요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 부탁하는 말을 -아/어 주세요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib deine Bitte mit -아/어 주세요."
+    },
+    "question": {
+     "ko": "내일 고객과 미팅이 있어요. 동료에게 공손하게 부탁해 보세요.",
+     "de": "Morgen hast du ein Meeting mit einem Kunden. Bitte eine Kollegin höflich um etwas."
+    },
+    "frame": "내일 고객과 미팅이 있으니까 ______.",
+    "open_answer": true,
+    "samples": [
+     "내일 고객과 미팅이 있으니까 오늘 자료를 확인해 주세요.",
+     "내일 고객과 미팅이 있으니까 회의실을 예약해 주시겠어요?"
+    ],
+    "check": {
+     "must_start_with": "내일 고객과 미팅이 있으니까",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "비즈니스 팁: 고객이나 상사에게는 ‘-아/어 주시겠어요?’가 더 공손해요. 이메일에서는 ‘-아/어 주시기 바랍니다’도 자주 써요. (자료를 확인해 주시기 바랍니다.)",
+     "de": "Business-Tipp: Zu Kunden oder Vorgesetzten ist „-아/어 주시겠어요?“ (Könnten Sie …?) höflicher. In E-Mails liest man oft „-아/어 주시기 바랍니다“: 자료를 확인해 주시기 바랍니다. (Bitte prüfen Sie die Unterlagen.)"
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.a": "Letzter Stammvokal ㅏ oder ㅗ: -아 주세요 (찾다 → 찾아 주세요, 오다 → 와 주세요).",
+   "r.eo": "Andere Vokale: -어 주세요 (적다 → 적어 주세요, 기다리다 → 기다려 주세요, 멈추다 → 멈춰 주세요).",
+   "r.ha": "Verben auf 하다: 해 주세요 (확인하다 → 확인해 주세요).",
+   "r.irr": "Unregelmäßig: Bei 쓰다 fällt ㅡ weg, bei 부르다 wird 르 zu ㄹㄹ (쓰다 → 써 주세요, 부르다 → 불러 주세요).",
+   "ce.0": "Vor einer Bitte nennt man den Grund mit -(으)니까, nicht mit -아/어서 (추우니까 문을 닫아 주세요).",
+   "ce.1": "Nicht -고 주세요, sondern -아/어 주세요 (보내 주세요).",
+   "ce.2": "주세요 kommt nicht direkt an den Stamm. Erst -아/어 anhängen (멈추다 → 멈춰 주세요).",
+   "ce.3": "Achte auf die Schreibung: 주세요.",
+   "v.B-V1": "anhalten, stoppen",
+   "v.B-V2": "suchen, finden",
+   "v.B-V3": "prüfen",
+   "v.B-V4": "warten",
+   "v.B-V5": "zumachen",
+   "v.B-V6": "aufschreiben",
+   "v.B-V7": "schreiben",
+   "v.B-V8": "kommen",
+   "v.B-V9": "erklären",
+   "v.B-V10": "rufen",
+   "q_rule": "Was ist der Unterschied zwischen „기다리세요“ und „기다려 주세요“? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "기다리세요 oder 기다려 주세요?",
+   "s3_ins": "Der Anfang bleibt – schreib deine Bitte mit -아/어 주세요.",
+   "s.B-S1": "Ein anderes Team prüft gerade den Inhalt. + Diese Arbeit kurz pausieren. (Bitte)",
+   "q.B-S1": "Du bist gerade im Meeting. Bitte einen Kollegen, der laut telefoniert, um etwas.",
+   "c.B-S1": "Business-Tipp: In koreanischen Firmen sagt man statt „잠시 멈춰 주세요“ auch „홀딩해 주세요“. Das ist englisch „holding“ + 하다 und heißt nicht „festhalten“, sondern „kurz pausieren“.",
+   "s.B-S2": "Ich brauche die Unterlagen. + Per E-Mail schicken. (Bitte)",
+   "q.B-S2": "Die Datei von deiner Kollegin lässt sich nicht öffnen. Worum bittest du sie?",
+   "s.B-S3": "Die Schrift ist klein. + Groß schreiben. (Bitte)",
+   "q.B-S3": "Das Wort ist schwierig. Worum bittest du deine Lehrerin?",
+   "s.B-S4": "Ich kenne mich hier nicht gut aus. + Den Weg zur U-Bahn-Station erklären. (Bitte)",
+   "q.B-S4": "Du bist zum ersten Mal in diesem koreanischen Restaurant. Worum bittest du?",
+   "s.B-S5": "Draußen ist es kalt. + Die Tür zumachen. (Bitte)",
+   "q.B-S5": "Im Zimmer ist es zu heiß. Bitte den Freund neben dir um etwas.",
+   "s.B-S6": "Es regnet. + Im Bahnhof warten. (Bitte)",
+   "q.B-S6": "Du kommst wohl zu spät zu einer Verabredung. Bitte deinen Freund um etwas.",
+   "s.B-S7": "Ich kann nichts Scharfes essen. + Nicht scharf zubereiten. (Bitte)",
+   "q.B-S7": "Im Restaurant ist Essen übrig. Worum bittest du die Bedienung?",
+   "c.B-S7": "물 주세요 oder 만들어 주세요? Möchte man eine Sache, steht 주세요 nach dem Nomen (물 주세요 = Wasser, bitte). Bittet man um eine Handlung, steht -아/어 주세요 am Verb (만들어 주세요 = Bitte machen Sie …).",
+   "s.B-S8": "Das Meeting ist zu Ende. + Die Aufgaben aufschreiben. (Bitte)",
+   "q.B-S8": "Morgen hast du ein Meeting mit einem Kunden. Bitte eine Kollegin höflich um etwas.",
+   "c.B-S8": "Business-Tipp: Zu Kunden oder Vorgesetzten ist „-아/어 주시겠어요?“ (Könnten Sie …?) höflicher. In E-Mails liest man oft „-아/어 주시기 바랍니다“: 자료를 확인해 주시기 바랍니다. (Bitte prüfen Sie die Unterlagen.)"
+  },
+  "en": {
+   "r.a": "Last stem vowel ㅏ or ㅗ: -아 주세요 (찾다 → 찾아 주세요, 오다 → 와 주세요).",
+   "r.eo": "Other vowels: -어 주세요 (적다 → 적어 주세요, 기다리다 → 기다려 주세요, 멈추다 → 멈춰 주세요).",
+   "r.ha": "Verbs ending in 하다: 해 주세요 (확인하다 → 확인해 주세요).",
+   "r.irr": "Irregular: 쓰다 drops ㅡ; in 부르다, 르 becomes ㄹㄹ (쓰다 → 써 주세요, 부르다 → 불러 주세요).",
+   "ce.0": "Before a request, give the reason with -(으)니까, not -아/어서 (추우니까 문을 닫아 주세요).",
+   "ce.1": "Not -고 주세요 but -아/어 주세요 (보내 주세요).",
+   "ce.2": "Don’t add 주세요 straight to the stem. Add -아/어 first (멈추다 → 멈춰 주세요).",
+   "ce.3": "Check the spelling: 주세요.",
+   "v.B-V1": "to stop",
+   "v.B-V2": "to look for, to find",
+   "v.B-V3": "to check",
+   "v.B-V4": "to wait",
+   "v.B-V5": "to close",
+   "v.B-V6": "to write down",
+   "v.B-V7": "to write",
+   "v.B-V8": "to come",
+   "v.B-V9": "to explain",
+   "v.B-V10": "to call",
+   "q_rule": "What is the difference between “기다리세요” and “기다려 주세요”? Please explain in English.",
+   "q_rule_label": "기다리세요 or 기다려 주세요?",
+   "s3_ins": "Keep the beginning and write your request with -아/어 주세요.",
+   "s.B-S1": "Another team is checking the content. + Pause this work for a moment. (request)",
+   "q.B-S1": "You are in a meeting. Ask a favor of a colleague who is talking loudly on the phone.",
+   "c.B-S1": "Business tip: in Korean offices people also say “홀딩해 주세요” instead of “잠시 멈춰 주세요”. It is English “holding” + 하다 and means “put it on hold”, not “hold it in your hands”.",
+   "s.B-S2": "I need the documents. + Send them by email. (request)",
+   "q.B-S2": "The file your colleague sent won’t open. What do you ask them to do?",
+   "s.B-S3": "The writing is small. + Write it big. (request)",
+   "q.B-S3": "The word is difficult. What do you ask your teacher to do?",
+   "s.B-S4": "I don’t know this area well. + Tell me the way to the subway station. (request)",
+   "q.B-S4": "It’s your first time at a Korean restaurant. What do you ask the staff for?",
+   "s.B-S5": "It’s cold outside. + Close the door. (request)",
+   "q.B-S5": "The room is too hot. Ask the friend next to you a favor.",
+   "s.B-S6": "It’s raining. + Wait inside the station. (request)",
+   "q.B-S6": "You will probably be late to meet a friend. Ask your friend a favor.",
+   "s.B-S7": "I can’t eat spicy food. + Make it not spicy. (request)",
+   "q.B-S7": "You have food left at a restaurant. What do you ask the staff to do?",
+   "c.B-S7": "물 주세요 or 만들어 주세요? If you want a thing, put 주세요 after the noun (물 주세요 = water, please). If you ask for an action, use verb + -아/어 주세요 (만들어 주세요 = please make …).",
+   "s.B-S8": "The meeting is over. + Write down the to-dos. (request)",
+   "q.B-S8": "You have a meeting with a client tomorrow. Politely ask a colleague a favor.",
+   "c.B-S8": "Business tip: with clients or your boss, “-아/어 주시겠어요?” (Could you …?) is more polite. In emails you often see “-아/어 주시기 바랍니다”: 자료를 확인해 주시기 바랍니다. (Please check the documents.)"
+  },
+  "uz": {
+   "r.a": "O‘zakning oxirgi unlisi ㅏ yoki ㅗ bo‘lsa: -아 주세요 (찾다 → 찾아 주세요, 오다 → 와 주세요).",
+   "r.eo": "Boshqa unlilar: -어 주세요 (적다 → 적어 주세요, 기다리다 → 기다려 주세요, 멈추다 → 멈춰 주세요).",
+   "r.ha": "하다 bilan tugagan fe’llar: 해 주세요 (확인하다 → 확인해 주세요).",
+   "r.irr": "Noto‘g‘ri: 쓰다 da ㅡ tushadi, 부르다 da 르 → ㄹㄹ (쓰다 → 써 주세요, 부르다 → 불러 주세요).",
+   "ce.0": "Iltimosdan oldin sabab -아/어서 bilan emas, -(으)니까 bilan aytiladi (추우니까 문을 닫아 주세요).",
+   "ce.1": "-고 주세요 emas, -아/어 주세요 (보내 주세요).",
+   "ce.2": "주세요 to‘g‘ridan-to‘g‘ri o‘zakka qo‘shilmaydi. Avval -아/어 qo‘shing (멈추다 → 멈춰 주세요).",
+   "ce.3": "Imloga e’tibor bering: 주세요.",
+   "v.B-V1": "to‘xtatmoq",
+   "v.B-V2": "qidirmoq, topmoq",
+   "v.B-V3": "tekshirmoq",
+   "v.B-V4": "kutmoq",
+   "v.B-V5": "yopmoq",
+   "v.B-V6": "yozib qo‘ymoq",
+   "v.B-V7": "yozmoq",
+   "v.B-V8": "kelmoq",
+   "v.B-V9": "tushuntirmoq",
+   "v.B-V10": "chaqirmoq",
+   "q_rule": "“기다리세요” va “기다려 주세요” farqi nimada? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "기다리세요 yoki 기다려 주세요?",
+   "s3_ins": "Boshlanish qoladi – iltimosingizni -아/어 주세요 bilan yozing.",
+   "s.B-S1": "Boshqa jamoa mazmunni tekshiryapti. + Bu ishni biroz to‘xtatish. (iltimos)",
+   "q.B-S1": "Siz majlisdasiz. Telefonda baland gapirayotgan hamkasbingizdan iltimos qiling.",
+   "c.B-S1": "Biznes maslahat: Koreya kompaniyalarida „잠시 멈춰 주세요“ o‘rniga „홀딩해 주세요“ ham deyishadi. Bu inglizcha holding + 하다 bo‘lib, „qo‘lda ushlab turing“ emas, „vaqtincha to‘xtating“ degani.",
+   "s.B-S2": "Menga hujjatlar kerak. + Elektron pochta orqali yuborish. (iltimos)",
+   "q.B-S2": "Hamkasbingiz yuborgan fayl ochilmayapti. Undan nimani iltimos qilasiz?",
+   "s.B-S3": "Yozuv kichik. + Katta yozish. (iltimos)",
+   "q.B-S3": "So‘z qiyin. O‘qituvchingizdan nimani iltimos qilasiz?",
+   "s.B-S4": "Bu yerni yaxshi bilmayman. + Metro bekatigacha yo‘lni ko‘rsatish. (iltimos)",
+   "q.B-S4": "Koreys restoraniga birinchi marta keldingiz. Xodimdan nimani iltimos qilasiz?",
+   "s.B-S5": "Tashqarida sovuq. + Eshikni yopish. (iltimos)",
+   "q.B-S5": "Xona juda issiq. Yoningizdagi do‘stingizdan iltimos qiling.",
+   "s.B-S6": "Yomg‘ir yog‘yapti. + Bekat ichida kutish. (iltimos)",
+   "q.B-S6": "Do‘stingiz bilan uchrashuvga kechikadiganga o‘xshaysiz. Undan iltimos qiling.",
+   "s.B-S7": "Achchiq ovqat yeya olmayman. + Achchiq qilmasdan tayyorlash. (iltimos)",
+   "q.B-S7": "Restoranda ovqat ortib qoldi. Xodimdan nimani iltimos qilasiz?",
+   "c.B-S7": "물 주세요 yoki 만들어 주세요? Narsa kerak bo‘lsa, 주세요 otdan keyin keladi (물 주세요 = suv bering). Harakatni iltimos qilsangiz, fe’l + -아/어 주세요 (만들어 주세요 = tayyorlab bering).",
+   "s.B-S8": "Majlis tugadi. + Qilinadigan ishlarni yozish. (iltimos)",
+   "q.B-S8": "Ertaga mijoz bilan uchrashuvingiz bor. Hamkasbingizdan muloyim iltimos qiling.",
+   "c.B-S8": "Biznes maslahat: mijoz yoki rahbarga „-아/어 주시겠어요?“ muloyimroq. Xatlarda ko‘pincha „-아/어 주시기 바랍니다“ yoziladi: 자료를 확인해 주시기 바랍니다. (Hujjatlarni tekshirib chiqishingizni so‘rayman.)"
+  },
+  "ru": {
+   "r.a": "Последняя гласная основы ㅏ или ㅗ: -아 주세요 (찾다 → 찾아 주세요, 오다 → 와 주세요).",
+   "r.eo": "Другие гласные: -어 주세요 (적다 → 적어 주세요, 기다리다 → 기다려 주세요, 멈추다 → 멈춰 주세요).",
+   "r.ha": "Глаголы на 하다: 해 주세요 (확인하다 → 확인해 주세요).",
+   "r.irr": "Неправильные: в 쓰다 выпадает ㅡ, в 부르다 르 → ㄹㄹ (쓰다 → 써 주세요, 부르다 → 불러 주세요).",
+   "ce.0": "Перед просьбой причину выражают через -(으)니까, а не -아/어서 (추우니까 문을 닫아 주세요).",
+   "ce.1": "Не -고 주세요, а -아/어 주세요 (보내 주세요).",
+   "ce.2": "주세요 не присоединяют прямо к основе. Сначала добавьте -아/어 (멈추다 → 멈춰 주세요).",
+   "ce.3": "Проверьте написание: 주세요.",
+   "v.B-V1": "останавливать",
+   "v.B-V2": "искать, найти",
+   "v.B-V3": "проверять",
+   "v.B-V4": "ждать",
+   "v.B-V5": "закрывать",
+   "v.B-V6": "записывать",
+   "v.B-V7": "писать",
+   "v.B-V8": "приходить",
+   "v.B-V9": "объяснять",
+   "v.B-V10": "звать",
+   "q_rule": "В чём разница между «기다리세요» и «기다려 주세요»? Объясни по-русски.",
+   "q_rule_label": "기다리세요 или 기다려 주세요?",
+   "s3_ins": "Начало остаётся – напиши свою просьбу с -아/어 주세요.",
+   "s.B-S1": "Другая команда проверяет содержание. + Ненадолго остановить эту работу. (просьба)",
+   "q.B-S1": "Идёт совещание. Попроси о чём-нибудь коллегу, который громко говорит по телефону.",
+   "c.B-S1": "Деловой совет: в корейских фирмах вместо «잠시 멈춰 주세요» говорят и «홀딩해 주세요». Это английское holding + 하다, и значит оно не «держите в руках», а «приостановите».",
+   "s.B-S2": "Мне нужны материалы. + Отправить по электронной почте. (просьба)",
+   "q.B-S2": "Файл от коллеги не открывается. О чём ты его попросишь?",
+   "s.B-S3": "Буквы мелкие. + Писать крупно. (просьба)",
+   "q.B-S3": "Слово трудное. О чём ты попросишь учителя?",
+   "s.B-S4": "Я плохо знаю это место. + Объяснить дорогу до станции метро. (просьба)",
+   "q.B-S4": "Ты впервые в корейском ресторане. О чём ты попросишь официанта?",
+   "s.B-S5": "На улице холодно. + Закрыть дверь. (просьба)",
+   "q.B-S5": "В комнате слишком жарко. Попроси о чём-нибудь друга рядом.",
+   "s.B-S6": "Идёт дождь. + Ждать внутри станции. (просьба)",
+   "q.B-S6": "Ты, кажется, опаздываешь на встречу. Попроси друга о чём-нибудь.",
+   "s.B-S7": "Я не могу есть острое. + Приготовить неостро. (просьба)",
+   "q.B-S7": "В ресторане осталась еда. О чём ты попросишь официанта?",
+   "c.B-S7": "물 주세요 или 만들어 주세요? Если нужна вещь, 주세요 стоит после существительного (물 주세요 = воды, пожалуйста). Если просят о действии – глагол + -아/어 주세요 (만들어 주세요 = приготовьте, пожалуйста).",
+   "s.B-S8": "Совещание закончилось. + Записать задачи. (просьба)",
+   "q.B-S8": "Завтра у тебя встреча с клиентом. Вежливо попроси коллегу о чём-нибудь.",
+   "c.B-S8": "Деловой совет: клиенту или начальнику вежливее сказать «-아/어 주시겠어요?» (Не могли бы вы …?). В письмах часто пишут «-아/어 주시기 바랍니다»: 자료를 확인해 주시기 바랍니다. (Просим проверить материалы.)"
+  },
+  "vi": {
+   "r.a": "Nguyên âm cuối của gốc là ㅏ, ㅗ: -아 주세요 (찾다 → 찾아 주세요, 오다 → 와 주세요).",
+   "r.eo": "Các nguyên âm khác: -어 주세요 (적다 → 적어 주세요, 기다리다 → 기다려 주세요, 멈추다 → 멈춰 주세요).",
+   "r.ha": "Động từ kết thúc bằng 하다: 해 주세요 (확인하다 → 확인해 주세요).",
+   "r.irr": "Bất quy tắc: 쓰다 bỏ ㅡ, 부르다 đổi 르 → ㄹㄹ (쓰다 → 써 주세요, 부르다 → 불러 주세요).",
+   "ce.0": "Trước lời nhờ, lý do dùng -(으)니까, không dùng -아/어서 (추우니까 문을 닫아 주세요).",
+   "ce.1": "Không phải -고 주세요 mà là -아/어 주세요 (보내 주세요).",
+   "ce.2": "Không gắn 주세요 thẳng vào gốc từ. Hãy thêm -아/어 trước (멈추다 → 멈춰 주세요).",
+   "ce.3": "Hãy xem lại chính tả: 주세요.",
+   "v.B-V1": "dừng lại",
+   "v.B-V2": "tìm",
+   "v.B-V3": "kiểm tra",
+   "v.B-V4": "chờ",
+   "v.B-V5": "đóng",
+   "v.B-V6": "ghi lại",
+   "v.B-V7": "viết",
+   "v.B-V8": "đến",
+   "v.B-V9": "giải thích",
+   "v.B-V10": "gọi",
+   "q_rule": "“기다리세요” và “기다려 주세요” khác nhau thế nào? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "기다리세요 hay 기다려 주세요?",
+   "s3_ins": "Giữ nguyên phần đầu – viết lời nhờ bằng -아/어 주세요.",
+   "s.B-S1": "Nhóm khác đang kiểm tra nội dung. + Tạm dừng việc này. (nhờ)",
+   "q.B-S1": "Bạn đang họp. Hãy nhờ đồng nghiệp đang nói điện thoại to.",
+   "c.B-S1": "Mẹo công sở: ở công ty Hàn Quốc, thay cho “잠시 멈춰 주세요” người ta còn nói “홀딩해 주세요”. Đó là từ tiếng Anh holding + 하다, nghĩa là “tạm dừng”, không phải “cầm trên tay”.",
+   "s.B-S2": "Tôi cần tài liệu. + Gửi qua email. (nhờ)",
+   "q.B-S2": "Tệp đồng nghiệp gửi không mở được. Bạn nhờ họ thế nào?",
+   "s.B-S3": "Chữ nhỏ. + Viết to. (nhờ)",
+   "q.B-S3": "Từ này khó. Bạn nhờ giáo viên thế nào?",
+   "s.B-S4": "Tôi không rành khu này. + Chỉ đường đến ga tàu điện ngầm. (nhờ)",
+   "q.B-S4": "Bạn đến quán Hàn lần đầu. Bạn nhờ nhân viên điều gì?",
+   "s.B-S5": "Ngoài trời lạnh. + Đóng cửa. (nhờ)",
+   "q.B-S5": "Phòng nóng quá. Hãy nhờ người bạn ngồi cạnh.",
+   "s.B-S6": "Trời mưa. + Chờ trong ga. (nhờ)",
+   "q.B-S6": "Có lẽ bạn sẽ đến muộn. Hãy nhờ bạn của bạn.",
+   "s.B-S7": "Tôi không ăn được cay. + Nấu không cay. (nhờ)",
+   "q.B-S7": "Ở quán còn thừa đồ ăn. Bạn nhờ nhân viên điều gì?",
+   "c.B-S7": "물 주세요 hay 만들어 주세요? Khi cần đồ vật, đặt 주세요 sau danh từ (물 주세요 = cho tôi nước). Khi nhờ một hành động, dùng động từ + -아/어 주세요 (만들어 주세요 = làm giúp tôi).",
+   "s.B-S8": "Cuộc họp đã xong. + Ghi lại việc cần làm. (nhờ)",
+   "q.B-S8": "Ngày mai bạn gặp khách hàng. Hãy lịch sự nhờ đồng nghiệp.",
+   "c.B-S8": "Mẹo công sở: với khách hàng hay cấp trên, “-아/어 주시겠어요?” lịch sự hơn. Trong email hay dùng “-아/어 주시기 바랍니다”: 자료를 확인해 주시기 바랍니다. (Xin vui lòng kiểm tra tài liệu.)"
+  },
+  "zh": {
+   "r.a": "词干最后的元音是 ㅏ、ㅗ：-아 주세요（찾다 → 찾아 주세요，오다 → 와 주세요）。",
+   "r.eo": "其他元音：-어 주세요（적다 → 적어 주세요，기다리다 → 기다려 주세요，멈추다 → 멈춰 주세요）。",
+   "r.ha": "以 하다 结尾的动词：해 주세요（확인하다 → 확인해 주세요）。",
+   "r.irr": "不规则：쓰다 的 ㅡ 脱落，부르다 的 르 变成 ㄹㄹ（쓰다 → 써 주세요，부르다 → 불러 주세요）。",
+   "ce.0": "请求前面的原因用 -(으)니까，不用 -아/어서（추우니까 문을 닫아 주세요）。",
+   "ce.1": "不是 -고 주세요，而是 -아/어 주세요（보내 주세요）。",
+   "ce.2": "주세요 不能直接接在词干后面，先加 -아/어（멈추다 → 멈춰 주세요）。",
+   "ce.3": "注意拼写：주세요。",
+   "v.B-V1": "停下",
+   "v.B-V2": "找",
+   "v.B-V3": "确认",
+   "v.B-V4": "等",
+   "v.B-V5": "关",
+   "v.B-V6": "写下",
+   "v.B-V7": "写",
+   "v.B-V8": "来",
+   "v.B-V9": "说明",
+   "v.B-V10": "叫",
+   "q_rule": "“기다리세요”和“기다려 주세요”有什么区别？请用中文解释。",
+   "q_rule_label": "기다리세요 还是 기다려 주세요？",
+   "s3_ins": "保留开头，用 -아/어 주세요 写出你的请求。",
+   "s.B-S1": "别的团队正在确认内容。+ 暂停这项工作。（请求）",
+   "q.B-S1": "现在正在开会。请向大声打电话的同事提出请求。",
+   "c.B-S1": "职场小贴士：在韩国公司，除了“잠시 멈춰 주세요”，也常说“홀딩해 주세요”。这是英语 holding 加 하다，意思是“暂时搁置”，不是“拿在手里”。",
+   "s.B-S2": "我需要资料。+ 用邮件发送。（请求）",
+   "q.B-S2": "同事发来的文件打不开。你会怎么请求？",
+   "s.B-S3": "字很小。+ 写大一点。（请求）",
+   "q.B-S3": "单词很难。你会怎么请求老师？",
+   "s.B-S4": "我对这里不熟。+ 告诉我去地铁站的路。（请求）",
+   "q.B-S4": "你第一次来韩国餐厅。你会请求店员做什么？",
+   "s.B-S5": "外面很冷。+ 关门。（请求）",
+   "q.B-S5": "房间太热了。请向旁边的朋友提出请求。",
+   "s.B-S6": "下雨了。+ 在车站里等。（请求）",
+   "q.B-S6": "你和朋友有约，可能会迟到。请向朋友提出请求。",
+   "s.B-S7": "我不能吃辣。+ 做得不辣。（请求）",
+   "q.B-S7": "在餐厅吃饭剩了一些。你会请求店员做什么？",
+   "c.B-S7": "물 주세요 还是 만들어 주세요？需要东西时，名词后面加 주세요（물 주세요 = 请给我水）。请求动作时，动词 + -아/어 주세요（만들어 주세요 = 请做……）。",
+   "s.B-S8": "会议结束了。+ 写下要做的事。（请求）",
+   "q.B-S8": "明天和客户有会议。请礼貌地请求同事。",
+   "c.B-S8": "职场小贴士：对客户或上司说“-아/어 주시겠어요?”更礼貌。邮件里也常用“-아/어 주시기 바랍니다”：자료를 확인해 주시기 바랍니다.（请确认资料。）"
+  },
+  "ky": {
+   "r.a": "Уңгунун акыркы үндүүсү ㅏ же ㅗ болсо: -아 주세요 (찾다 → 찾아 주세요, 오다 → 와 주세요).",
+   "r.eo": "Башка үндүүлөр: -어 주세요 (적다 → 적어 주세요, 기다리다 → 기다려 주세요, 멈추다 → 멈춰 주세요).",
+   "r.ha": "하다 менен бүткөн этиштер: 해 주세요 (확인하다 → 확인해 주세요).",
+   "r.irr": "Туура эмес: 쓰다 да ㅡ түшөт, 부르다 да 르 → ㄹㄹ (쓰다 → 써 주세요, 부르다 → 불러 주세요).",
+   "ce.0": "Өтүнүчтүн алдында себеп -아/어서 менен эмес, -(으)니까 менен айтылат (추우니까 문을 닫아 주세요).",
+   "ce.1": "-고 주세요 эмес, -아/어 주세요 (보내 주세요).",
+   "ce.2": "주세요 уңгуга түз кошулбайт. Адегенде -아/어 кошуңуз (멈추다 → 멈춰 주세요).",
+   "ce.3": "Жазылышын текшериңиз: 주세요.",
+   "v.B-V1": "токтотуу",
+   "v.B-V2": "издөө, табуу",
+   "v.B-V3": "текшерүү",
+   "v.B-V4": "күтүү",
+   "v.B-V5": "жабуу",
+   "v.B-V6": "жазып коюу",
+   "v.B-V7": "жазуу",
+   "v.B-V8": "келүү",
+   "v.B-V9": "түшүндүрүү",
+   "v.B-V10": "чакыруу",
+   "q_rule": "“기다리세요” менен “기다려 주세요” айырмасы эмнеде? Кыргызча түшүндүрүңүз.",
+   "q_rule_label": "기다리세요 же 기다려 주세요?",
+   "s3_ins": "Башталышы калат – өтүнүчүңүздү -아/어 주세요 менен жазыңыз.",
+   "s.B-S1": "Башка команда мазмунун текшерип жатат. + Бул ишти бир аз токтотуу. (өтүнүч)",
+   "q.B-S1": "Азыр жыйын болуп жатат. Телефондо катуу сүйлөгөн кесиптешиңизден өтүнүңүз.",
+   "c.B-S1": "Бизнес кеңеш: корей компанияларында «잠시 멈춰 주세요» ордуна «홀딩해 주세요» деп да айтышат. Бул англисче holding + 하다, мааниси «колго кармап туруңуз» эмес, «убактылуу токтотуңуз».",
+   "s.B-S2": "Мага материалдар керек. + Электрондук почта менен жөнөтүү. (өтүнүч)",
+   "q.B-S2": "Кесиптешиңиз жөнөткөн файл ачылбай жатат. Андан эмнени өтүнөсүз?",
+   "s.B-S3": "Жазуу майда. + Чоң жазуу. (өтүнүч)",
+   "q.B-S3": "Сөз кыйын. Мугалимиңизден эмнени өтүнөсүз?",
+   "s.B-S4": "Бул жерди жакшы билбейм. + Метро бекетине чейинки жолду көрсөтүү. (өтүнүч)",
+   "q.B-S4": "Корей ресторанына биринчи жолу келдиңиз. Кызматкерден эмнени өтүнөсүз?",
+   "s.B-S5": "Сыртта суук. + Эшикти жабуу. (өтүнүч)",
+   "q.B-S5": "Бөлмө өтө ысык. Жаныңыздагы досуңуздан өтүнүңүз.",
+   "s.B-S6": "Жамгыр жаап жатат. + Бекеттин ичинде күтүү. (өтүнүч)",
+   "q.B-S6": "Досуңуз менен жолугушууга кечиге турган окшойсуз. Андан өтүнүңүз.",
+   "s.B-S7": "Ачуу тамак жей албайм. + Ачуу кылбай жасоо. (өтүнүч)",
+   "q.B-S7": "Ресторанда тамак ашып калды. Кызматкерден эмнени өтүнөсүз?",
+   "c.B-S7": "물 주세요 же 만들어 주세요? Буюм керек болсо, 주세요 зат атоочтон кийин турат (물 주세요 = суу бериңизчи). Аракетти өтүнсөңүз, этиш + -아/어 주세요 (만들어 주세요 = жасап бериңизчи).",
+   "s.B-S8": "Жыйын бүттү. + Кыла турган иштерди жазуу. (өтүнүч)",
+   "q.B-S8": "Эртең кардар менен жолугушууңуз бар. Кесиптешиңизден сылык өтүнүңүз.",
+   "c.B-S8": "Бизнес кеңеш: кардарга же жетекчиге «-아/어 주시겠어요?» сылыгыраак. Каттарда көбүнчө «-아/어 주시기 바랍니다» деп жазышат: 자료를 확인해 주시기 바랍니다. (Материалдарды текшерип коюуңузду суранам.)"
+  }
+ }
+}

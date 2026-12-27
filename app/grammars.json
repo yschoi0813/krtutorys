@@ -334,5 +334,21 @@
    "ky": "… алышы үчүн"
   },
   "blog": ""
+ },
+ {
+  "slug": "juseyo",
+  "grammar": "-아/어 주세요",
+  "level": "초급 · TOPIK 2 · A2",
+  "desc": {
+   "ko": "부탁과 요청 말하기",
+   "de": "Bitte … (um etwas bitten)",
+   "en": "please … (asking a favor)",
+   "uz": "iltimos, … (iltimos qilish)",
+   "ru": "пожалуйста, … (просьба)",
+   "vi": "làm ơn … (nhờ vả)",
+   "zh": "请……（请求）",
+   "ky": "… берип коюңузчу (өтүнүч)"
+  },
+  "blog": ""
  }
 ]
