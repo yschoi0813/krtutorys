@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starte hier – Koreanisch Schritt für Schritt | K-Tutorin YS</title>
+<meta name="description" content="Neu hier? Starte mit drei kurzen Grammatikübungen für Anfänger: N처럼, -지만 und -기로 하다. Kostenlos, mit sofortigem Feedback. Koreanisch auf Deutsch erklärt.">
+<link rel="canonical" href="https://www.ktutorin-ys.com/start/">
+<meta property="og:title" content="Starte hier – Koreanisch Schritt für Schritt">
+<meta property="og:description" content="Drei kurze Grammatikübungen für den Anfang – kostenlos, mit sofortigem Feedback.">
+<meta property="og:url" content="https://www.ktutorin-ys.com/start/">
+<link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" rel="stylesheet">
+<link href="../app/app.css" rel="stylesheet">
+<style>
+.wrap{max-width:640px;margin:0 auto;padding:0 18px 40px}
+.top{background:var(--band);color:#fff;padding:22px 0 26px;margin-bottom:22px}
+.top .wrap{padding-bottom:0;display:flex;gap:14px;align-items:center}
+.top img{width:118px;height:auto;flex:0 0 auto}
+.top .kk{font-size:13px;font-weight:700;color:#f2c14e}
+.top h1{margin:2px 0 4px;font-size:clamp(26px,6vw,34px);line-height:1.2;letter-spacing:-.02em}
+.top p{margin:0;color:#dfe7ec;font-size:15px}
+.step{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;margin:0 0 14px;position:relative;transition:transform .15s,border-color .15s}
+.step:hover{transform:translateY(-2px);border-color:var(--coral)}
+.step .no{display:inline-block;font-size:13px;font-weight:800;color:#fff;background:var(--coral);border-radius:10px;padding:1px 10px}
+.step.done .no{background:var(--ok)}
+.step .g{font-size:30px;font-weight:800;color:var(--navy);margin:6px 0 0;letter-spacing:-.02em}
+.step .m{color:var(--de);font-style:italic;font-size:15px}
+.step .ex{margin:8px 0 0;font-size:17px}
+.step .exde{color:var(--mute);font-size:14px}
+.bar{height:8px;border-radius:4px;background:var(--line);margin:12px 0 8px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--coral);border-radius:4px}
+.step.done .bar i{background:var(--ok)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.st{font-size:13px;color:var(--mute)}
+.go{display:inline-block;height:40px;line-height:40px;padding:0 18px;border-radius:20px;background:#1f3442;color:#fff;font-weight:700;font-size:15px;white-space:nowrap}
+.step.next{border:2px solid var(--coral)}
+.week{background:var(--albg);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:22px 0 14px}
+.week .kk{font-size:13px;font-weight:800;color:var(--al)}
+.week .s{font-size:19px;font-weight:700;margin:4px 0 0}
+.week a{color:var(--coral);font-weight:700;text-decoration:none}
+.all{display:block;text-align:center;margin:18px 0 6px;color:var(--navy);font-weight:700}
+.foot{text-align:center;color:var(--mute);font-size:13px;margin-top:18px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<img src="kringli.png" alt="Kringli, eine Brezel mit grünem Hut, winkt">
+<div><div class="kk">Neu hier? · 처음이에요?</div>
+<h1>Starte hier – Schritt für Schritt</h1>
+<p>Drei kurze Übungen für den Anfang. Du baust deine eigenen koreanischen Sätze und bekommst sofort Feedback – kostenlos.</p></div>
+</div></header>
+<main class="wrap">
+<div id="steps"></div>
+<div class="week" id="week" hidden><div class="kk">Satz der Woche · 이번 주 문장</div><div class="s" id="wko"></div><div class="exde" id="wde"></div><a id="wgo" href="#">Diesen Satz üben →</a></div>
+<a class="all" id="all" href="../">Alle Grammatikpunkte ansehen (über 20) →</a>
+<div class="foot">K-Tutorin YS · Koreanisch auf Deutsch erklärt – Schritt für Schritt zu deinen eigenen Sätzen.<br>차곡차곡 – Schritt für Schritt</div>
+</main>
+<script>
+const STEPS=[
+ {slug:'cheoreom',g:'N처럼',m:'wie … (aber hinten!)',ko:'친구처럼 편하게 말해요.',de:'Wir reden locker wie Freunde.'},
+ {slug:'jiman',g:'-지만',m:'…, aber …',ko:'김치는 맵지만 맛있어요.',de:'Kimchi ist scharf, aber lecker.'},
+ {slug:'giroha',g:'-기로 하다',m:'beschließen, … zu tun',ko:'올해 한국에 가기로 했어요.',de:'Ich habe beschlossen, dieses Jahr nach Korea zu fahren.'}
+];
+const P=new URLSearchParams(location.search), VON=P.get('von');
+const q=(extra)=>{const u=new URLSearchParams(extra||'');if(VON)u.set('von',VON);const s=u.toString();return s?'?'+s:''};
+const prog=async s=>{
+ try{const D=await (await fetch(`../${s.slug}/data.json`)).json();
+  const total=D.vocab.filter(v=>!v.is_example).length+D.sentences.length*3;
+  let st={};try{st=JSON.parse(localStorage.getItem(D.meta.storage_key||('ys-'+s.slug+'-v1'))||'{}')}catch(e){}
+  const n=Object.values(st.res||{}).filter(Boolean).length;return Math.min(1,n/total)}catch(e){return 0}};
+(async()=>{
+ const ps=await Promise.all(STEPS.map(prog));
+ const next=ps.findIndex(p=>p<1);
+ document.getElementById('steps').innerHTML=STEPS.map((s,i)=>{const p=ps[i],done=p>=1,pc=Math.round(p*100);
+  const label=done?'✓ Geschafft':p>0?`${pc} % geschafft`:'Noch nicht begonnen';
+  const btn=done?'Nochmal':p>0?'Weiter':'Los geht’s';
+  return `<a class="step ${done?'done':''} ${i===next?'next':''}" href="../${s.slug}/de/${q()}">
+   <span class="no">Schritt ${i+1}</span>
+   <div class="g">${s.g}</div><div class="m">${s.m}</div>
+   <div class="ex">${s.ko}</div><div class="exde">${s.de}</div>
+   <div class="bar"><i style="width:${pc}%"></i></div>
+   <div class="row"><span class="st">${label}</span><span class="go">${btn} →</span></div></a>`}).join('');
+ document.getElementById('all').href='../'+q();
+ try{const W=await (await fetch('week.json',{cache:'no-store'})).json();
+  if(W&&W.slug){document.getElementById('wko').textContent=W.ko;document.getElementById('wde').textContent=W.de;
+   document.getElementById('wgo').href=`../${W.slug}/de/${q(W.satz?{satz:W.satz}:'')}`;document.getElementById('week').hidden=false}}catch(e){}
+})();
+</script>
+</body>
+</html>
