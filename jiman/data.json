@@ -350,6 +350,127 @@
  ],
  "sentences": [
   {
+   "id": "W-1228",
+   "source": [
+    "독일에서는 굴이 비싸요.",
+    "한국에서는 싸요."
+   ],
+   "de": "In Deutschland sind Austern teuer. + In Korea sind sie billig.",
+   "stage1": {
+    "id": "W-1228-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -지만 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "독일에서는 굴이 비싸지만 한국에서는 싸요.",
+    "accepted": [
+     "독일에서는 굴이 비싸지만 한국에서는 싸요."
+    ],
+    "target_form": "비싸지만",
+    "rule": "plain",
+    "tiles": {
+     "tokens": [
+      "독일에서는",
+      "굴이",
+      "비싸지만",
+      "한국에서는",
+      "싸요."
+     ],
+     "distractors": [
+      "비싸서",
+      "비싸고"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "비싸지만"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "W-1228-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "겨울에"
+     },
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie sehr",
+      "text": "정말"
+     }
+    ],
+    "answer": "겨울에 독일에서는 굴이 비싸지만 한국에서는 정말 싸요.",
+    "accepted": [
+     "겨울에 독일에서는 굴이 비싸지만 한국에서는 정말 싸요.",
+     "독일에서는 겨울에 굴이 비싸지만 한국에서는 정말 싸요.",
+     "겨울에 독일에서는 굴이 정말 비싸지만 한국에서는 싸요.",
+     "독일에서는 겨울에 굴이 정말 비싸지만 한국에서는 싸요."
+    ],
+    "check": {
+     "must_contain": [
+      "겨울에",
+      "정말",
+      "비싸지만"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "W-1228-3",
+    "instruction": {
+     "ko": "앞 내용은 그대로, 뒤에 다르거나 반대되는 내용, 또는 나의 생각을 쓰세요.",
+     "de": "Der erste Teil bleibt – ergänze etwas Gegensätzliches oder deine eigene Meinung."
+    },
+    "base": "독일에서는 김치가 비싸다",
+    "question": {
+     "ko": "독일에서 김치를 사 본 적 있어요? 어땠어요?",
+     "de": "Hast du in Deutschland schon einmal Kimchi gekauft? Wie war es?"
+    },
+    "frame": "독일에서는 김치가 비싸다 ➜ ______지만, ______.",
+    "open_answer": true,
+    "samples": [
+     "독일에서는 김치가 비싸지만, 한국에서는 아주 싸요.",
+     "독일에서는 김치가 비싸지만, 저는 집에서 직접 만들어 먹어요."
+    ],
+    "check": {
+     "must_start_with": "독일에서는 김치가 비싸지만",
+     "must_contain_any": [
+      "저는",
+      "제가",
+      "한국에서는",
+      "한국에서"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "이번 주 릴스 문장: 한국에서는 겨울이 굴 제철이에요. 바닷가 시장에서는 굴을 싸게 살 수 있고, 굴국밥이나 굴전으로 많이 먹어요.",
+     "de": "Satz aus dem Reel dieser Woche: In Korea ist Winter die Austernsaison. Auf Märkten am Meer bekommt man Austern günstig – man isst sie oft als Austern-Reissuppe (굴국밥) oder Austern-Pfannkuchen (굴전)."
+    }
+   }
+  },
+  {
    "id": "B-S1",
    "source": [
     "운동은 조금 힘들어요.",
@@ -1410,7 +1531,10 @@
    "c.B-S8": "Gesprächspolster: In koreanischen Firmen erkennt man zuerst die Idee des anderen an („Eine gute Idee, aber …“) und sagt dann sanft die eigene Meinung.",
    "q_rule": "Warum heißt es „어렵지만“ und nicht „어려워지만“? Erklär es bitte auf Deutsch.",
    "q_rule_label": "어렵지만 oder 어려워지만?",
-   "s3_ins": "Der erste Teil bleibt – ergänze etwas Gegensätzliches oder deine eigene Meinung."
+   "s3_ins": "Der erste Teil bleibt – ergänze etwas Gegensätzliches oder deine eigene Meinung.",
+   "s.W-1228": "In Deutschland sind Austern teuer. + In Korea sind sie billig.",
+   "q.W-1228": "Hast du in Deutschland schon einmal Kimchi gekauft? Wie war es?",
+   "c.W-1228": "Satz aus dem Reel dieser Woche: In Korea ist Winter die Austernsaison. Auf Märkten am Meer bekommt man Austern günstig – man isst sie oft als Austern-Reissuppe (굴국밥) oder Austern-Pfannkuchen (굴전)."
   },
   "en": {
    "r.plain": "With or without a final consonant, add -지만 directly to the stem (가다 → 가지만, 먹다 → 먹지만, 힘들다 → 힘들지만).",
@@ -1452,7 +1576,10 @@
    "c.B-S8": "Conversation cushion: in Korean offices you first acknowledge the other person’s idea (“A good idea, but …”) and then gently give your own view.",
    "q_rule": "Why is it “어렵지만” and not “어려워지만”? Please explain in English.",
    "q_rule_label": "어렵지만 or 어려워지만?",
-   "s3_ins": "Keep the first part and add something contrasting or your own view."
+   "s3_ins": "Keep the first part and add something contrasting or your own view.",
+   "s.W-1228": "In Germany, oysters are expensive. + In Korea, they are cheap.",
+   "q.W-1228": "Have you ever bought kimchi in Germany? How was it?",
+   "c.W-1228": "Sentence from this week’s reel: in Korea, winter is oyster season. At seaside markets oysters are cheap, and people often eat them in oyster rice soup (굴국밥) or oyster pancakes (굴전)."
   },
   "uz": {
    "r.plain": "Undosh bo‘lsa ham, bo‘lmasa ham -지만 to‘g‘ridan-to‘g‘ri o‘zakka qo‘shiladi (가다 → 가지만, 먹다 → 먹지만, 힘들다 → 힘들지만).",
@@ -1494,7 +1621,10 @@
    "c.B-S8": "Suhbat yostiqchasi: Koreya kompaniyalarida avval boshqaning fikrini tan olishadi („Yaxshi g‘oya, lekin …“), keyin o‘z fikrini yumshoq aytishadi.",
    "q_rule": "Nega “어려워지만” emas, “어렵지만”? O‘zbek tilida tushuntiring.",
    "q_rule_label": "어렵지만 yoki 어려워지만?",
-   "s3_ins": "Birinchi qism qoladi – qarama-qarshi fikr yoki o‘z fikringizni qo‘shing."
+   "s3_ins": "Birinchi qism qoladi – qarama-qarshi fikr yoki o‘z fikringizni qo‘shing.",
+   "s.W-1228": "Germaniyada ustritsa qimmat. + Koreyada arzon.",
+   "q.W-1228": "Germaniyada kimchi sotib olganmisiz? Qanday bo‘ldi?",
+   "c.W-1228": "Shu haftadagi reel gapi: Koreyada qish – ustritsa mavsumi. Dengiz bo‘yidagi bozorlarda ustritsa arzon, uni ko‘pincha guk-bap (굴국밥) yoki quymoq (굴전) qilib yeyishadi."
   },
   "ru": {
    "r.plain": "С конечной согласной или без – -지만 сразу к основе (가다 → 가지만, 먹다 → 먹지만, 힘들다 → 힘들지만).",
@@ -1536,7 +1666,10 @@
    "c.B-S8": "«Подушка» в разговоре: в корейских компаниях сначала признают идею собеседника («Хорошая идея, но …»), а потом мягко говорят своё мнение.",
    "q_rule": "Почему «어렵지만», а не «어려워지만»? Объясни по-русски.",
    "q_rule_label": "어렵지만 или 어려워지만?",
-   "s3_ins": "Первая часть остаётся – добавь что-то противоположное или своё мнение."
+   "s3_ins": "Первая часть остаётся – добавь что-то противоположное или своё мнение.",
+   "s.W-1228": "В Германии устрицы дорогие. + В Корее – дешёвые.",
+   "q.W-1228": "Ты когда-нибудь покупал(а) кимчи в Германии? Как это было?",
+   "c.W-1228": "Предложение из рилса этой недели: в Корее зима – сезон устриц. На рынках у моря устрицы дешёвые, их часто едят в супе с рисом (굴국밥) или в оладьях (굴전)."
   },
   "vi": {
    "r.plain": "Có hay không có patchim đều thêm -지만 trực tiếp vào gốc (가다 → 가지만, 먹다 → 먹지만, 힘들다 → 힘들지만).",
@@ -1578,7 +1711,10 @@
    "c.B-S8": "Lời nói “đệm”: ở công ty Hàn Quốc, người ta công nhận ý kiến của người kia trước (“Ý tưởng hay, nhưng …”) rồi mới nhẹ nhàng nói ý mình.",
    "q_rule": "Tại sao là “어렵지만” mà không phải “어려워지만”? Giải thích bằng tiếng Việt nhé.",
    "q_rule_label": "어렵지만 hay 어려워지만?",
-   "s3_ins": "Giữ nguyên vế đầu và thêm ý trái ngược hoặc ý kiến của bạn."
+   "s3_ins": "Giữ nguyên vế đầu và thêm ý trái ngược hoặc ý kiến của bạn.",
+   "s.W-1228": "Ở Đức, hàu đắt. + Ở Hàn Quốc thì rẻ.",
+   "q.W-1228": "Bạn đã từng mua kimchi ở Đức chưa? Thế nào?",
+   "c.W-1228": "Câu trong reel tuần này: ở Hàn Quốc, mùa đông là mùa hàu. Ở chợ ven biển hàu rẻ, người ta hay ăn canh cơm hàu (굴국밥) hoặc bánh hàu chiên (굴전)."
   },
   "zh": {
    "r.plain": "不管有没有收音，词干后直接加 -지만（가다 → 가지만，먹다 → 먹지만，힘들다 → 힘들지만）。",
@@ -1620,7 +1756,10 @@
    "c.B-S8": "说话的“缓冲”：在韩国公司，先肯定对方的意见（“是个好主意，但是……”），再委婉地说出自己的想法。",
    "q_rule": "为什么是“어렵지만”而不是“어려워지만”？请用中文解释。",
    "q_rule_label": "어렵지만 还是 어려워지만？",
-   "s3_ins": "保留前半句，补充相反的内容或你自己的看法。"
+   "s3_ins": "保留前半句，补充相反的内容或你自己的看法。",
+   "s.W-1228": "在德国，牡蛎很贵。+ 在韩国很便宜。",
+   "q.W-1228": "你在德国买过泡菜吗？怎么样？",
+   "c.W-1228": "本周短视频里的句子：在韩国，冬天是吃牡蛎的季节。海边市场的牡蛎很便宜，人们常做成牡蛎汤饭（굴국밥）或牡蛎煎饼（굴전）。"
   },
   "ky": {
    "r.plain": "Үнсүз болсо да, болбосо да -지만 түз уңгуга кошулат (가다 → 가지만, 먹다 → 먹지만, 힘들다 → 힘들지만).",
@@ -1662,7 +1801,10 @@
    "c.B-S8": "Сүйлөшүүнүн «жаздыгы»: корей компанияларында адегенде башкалардын оюн моюнга алышат («Жакшы идея, бирок …»), анан өз оюн жумшак айтышат.",
    "q_rule": "Эмне үчүн “어려워지만” эмес, “어렵지만”? Кыргызча түшүндүрүп бериңиз.",
    "q_rule_label": "어렵지만 же 어려워지만?",
-   "s3_ins": "Биринчи бөлүк калат – карама-каршы ойду же өз оюңузду кошуңуз."
+   "s3_ins": "Биринчи бөлүк калат – карама-каршы ойду же өз оюңузду кошуңуз.",
+   "s.W-1228": "Германияда устрица кымбат. + Кореяда арзан.",
+   "q.W-1228": "Германияда кимчи сатып алып көрдүңүз беле? Кандай болду?",
+   "c.W-1228": "Ушул аптадагы reel сүйлөмү: Кореяда кыш – устрица мезгили. Деңиз жээгиндеги базарларда устрица арзан, аны көбүнчө шорпо (굴국밥) же куймак (굴전) кылып жешет."
   }
  }
 }

@@ -1,0 +1,1627 @@
+{
+ "meta": {
+  "title": "-(으)ㄹ 수 있게 워크북 · 중급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "중급 · TOPIK 3급",
+   "cefr": "B1"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-21",
+  "links": {
+   "grammar_post": "",
+   "culture_post": ""
+  },
+  "slug": "eulsuitge",
+  "grammar": "-(으)ㄹ 수 있게",
+  "title_ko": "-(으)ㄹ 수 있게 연습",
+  "level_ko": "중급 · TOPIK 3급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "중급, TOPIK 3급, B1 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-eulsuitge-basis-v1",
+  "workbook_pdf": true,
+  "quick": [
+   {
+    "label": "있게 vs 있도록?",
+    "q": "‘들을 수 있게’와 ‘들을 수 있도록’은 어떻게 달라요?"
+   },
+   {
+    "label": "-게 vs -(으)ㄹ 수 있게?",
+    "q": "‘잘 자게’와 ‘잘 잘 수 있게’는 어떻게 달라요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: -(으)ㄹ 수 있게",
+  "part_ko": "앞부분",
+  "s3_title_ko": "-(으)ㄹ 수 있게 + 나의 이야기",
+  "s3_rule_ko": "(-(으)ㄹ 수 있게: 앞은 누가 무엇을 할 수 있게 되는 목적. 뒤에는 그 목적을 위해 하는 행동이나 부탁(-아/어 주세요)이 와야 자연스러움. 앞과 상관없는 행동은 어색함. 앞부분은 이미 주어졌으므로 학습자는 뒤의 행동을 자연스럽게 이어 쓰면 됨)",
+  "s3_bad_example": "친구가 한국어를 쉽게 이해할 수 있게 잠을 많이 자요",
+  "selfcheck_form_ko": "동사 어간에 -(으)ㄹ 수 있게를 붙일 수 있다 (받침 O → 을 수 있게, 받침 X·ㄹ → ㄹ 수 있게)",
+  "culture_label": "노래 제목으로 배우기 · 한 페이지가 될 수 있게"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "누가 무엇을 할 수 있도록 돕거나 준비하는 목적을 말해요. 뒤에는 그 목적을 위해 하는 행동이나 부탁이 와요.",
+   "de": "„damit … kann / sodass … kann“ – man tut etwas, damit jemand etwas tun kann."
+  },
+  "rules": {
+   "v": {
+    "label": "받침 X + -ㄹ 수 있게",
+    "ko": "받침이 없으면 -ㄹ 수 있게를 붙여요. (보다 → 볼 수 있게, 쉬다 → 쉴 수 있게)",
+    "de": "Stamm ohne Schlusskonsonant: -ㄹ 수 있게 (보다 → 볼 수 있게, 쉬다 → 쉴 수 있게)."
+   },
+   "c": {
+    "label": "받침 O + -을 수 있게",
+    "ko": "받침이 있으면 -을 수 있게를 붙여요. (읽다 → 읽을 수 있게, 먹다 → 먹을 수 있게)",
+    "de": "Stamm mit Schlusskonsonant: -을 수 있게 (읽다 → 읽을 수 있게, 먹다 → 먹을 수 있게)."
+   },
+   "l": {
+    "label": "ㄹ 받침 + 수 있게",
+    "ko": "ㄹ 받침이면 을을 붙이지 않고 그대로 써요. (만들다 → 만들 수 있게, 놀다 → 놀 수 있게)",
+    "de": "Stamm auf ㄹ: kein 을, einfach 수 있게 (만들다 → 만들 수 있게, 놀다 → 놀 수 있게)."
+   },
+   "irr": {
+    "label": "ㄷ·ㅂ 불규칙",
+    "ko": "듣다·걷다는 ㄷ이 ㄹ로, 돕다는 ㅂ이 우로 바뀌어요. (듣다 → 들을 수 있게, 돕다 → 도울 수 있게)",
+    "de": "Unregelmäßig: bei 듣다/걷다 wird ㄷ zu ㄹ, bei 돕다 wird ㅂ zu 우 (듣다 → 들을 수 있게, 돕다 → 도울 수 있게)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "[가-힣]수\\s?있게",
+   "ko": "‘-ㄹ’와 ‘수’ 사이는 띄어 써요. (볼수 있게 ✗ → 볼 수 있게 ✓)",
+   "de": "Zwischen -ㄹ und 수 steht ein Leerzeichen (볼수 있게 ✗ → 볼 수 있게 ✓).",
+   "strict": true
+  },
+  {
+   "pattern": "수있게",
+   "ko": "‘수’와 ‘있게’ 사이도 띄어 써요. (볼 수있게 ✗ → 볼 수 있게 ✓)",
+   "de": "Auch zwischen 수 und 있게 steht ein Leerzeichen (볼 수있게 ✗ → 볼 수 있게 ✓).",
+   "strict": true
+  },
+  {
+   "pattern": "(듣|걷|돕)을\\s?수",
+   "ko": "듣다·걷다는 들을·걸을, 돕다는 도울로 바뀌어요. (듣을 수 있게 ✗ → 들을 수 있게 ✓)",
+   "de": "듣다/걷다 werden zu 들을/걸을, 돕다 wird zu 도울 (듣을 수 있게 ✗ → 들을 수 있게 ✓)."
+  },
+  {
+   "pattern": "(만들을|놀을|살을|알을|열을)\\s?수",
+   "ko": "ㄹ 받침 동사에는 ‘을’을 붙이지 않아요. (만들을 수 있게 ✗ → 만들 수 있게 ✓)",
+   "de": "Verben auf ㄹ bekommen kein 을 (만들을 수 있게 ✗ → 만들 수 있게 ✓)."
+  },
+  {
+   "pattern": "(쉬|오|보|하|건너|부르|이루|기억하|이해하)을\\s?수",
+   "ko": "받침이 없으면 ‘을’이 아니라 ‘ㄹ’을 붙여요. (쉬을 수 있게 ✗ → 쉴 수 있게 ✓)",
+   "de": "Ohne Schlusskonsonant kommt ㄹ, nicht 을 (쉬을 수 있게 ✗ → 쉴 수 있게 ✓)."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "보다",
+   "de": "sehen",
+   "answer": "볼 수 있게",
+   "accepted": [
+    "볼 수 있게"
+   ],
+   "rule": "v",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "쉬다",
+   "de": "sich ausruhen",
+   "answer": "쉴 수 있게",
+   "rule": "v",
+   "accepted": [
+    "쉴 수 있게",
+    "쉴 수 있도록"
+   ],
+   "common_errors": [
+    {
+     "input": "쉬을 수 있게",
+     "rule": "v"
+    },
+    {
+     "input": "쉴수 있게",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "읽다",
+   "de": "lesen",
+   "answer": "읽을 수 있게",
+   "rule": "c",
+   "accepted": [
+    "읽을 수 있게",
+    "읽을 수 있도록"
+   ],
+   "common_errors": [
+    {
+     "input": "읽 수 있게",
+     "rule": "c"
+    },
+    {
+     "input": "읽을수 있게",
+     "rule": "c"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "만들다",
+   "de": "machen, herstellen",
+   "answer": "만들 수 있게",
+   "rule": "l",
+   "accepted": [
+    "만들 수 있게",
+    "만들 수 있도록"
+   ],
+   "common_errors": [
+    {
+     "input": "만들을 수 있게",
+     "rule": "l"
+    },
+    {
+     "input": "만드을 수 있게",
+     "rule": "l"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "듣다",
+   "de": "hören",
+   "answer": "들을 수 있게",
+   "rule": "irr",
+   "accepted": [
+    "들을 수 있게",
+    "들을 수 있도록"
+   ],
+   "common_errors": [
+    {
+     "input": "듣을 수 있게",
+     "rule": "irr"
+    },
+    {
+     "input": "들 수 있게",
+     "rule": "irr"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "오다",
+   "de": "kommen",
+   "answer": "올 수 있게",
+   "rule": "v",
+   "accepted": [
+    "올 수 있게",
+    "올 수 있도록"
+   ],
+   "common_errors": [
+    {
+     "input": "오을 수 있게",
+     "rule": "v"
+    },
+    {
+     "input": "올수 있게",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "찾다",
+   "de": "finden, suchen",
+   "answer": "찾을 수 있게",
+   "rule": "c",
+   "accepted": [
+    "찾을 수 있게",
+    "찾을 수 있도록"
+   ],
+   "common_errors": [
+    {
+     "input": "찾 수 있게",
+     "rule": "c"
+    },
+    {
+     "input": "찾을수 있게",
+     "rule": "c"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "살다",
+   "de": "leben, wohnen",
+   "answer": "살 수 있게",
+   "rule": "l",
+   "accepted": [
+    "살 수 있게",
+    "살 수 있도록"
+   ],
+   "common_errors": [
+    {
+     "input": "살을 수 있게",
+     "rule": "l"
+    },
+    {
+     "input": "사을 수 있게",
+     "rule": "l"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "돕다",
+   "de": "helfen",
+   "answer": "도울 수 있게",
+   "rule": "irr",
+   "accepted": [
+    "도울 수 있게",
+    "도울 수 있도록"
+   ],
+   "common_errors": [
+    {
+     "input": "돕을 수 있게",
+     "rule": "irr"
+    },
+    {
+     "input": "도을 수 있게",
+     "rule": "irr"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "기억하다",
+   "de": "sich erinnern",
+   "answer": "기억할 수 있게",
+   "rule": "v",
+   "accepted": [
+    "기억할 수 있게",
+    "기억할 수 있도록"
+   ],
+   "common_errors": [
+    {
+     "input": "기억하을 수 있게",
+     "rule": "v"
+    },
+    {
+     "input": "기억할수 있게",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "걷다",
+   "de": "zu Fuß gehen",
+   "answer": "걸을 수 있게",
+   "rule": "irr",
+   "accepted": [
+    "걸을 수 있게",
+    "걸을 수 있도록"
+   ],
+   "common_errors": [
+    {
+     "input": "걷을 수 있게",
+     "rule": "irr"
+    },
+    {
+     "input": "걸 수 있게",
+     "rule": "irr"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "B-S1",
+   "source": [
+    "뒤에 있는 사람도 들어야 해요.",
+    "크게 말해 주세요."
+   ],
+   "de": "Auch die Leute hinten müssen es hören. + Sprich bitte laut.",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 수 있게 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "뒤에 있는 사람도 들을 수 있게 크게 말해 주세요.",
+    "accepted": [
+     "뒤에 있는 사람도 들을 수 있게 크게 말해 주세요."
+    ],
+    "target_form": "들을 수 있게",
+    "rule": "irr",
+    "tiles": {
+     "tokens": [
+      "뒤에",
+      "있는",
+      "사람도",
+      "들을",
+      "수",
+      "있게",
+      "크게",
+      "말해",
+      "주세요."
+     ],
+     "distractors": [
+      "듣을",
+      "들어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "들을 수 있게"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "교실에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "천천히"
+     }
+    ],
+    "answer": "교실에서 뒤에 있는 사람도 들을 수 있게 크게 천천히 말해 주세요.",
+    "accepted": [
+     "교실에서 뒤에 있는 사람도 들을 수 있게 크게 천천히 말해 주세요.",
+     "교실에서 뒤에 있는 사람도 들을 수 있게 천천히 크게 말해 주세요.",
+     "뒤에 있는 사람도 들을 수 있게 교실에서 크게 천천히 말해 주세요.",
+     "뒤에 있는 사람도 들을 수 있게 교실에서 천천히 크게 말해 주세요."
+    ],
+    "check": {
+     "must_contain": [
+      "교실에서",
+      "천천히",
+      "들을 수 있게"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 목적을 위해 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du dafür tust."
+    },
+    "question": {
+     "ko": "친구가 한국어를 쉽게 이해할 수 있게 어떻게 도와줘요?",
+     "de": "Wie hilfst du einem Freund, damit er Koreanisch leicht verstehen kann?"
+    },
+    "frame": "친구가 한국어를 쉽게 이해할 수 있게 ______.",
+    "open_answer": true,
+    "samples": [
+     "친구가 한국어를 쉽게 이해할 수 있게 독일어로 설명해 줘요.",
+     "친구가 한국어를 쉽게 이해할 수 있게 그림을 그려서 보여 줘요."
+    ],
+    "check": {
+     "must_start_with": "친구가 한국어를 쉽게 이해할 수 있게",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "아이들이 놀아야 해요.",
+    "공원을 만들었어요."
+   ],
+   "de": "Die Kinder sollen spielen können. + Man hat einen Park gebaut.",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 수 있게 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "아이들이 놀 수 있게 공원을 만들었어요.",
+    "accepted": [
+     "아이들이 놀 수 있게 공원을 만들었어요."
+    ],
+    "target_form": "놀 수 있게",
+    "rule": "l",
+    "tiles": {
+     "tokens": [
+      "아이들이",
+      "놀",
+      "수",
+      "있게",
+      "공원을",
+      "만들었어요."
+     ],
+     "distractors": [
+      "놀을",
+      "놀아서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "놀 수 있게"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "아파트 앞에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "안전하게"
+     }
+    ],
+    "answer": "아이들이 안전하게 놀 수 있게 아파트 앞에 공원을 만들었어요.",
+    "accepted": [
+     "아이들이 안전하게 놀 수 있게 아파트 앞에 공원을 만들었어요.",
+     "아파트 앞에 아이들이 안전하게 놀 수 있게 공원을 만들었어요."
+    ],
+    "check": {
+     "must_contain": [
+      "아파트 앞에",
+      "안전하게",
+      "놀 수 있게"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 목적을 위해 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du dafür tust."
+    },
+    "question": {
+     "ko": "우리 동네 사람들이 편하게 살 수 있게 무엇이 있으면 좋겠어요?",
+     "de": "Was wäre gut, damit die Leute in deinem Viertel bequem leben können?"
+    },
+    "frame": "우리 동네 사람들이 편하게 살 수 있게 ______.",
+    "open_answer": true,
+    "samples": [
+     "우리 동네 사람들이 편하게 살 수 있게 큰 마트가 있으면 좋겠어요.",
+     "우리 동네 사람들이 편하게 살 수 있게 버스가 자주 오면 좋겠어요."
+    ],
+    "check": {
+     "must_start_with": "우리 동네 사람들이 편하게 살 수 있게",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "팀원들이 회의 내용을 알아야 해요.",
+    "회의록을 공유했어요."
+   ],
+   "de": "Das Team muss den Inhalt der Besprechung kennen. + Ich habe das Protokoll geteilt.",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 수 있게 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "팀원들이 회의 내용을 알 수 있게 회의록을 공유했어요.",
+    "accepted": [
+     "팀원들이 회의 내용을 알 수 있게 회의록을 공유했어요."
+    ],
+    "target_form": "알 수 있게",
+    "rule": "l",
+    "tiles": {
+     "tokens": [
+      "팀원들이",
+      "회의",
+      "내용을",
+      "알",
+      "수",
+      "있게",
+      "회의록을",
+      "공유했어요."
+     ],
+     "distractors": [
+      "알을",
+      "알아서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "알 수 있게"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "회의 후에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "바로"
+     }
+    ],
+    "answer": "회의 후에 팀원들이 회의 내용을 알 수 있게 회의록을 바로 공유했어요.",
+    "accepted": [
+     "회의 후에 팀원들이 회의 내용을 알 수 있게 회의록을 바로 공유했어요.",
+     "회의 후에 팀원들이 회의 내용을 알 수 있게 바로 회의록을 공유했어요.",
+     "팀원들이 회의 내용을 알 수 있게 회의 후에 회의록을 바로 공유했어요.",
+     "팀원들이 회의 내용을 알 수 있게 회의 후에 바로 회의록을 공유했어요."
+    ],
+    "check": {
+     "must_contain": [
+      "회의 후에",
+      "바로",
+      "알 수 있게"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 목적을 위해 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du dafür tust."
+    },
+    "question": {
+     "ko": "고객이 쉽게 연락할 수 있게 무엇을 해요? 공손하게 말해 보세요.",
+     "de": "Was tust du, damit Kunden dich leicht kontaktieren können? Sag es höflich."
+    },
+    "frame": "고객이 쉽게 연락할 수 있게 ______.",
+    "open_answer": true,
+    "samples": [
+     "고객이 쉽게 연락할 수 있게 이메일 주소를 홈페이지에 올려 두었습니다.",
+     "고객이 쉽게 연락할 수 있게 명함에 전화번호를 적었습니다."
+    ],
+    "check": {
+     "must_start_with": "고객이 쉽게 연락할 수 있게",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "비즈니스 팁: 이메일이나 공문에서는 ‘-(으)ㄹ 수 있게’보다 ‘-(으)ㄹ 수 있도록’을 더 많이 써요. (확인하실 수 있도록 파일을 첨부합니다.)",
+     "de": "Business-Tipp: In E-Mails und offiziellen Schreiben benutzt man öfter „-(으)ㄹ 수 있도록“ statt „-(으)ㄹ 수 있게“: 확인하실 수 있도록 파일을 첨부합니다. (Damit Sie es prüfen können, hänge ich die Datei an.)"
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "김치를 오래 먹고 싶어요.",
+    "김치냉장고에 넣어요."
+   ],
+   "de": "Ich möchte Kimchi lange essen. + Ich lege es in den Kimchi-Kühlschrank.",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 수 있게 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "김치를 오래 먹을 수 있게 김치냉장고에 넣어요.",
+    "accepted": [
+     "김치를 오래 먹을 수 있게 김치냉장고에 넣어요."
+    ],
+    "target_form": "먹을 수 있게",
+    "rule": "c",
+    "tiles": {
+     "tokens": [
+      "김치를",
+      "오래",
+      "먹을",
+      "수",
+      "있게",
+      "김치냉장고에",
+      "넣어요."
+     ],
+     "distractors": [
+      "먹 수",
+      "먹어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "먹을 수 있게"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "김장 후에"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "맛있게"
+     }
+    ],
+    "answer": "김장 후에 김치를 오래 맛있게 먹을 수 있게 김치냉장고에 넣어요.",
+    "accepted": [
+     "김장 후에 김치를 오래 맛있게 먹을 수 있게 김치냉장고에 넣어요.",
+     "김장 후에 김치를 맛있게 오래 먹을 수 있게 김치냉장고에 넣어요.",
+     "김치를 오래 맛있게 먹을 수 있게 김장 후에 김치냉장고에 넣어요.",
+     "김치를 맛있게 오래 먹을 수 있게 김장 후에 김치냉장고에 넣어요."
+    ],
+    "check": {
+     "must_contain": [
+      "김장 후에",
+      "맛있게",
+      "먹을 수 있게"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 목적을 위해 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du dafür tust."
+    },
+    "question": {
+     "ko": "외국 친구가 매운 음식을 먹을 수 있게 어떻게 해요?",
+     "de": "Was tust du, damit ein ausländischer Freund scharfes Essen essen kann?"
+    },
+    "frame": "외국 친구가 매운 음식을 먹을 수 있게 ______.",
+    "open_answer": true,
+    "samples": [
+     "외국 친구가 매운 음식을 먹을 수 있게 고춧가루를 조금만 넣어요.",
+     "외국 친구가 매운 음식을 먹을 수 있게 우유를 같이 줘요."
+    ],
+    "check": {
+     "must_start_with": "외국 친구가 매운 음식을 먹을 수 있게",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "김장과 김치냉장고: 한국에서는 겨울이 오기 전에 김치를 한꺼번에 많이 담가요. 이것을 ‘김장’이라고 해요. 김치를 오래 맛있게 먹을 수 있게 김치만 넣는 ‘김치냉장고’를 쓰는 집이 많아요.",
+     "de": "Gimjang und Kimchi-Kühlschrank: In Korea macht man vor dem Winter auf einmal viel Kimchi – das nennt man „김장“. Damit man Kimchi lange und lecker essen kann, haben viele Familien einen extra „Kimchi-Kühlschrank“."
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "사람들이 길을 안전하게 건너야 해요.",
+    "신호등을 설치했어요."
+   ],
+   "de": "Die Leute müssen sicher über die Straße gehen. + Man hat eine Ampel aufgestellt.",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 수 있게 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "사람들이 길을 안전하게 건널 수 있게 신호등을 설치했어요.",
+    "accepted": [
+     "사람들이 길을 안전하게 건널 수 있게 신호등을 설치했어요."
+    ],
+    "target_form": "건널 수 있게",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "사람들이",
+      "길을",
+      "안전하게",
+      "건널",
+      "수",
+      "있게",
+      "신호등을",
+      "설치했어요."
+     ],
+     "distractors": [
+      "건너을",
+      "건너서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "건널 수 있게"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "학교 앞에"
+     },
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "아이들이 많아서"
+     }
+    ],
+    "answer": "아이들이 많아서 사람들이 길을 안전하게 건널 수 있게 학교 앞에 신호등을 설치했어요.",
+    "accepted": [
+     "아이들이 많아서 사람들이 길을 안전하게 건널 수 있게 학교 앞에 신호등을 설치했어요.",
+     "학교 앞에 아이들이 많아서 사람들이 길을 안전하게 건널 수 있게 신호등을 설치했어요."
+    ],
+    "check": {
+     "must_contain": [
+      "학교 앞에",
+      "아이들이 많아서",
+      "건널 수 있게"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 목적을 위해 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du dafür tust."
+    },
+    "question": {
+     "ko": "할머니가 길을 건너요. 할머니가 천천히 건널 수 있게 어떻게 해요?",
+     "de": "Eine Oma geht über die Straße. Was tust du, damit sie langsam hinübergehen kann?"
+    },
+    "frame": "할머니가 천천히 건널 수 있게 ______.",
+    "open_answer": true,
+    "samples": [
+     "할머니가 천천히 건널 수 있게 차를 멈추고 기다려요.",
+     "할머니가 천천히 건널 수 있게 옆에서 같이 걸어요."
+    ],
+    "check": {
+     "must_start_with": "할머니가 천천히 건널 수 있게",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "한국의 신호등: 한국의 횡단보도 신호등에는 초록불이 몇 초 남았는지 숫자로 보여 주는 곳이 많아요. 사람들이 시간을 보고 안전하게 건널 수 있게 도와줘요.",
+     "de": "Ampeln in Korea: Viele Fußgängerampeln in Korea zeigen mit einer Zahl, wie viele Sekunden die Ampel noch grün ist. So können die Leute sicher über die Straße gehen."
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "사람들이 노래를 따라 부르면 좋겠어요.",
+    "가사를 쉽게 썼어요."
+   ],
+   "de": "Es wäre schön, wenn die Leute das Lied mitsingen. + Man hat den Text einfach geschrieben.",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 수 있게 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "사람들이 따라 부를 수 있게 가사를 쉽게 썼어요.",
+    "accepted": [
+     "사람들이 따라 부를 수 있게 가사를 쉽게 썼어요."
+    ],
+    "target_form": "따라 부를 수 있게",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "사람들이",
+      "따라",
+      "부를",
+      "수",
+      "있게",
+      "가사를",
+      "쉽게",
+      "썼어요."
+     ],
+     "distractors": [
+      "부르을",
+      "불러서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "따라 부를 수 있게"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "콘서트에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "다 같이"
+     }
+    ],
+    "answer": "사람들이 콘서트에서 다 같이 따라 부를 수 있게 가사를 쉽게 썼어요.",
+    "accepted": [
+     "사람들이 콘서트에서 다 같이 따라 부를 수 있게 가사를 쉽게 썼어요.",
+     "콘서트에서 사람들이 다 같이 따라 부를 수 있게 가사를 쉽게 썼어요."
+    ],
+    "check": {
+     "must_contain": [
+      "콘서트에서",
+      "다 같이",
+      "따라 부를 수 있게"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 목적을 위해 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du dafür tust."
+    },
+    "question": {
+     "ko": "좋아하는 노래를 매일 들을 수 있게 어떻게 해요?",
+     "de": "Was tust du, damit du dein Lieblingslied jeden Tag hören kannst?"
+    },
+    "frame": "좋아하는 노래를 매일 들을 수 있게 ______.",
+    "open_answer": true,
+    "samples": [
+     "좋아하는 노래를 매일 들을 수 있게 휴대폰에 저장해요.",
+     "좋아하는 노래를 매일 들을 수 있게 알람 소리로 만들었어요."
+    ],
+    "check": {
+     "must_start_with": "좋아하는 노래를 매일 들을 수 있게",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "K-Pop: DAY6의 노래 제목 「한 페이지가 될 수 있게」처럼, 노래 제목이나 광고 문구는 뒤 문장을 빼고 ‘-(으)ㄹ 수 있게’로 끝나는 경우가 많아요. 듣는 사람이 뒷부분을 상상하게 돼요.",
+     "de": "K-Pop: Wie beim DAY6-Songtitel „한 페이지가 될 수 있게“ („damit es eine Seite werden kann“) lassen Songtitel und Werbesprüche oft den zweiten Satzteil weg und enden mit „-(으)ㄹ 수 있게“. Den Rest stellt man sich selbst vor."
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "새해에는 꿈을 이루고 싶어요.",
+    "매일 공부할 거예요."
+   ],
+   "de": "Im neuen Jahr möchte ich meinen Traum verwirklichen. + Ich werde jeden Tag lernen.",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 수 있게 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "새해에는 꿈을 이룰 수 있게 매일 공부할 거예요.",
+    "accepted": [
+     "새해에는 꿈을 이룰 수 있게 매일 공부할 거예요."
+    ],
+    "target_form": "이룰 수 있게",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "새해에는",
+      "꿈을",
+      "이룰",
+      "수",
+      "있게",
+      "매일",
+      "공부할",
+      "거예요."
+     ],
+     "distractors": [
+      "이루을",
+      "이뤄서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "이룰 수 있게"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "도서관에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "열심히"
+     }
+    ],
+    "answer": "새해에는 꿈을 이룰 수 있게 매일 도서관에서 열심히 공부할 거예요.",
+    "accepted": [
+     "새해에는 꿈을 이룰 수 있게 매일 도서관에서 열심히 공부할 거예요.",
+     "새해에는 꿈을 이룰 수 있게 도서관에서 매일 열심히 공부할 거예요.",
+     "새해에는 꿈을 이룰 수 있게 매일 열심히 도서관에서 공부할 거예요."
+    ],
+    "check": {
+     "must_contain": [
+      "도서관에서",
+      "열심히",
+      "이룰 수 있게"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 목적을 위해 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du dafür tust."
+    },
+    "question": {
+     "ko": "새해에는 한국어를 잘할 수 있게 무엇을 할 거예요?",
+     "de": "Was wirst du im neuen Jahr tun, damit du gut Koreanisch sprechen kannst?"
+    },
+    "frame": "새해에는 한국어를 잘할 수 있게 ______.",
+    "open_answer": true,
+    "samples": [
+     "새해에는 한국어를 잘할 수 있게 매일 한 문장씩 써 볼 거예요.",
+     "새해에는 한국어를 잘할 수 있게 한국 친구를 사귈 거예요."
+    ],
+    "check": {
+     "must_start_with": "새해에는 한국어를 잘할 수 있게",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "손님이 편하게 쉬어야 해요.",
+    "방을 깨끗하게 청소했어요."
+   ],
+   "de": "Der Gast soll sich gut ausruhen. + Ich habe das Zimmer sauber geputzt.",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 수 있게 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "손님이 편하게 쉴 수 있게 방을 깨끗하게 청소했어요.",
+    "accepted": [
+     "손님이 편하게 쉴 수 있게 방을 깨끗하게 청소했어요."
+    ],
+    "target_form": "쉴 수 있게",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "손님이",
+      "편하게",
+      "쉴",
+      "수",
+      "있게",
+      "방을",
+      "깨끗하게",
+      "청소했어요."
+     ],
+     "distractors": [
+      "쉬을",
+      "쉬어서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "쉴 수 있게"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "어제"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "미리"
+     }
+    ],
+    "answer": "손님이 편하게 쉴 수 있게 어제 방을 미리 깨끗하게 청소했어요.",
+    "accepted": [
+     "손님이 편하게 쉴 수 있게 어제 방을 미리 깨끗하게 청소했어요.",
+     "어제 손님이 편하게 쉴 수 있게 방을 미리 깨끗하게 청소했어요.",
+     "손님이 편하게 쉴 수 있게 어제 미리 방을 깨끗하게 청소했어요.",
+     "어제 손님이 편하게 쉴 수 있게 미리 방을 깨끗하게 청소했어요."
+    ],
+    "check": {
+     "must_contain": [
+      "어제",
+      "미리",
+      "쉴 수 있게"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 목적을 위해 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du dafür tust."
+    },
+    "question": {
+     "ko": "가족이 주말에 푹 쉴 수 있게 무엇을 해 줄 수 있어요?",
+     "de": "Was kannst du tun, damit sich deine Familie am Wochenende gut erholen kann?"
+    },
+    "frame": "가족이 주말에 푹 쉴 수 있게 ______.",
+    "open_answer": true,
+    "samples": [
+     "가족이 주말에 푹 쉴 수 있게 제가 요리를 해요.",
+     "가족이 주말에 푹 쉴 수 있게 집안일을 미리 끝내요."
+    ],
+    "check": {
+     "must_start_with": "가족이 주말에 푹 쉴 수 있게",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.v": "Stamm ohne Schlusskonsonant: -ㄹ 수 있게 (보다 → 볼 수 있게, 쉬다 → 쉴 수 있게).",
+   "r.c": "Stamm mit Schlusskonsonant: -을 수 있게 (읽다 → 읽을 수 있게, 먹다 → 먹을 수 있게).",
+   "r.l": "Stamm auf ㄹ: kein 을, einfach 수 있게 (만들다 → 만들 수 있게, 놀다 → 놀 수 있게).",
+   "r.irr": "Unregelmäßig: bei 듣다/걷다 wird ㄷ zu ㄹ, bei 돕다 wird ㅂ zu 우 (듣다 → 들을 수 있게, 돕다 → 도울 수 있게).",
+   "ce.0": "Zwischen -ㄹ und 수 steht ein Leerzeichen (볼수 있게 ✗ → 볼 수 있게 ✓).",
+   "ce.1": "Auch zwischen 수 und 있게 steht ein Leerzeichen (볼 수있게 ✗ → 볼 수 있게 ✓).",
+   "ce.2": "듣다/걷다 werden zu 들을/걸을, 돕다 wird zu 도울 (듣을 수 있게 ✗ → 들을 수 있게 ✓).",
+   "ce.3": "Verben auf ㄹ bekommen kein 을 (만들을 수 있게 ✗ → 만들 수 있게 ✓).",
+   "ce.4": "Ohne Schlusskonsonant kommt ㄹ, nicht 을 (쉬을 수 있게 ✗ → 쉴 수 있게 ✓).",
+   "v.B-V1": "sich ausruhen",
+   "v.B-V2": "lesen",
+   "v.B-V3": "machen, herstellen",
+   "v.B-V4": "hören",
+   "v.B-V5": "kommen",
+   "v.B-V6": "finden, suchen",
+   "v.B-V7": "leben, wohnen",
+   "v.B-V8": "helfen",
+   "v.B-V9": "sich erinnern",
+   "v.B-V10": "zu Fuß gehen",
+   "s.B-S1": "Auch die Leute hinten müssen es hören. + Sprich bitte laut.",
+   "q.B-S1": "Wie hilfst du einem Freund, damit er Koreanisch leicht verstehen kann?",
+   "s.B-S2": "Die Kinder sollen spielen können. + Man hat einen Park gebaut.",
+   "q.B-S2": "Was wäre gut, damit die Leute in deinem Viertel bequem leben können?",
+   "s.B-S3": "Das Team muss den Inhalt der Besprechung kennen. + Ich habe das Protokoll geteilt.",
+   "q.B-S3": "Was tust du, damit Kunden dich leicht kontaktieren können? Sag es höflich.",
+   "c.B-S3": "Business-Tipp: In E-Mails und offiziellen Schreiben benutzt man öfter „-(으)ㄹ 수 있도록“ statt „-(으)ㄹ 수 있게“: 확인하실 수 있도록 파일을 첨부합니다. (Damit Sie es prüfen können, hänge ich die Datei an.)",
+   "s.B-S4": "Ich möchte Kimchi lange essen. + Ich lege es in den Kimchi-Kühlschrank.",
+   "q.B-S4": "Was tust du, damit ein ausländischer Freund scharfes Essen essen kann?",
+   "c.B-S4": "Gimjang und Kimchi-Kühlschrank: In Korea macht man vor dem Winter auf einmal viel Kimchi – das nennt man „김장“. Damit man Kimchi lange und lecker essen kann, haben viele Familien einen extra „Kimchi-Kühlschrank“.",
+   "s.B-S5": "Die Leute müssen sicher über die Straße gehen. + Man hat eine Ampel aufgestellt.",
+   "q.B-S5": "Eine Oma geht über die Straße. Was tust du, damit sie langsam hinübergehen kann?",
+   "c.B-S5": "Ampeln in Korea: Viele Fußgängerampeln in Korea zeigen mit einer Zahl, wie viele Sekunden die Ampel noch grün ist. So können die Leute sicher über die Straße gehen.",
+   "s.B-S6": "Es wäre schön, wenn die Leute das Lied mitsingen. + Man hat den Text einfach geschrieben.",
+   "q.B-S6": "Was tust du, damit du dein Lieblingslied jeden Tag hören kannst?",
+   "c.B-S6": "K-Pop: Wie beim DAY6-Songtitel „한 페이지가 될 수 있게“ („damit es eine Seite werden kann“) lassen Songtitel und Werbesprüche oft den zweiten Satzteil weg und enden mit „-(으)ㄹ 수 있게“. Den Rest stellt man sich selbst vor.",
+   "s.B-S7": "Im neuen Jahr möchte ich meinen Traum verwirklichen. + Ich werde jeden Tag lernen.",
+   "q.B-S7": "Was wirst du im neuen Jahr tun, damit du gut Koreanisch sprechen kannst?",
+   "s.B-S8": "Der Gast soll sich gut ausruhen. + Ich habe das Zimmer sauber geputzt.",
+   "q.B-S8": "Was kannst du tun, damit sich deine Familie am Wochenende gut erholen kann?",
+   "q_rule": "Warum heißt es „들을 수 있게“ und nicht „듣을 수 있게“? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "들을 oder 듣을?",
+   "s3_ins": "Der Anfang bleibt – schreib, was du dafür tust."
+  },
+  "en": {
+   "r.v": "Stem without a final consonant: -ㄹ 수 있게 (보다 → 볼 수 있게, 쉬다 → 쉴 수 있게).",
+   "r.c": "Stem with a final consonant: -을 수 있게 (읽다 → 읽을 수 있게, 먹다 → 먹을 수 있게).",
+   "r.l": "Stem ending in ㄹ: no 을, just 수 있게 (만들다 → 만들 수 있게, 놀다 → 놀 수 있게).",
+   "r.irr": "Irregular: in 듣다/걷다, ㄷ becomes ㄹ; in 돕다, ㅂ becomes 우 (듣다 → 들을 수 있게, 돕다 → 도울 수 있게).",
+   "ce.0": "Put a space between -ㄹ and 수 (볼수 있게 ✗ → 볼 수 있게 ✓).",
+   "ce.1": "Also put a space between 수 and 있게 (볼 수있게 ✗ → 볼 수 있게 ✓).",
+   "ce.2": "듣다/걷다 become 들을/걸을, 돕다 becomes 도울 (듣을 수 있게 ✗ → 들을 수 있게 ✓).",
+   "ce.3": "Verbs ending in ㄹ don’t take 을 (만들을 수 있게 ✗ → 만들 수 있게 ✓).",
+   "ce.4": "Without a final consonant, add ㄹ, not 을 (쉬을 수 있게 ✗ → 쉴 수 있게 ✓).",
+   "v.B-V1": "to rest",
+   "v.B-V2": "to read",
+   "v.B-V3": "to make",
+   "v.B-V4": "to hear, to listen",
+   "v.B-V5": "to come",
+   "v.B-V6": "to find",
+   "v.B-V7": "to live",
+   "v.B-V8": "to help",
+   "v.B-V9": "to remember",
+   "v.B-V10": "to walk",
+   "s.B-S1": "The people at the back need to hear it too. + Please speak loudly.",
+   "q.B-S1": "How do you help a friend so that they can understand Korean easily?",
+   "s.B-S2": "The children need to play. + They built a park.",
+   "q.B-S2": "What would be good to have so that people in your neighborhood can live comfortably?",
+   "s.B-S3": "The team members need to know what was discussed. + I shared the minutes.",
+   "q.B-S3": "What do you do so that customers can contact you easily? Say it politely.",
+   "c.B-S3": "Business tip: in emails and official letters, “-(으)ㄹ 수 있도록” is more common than “-(으)ㄹ 수 있게”: 확인하실 수 있도록 파일을 첨부합니다. (I’m attaching the file so that you can check it.)",
+   "s.B-S4": "I want to eat the kimchi for a long time. + I put it in the kimchi fridge.",
+   "q.B-S4": "What do you do so that a foreign friend can eat spicy food?",
+   "c.B-S4": "Gimjang and the kimchi fridge: in Korea, people make a lot of kimchi at once before winter – this is called “김장”. So that they can eat kimchi for a long time and keep it tasty, many families have a special “kimchi fridge”.",
+   "s.B-S5": "People need to cross the street safely. + They installed traffic lights.",
+   "q.B-S5": "An old lady is crossing the street. What do you do so that she can cross slowly?",
+   "c.B-S5": "Traffic lights in Korea: many pedestrian lights in Korea show a number counting down how many seconds of green are left, so that people can cross safely.",
+   "s.B-S6": "It would be nice if people sang along. + The lyrics were written simply.",
+   "q.B-S6": "What do you do so that you can listen to your favorite song every day?",
+   "c.B-S6": "K-pop: like DAY6’s song title “한 페이지가 될 수 있게” (“so that it can become a page”), song titles and slogans often drop the second half and end with “-(으)ㄹ 수 있게”. Listeners imagine the rest.",
+   "s.B-S7": "In the new year I want to achieve my dream. + I will study every day.",
+   "q.B-S7": "What will you do in the new year so that you can speak Korean well?",
+   "s.B-S8": "The guest needs to rest comfortably. + I cleaned the room.",
+   "q.B-S8": "What can you do so that your family can rest well on the weekend?",
+   "q_rule": "Why is it “들을 수 있게” and not “듣을 수 있게”? Please explain in English.",
+   "q_rule_label": "들을 or 듣을?",
+   "s3_ins": "Keep the beginning and write what you do for that purpose."
+  },
+  "uz": {
+   "r.v": "Oxirgi undoshsiz o‘zak: -ㄹ 수 있게 (보다 → 볼 수 있게, 쉬다 → 쉴 수 있게).",
+   "r.c": "Oxirgi undoshli o‘zak: -을 수 있게 (읽다 → 읽을 수 있게, 먹다 → 먹을 수 있게).",
+   "r.l": "ㄹ bilan tugagan o‘zak: 을 qo‘shilmaydi, faqat 수 있게 (만들다 → 만들 수 있게, 놀다 → 놀 수 있게).",
+   "r.irr": "Noto‘g‘ri: 듣다/걷다 da ㄷ → ㄹ, 돕다 da ㅂ → 우 (듣다 → 들을 수 있게, 돕다 → 도울 수 있게).",
+   "ce.0": "-ㄹ va 수 orasida bo‘shliq bo‘ladi (볼수 있게 ✗ → 볼 수 있게 ✓).",
+   "ce.1": "수 va 있게 orasida ham bo‘shliq bo‘ladi (볼 수있게 ✗ → 볼 수 있게 ✓).",
+   "ce.2": "듣다/걷다 → 들을/걸을, 돕다 → 도울 (듣을 수 있게 ✗ → 들을 수 있게 ✓).",
+   "ce.3": "ㄹ bilan tugagan fe’llarga 을 qo‘shilmaydi (만들을 수 있게 ✗ → 만들 수 있게 ✓).",
+   "ce.4": "Oxirgi undosh bo‘lmasa, 을 emas, ㄹ qo‘shiladi (쉬을 수 있게 ✗ → 쉴 수 있게 ✓).",
+   "v.B-V1": "dam olmoq",
+   "v.B-V2": "o‘qimoq",
+   "v.B-V3": "yasamoq",
+   "v.B-V4": "eshitmoq",
+   "v.B-V5": "kelmoq",
+   "v.B-V6": "topmoq",
+   "v.B-V7": "yashamoq",
+   "v.B-V8": "yordam bermoq",
+   "v.B-V9": "eslamoq",
+   "v.B-V10": "yurmoq",
+   "s.B-S1": "Orqadagilar ham eshitishi kerak. + Baland gapiring.",
+   "q.B-S1": "Do‘stingiz koreyschani oson tushunishi uchun qanday yordam berasiz?",
+   "s.B-S2": "Bolalar o‘ynashi kerak. + Bog‘ qurishdi.",
+   "q.B-S2": "Mahallangizdagilar qulay yashashi uchun nima bo‘lsa yaxshi bo‘lardi?",
+   "s.B-S3": "Jamoa a’zolari yig‘ilish mazmunini bilishi kerak. + Bayonnomani ulashdim.",
+   "q.B-S3": "Mijozlar siz bilan oson bog‘lana olishi uchun nima qilasiz? Muloyim ayting.",
+   "c.B-S3": "Biznes maslahat: e-pochta va rasmiy xatlarda „-(으)ㄹ 수 있게“ o‘rniga ko‘proq „-(으)ㄹ 수 있도록“ ishlatiladi: 확인하실 수 있도록 파일을 첨부합니다. (Tekshira olishingiz uchun faylni ilova qilaman.)",
+   "s.B-S4": "Kimchini uzoq yemoqchiman. + Kimchi muzlatgichiga qo‘yaman.",
+   "q.B-S4": "Chet ellik do‘stingiz achchiq ovqat yeya olishi uchun nima qilasiz?",
+   "c.B-S4": "Gimjang va kimchi muzlatgichi: Koreyada qishdan oldin birdaniga ko‘p kimchi tayyorlanadi – bu „김장“ deyiladi. Kimchini uzoq va mazali yeyish uchun ko‘p oilalarda maxsus „kimchi muzlatgichi“ bor.",
+   "s.B-S5": "Odamlar ko‘chadan xavfsiz o‘tishi kerak. + Svetofor o‘rnatishdi.",
+   "q.B-S5": "Buvi ko‘chadan o‘tyapti. U sekin o‘ta olishi uchun nima qilasiz?",
+   "c.B-S5": "Koreyadagi svetoforlar: Koreyada ko‘p piyodalar svetoforida yashil chiroq yana necha soniya yonishi raqam bilan ko‘rsatiladi. Bu odamlarga xavfsiz o‘tishga yordam beradi.",
+   "s.B-S6": "Odamlar qo‘shiqqa jo‘r bo‘lsa yaxshi bo‘lardi. + Matnni sodda yozishdi.",
+   "q.B-S6": "Sevimli qo‘shig‘ingizni har kuni eshita olishingiz uchun nima qilasiz?",
+   "c.B-S6": "K-pop: DAY6ning „한 페이지가 될 수 있게“ („bir sahifa bo‘la olishi uchun“) qo‘shiq nomi kabi, qo‘shiq nomlari va reklama shiorlari ko‘pincha ikkinchi qismini tashlab, „-(으)ㄹ 수 있게“ bilan tugaydi.",
+   "s.B-S7": "Yangi yilda orzuimni amalga oshirmoqchiman. + Har kuni o‘qiyman.",
+   "q.B-S7": "Yangi yilda koreyschani yaxshi gapira olish uchun nima qilasiz?",
+   "s.B-S8": "Mehmon yaxshi dam olishi kerak. + Xonani toza tozaladim.",
+   "q.B-S8": "Oilangiz dam olish kunlari yaxshi dam ola olishi uchun nima qila olasiz?",
+   "q_rule": "Nega “듣을 수 있게” emas, “들을 수 있게”? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "들을 yoki 듣을?",
+   "s3_ins": "Boshlanish qoladi – buning uchun nima qilishingizni yozing."
+  },
+  "ru": {
+   "r.v": "Основа без конечной согласной: -ㄹ 수 있게 (보다 → 볼 수 있게, 쉬다 → 쉴 수 있게).",
+   "r.c": "Основа с конечной согласной: -을 수 있게 (읽다 → 읽을 수 있게, 먹다 → 먹을 수 있게).",
+   "r.l": "Основа на ㄹ: без 을, просто 수 있게 (만들다 → 만들 수 있게, 놀다 → 놀 수 있게).",
+   "r.irr": "Неправильные: в 듣다/걷다 ㄷ → ㄹ, в 돕다 ㅂ → 우 (듣다 → 들을 수 있게, 돕다 → 도울 수 있게).",
+   "ce.0": "Между -ㄹ и 수 нужен пробел (볼수 있게 ✗ → 볼 수 있게 ✓).",
+   "ce.1": "Между 수 и 있게 тоже нужен пробел (볼 수있게 ✗ → 볼 수 있게 ✓).",
+   "ce.2": "듣다/걷다 → 들을/걸을, 돕다 → 도울 (듣을 수 있게 ✗ → 들을 수 있게 ✓).",
+   "ce.3": "К глаголам на ㄹ не добавляют 을 (만들을 수 있게 ✗ → 만들 수 있게 ✓).",
+   "ce.4": "Без конечной согласной добавляют ㄹ, а не 을 (쉬을 수 있게 ✗ → 쉴 수 있게 ✓).",
+   "v.B-V1": "отдыхать",
+   "v.B-V2": "читать",
+   "v.B-V3": "делать",
+   "v.B-V4": "слышать, слушать",
+   "v.B-V5": "приходить",
+   "v.B-V6": "найти",
+   "v.B-V7": "жить",
+   "v.B-V8": "помогать",
+   "v.B-V9": "помнить",
+   "v.B-V10": "ходить пешком",
+   "s.B-S1": "Люди сзади тоже должны слышать. + Говорите громко, пожалуйста.",
+   "q.B-S1": "Как ты помогаешь другу, чтобы он мог легко понимать корейский?",
+   "s.B-S2": "Детям нужно играть. + Построили парк.",
+   "q.B-S2": "Что было бы хорошо иметь, чтобы людям в твоём районе было удобно жить?",
+   "s.B-S3": "Команде нужно знать, о чём было совещание. + Я разослал(а) протокол.",
+   "q.B-S3": "Что ты делаешь, чтобы клиенты могли легко связаться с тобой? Скажи вежливо.",
+   "c.B-S3": "Деловой совет: в письмах и официальных документах чаще пишут «-(으)ㄹ 수 있도록», а не «-(으)ㄹ 수 있게»: 확인하실 수 있도록 파일을 첨부합니다. (Прикладываю файл, чтобы вы могли проверить.)",
+   "s.B-S4": "Я хочу долго есть кимчи. + Кладу его в холодильник для кимчи.",
+   "q.B-S4": "Что ты делаешь, чтобы иностранный друг мог есть острую еду?",
+   "c.B-S4": "Кимджан и холодильник для кимчи: в Корее перед зимой сразу готовят много кимчи – это называется «김장». Чтобы долго есть вкусное кимчи, во многих семьях есть особый «холодильник для кимчи».",
+   "s.B-S5": "Люди должны безопасно переходить дорогу. + Установили светофор.",
+   "q.B-S5": "Бабушка переходит дорогу. Что ты делаешь, чтобы она могла перейти не спеша?",
+   "c.B-S5": "Светофоры в Корее: на многих пешеходных светофорах в Корее цифрами показано, сколько секунд осталось до конца зелёного. Так люди могут безопасно перейти дорогу.",
+   "s.B-S6": "Хорошо бы люди подпевали. + Текст написали простым.",
+   "q.B-S6": "Что ты делаешь, чтобы слушать любимую песню каждый день?",
+   "c.B-S6": "K-pop: как в названии песни DAY6 «한 페이지가 될 수 있게» («чтобы это могло стать страницей»), названия песен и слоганы часто опускают вторую часть и заканчиваются на «-(으)ㄹ 수 있게». Остальное слушатель додумывает сам.",
+   "s.B-S7": "В новом году я хочу осуществить мечту. + Я буду заниматься каждый день.",
+   "q.B-S7": "Что ты будешь делать в новом году, чтобы хорошо говорить по-корейски?",
+   "s.B-S8": "Гость должен хорошо отдохнуть. + Я убрал(а) комнату.",
+   "q.B-S8": "Что ты можешь сделать, чтобы твоя семья хорошо отдохнула в выходные?",
+   "q_rule": "Почему «들을 수 있게», а не «듣을 수 있게»? Объясни по-русски.",
+   "q_rule_label": "들을 или 듣을?",
+   "s3_ins": "Начало остаётся – напиши, что ты для этого делаешь."
+  },
+  "vi": {
+   "r.v": "Gốc không có patchim: -ㄹ 수 있게 (보다 → 볼 수 있게, 쉬다 → 쉴 수 있게).",
+   "r.c": "Gốc có patchim: -을 수 있게 (읽다 → 읽을 수 있게, 먹다 → 먹을 수 있게).",
+   "r.l": "Gốc tận cùng bằng ㄹ: không thêm 을, chỉ cần 수 있게 (만들다 → 만들 수 있게, 놀다 → 놀 수 있게).",
+   "r.irr": "Bất quy tắc: 듣다/걷다 thì ㄷ → ㄹ, 돕다 thì ㅂ → 우 (듣다 → 들을 수 있게, 돕다 → 도울 수 있게).",
+   "ce.0": "Giữa -ㄹ và 수 phải cách (볼수 있게 ✗ → 볼 수 있게 ✓).",
+   "ce.1": "Giữa 수 và 있게 cũng phải cách (볼 수있게 ✗ → 볼 수 있게 ✓).",
+   "ce.2": "듣다/걷다 → 들을/걸을, 돕다 → 도울 (듣을 수 있게 ✗ → 들을 수 있게 ✓).",
+   "ce.3": "Động từ có patchim ㄹ không thêm 을 (만들을 수 있게 ✗ → 만들 수 있게 ✓).",
+   "ce.4": "Không có patchim thì thêm ㄹ, không phải 을 (쉬을 수 있게 ✗ → 쉴 수 있게 ✓).",
+   "v.B-V1": "nghỉ ngơi",
+   "v.B-V2": "đọc",
+   "v.B-V3": "làm",
+   "v.B-V4": "nghe",
+   "v.B-V5": "đến",
+   "v.B-V6": "tìm",
+   "v.B-V7": "sống",
+   "v.B-V8": "giúp",
+   "v.B-V9": "nhớ",
+   "v.B-V10": "đi bộ",
+   "s.B-S1": "Người ngồi phía sau cũng phải nghe được. + Hãy nói to lên.",
+   "q.B-S1": "Bạn giúp bạn mình thế nào để bạn ấy có thể hiểu tiếng Hàn dễ dàng?",
+   "s.B-S2": "Trẻ em cần được chơi. + Người ta đã làm công viên.",
+   "q.B-S2": "Nên có gì để người dân trong khu phố của bạn có thể sống thoải mái?",
+   "s.B-S3": "Các thành viên cần biết nội dung cuộc họp. + Tôi đã chia sẻ biên bản họp.",
+   "q.B-S3": "Bạn làm gì để khách hàng có thể liên lạc dễ dàng? Hãy nói lịch sự.",
+   "c.B-S3": "Mẹo công sở: trong email và văn bản chính thức, người ta hay dùng “-(으)ㄹ 수 있도록” hơn “-(으)ㄹ 수 있게”: 확인하실 수 있도록 파일을 첨부합니다. (Tôi xin gửi kèm tệp để anh/chị có thể kiểm tra.)",
+   "s.B-S4": "Tôi muốn ăn kimchi được lâu. + Tôi cho vào tủ lạnh kimchi.",
+   "q.B-S4": "Bạn làm gì để bạn nước ngoài có thể ăn đồ cay?",
+   "c.B-S4": "Kimjang và tủ lạnh kimchi: ở Hàn Quốc, trước mùa đông người ta muối thật nhiều kimchi một lần – gọi là “김장”. Để có thể ăn kimchi lâu mà vẫn ngon, nhiều nhà có “tủ lạnh kimchi” riêng.",
+   "s.B-S5": "Mọi người cần qua đường an toàn. + Người ta đã lắp đèn giao thông.",
+   "q.B-S5": "Một bà cụ đang qua đường. Bạn làm gì để bà có thể đi qua từ từ?",
+   "c.B-S5": "Đèn giao thông ở Hàn Quốc: nhiều đèn cho người đi bộ ở Hàn có số đếm ngược cho biết đèn xanh còn bao nhiêu giây, giúp mọi người qua đường an toàn.",
+   "s.B-S6": "Mong mọi người hát theo bài hát. + Lời bài hát được viết đơn giản.",
+   "q.B-S6": "Bạn làm gì để có thể nghe bài hát yêu thích mỗi ngày?",
+   "c.B-S6": "K-pop: giống tên bài hát “한 페이지가 될 수 있게” (“để có thể trở thành một trang”) của DAY6, tên bài hát và khẩu hiệu quảng cáo thường bỏ vế sau và kết thúc bằng “-(으)ㄹ 수 있게”. Người nghe tự tưởng tượng phần còn lại.",
+   "s.B-S7": "Năm mới tôi muốn thực hiện ước mơ. + Tôi sẽ học mỗi ngày.",
+   "q.B-S7": "Năm mới bạn sẽ làm gì để có thể nói tiếng Hàn giỏi?",
+   "s.B-S8": "Khách cần được nghỉ ngơi thoải mái. + Tôi đã dọn phòng sạch sẽ.",
+   "q.B-S8": "Bạn có thể làm gì để gia đình có thể nghỉ ngơi thật tốt vào cuối tuần?",
+   "q_rule": "Tại sao là “들을 수 있게” mà không phải “듣을 수 있게”? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "들을 hay 듣을?",
+   "s3_ins": "Giữ nguyên phần đầu – viết điều bạn làm cho mục đích đó."
+  },
+  "zh": {
+   "r.v": "词干没有收音：-ㄹ 수 있게（보다 → 볼 수 있게，쉬다 → 쉴 수 있게）。",
+   "r.c": "词干有收音：-을 수 있게（읽다 → 읽을 수 있게，먹다 → 먹을 수 있게）。",
+   "r.l": "词干以ㄹ结尾：不加 을，直接加 수 있게（만들다 → 만들 수 있게，놀다 → 놀 수 있게）。",
+   "r.irr": "不规则：듣다/걷다 的 ㄷ 变成 ㄹ，돕다 的 ㅂ 变成 우（듣다 → 들을 수 있게，돕다 → 도울 수 있게）。",
+   "ce.0": "-ㄹ 和 수 之间要空格（볼수 있게 ✗ → 볼 수 있게 ✓）。",
+   "ce.1": "수 和 있게 之间也要空格（볼 수있게 ✗ → 볼 수 있게 ✓）。",
+   "ce.2": "듣다/걷다 变成 들을/걸을，돕다 变成 도울（듣을 수 있게 ✗ → 들을 수 있게 ✓）。",
+   "ce.3": "以ㄹ结尾的动词不加 을（만들을 수 있게 ✗ → 만들 수 있게 ✓）。",
+   "ce.4": "没有收音时加 ㄹ，不加 을（쉬을 수 있게 ✗ → 쉴 수 있게 ✓）。",
+   "v.B-V1": "休息",
+   "v.B-V2": "读",
+   "v.B-V3": "做",
+   "v.B-V4": "听",
+   "v.B-V5": "来",
+   "v.B-V6": "找",
+   "v.B-V7": "生活",
+   "v.B-V8": "帮助",
+   "v.B-V9": "记住",
+   "v.B-V10": "走路",
+   "s.B-S1": "后面的人也要听到。+ 请大声说。",
+   "q.B-S1": "为了让朋友能轻松理解韩语，你怎么帮他？",
+   "s.B-S2": "孩子们要玩。+ 建了一个公园。",
+   "q.B-S2": "为了让你们小区的人生活方便，有什么就好了？",
+   "s.B-S3": "团队成员需要知道会议内容。+ 我分享了会议记录。",
+   "q.B-S3": "为了让客户能方便地联系你，你会做什么？请礼貌地说。",
+   "c.B-S3": "职场小贴士：在邮件和公文中，比起“-(으)ㄹ 수 있게”，更常用“-(으)ㄹ 수 있도록”：확인하실 수 있도록 파일을 첨부합니다.（附上文件，以便您确认。）",
+   "s.B-S4": "我想长时间吃泡菜。+ 我把它放进泡菜冰箱。",
+   "q.B-S4": "为了让外国朋友能吃辣的食物，你会怎么做？",
+   "c.B-S4": "腌越冬泡菜和泡菜冰箱：在韩国，冬天来临之前会一次腌很多泡菜，这叫“김장”。为了能长时间吃到好吃的泡菜，很多家庭都有专门的“泡菜冰箱”。",
+   "s.B-S5": "人们要安全地过马路。+ 安装了红绿灯。",
+   "q.B-S5": "一位奶奶在过马路。为了让她能慢慢走过去，你会怎么做？",
+   "c.B-S5": "韩国的红绿灯：韩国很多人行横道的红绿灯会用数字显示绿灯还剩几秒，帮助大家安全过马路。",
+   "s.B-S6": "希望大家跟着唱这首歌。+ 歌词写得很简单。",
+   "q.B-S6": "为了每天都能听喜欢的歌，你会怎么做？",
+   "c.B-S6": "K-pop：就像 DAY6 的歌名《한 페이지가 될 수 있게》（“为了能成为一页”），歌名和广告语常常省略后半句，以“-(으)ㄹ 수 있게”结尾，让听的人自己想象后面的内容。",
+   "s.B-S7": "新的一年我想实现梦想。+ 我会每天学习。",
+   "q.B-S7": "新的一年，为了能把韩语说好，你会做什么？",
+   "s.B-S8": "客人要好好休息。+ 我把房间打扫干净了。",
+   "q.B-S8": "为了让家人周末能好好休息，你能做什么？",
+   "q_rule": "为什么是“들을 수 있게”而不是“듣을 수 있게”？请用中文解释。",
+   "q_rule_label": "들을 还是 듣을？",
+   "s3_ins": "保留开头，写出你为此做的事。"
+  },
+  "ky": {
+   "r.v": "Акыркы үнсүзү жок уңгу: -ㄹ 수 있게 (보다 → 볼 수 있게, 쉬다 → 쉴 수 있게).",
+   "r.c": "Акыркы үнсүзү бар уңгу: -을 수 있게 (읽다 → 읽을 수 있게, 먹다 → 먹을 수 있게).",
+   "r.l": "ㄹ менен бүткөн уңгу: 을 кошулбайт, жөн гана 수 있게 (만들다 → 만들 수 있게, 놀다 → 놀 수 있게).",
+   "r.irr": "Туура эмес: 듣다/걷다 да ㄷ → ㄹ, 돕다 да ㅂ → 우 (듣다 → 들을 수 있게, 돕다 → 도울 수 있게).",
+   "ce.0": "-ㄹ менен 수 ортосунда бош орун болот (볼수 있게 ✗ → 볼 수 있게 ✓).",
+   "ce.1": "수 менен 있게 ортосунда да бош орун болот (볼 수있게 ✗ → 볼 수 있게 ✓).",
+   "ce.2": "듣다/걷다 → 들을/걸을, 돕다 → 도울 (듣을 수 있게 ✗ → 들을 수 있게 ✓).",
+   "ce.3": "ㄹ менен бүткөн этиштерге 을 кошулбайт (만들을 수 있게 ✗ → 만들 수 있게 ✓).",
+   "ce.4": "Акыркы үнсүз жок болсо, 을 эмес, ㄹ кошулат (쉬을 수 있게 ✗ → 쉴 수 있게 ✓).",
+   "v.B-V1": "эс алуу",
+   "v.B-V2": "окуу",
+   "v.B-V3": "жасоо",
+   "v.B-V4": "угуу",
+   "v.B-V5": "келүү",
+   "v.B-V6": "табуу",
+   "v.B-V7": "жашоо",
+   "v.B-V8": "жардам берүү",
+   "v.B-V9": "эстөө",
+   "v.B-V10": "басуу",
+   "s.B-S1": "Арттагылар да угушу керек. + Катуу сүйлөңүз.",
+   "q.B-S1": "Досуңуз корейчени оңой түшүнө алышы үчүн кантип жардам бересиз?",
+   "s.B-S2": "Балдар ойношу керек. + Сейил бак курушту.",
+   "q.B-S2": "Кошуна-колоңуз ыңгайлуу жашай алышы үчүн эмне болсо жакшы болмок?",
+   "s.B-S3": "Команда мүчөлөрү жыйындын мазмунун билиши керек. + Протоколду бөлүштүм.",
+   "q.B-S3": "Кардарлар сиз менен оңой байланыша алышы үчүн эмне кыласыз? Сылык айтыңыз.",
+   "c.B-S3": "Бизнес кеңеш: каттарда жана расмий документтерде «-(으)ㄹ 수 있게» ордуна көбүнчө «-(으)ㄹ 수 있도록» колдонулат: 확인하실 수 있도록 파일을 첨부합니다. (Текшере алышыңыз үчүн файлды тиркейм.)",
+   "s.B-S4": "Кимчини узак жегим келет. + Кимчи муздаткычына салам.",
+   "q.B-S4": "Чет элдик досуңуз ачуу тамак жей алышы үчүн эмне кыласыз?",
+   "c.B-S4": "Кимчжан жана кимчи муздаткычы: Кореяда кыш келгенге чейин бир жолу көп кимчи даярдашат – муну «김장» деп аташат. Кимчини узак жана даамдуу жей алыш үчүн көп үй-бүлөлөрдө атайын «кимчи муздаткычы» бар.",
+   "s.B-S5": "Адамдар көчөдөн коопсуз өтүшү керек. + Светофор орнотушту.",
+   "q.B-S5": "Таене көчөдөн өтүп жатат. Ал жай өтө алышы үчүн эмне кыласыз?",
+   "c.B-S5": "Кореядагы светофорлор: Кореяда көп жөө жүргүнчүлөр светофорунда жашыл чырак дагы канча секунд күйөрү сан менен көрсөтүлөт. Бул адамдарга коопсуз өтүүгө жардам берет.",
+   "s.B-S6": "Адамдар ырды кошо ырдаса жакшы болмок. + Сөзүн жөнөкөй жазышты.",
+   "q.B-S6": "Сүйүктүү ырыңызды күн сайын уга алышыңыз үчүн эмне кыласыз?",
+   "c.B-S6": "K-pop: DAY6нын «한 페이지가 될 수 있게» («бир барак боло алышы үчүн») ырынын аталышындай, ыр аттары жана жарнак сөздөрү көбүнчө экинчи бөлүгүн таштап, «-(으)ㄹ 수 있게» менен бүтөт.",
+   "s.B-S7": "Жаңы жылда кыялымды ишке ашыргым келет. + Күн сайын окуйм.",
+   "q.B-S7": "Жаңы жылда корейчени жакшы сүйлөй алыш үчүн эмне кыласыз?",
+   "s.B-S8": "Конок жакшы эс алышы керек. + Бөлмөнү таза тазаладым.",
+   "q.B-S8": "Үй-бүлөңүз дем алыш күндөрү жакшы эс ала алышы үчүн эмне кыла аласыз?",
+   "q_rule": "Эмне үчүн «듣을 수 있게» эмес, «들을 수 있게»? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "들을 же 듣을?",
+   "s3_ins": "Башталыш калат – бул үчүн эмне кыларыңызды жазыңыз."
+  }
+ }
+}

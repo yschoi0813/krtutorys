@@ -318,5 +318,21 @@
    "ky": "… сыяктуу, … дай"
   },
   "blog": ""
+ },
+ {
+  "slug": "eulsuitge",
+  "grammar": "-(으)ㄹ 수 있게",
+  "level": "중급 · TOPIK 3 · B1",
+  "desc": {
+   "ko": "무엇을 할 수 있도록 하는 목적 말하기",
+   "de": "damit … kann",
+   "en": "so that … can",
+   "uz": "… olishi uchun",
+   "ru": "чтобы можно было …",
+   "vi": "để có thể …",
+   "zh": "为了能……",
+   "ky": "… алышы үчүн"
+  },
+  "blog": ""
  }
 ]

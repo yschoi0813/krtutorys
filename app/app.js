@@ -35,6 +35,7 @@ const KEY=D.meta.storage_key||('ys-'+D.meta.slug+'-v1');
 const W3F_KEY='2af93d2d-e0e2-450e-9d96-04b6a16cd7e2'; // Web3Forms 접근 키 (공개해도 안전한 키)
 let st={view:0,vi:0,res:{},inp:{},att:{}};
 try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.res)st=Object.assign(st,s)}catch(e){}
+try{const q=new URLSearchParams(location.search).get('satz');const i=q?S.findIndex(x=>x.id===q):-1;if(i>=0)st.view=i+1}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const norm=s=>String(s||'').trim().replace(/\s+/g,' ').replace(/[.!?。]+$/,'').replace(/므로,/g,'므로');
 const tight=s=>norm(s).replace(/[\s,‘’'"“”]/g,'');
@@ -48,7 +49,7 @@ let LANG=(()=>{const h=location.hash.slice(1);if(LANGS.includes(h))return h;if(L
   const n=(navigator.language||'').slice(0,2).toLowerCase();return LANGS.includes(n)?n:'de'})();
 function setLang(l){if(!LANGS.includes(l))return;LANG=l;try{localStorage.setItem('ys-lang',l)}catch(e){};if(location.hash.slice(1)!==l)location.hash=l;render()}
 function applyStatic(){const q=id=>document.getElementById(id);q('hhome').textContent=T('home');const qr=q('qrule');if(!T('q_rule'))qr.hidden=true;
-  q('hsub').textContent=T('sub');q('tsub').textContent=T('tutor_sub');q('thello').textContent=T('tutor_hello');q('qtip').textContent=T('tip');
+  q('hsub').textContent=(()=>{const s=T('sub'),M={de:'Mittelstufe',en:'Intermediate',uz:'O‘rta daraja',ru:'Средний уровень',vi:'Trung cấp',zh:'中级',ky:'Орто деңгээл'};return (D.meta.level_ko||'').startsWith('중급')&&s.includes(' · ')?(M[LANG]||M.de)+s.slice(s.indexOf(' · ')):s})();q('tsub').textContent=T('tutor_sub');q('thello').textContent=T('tutor_hello');q('qtip').textContent=T('tip');
   q('qrule').textContent=T('q_rule_label');q('qrule').dataset.q=T('q_rule');q('tin').placeholder='질문을 쓰세요 · '+T('ask_ph');
   const sel=q('lang');if(!sel.options.length)sel.innerHTML=LANGS.map(l=>`<option value="${l}">${esc(I18N.t[l]._name)}</option>`).join('');sel.value=LANG;document.documentElement.setAttribute('data-lang',LANG);const wb=q('wbdl');if(wb){wb.href=new URL(`${SLUG}/workbook-${LANG}.pdf`,ROOT).href;wb.setAttribute('download',`YS_Workbook_${D.meta.slug}_KR-${LANG.toUpperCase()}.pdf`);q('wbdlt').textContent=T('wb_dl')}const sb=q('scenebtn');if(sb){sb.href=new URL(`${SLUG}/${D.meta.scene_url}`,ROOT).href+`#${LANG}`;q('scenet').textContent=T('scene_btn')}}
 document.getElementById('lang').addEventListener('change',e=>setLang(e.target.value));
