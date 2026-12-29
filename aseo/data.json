@@ -358,6 +358,126 @@
  ],
  "sentences": [
   {
+   "id": "W-1230",
+   "source": [
+    "올해도 많이 도와주셨어요.",
+    "정말 감사합니다."
+   ],
+   "de": "Sie haben mir auch dieses Jahr viel geholfen. + Vielen Dank.",
+   "stage1": {
+    "id": "W-1230-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어서 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "올해도 많이 도와주셔서 정말 감사합니다.",
+    "accepted": [
+     "올해도 많이 도와주셔서 정말 감사합니다."
+    ],
+    "target_form": "도와주셔서",
+    "rule": "eo",
+    "tiles": {
+     "tokens": [
+      "올해도",
+      "많이",
+      "도와주셔서",
+      "정말",
+      "감사합니다."
+     ],
+     "distractors": [
+      "도와주셨어서",
+      "도와주고"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "도와주셔서"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "W-1230-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요. 카드를 누르면 커서 위치에 들어가요.",
+     "de": "Setze alle Wortkarten in den Satz aus Stufe 1 ein. Tippe eine Karte an – sie wird an der Cursorposition eingefügt."
+    },
+    "chips": [
+     {
+      "type_ko": "누가",
+      "type_de": "wer",
+      "text": "팀장님"
+     },
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie oft",
+      "text": "항상"
+     }
+    ],
+    "answer": "팀장님 올해도 항상 많이 도와주셔서 정말 감사합니다.",
+    "accepted": [
+     "팀장님 올해도 항상 많이 도와주셔서 정말 감사합니다.",
+     "올해도 팀장님 항상 많이 도와주셔서 정말 감사합니다."
+    ],
+    "check": {
+     "must_contain": [
+      "팀장님",
+      "항상",
+      "도와주셔서"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "W-1230-3",
+    "instruction": {
+     "ko": "이유(순서)는 그대로, 뒤에 나의 생각이나 계획을 쓰세요.",
+     "de": "Der Grund bleibt – ergänze, was du machst oder denkst."
+    },
+    "base": "많이 배우다",
+    "question": {
+     "ko": "올해 무엇이 좋았어요? -아/어서로 말해 보세요.",
+     "de": "Was war dieses Jahr gut? Sag es mit -아/어서."
+    },
+    "frame": "많이 배우다 ➜ ______아/어서, ______.",
+    "open_answer": true,
+    "samples": [
+     "많이 배워서 저는 정말 기뻐요.",
+     "많이 배워서 내년이 기대돼요."
+    ],
+    "check": {
+     "must_start_with": "많이 배워서",
+     "must_contain_any": [
+      "저는",
+      "제가",
+      "기뻐요",
+      "좋아요",
+      "기대"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "이번 주 릴스 문장: 한국 회사에서는 연말에 ‘올해도 수고 많으셨습니다’, ‘올해도 도와주셔서 감사합니다’라고 인사해요. 새해에는 ‘새해 복 많이 받으세요’라고 해요.",
+     "de": "Satz aus dem Reel: In koreanischen Firmen sagt man zum Jahresende „올해도 수고 많으셨습니다“ oder „올해도 도와주셔서 감사합니다“. Zu Neujahr sagt man „새해 복 많이 받으세요“."
+    }
+   }
+  },
+  {
    "id": "B-S1",
    "source": [
     "비가 왔어요.",
@@ -1417,7 +1537,10 @@
    "q.B-S8": "Wie lernst du, wenn Koreanisch schwierig ist?",
    "q_rule": "Warum kann man nicht „왔어서“ sagen? Erklär es bitte auf Deutsch.",
    "q_rule_label": "Warum nicht 왔어서?",
-   "s3_ins": "Der Grund bleibt – ergänze, was du machst oder denkst."
+   "s3_ins": "Der Grund bleibt – ergänze, was du machst oder denkst.",
+   "s.W-1230": "Sie haben mir auch dieses Jahr viel geholfen. + Vielen Dank.",
+   "q.W-1230": "Was war dieses Jahr gut? Sag es mit -아/어서.",
+   "c.W-1230": "Satz aus dem Reel: In koreanischen Firmen sagt man zum Jahresende „올해도 수고 많으셨습니다“ oder „올해도 도와주셔서 감사합니다“. Zu Neujahr sagt man „새해 복 많이 받으세요“."
   },
   "en": {
    "r.a_o": "If the stem’s last vowel is ㅏ or ㅗ: -아서 (앉다 → 앉아서, 오다 → 와서, 만나다 → 만나서).",
@@ -1460,7 +1583,10 @@
    "q.B-S8": "How do you study when Korean feels difficult?",
    "q_rule": "Why can’t I say “왔어서”? Please explain in English.",
    "q_rule_label": "Why not 왔어서?",
-   "s3_ins": "Keep the reason and add what you do or think."
+   "s3_ins": "Keep the reason and add what you do or think.",
+   "s.W-1230": "You helped me a lot again this year. + Thank you very much.",
+   "q.W-1230": "What was good this year? Say it with -아/어서.",
+   "c.W-1230": "Sentence from the reel: in Korean companies, people say “올해도 수고 많으셨습니다” or “올해도 도와주셔서 감사합니다” at the end of the year, and “새해 복 많이 받으세요” for the new year."
   },
   "uz": {
    "r.a_o": "O‘zakning oxirgi unlisi ㅏ yoki ㅗ bo‘lsa: -아서 (앉다 → 앉아서, 오다 → 와서, 만나다 → 만나서).",
@@ -1503,7 +1629,10 @@
    "q.B-S8": "Koreys tili qiyin bo‘lganda qanday o‘qiysiz?",
    "q_rule": "Nega “왔어서” deb bo‘lmaydi? O‘zbek tilida tushuntiring.",
    "q_rule_label": "Nega 왔어서 emas?",
-   "s3_ins": "Sababni qoldiring va nima qilishingiz yoki o‘ylashingizni qo‘shing."
+   "s3_ins": "Sababni qoldiring va nima qilishingiz yoki o‘ylashingizni qo‘shing.",
+   "s.W-1230": "Bu yil ham ko‘p yordam berdingiz. + Katta rahmat.",
+   "q.W-1230": "Bu yil nima yaxshi bo‘ldi? -아/어서 bilan ayting.",
+   "c.W-1230": "Reel gapi: Koreya kompaniyalarida yil oxirida „올해도 수고 많으셨습니다“ yoki „올해도 도와주셔서 감사합니다“ deyishadi, Yangi yilda esa „새해 복 많이 받으세요“."
   },
   "ru": {
    "r.a_o": "Если последняя гласная основы ㅏ или ㅗ: -아서 (앉다 → 앉아서, 오다 → 와서, 만나다 → 만나서).",
@@ -1546,7 +1675,10 @@
    "q.B-S8": "Как ты учишься, когда корейский кажется трудным?",
    "q_rule": "Почему нельзя сказать «왔어서»? Объясни по-русски.",
    "q_rule_label": "Почему не 왔어서?",
-   "s3_ins": "Оставь причину и добавь, что ты делаешь или думаешь."
+   "s3_ins": "Оставь причину и добавь, что ты делаешь или думаешь.",
+   "s.W-1230": "Вы и в этом году мне очень помогли. + Большое спасибо.",
+   "q.W-1230": "Что было хорошего в этом году? Скажи с -아/어서.",
+   "c.W-1230": "Предложение из рилса: в корейских компаниях в конце года говорят «올해도 수고 많으셨습니다» или «올해도 도와주셔서 감사합니다», а на Новый год – «새해 복 많이 받으세요»."
   },
   "vi": {
    "r.a_o": "Nếu nguyên âm cuối là ㅏ, ㅗ: -아서 (앉다 → 앉아서, 오다 → 와서, 만나다 → 만나서).",
@@ -1589,7 +1721,10 @@
    "q.B-S8": "Khi tiếng Hàn khó, bạn học như thế nào?",
    "q_rule": "Tại sao không nói “왔어서” được? Giải thích bằng tiếng Việt nhé.",
    "q_rule_label": "Sao không 왔어서?",
-   "s3_ins": "Giữ nguyên lý do và thêm việc bạn làm hoặc suy nghĩ."
+   "s3_ins": "Giữ nguyên lý do và thêm việc bạn làm hoặc suy nghĩ.",
+   "s.W-1230": "Năm nay anh/chị cũng đã giúp tôi rất nhiều. + Xin cảm ơn rất nhiều.",
+   "q.W-1230": "Năm nay điều gì tốt đẹp? Hãy nói bằng -아/어서.",
+   "c.W-1230": "Câu trong reel: ở công ty Hàn Quốc, cuối năm người ta nói “올해도 수고 많으셨습니다” hoặc “올해도 도와주셔서 감사합니다”, còn năm mới thì “새해 복 많이 받으세요”."
   },
   "zh": {
    "r.a_o": "词干最后的元音是 ㅏ、ㅗ：加 -아서（앉다 → 앉아서，오다 → 와서，만나다 → 만나서）。",
@@ -1632,7 +1767,10 @@
    "q.B-S8": "韩语难的时候，你怎么学习？",
    "q_rule": "为什么不能说“왔어서”？请用中文解释。",
    "q_rule_label": "为什么不是 왔어서？",
-   "s3_ins": "保留原因，补充你要做的事或你的想法。"
+   "s3_ins": "保留原因，补充你要做的事或你的想法。",
+   "s.W-1230": "今年您也帮了我很多。+ 非常感谢。",
+   "q.W-1230": "今年什么事让你开心？用 -아/어서 说一说。",
+   "c.W-1230": "短视频里的句子：在韩国公司，年底会说“올해도 수고 많으셨습니다”或“올해도 도와주셔서 감사합니다”，新年则说“새해 복 많이 받으세요”。"
   },
   "ky": {
    "r.a_o": "Уңгунун акыркы үндүүсү ㅏ же ㅗ болсо: -아서 (앉다 → 앉아서, 오다 → 와서, 만나다 → 만나서).",
@@ -1675,7 +1813,10 @@
    "q.B-S8": "Корей тили кыйын болгондо кантип окуйсуз?",
    "q_rule": "Эмне үчүн “왔어서” деп айтууга болбойт? Кыргызча түшүндүрүп бериңиз.",
    "q_rule_label": "Эмне үчүн 왔어서 эмес?",
-   "s3_ins": "Себепти калтырып, эмне кыларыңызды же ойлоруңузду кошуңуз."
+   "s3_ins": "Себепти калтырып, эмне кыларыңызды же ойлоруңузду кошуңуз.",
+   "s.W-1230": "Быйыл да мага көп жардам бердиңиз. + Чоң рахмат.",
+   "q.W-1230": "Быйыл эмне жакшы болду? -아/어서 менен айтыңыз.",
+   "c.W-1230": "Reel сүйлөмү: Корея компанияларында жыл аягында «올해도 수고 많으셨습니다» же «올해도 도와주셔서 감사합니다» дешет, Жаңы жылда «새해 복 많이 받으세요»."
   }
  }
 }

@@ -359,6 +359,127 @@
  ],
  "sentences": [
   {
+   "id": "W-1228",
+   "source": [
+    "줄을 서요.",
+    "슈톨렌을 살 수 있어요."
+   ],
+   "de": "Man stellt sich an. + Man kann Stollen kaufen.",
+   "stage1": {
+    "id": "W-1228-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -아/어야 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "줄을 서야 슈톨렌을 살 수 있어요.",
+    "accepted": [
+     "줄을 서야 슈톨렌을 살 수 있어요."
+    ],
+    "target_form": "서야",
+    "rule": "eo",
+    "tiles": {
+     "tokens": [
+      "줄을",
+      "서야",
+      "슈톨렌을",
+      "살",
+      "수",
+      "있어요."
+     ],
+     "distractors": [
+      "섰어야",
+      "서서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "서야"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "W-1228-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요. 카드를 누르면 커서 위치에 들어가요.",
+     "de": "Setze alle Wortkarten in den Satz aus Stufe 1 ein. Tippe eine Karte an – sie wird an der Cursorposition eingefügt."
+    },
+    "chips": [
+     {
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "인기 빵집에서"
+     },
+     {
+      "type_ko": "얼마나",
+      "type_de": "wie lange",
+      "text": "한 시간 동안"
+     }
+    ],
+    "answer": "인기 빵집에서 한 시간 동안 줄을 서야 슈톨렌을 살 수 있어요.",
+    "accepted": [
+     "인기 빵집에서 한 시간 동안 줄을 서야 슈톨렌을 살 수 있어요.",
+     "한 시간 동안 인기 빵집에서 줄을 서야 슈톨렌을 살 수 있어요.",
+     "인기 빵집에서 줄을 한 시간 동안 서야 슈톨렌을 살 수 있어요."
+    ],
+    "check": {
+     "must_contain": [
+      "인기 빵집에서",
+      "한 시간 동안",
+      "서야"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "W-1228-3",
+    "instruction": {
+     "ko": "조건은 그대로, 뒤에 나의 생각이나 그 조건이 있어야 할 수 있는 일을 쓰세요.",
+     "de": "Die Bedingung bleibt – ergänze, was du denkst oder was dann möglich ist."
+    },
+    "base": "미리 예약하다",
+    "question": {
+     "ko": "인기 있는 빵집이나 식당에 가 본 적 있어요? 그곳에 가려면 무엇을 해야 해요?",
+     "de": "Warst du schon mal in einer beliebten Bäckerei oder einem Restaurant? Was muss man tun, um dort hinzugehen?"
+    },
+    "frame": "미리 예약하다 ➜ ______아/어야, ______.",
+    "open_answer": true,
+    "samples": [
+     "미리 예약해야 오래 기다리지 않아요.",
+     "미리 예약해야 저는 마음이 편해요."
+    ],
+    "check": {
+     "must_start_with": "미리 예약해야",
+     "must_contain_any": [
+      "저는",
+      "제가",
+      "수 있어요",
+      "않아요"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "이번 주 릴스 문장: 독일 크리스마스 빵 슈톨렌이 요즘 한국에서 유행이에요. 인기 빵집에서는 줄을 서야 살 수 있을 때도 있어요.",
+     "de": "Satz aus dem Reel: Der deutsche Weihnachtsstollen ist in Korea gerade angesagt. In beliebten Bäckereien muss man manchmal Schlange stehen, um einen zu bekommen."
+    }
+   }
+  },
+  {
    "id": "B-S1",
    "source": [
     "날씨가 좋아요.",
@@ -1441,7 +1562,10 @@
    "q.B-S8": "Gibt es eine Firma, bei der du arbeiten möchtest? Was musst du vorbereiten?",
    "q_rule": "Warum kann man nicht „출발했어야“ sagen? Erklär es bitte auf Deutsch.",
    "q_rule_label": "Warum nicht 출발했어야?",
-   "s3_ins": "Die Bedingung bleibt – ergänze, was du denkst oder was dann möglich ist."
+   "s3_ins": "Die Bedingung bleibt – ergänze, was du denkst oder was dann möglich ist.",
+   "s.W-1228": "Man stellt sich an. + Man kann Stollen kaufen.",
+   "q.W-1228": "Warst du schon mal in einer beliebten Bäckerei oder einem Restaurant? Was muss man tun, um dort hinzugehen?",
+   "c.W-1228": "Satz aus dem Reel: Der deutsche Weihnachtsstollen ist in Korea gerade angesagt. In beliebten Bäckereien muss man manchmal Schlange stehen, um einen zu bekommen."
   },
   "en": {
    "r.a_o": "If the stem’s last vowel is ㅏ or ㅗ: -아야 (사다 → 사야, 오다 → 와야, 좋다 → 좋아야).",
@@ -1485,7 +1609,10 @@
    "q.B-S8": "Is there a company you want to work for? What do you need to prepare?",
    "q_rule": "Why can’t I say “출발했어야” here? Please explain in English.",
    "q_rule_label": "Why not 출발했어야?",
-   "s3_ins": "Keep the condition and add what you think or what becomes possible."
+   "s3_ins": "Keep the condition and add what you think or what becomes possible.",
+   "s.W-1228": "You stand in line. + You can buy stollen.",
+   "q.W-1228": "Have you ever been to a popular bakery or restaurant? What do you have to do to go there?",
+   "c.W-1228": "Sentence from the reel: German Christmas stollen is trendy in Korea right now. At popular bakeries you sometimes have to queue to get one."
   },
   "uz": {
    "r.a_o": "O‘zakning oxirgi unlisi ㅏ yoki ㅗ bo‘lsa: -아야 (사다 → 사야, 오다 → 와야, 좋다 → 좋아야).",
@@ -1529,7 +1656,10 @@
    "q.B-S8": "Ishlashni xohlagan kompaniyangiz bormi? Nimani tayyorlashingiz kerak?",
    "q_rule": "Nega bu yerda “출발했어야” deb bo‘lmaydi? O‘zbek tilida tushuntiring.",
    "q_rule_label": "Nega 출발했어야 emas?",
-   "s3_ins": "Shartni qoldiring va o‘ylaganingizni yoki nima mumkin bo‘lishini qo‘shing."
+   "s3_ins": "Shartni qoldiring va o‘ylaganingizni yoki nima mumkin bo‘lishini qo‘shing.",
+   "s.W-1228": "Navbatga turasiz. + Shtollen sotib olasiz.",
+   "q.W-1228": "Mashhur novvoyxona yoki restoranga borganmisiz? U yerga borish uchun nima qilish kerak?",
+   "c.W-1228": "Reel gapi: Nemis Rojdestvo noni shtollen hozir Koreyada mashhur. Mashhur novvoyxonalarda ba’zan navbatga turish kerak."
   },
   "ru": {
    "r.a_o": "Если последняя гласная основы ㅏ или ㅗ: -아야 (사다 → 사야, 오다 → 와야, 좋다 → 좋아야).",
@@ -1573,7 +1703,10 @@
    "q.B-S8": "Есть компания, где ты хочешь работать? Что нужно подготовить?",
    "q_rule": "Почему здесь нельзя сказать «출발했어야»? Объясни по-русски.",
    "q_rule_label": "Почему не 출발했어야?",
-   "s3_ins": "Оставь условие и добавь, что ты думаешь или что тогда станет возможным."
+   "s3_ins": "Оставь условие и добавь, что ты думаешь или что тогда станет возможным.",
+   "s.W-1228": "Встаёшь в очередь. + Можешь купить штоллен.",
+   "q.W-1228": "Ты был(а) в популярной пекарне или ресторане? Что нужно сделать, чтобы туда попасть?",
+   "c.W-1228": "Предложение из рилса: немецкий рождественский штоллен сейчас в моде в Корее. В популярных пекарнях иногда приходится стоять в очереди."
   },
   "vi": {
    "r.a_o": "Nếu nguyên âm cuối là ㅏ, ㅗ: -아야 (사다 → 사야, 오다 → 와야, 좋다 → 좋아야).",
@@ -1617,7 +1750,10 @@
    "q.B-S8": "Có công ty nào bạn muốn làm việc không? Bạn cần chuẩn bị gì?",
    "q_rule": "Tại sao ở đây không nói “출발했어야” được? Giải thích bằng tiếng Việt nhé.",
    "q_rule_label": "Sao không 출발했어야?",
-   "s3_ins": "Giữ nguyên điều kiện và thêm suy nghĩ của bạn hoặc điều có thể xảy ra."
+   "s3_ins": "Giữ nguyên điều kiện và thêm suy nghĩ của bạn hoặc điều có thể xảy ra.",
+   "s.W-1228": "Xếp hàng. + Có thể mua bánh stollen.",
+   "q.W-1228": "Bạn đã từng đến tiệm bánh hay nhà hàng nổi tiếng chưa? Muốn đến đó thì phải làm gì?",
+   "c.W-1228": "Câu trong reel: bánh Giáng sinh stollen của Đức đang là xu hướng ở Hàn Quốc. Ở các tiệm bánh nổi tiếng đôi khi phải xếp hàng mới mua được."
   },
   "zh": {
    "r.a_o": "词干最后的元音是 ㅏ、ㅗ：加 -아야（사다 → 사야，오다 → 와야，좋다 → 좋아야）。",
@@ -1661,7 +1797,10 @@
    "q.B-S8": "有你想去工作的公司吗？需要准备什么？",
    "q_rule": "为什么这里不能说“출발했어야”？请用中文解释。",
    "q_rule_label": "为什么不是 출발했어야？",
-   "s3_ins": "保留条件，补充你的想法或之后能做到的事。"
+   "s3_ins": "保留条件，补充你的想法或之后能做到的事。",
+   "s.W-1228": "排队。+ 可以买到史多伦面包。",
+   "q.W-1228": "你去过很火的面包店或餐厅吗？要去那里得做什么？",
+   "c.W-1228": "短视频里的句子：德国圣诞面包史多伦最近在韩国很流行。在热门面包店，有时要排队才能买到。"
   },
   "ky": {
    "r.a_o": "Уңгунун акыркы үндүүсү ㅏ же ㅗ болсо: -아야 (사다 → 사야, 오다 → 와야, 좋다 → 좋아야).",
@@ -1705,7 +1844,10 @@
    "q.B-S8": "Иштегиңиз келген компания барбы? Эмнени даярдашыңыз керек?",
    "q_rule": "Эмне үчүн бул жерде “출발했어야” деп айтууга болбойт? Кыргызча түшүндүрүп бериңиз.",
    "q_rule_label": "Эмне үчүн 출발했어야 эмес?",
-   "s3_ins": "Шартты калтырып, ойлогонуңузду же анан эмне мүмкүн болорун кошуңуз."
+   "s3_ins": "Шартты калтырып, ойлогонуңузду же анан эмне мүмкүн болорун кошуңуз.",
+   "s.W-1228": "Кезекке турасыз. + Штоллен сатып аласыз.",
+   "q.W-1228": "Белгилүү наабайканага же ресторанга барып көрдүңүз беле? Ал жакка баруу үчүн эмне кылуу керек?",
+   "c.W-1228": "Reel сүйлөмү: Германиянын Рождество наны штоллен азыр Кореяда популярдуу. Белгилүү наабайканаларда кээде кезекке туруу керек."
   }
  }
 }

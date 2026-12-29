@@ -350,14 +350,135 @@
  ],
  "sentences": [
   {
-   "id": "W-1228",
+   "id": "W-1229",
+   "source": [
+    "불꽃놀이는 멋있어요.",
+    "저는 집에서 쉬고 싶어요."
+   ],
+   "de": "Feuerwerk ist toll. + Ich möchte mich zu Hause ausruhen.",
+   "stage1": {
+    "id": "W-1229-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -지만 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "불꽃놀이는 멋있지만 저는 집에서 쉬고 싶어요.",
+    "accepted": [
+     "불꽃놀이는 멋있지만 저는 집에서 쉬고 싶어요."
+    ],
+    "target_form": "멋있지만",
+    "rule": "plain",
+    "tiles": {
+     "tokens": [
+      "불꽃놀이는",
+      "멋있지만",
+      "저는",
+      "집에서",
+      "쉬고",
+      "싶어요."
+     ],
+     "distractors": [
+      "멋있어서",
+      "멋있고"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "멋있지만"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "W-1229-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요. 카드를 누르면 커서 위치에 들어가요.",
+     "de": "Setze alle Wortkarten in den Satz aus Stufe 1 ein. Tippe eine Karte an – sie wird an der Cursorposition eingefügt."
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "연말에는"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "푹"
+     }
+    ],
+    "answer": "연말에는 불꽃놀이는 멋있지만 저는 집에서 푹 쉬고 싶어요.",
+    "accepted": [
+     "연말에는 불꽃놀이는 멋있지만 저는 집에서 푹 쉬고 싶어요.",
+     "불꽃놀이는 멋있지만 연말에는 저는 집에서 푹 쉬고 싶어요.",
+     "불꽃놀이는 멋있지만 저는 연말에는 집에서 푹 쉬고 싶어요."
+    ],
+    "check": {
+     "must_contain": [
+      "연말에는",
+      "푹",
+      "멋있지만"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "앞부분의 '{form}'를 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "W-1229-3",
+    "instruction": {
+     "ko": "앞 내용은 그대로, 뒤에 다르거나 반대되는 내용, 또는 나의 생각을 쓰세요.",
+     "de": "Der erste Teil bleibt – ergänze etwas Gegensätzliches oder deine eigene Meinung."
+    },
+    "base": "파티는 재미있다",
+    "question": {
+     "ko": "연말에 무엇을 하고 싶어요? -지만으로 말해 보세요.",
+     "de": "Was möchtest du zum Jahresende machen? Sag es mit -지만."
+    },
+    "frame": "파티는 재미있다 ➜ ______지만, ______.",
+    "open_answer": true,
+    "samples": [
+     "파티는 재미있지만, 저는 조용히 쉬고 싶어요.",
+     "파티는 재미있지만, 올해는 가족이랑 집에 있을 거예요."
+    ],
+    "check": {
+     "must_start_with": "파티는 재미있지만",
+     "must_contain_any": [
+      "저는",
+      "제가",
+      "싶어요",
+      "거예요"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "이번 주 릴스 문장: 한국에서는 12월 31일 밤 서울 보신각에서 ‘제야의 종’을 33번 쳐요. 많은 사람이 집에서 TV로 봐요.",
+     "de": "Satz aus dem Reel: In Korea läutet man in der Silvesternacht in Seoul 33-mal die große Glocke (제야의 종). Viele schauen es gemütlich zu Hause im Fernsehen."
+    }
+   }
+  },
+  {
+   "id": "W-0104",
    "source": [
     "겨울은 추워요.",
     "굴은 맛있어요."
    ],
    "de": "Der Winter ist kalt. + Austern sind lecker.",
    "stage1": {
-    "id": "W-1228-1",
+    "id": "W-0104-1",
     "instruction": {
      "ko": "단어 타일을 순서대로 눌러 -지만 문장을 만드세요.",
      "de": ""
@@ -388,10 +509,10 @@
     }
    },
    "stage2": {
-    "id": "W-1228-2",
+    "id": "W-0104-2",
     "instruction": {
-     "ko": "1단계 문장에 단어 카드를 넣으세요.",
-     "de": ""
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요. 카드를 누르면 커서 위치에 들어가요.",
+     "de": "Setze alle Wortkarten in den Satz aus Stufe 1 ein. Tippe eine Karte an – sie wird an der Cursorposition eingefügt."
     },
     "chips": [
      {
@@ -430,7 +551,7 @@
     }
    },
    "stage3": {
-    "id": "W-1228-3",
+    "id": "W-0104-3",
     "instruction": {
      "ko": "앞 내용은 그대로, 뒤에 다르거나 반대되는 내용, 또는 나의 생각을 쓰세요.",
      "de": "Der erste Teil bleibt – ergänze etwas Gegensätzliches oder deine eigene Meinung."
@@ -1530,9 +1651,12 @@
    "q_rule": "Warum heißt es „어렵지만“ und nicht „어려워지만“? Erklär es bitte auf Deutsch.",
    "q_rule_label": "어렵지만 oder 어려워지만?",
    "s3_ins": "Der erste Teil bleibt – ergänze etwas Gegensätzliches oder deine eigene Meinung.",
-   "s.W-1228": "Der Winter ist kalt. + Austern sind lecker.",
-   "q.W-1228": "Was magst du am Winter? Sag es mit -지만.",
-   "c.W-1228": "Satz aus dem Reel dieser Woche: In Korea ist Winter die Austernsaison. Auf Märkten am Meer bekommt man Austern günstig – man isst sie oft als Austern-Reissuppe (굴국밥) oder Austern-Pfannkuchen (굴전)."
+   "s.W-0104": "Der Winter ist kalt. + Austern sind lecker.",
+   "q.W-0104": "Was magst du am Winter? Sag es mit -지만.",
+   "c.W-0104": "Satz aus dem Reel dieser Woche: In Korea ist Winter die Austernsaison. Auf Märkten am Meer bekommt man Austern günstig – man isst sie oft als Austern-Reissuppe (굴국밥) oder Austern-Pfannkuchen (굴전).",
+   "s.W-1229": "Feuerwerk ist toll. + Ich möchte mich zu Hause ausruhen.",
+   "q.W-1229": "Was möchtest du zum Jahresende machen? Sag es mit -지만.",
+   "c.W-1229": "Satz aus dem Reel: In Korea läutet man in der Silvesternacht in Seoul 33-mal die große Glocke (제야의 종). Viele schauen es gemütlich zu Hause im Fernsehen."
   },
   "en": {
    "r.plain": "With or without a final consonant, add -지만 directly to the stem (가다 → 가지만, 먹다 → 먹지만, 힘들다 → 힘들지만).",
@@ -1575,9 +1699,12 @@
    "q_rule": "Why is it “어렵지만” and not “어려워지만”? Please explain in English.",
    "q_rule_label": "어렵지만 or 어려워지만?",
    "s3_ins": "Keep the first part and add something contrasting or your own view.",
-   "s.W-1228": "Winter is cold. + Oysters are delicious.",
-   "q.W-1228": "What do you like about winter? Say it with -지만.",
-   "c.W-1228": "Sentence from this week’s reel: in Korea, winter is oyster season. At seaside markets oysters are cheap, and people often eat them in oyster rice soup (굴국밥) or oyster pancakes (굴전)."
+   "s.W-0104": "Winter is cold. + Oysters are delicious.",
+   "q.W-0104": "What do you like about winter? Say it with -지만.",
+   "c.W-0104": "Sentence from this week’s reel: in Korea, winter is oyster season. At seaside markets oysters are cheap, and people often eat them in oyster rice soup (굴국밥) or oyster pancakes (굴전).",
+   "s.W-1229": "Fireworks are great. + I want to rest at home.",
+   "q.W-1229": "What do you want to do at the end of the year? Say it with -지만.",
+   "c.W-1229": "Sentence from the reel: on New Year’s Eve in Seoul, a big bell is rung 33 times (제야의 종). Many people watch it on TV at home."
   },
   "uz": {
    "r.plain": "Undosh bo‘lsa ham, bo‘lmasa ham -지만 to‘g‘ridan-to‘g‘ri o‘zakka qo‘shiladi (가다 → 가지만, 먹다 → 먹지만, 힘들다 → 힘들지만).",
@@ -1620,9 +1747,12 @@
    "q_rule": "Nega “어려워지만” emas, “어렵지만”? O‘zbek tilida tushuntiring.",
    "q_rule_label": "어렵지만 yoki 어려워지만?",
    "s3_ins": "Birinchi qism qoladi – qarama-qarshi fikr yoki o‘z fikringizni qo‘shing.",
-   "s.W-1228": "Qish sovuq. + Ustritsa mazali.",
-   "q.W-1228": "Qishda nimani yoqtirasiz? -지만 bilan ayting.",
-   "c.W-1228": "Shu haftadagi reel gapi: Koreyada qish – ustritsa mavsumi. Dengiz bo‘yidagi bozorlarda ustritsa arzon, uni ko‘pincha guk-bap (굴국밥) yoki quymoq (굴전) qilib yeyishadi."
+   "s.W-0104": "Qish sovuq. + Ustritsa mazali.",
+   "q.W-0104": "Qishda nimani yoqtirasiz? -지만 bilan ayting.",
+   "c.W-0104": "Shu haftadagi reel gapi: Koreyada qish – ustritsa mavsumi. Dengiz bo‘yidagi bozorlarda ustritsa arzon, uni ko‘pincha guk-bap (굴국밥) yoki quymoq (굴전) qilib yeyishadi.",
+   "s.W-1229": "Mushakbozlik ajoyib. + Uyda dam olmoqchiman.",
+   "q.W-1229": "Yil oxirida nima qilmoqchisiz? -지만 bilan ayting.",
+   "c.W-1229": "Reel gapi: Seulda Yangi yil kechasi katta qo‘ng‘iroq 33 marta chalinadi (제야의 종). Ko‘pchilik uni uyda televizorda tomosha qiladi."
   },
   "ru": {
    "r.plain": "С конечной согласной или без – -지만 сразу к основе (가다 → 가지만, 먹다 → 먹지만, 힘들다 → 힘들지만).",
@@ -1665,9 +1795,12 @@
    "q_rule": "Почему «어렵지만», а не «어려워지만»? Объясни по-русски.",
    "q_rule_label": "어렵지만 или 어려워지만?",
    "s3_ins": "Первая часть остаётся – добавь что-то противоположное или своё мнение.",
-   "s.W-1228": "Зима холодная. + Устрицы вкусные.",
-   "q.W-1228": "Что тебе нравится зимой? Скажи с -지만.",
-   "c.W-1228": "Предложение из рилса этой недели: в Корее зима – сезон устриц. На рынках у моря устрицы дешёвые, их часто едят в супе с рисом (굴국밥) или в оладьях (굴전)."
+   "s.W-0104": "Зима холодная. + Устрицы вкусные.",
+   "q.W-0104": "Что тебе нравится зимой? Скажи с -지만.",
+   "c.W-0104": "Предложение из рилса этой недели: в Корее зима – сезон устриц. На рынках у моря устрицы дешёвые, их часто едят в супе с рисом (굴국밥) или в оладьях (굴전).",
+   "s.W-1229": "Фейерверк – это здорово. + Я хочу отдохнуть дома.",
+   "q.W-1229": "Что ты хочешь делать в конце года? Скажи с -지만.",
+   "c.W-1229": "Предложение из рилса: в новогоднюю ночь в Сеуле 33 раза бьют в большой колокол (제야의 종). Многие смотрят это дома по телевизору."
   },
   "vi": {
    "r.plain": "Có hay không có patchim đều thêm -지만 trực tiếp vào gốc (가다 → 가지만, 먹다 → 먹지만, 힘들다 → 힘들지만).",
@@ -1710,9 +1843,12 @@
    "q_rule": "Tại sao là “어렵지만” mà không phải “어려워지만”? Giải thích bằng tiếng Việt nhé.",
    "q_rule_label": "어렵지만 hay 어려워지만?",
    "s3_ins": "Giữ nguyên vế đầu và thêm ý trái ngược hoặc ý kiến của bạn.",
-   "s.W-1228": "Mùa đông lạnh. + Hàu rất ngon.",
-   "q.W-1228": "Bạn thích gì ở mùa đông? Hãy nói bằng -지만.",
-   "c.W-1228": "Câu trong reel tuần này: ở Hàn Quốc, mùa đông là mùa hàu. Ở chợ ven biển hàu rẻ, người ta hay ăn canh cơm hàu (굴국밥) hoặc bánh hàu chiên (굴전)."
+   "s.W-0104": "Mùa đông lạnh. + Hàu rất ngon.",
+   "q.W-0104": "Bạn thích gì ở mùa đông? Hãy nói bằng -지만.",
+   "c.W-0104": "Câu trong reel tuần này: ở Hàn Quốc, mùa đông là mùa hàu. Ở chợ ven biển hàu rẻ, người ta hay ăn canh cơm hàu (굴국밥) hoặc bánh hàu chiên (굴전).",
+   "s.W-1229": "Pháo hoa rất đẹp. + Tôi muốn nghỉ ngơi ở nhà.",
+   "q.W-1229": "Cuối năm bạn muốn làm gì? Hãy nói bằng -지만.",
+   "c.W-1229": "Câu trong reel: đêm giao thừa ở Seoul, người ta đánh chuông lớn 33 lần (제야의 종). Nhiều người xem trên TV ở nhà."
   },
   "zh": {
    "r.plain": "不管有没有收音，词干后直接加 -지만（가다 → 가지만，먹다 → 먹지만，힘들다 → 힘들지만）。",
@@ -1755,9 +1891,12 @@
    "q_rule": "为什么是“어렵지만”而不是“어려워지만”？请用中文解释。",
    "q_rule_label": "어렵지만 还是 어려워지만？",
    "s3_ins": "保留前半句，补充相反的内容或你自己的看法。",
-   "s.W-1228": "冬天很冷。+ 牡蛎很好吃。",
-   "q.W-1228": "你喜欢冬天的什么？用 -지만 说一说。",
-   "c.W-1228": "本周短视频里的句子：在韩国，冬天是吃牡蛎的季节。海边市场的牡蛎很便宜，人们常做成牡蛎汤饭（굴국밥）或牡蛎煎饼（굴전）。"
+   "s.W-0104": "冬天很冷。+ 牡蛎很好吃。",
+   "q.W-0104": "你喜欢冬天的什么？用 -지만 说一说。",
+   "c.W-0104": "本周短视频里的句子：在韩国，冬天是吃牡蛎的季节。海边市场的牡蛎很便宜，人们常做成牡蛎汤饭（굴국밥）或牡蛎煎饼（굴전）。",
+   "s.W-1229": "烟花很好看。+ 我想在家休息。",
+   "q.W-1229": "年底你想做什么？用 -지만 说一说。",
+   "c.W-1229": "短视频里的句子：除夕夜首尔会敲响33下大钟（제야의 종），很多人在家看电视直播。"
   },
   "ky": {
    "r.plain": "Үнсүз болсо да, болбосо да -지만 түз уңгуга кошулат (가다 → 가지만, 먹다 → 먹지만, 힘들다 → 힘들지만).",
@@ -1800,9 +1939,12 @@
    "q_rule": "Эмне үчүн “어려워지만” эмес, “어렵지만”? Кыргызча түшүндүрүп бериңиз.",
    "q_rule_label": "어렵지만 же 어려워지만?",
    "s3_ins": "Биринчи бөлүк калат – карама-каршы ойду же өз оюңузду кошуңуз.",
-   "s.W-1228": "Кыш суук. + Устрица даамдуу.",
-   "q.W-1228": "Кышта эмнени жактырасыз? -지만 менен айтыңыз.",
-   "c.W-1228": "Ушул аптадагы reel сүйлөмү: Кореяда кыш – устрица мезгили. Деңиз жээгиндеги базарларда устрица арзан, аны көбүнчө шорпо (굴국밥) же куймак (굴전) кылып жешет."
+   "s.W-0104": "Кыш суук. + Устрица даамдуу.",
+   "q.W-0104": "Кышта эмнени жактырасыз? -지만 менен айтыңыз.",
+   "c.W-0104": "Ушул аптадагы reel сүйлөмү: Кореяда кыш – устрица мезгили. Деңиз жээгиндеги базарларда устрица арзан, аны көбүнчө шорпо (굴국밥) же куймак (굴전) кылып жешет.",
+   "s.W-1229": "Салют сонун. + Үйдө эс алгым келет.",
+   "q.W-1229": "Жыл аягында эмне кылгыңыз келет? -지만 менен айтыңыз.",
+   "c.W-1229": "Reel сүйлөмү: Сеулда Жаңы жыл түнү чоң коңгуроо 33 жолу кагылат (제야의 종). Көптөр аны үйдө сыналгыдан көрүшөт."
   }
  }
 }
