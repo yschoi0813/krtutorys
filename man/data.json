@@ -1,0 +1,1687 @@
+{
+ "meta": {
+  "title": "N만 워크북 · 초급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "초급 · TOPIK 1급",
+   "cefr": "A1"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-21",
+  "links": {
+   "grammar_post": "",
+   "culture_post": ""
+  },
+  "slug": "man",
+  "grammar": "N만",
+  "title_ko": "N만 연습",
+  "level_ko": "초급 · TOPIK 1급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "초급, TOPIK 2급, A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-man-basis-v1",
+  "workbook_pdf": true,
+  "quick": [
+   {
+    "label": "물을만? 물만?",
+    "q": "‘물을만 마셔요’는 왜 틀려요?"
+   },
+   {
+    "label": "만 vs 뿐?",
+    "q": "‘물만 마셔요’와 ‘물뿐이에요’는 어떻게 달라요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: N만",
+  "part_ko": "앞부분",
+  "s3_title_ko": "N만 + 나의 이야기",
+  "s3_rule_ko": "(N만: 다른 것은 아니고 그것 하나. 명사 뒤에 바로 붙이고 받침과 상관없음(물만, 커피만). 이/가, 을/를은 빼고 만만 씀(물을만 ✗ → 물만 ✓). 에/에서 뒤에는 만을 붙임(집에만, 주말에만, 집에서만; 집만에 ✗). 학습자는 주어진 앞부분 뒤에 N만이 들어간 문장을 쓰면 됨)",
+  "s3_bad_example": "요즘 저는 커피를만 마셔요",
+  "selfcheck_form_ko": "명사 뒤에 바로 만을 붙일 수 있다 (물을만 ✗ → 물만 ✓, 집만에 ✗ → 집에만 ✓)",
+  "culture_label": "새해 인사로 배우기 · 행복한 일만 가득하세요"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "명사 뒤에 붙여서 ‘다른 것은 아니고 그것 하나’라는 뜻을 말해요. 받침이 있어도 없어도 ‘만’이에요. 이/가, 을/를 자리에는 ‘만’만 쓰고, 에/에서 뒤에는 ‘에만, 에서만’처럼 붙여요.",
+   "de": "„nur …“ – 만 kommt direkt hinter das Nomen: nur das, sonst nichts. Mit und ohne Schlusskonsonant gleich. 만 ersetzt 이/가 und 을/를; nach 에/에서 kommt es dahinter: 에만, 에서만."
+  },
+  "rules": {
+   "b": {
+    "label": "명사 + 만",
+    "ko": "명사 뒤에 바로 만을 붙여요. 받침이 있어도 없어도 똑같아요. (밥 → 밥만, 커피 → 커피만)",
+    "de": "Nomen + 만 – mit oder ohne Schlusskonsonant gleich (밥 → 밥만, 커피 → 커피만)."
+   },
+   "p": {
+    "label": "이/가 · 을/를 → 만",
+    "ko": "이/가, 을/를 자리에는 만만 써요. 둘을 같이 쓰지 않아요. (커피를 마셔요 → 커피만 마셔요)",
+    "de": "만 ersetzt 이/가 und 을/를 – nie beide zusammen (커피를 마셔요 → 커피만 마셔요)."
+   },
+   "e": {
+    "label": "에 · 에서 + 만",
+    "ko": "에, 에서는 그대로 두고 뒤에 만을 붙여요. (집에 → 집에만, 집에서 → 집에서만)",
+    "de": "에 und 에서 bleiben, 만 kommt dahinter (집에 → 집에만, 집에서 → 집에서만)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "(을|를|이|가)만",
+   "ko": "이/가, 을/를 자리에는 만만 써요. (커피를만 ✗ → 커피만 ✓)",
+   "de": "만 ersetzt 이/가 und 을/를 (커피를만 ✗ → 커피만 ✓)."
+  },
+  {
+   "pattern": "만(에서|에)(\\s|$)",
+   "ko": "에, 에서 뒤에 만을 붙여요. (집만에 ✗ → 집에만 ✓)",
+   "de": "만 kommt hinter 에/에서 (집만에 ✗ → 집에만 ✓)."
+  },
+  {
+   "pattern": "(는|은)만",
+   "ko": "은/는과 만은 같이 쓰지 않아요. 만만 써요. (주말에는만 ✗ → 주말에만 ✓)",
+   "de": "은/는 und 만 nicht zusammen – nur 만 (주말에는만 ✗ → 주말에만 ✓)."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "밥",
+   "de": "Reis, Essen",
+   "answer": "밥만",
+   "accepted": [
+    "밥만"
+   ],
+   "rule": "b",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "물",
+   "de": "Wasser",
+   "answer": "물만",
+   "rule": "b",
+   "accepted": [
+    "물만"
+   ],
+   "common_errors": [
+    {
+     "input": "물을만",
+     "rule": "b"
+    },
+    {
+     "input": "물이만",
+     "rule": "b"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "커피",
+   "de": "Kaffee",
+   "answer": "커피만",
+   "rule": "b",
+   "accepted": [
+    "커피만"
+   ],
+   "common_errors": [
+    {
+     "input": "커피를만",
+     "rule": "b"
+    },
+    {
+     "input": "커피가만",
+     "rule": "b"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "한국어",
+   "de": "Koreanisch",
+   "answer": "한국어만",
+   "rule": "b",
+   "accepted": [
+    "한국어만"
+   ],
+   "common_errors": [
+    {
+     "input": "한국어를만",
+     "rule": "b"
+    },
+    {
+     "input": "한국어가만",
+     "rule": "b"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "친구",
+   "de": "Freund/in",
+   "answer": "친구만",
+   "rule": "b",
+   "accepted": [
+    "친구만"
+   ],
+   "common_errors": [
+    {
+     "input": "친구를만",
+     "rule": "b"
+    },
+    {
+     "input": "친구가만",
+     "rule": "b"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "과일",
+   "de": "Obst",
+   "answer": "과일만",
+   "rule": "b",
+   "accepted": [
+    "과일만"
+   ],
+   "common_errors": [
+    {
+     "input": "과일을만",
+     "rule": "b"
+    },
+    {
+     "input": "과일이만",
+     "rule": "b"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "오늘",
+   "de": "heute",
+   "answer": "오늘만",
+   "rule": "b",
+   "accepted": [
+    "오늘만"
+   ],
+   "common_errors": [
+    {
+     "input": "오늘을만",
+     "rule": "b"
+    },
+    {
+     "input": "오늘이만",
+     "rule": "b"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "일",
+   "de": "Arbeit, Sache",
+   "answer": "일만",
+   "rule": "b",
+   "accepted": [
+    "일만"
+   ],
+   "common_errors": [
+    {
+     "input": "일을만",
+     "rule": "b"
+    },
+    {
+     "input": "일이만",
+     "rule": "b"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "주말에",
+   "de": "am Wochenende",
+   "answer": "주말에만",
+   "rule": "e",
+   "accepted": [
+    "주말에만"
+   ],
+   "common_errors": [
+    {
+     "input": "주말만에",
+     "rule": "e"
+    },
+    {
+     "input": "주말에는만",
+     "rule": "e"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "집에서",
+   "de": "zu Hause",
+   "answer": "집에서만",
+   "rule": "e",
+   "accepted": [
+    "집에서만"
+   ],
+   "common_errors": [
+    {
+     "input": "집만에서",
+     "rule": "e"
+    },
+    {
+     "input": "집에만서",
+     "rule": "e"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "꽃길",
+   "de": "Blumenweg",
+   "answer": "꽃길만",
+   "rule": "b",
+   "accepted": [
+    "꽃길만"
+   ],
+   "common_errors": [
+    {
+     "input": "꽃길을만",
+     "rule": "b"
+    },
+    {
+     "input": "꽃길이만",
+     "rule": "b"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "W-1231",
+   "source": [
+    "2027년에는 행복한 일이 가득하세요.",
+    "다른 일은 없어요."
+   ],
+   "de": "Möge 2027 voller glücklicher Momente sein. + Sonst nichts.",
+   "stage1": {
+    "id": "W-1231-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N만 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "2027년에는 행복한 일만 가득하세요.",
+    "accepted": [
+     "2027년에는 행복한 일만 가득하세요."
+    ],
+    "target_form": "일만",
+    "rule": "p",
+    "tiles": {
+     "tokens": [
+      "2027년에는",
+      "행복한",
+      "일만",
+      "가득하세요."
+     ],
+     "distractors": [
+      "일이만",
+      "일을만"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "일만"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "W-1231-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "집에서도 회사에서도"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "올해보다 더"
+     }
+    ],
+    "answer": "2027년에는 집에서도 회사에서도 올해보다 더 행복한 일만 가득하세요.",
+    "accepted": [
+     "2027년에는 집에서도 회사에서도 올해보다 더 행복한 일만 가득하세요.",
+     "2027년에는 올해보다 더 집에서도 회사에서도 행복한 일만 가득하세요.",
+     "집에서도 회사에서도 2027년에는 올해보다 더 행복한 일만 가득하세요."
+    ],
+    "check": {
+     "must_contain": [
+      "집에서도 회사에서도",
+      "올해보다 더",
+      "일만"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "W-1231-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, N만을 넣어 나의 이야기를 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Satz mit N만."
+    },
+    "base": "2027년에는",
+    "question": {
+     "ko": "2027년에 바라는 것이나 하고 싶은 것 하나를 N만으로 말해 보세요.",
+     "de": "Was wünschst du dir für 2027, oder was willst du machen? Sag es mit N만."
+    },
+    "frame": "2027년에는 ______만 ______.",
+    "open_answer": true,
+    "samples": [
+     "2027년에는 좋은 일만 생기면 좋겠어요.",
+     "2027년에는 한국어로만 일기를 쓸 거예요."
+    ],
+    "check": {
+     "must_start_with": "2027년에는",
+     "must_contain_any": [
+      "만"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "인스타 퀴즈 문장: ‘행복한 일만 가득하세요’는 새해 카드에 자주 쓰는 인사예요. ‘좋은 일만 가득하세요’도 많이 써요.",
+     "de": "Satz aus meinem Instagram-Quiz: „행복한 일만 가득하세요“ (Möge es nur voller schöner Dinge sein) schreibt man oft auf Neujahrskarten. Auch „좋은 일만 가득하세요“ hört man oft."
+    }
+   }
+  },
+  {
+   "id": "B-S1",
+   "source": [
+    "저는 아침에 커피를 마셔요.",
+    "다른 것은 안 마셔요."
+   ],
+   "de": "Ich trinke morgens Kaffee. + Sonst trinke ich nichts.",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N만 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "저는 아침에 커피만 마셔요.",
+    "accepted": [
+     "저는 아침에 커피만 마셔요."
+    ],
+    "target_form": "커피만",
+    "rule": "p",
+    "tiles": {
+     "tokens": [
+      "저는",
+      "아침에",
+      "커피만",
+      "마셔요."
+     ],
+     "distractors": [
+      "커피를만",
+      "커피가만"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "커피만"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "회사에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "항상"
+     }
+    ],
+    "answer": "저는 회사에서 아침에 항상 커피만 마셔요.",
+    "accepted": [
+     "저는 회사에서 아침에 항상 커피만 마셔요.",
+     "저는 아침에 회사에서 항상 커피만 마셔요.",
+     "저는 회사에서 항상 아침에 커피만 마셔요.",
+     "회사에서 저는 아침에 항상 커피만 마셔요."
+    ],
+    "check": {
+     "must_contain": [
+      "회사에서",
+      "항상",
+      "커피만"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, N만을 넣어 나의 이야기를 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Satz mit N만."
+    },
+    "question": {
+     "ko": "요즘 매일 먹거나 마시는 것이 있어요? 그것 하나만 말해 보세요.",
+     "de": "Gibt es etwas, das du gerade jeden Tag isst oder trinkst? Sag es mit N만."
+    },
+    "frame": "요즘 저는 ______.",
+    "open_answer": true,
+    "samples": [
+     "요즘 저는 점심에 김밥만 먹어요.",
+     "요즘 저는 물만 마셔요."
+    ],
+    "check": {
+     "must_start_with": "요즘 저는",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "그 주인공은 한 사람을 사랑해요.",
+    "다른 사람은 안 사랑해요."
+   ],
+   "de": "Die Hauptfigur liebt eine Person. + Sonst liebt sie niemanden.",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N만 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "그 주인공은 한 사람만 사랑해요.",
+    "accepted": [
+     "그 주인공은 한 사람만 사랑해요."
+    ],
+    "target_form": "사람만",
+    "rule": "p",
+    "tiles": {
+     "tokens": [
+      "그",
+      "주인공은",
+      "한",
+      "사람만",
+      "사랑해요."
+     ],
+     "distractors": [
+      "사람을만",
+      "사람이만"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "사람만"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "드라마에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "끝까지"
+     }
+    ],
+    "answer": "그 주인공은 드라마에서 끝까지 한 사람만 사랑해요.",
+    "accepted": [
+     "그 주인공은 드라마에서 끝까지 한 사람만 사랑해요.",
+     "드라마에서 그 주인공은 끝까지 한 사람만 사랑해요.",
+     "그 주인공은 드라마에서 한 사람만 끝까지 사랑해요."
+    ],
+    "check": {
+     "must_contain": [
+      "드라마에서",
+      "끝까지",
+      "사람만"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, N만을 넣어 나의 이야기를 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Satz mit N만."
+    },
+    "question": {
+     "ko": "좋아하는 드라마 주인공은 늘 무엇만 해요?",
+     "de": "Was macht die Hauptfigur deines Lieblings-K-Dramas immer nur?"
+    },
+    "frame": "제가 좋아하는 드라마 주인공은 ______.",
+    "open_answer": true,
+    "samples": [
+     "제가 좋아하는 드라마 주인공은 일만 해요.",
+     "제가 좋아하는 드라마 주인공은 라면만 먹어요."
+    ],
+    "check": {
+     "must_start_with": "제가 좋아하는 드라마 주인공은",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "K-드라마 팁: 드라마에서 ‘너만 보여.’(Ich sehe nur dich.)는 사랑 고백 대사로 자주 나와요.",
+     "de": "K-Drama-Tipp: „너만 보여.“ („Ich sehe nur dich.“) ist ein typischer Liebesgeständnis-Satz in Dramen."
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "저는 요즘 이 노래를 들어요.",
+    "다른 노래는 안 들어요."
+   ],
+   "de": "Ich höre gerade dieses Lied. + Andere Lieder höre ich nicht.",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N만 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "저는 요즘 이 노래만 들어요.",
+    "accepted": [
+     "저는 요즘 이 노래만 들어요."
+    ],
+    "target_form": "노래만",
+    "rule": "p",
+    "tiles": {
+     "tokens": [
+      "저는",
+      "요즘",
+      "이",
+      "노래만",
+      "들어요."
+     ],
+     "distractors": [
+      "노래를만",
+      "노래가만"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "노래만"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "지하철에서"
+     },
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "너무 좋아서"
+     }
+    ],
+    "answer": "저는 너무 좋아서 요즘 지하철에서 이 노래만 들어요.",
+    "accepted": [
+     "저는 너무 좋아서 요즘 지하철에서 이 노래만 들어요.",
+     "저는 요즘 너무 좋아서 지하철에서 이 노래만 들어요.",
+     "너무 좋아서 저는 요즘 지하철에서 이 노래만 들어요.",
+     "저는 요즘 지하철에서 너무 좋아서 이 노래만 들어요."
+    ],
+    "check": {
+     "must_contain": [
+      "지하철에서",
+      "너무 좋아서",
+      "노래만"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, N만을 넣어 나의 이야기를 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Satz mit N만."
+    },
+    "question": {
+     "ko": "이번 주에 자주 들은 노래나 본 영상이 있어요? N만으로 말해 보세요.",
+     "de": "Gab es diese Woche ein Lied oder Video, das du oft gehört oder gesehen hast? Sag es mit N만."
+    },
+    "frame": "이번 주에 저는 ______.",
+    "open_answer": true,
+    "samples": [
+     "이번 주에 저는 한국 노래만 들었어요.",
+     "이번 주에 저는 K-Pop 무대 영상만 봤어요."
+    ],
+    "check": {
+     "must_start_with": "이번 주에 저는",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "K-Pop 팬 말: ‘최애’는 가장 좋아하는 멤버예요. 콘서트에서 ‘최애만 보여!’라고 말해요.",
+     "de": "K-Pop-Fansprache: „최애“ ist das Lieblingsmitglied einer Gruppe. Im Konzert sagt man: „최애만 보여!“ („Ich sehe nur mein Lieblingsmitglied!“)"
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "월요일 회의는 30분 해요.",
+    "더 길게 안 해요."
+   ],
+   "de": "Das Montagsmeeting dauert 30 Minuten. + Nicht länger.",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N만 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "월요일 회의는 30분만 해요.",
+    "accepted": [
+     "월요일 회의는 30분만 해요."
+    ],
+    "target_form": "30분만",
+    "rule": "b",
+    "tiles": {
+     "tokens": [
+      "월요일",
+      "회의는",
+      "30분만",
+      "해요."
+     ],
+     "distractors": [
+      "30분을만",
+      "30분이만"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "30분만"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "다들 바빠서"
+     },
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "온라인으로"
+     }
+    ],
+    "answer": "다들 바빠서 월요일 회의는 온라인으로 30분만 해요.",
+    "accepted": [
+     "다들 바빠서 월요일 회의는 온라인으로 30분만 해요.",
+     "월요일 회의는 다들 바빠서 온라인으로 30분만 해요.",
+     "월요일 회의는 온라인으로 30분만 해요. 다들 바빠서요."
+    ],
+    "check": {
+     "must_contain": [
+      "다들 바빠서",
+      "온라인으로",
+      "30분만"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, N만을 넣어 나의 이야기를 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Satz mit N만."
+    },
+    "question": {
+     "ko": "회사나 학교에 ‘딱 이것만’ 하는 규칙이 있어요?",
+     "de": "Gibt es in deiner Firma oder Schule eine Regel „nur das“?"
+    },
+    "frame": "우리 회사는 ______.",
+    "open_answer": true,
+    "samples": [
+     "우리 회사는 금요일에만 회의를 해요.",
+     "우리 회사는 메일로만 연락해요."
+    ],
+    "check": {
+     "must_start_with": "우리 회사는",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "비즈니스 팁: ‘잠깐만요’도 N만이에요. 전화나 회의에서 ‘잠깐만 기다려 주세요.’라고 공손하게 말해요.",
+     "de": "Business-Tipp: Auch „잠깐만요“ („Moment bitte“) ist N만. Am Telefon oder im Meeting sagt man höflich: „잠깐만 기다려 주세요.“ („Bitte warten Sie einen Moment.“)"
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "주말에 집에 있었어요.",
+    "밖에 안 나갔어요."
+   ],
+   "de": "Am Wochenende war ich zu Hause. + Ich bin nicht rausgegangen.",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N만 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "주말에 집에만 있었어요.",
+    "accepted": [
+     "주말에 집에만 있었어요."
+    ],
+    "target_form": "집에만",
+    "rule": "e",
+    "tiles": {
+     "tokens": [
+      "주말에",
+      "집에만",
+      "있었어요."
+     ],
+     "distractors": [
+      "집만에",
+      "집에는만"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "집에만"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "비가 와서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "하루 종일"
+     }
+    ],
+    "answer": "비가 와서 주말에 하루 종일 집에만 있었어요.",
+    "accepted": [
+     "비가 와서 주말에 하루 종일 집에만 있었어요.",
+     "주말에 비가 와서 하루 종일 집에만 있었어요.",
+     "비가 와서 하루 종일 주말에 집에만 있었어요."
+    ],
+    "check": {
+     "must_contain": [
+      "비가 와서",
+      "하루 종일",
+      "집에만"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, N만을 넣어 나의 이야기를 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Satz mit N만."
+    },
+    "question": {
+     "ko": "지난 주말에 무엇만 했어요?",
+     "de": "Was hast du letztes Wochenende nur gemacht?"
+    },
+    "frame": "지난 주말에 저는 ______.",
+    "open_answer": true,
+    "samples": [
+     "지난 주말에 저는 잠만 잤어요.",
+     "지난 주말에 저는 드라마만 봤어요."
+    ],
+    "check": {
+     "must_start_with": "지난 주말에 저는",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "한국 친구는 매운 음식을 먹어요.",
+    "안 매운 음식은 안 먹어요."
+   ],
+   "de": "Mein koreanischer Freund isst scharfes Essen. + Nicht-scharfes isst er nicht.",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N만 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "한국 친구는 매운 음식만 먹어요.",
+    "accepted": [
+     "한국 친구는 매운 음식만 먹어요."
+    ],
+    "target_form": "음식만",
+    "rule": "p",
+    "tiles": {
+     "tokens": [
+      "한국",
+      "친구는",
+      "매운",
+      "음식만",
+      "먹어요."
+     ],
+     "distractors": [
+      "음식을만",
+      "음식이만"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "음식만"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "식당에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "항상"
+     }
+    ],
+    "answer": "한국 친구는 식당에서 항상 매운 음식만 먹어요.",
+    "accepted": [
+     "한국 친구는 식당에서 항상 매운 음식만 먹어요.",
+     "한국 친구는 항상 식당에서 매운 음식만 먹어요.",
+     "식당에서 한국 친구는 항상 매운 음식만 먹어요."
+    ],
+    "check": {
+     "must_contain": [
+      "식당에서",
+      "항상",
+      "음식만"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, N만을 넣어 나의 이야기를 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Satz mit N만."
+    },
+    "question": {
+     "ko": "가족이나 친구가 늘 먹는 음식이 있어요? N만으로 말해 보세요.",
+     "de": "Gibt es ein Essen, das deine Familie oder Freunde immer essen? Sag es mit N만."
+    },
+    "frame": "제 가족은 ______.",
+    "open_answer": true,
+    "samples": [
+     "제 가족은 주말 아침에 빵만 먹어요.",
+     "제 가족은 금요일에 피자만 먹어요."
+    ],
+    "check": {
+     "must_start_with": "제 가족은",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "식당 팁: 너무 매울까 봐 걱정되면 ‘조금만 맵게 해 주세요.’라고 말해 보세요. 여기에도 만이 있어요!",
+     "de": "Restaurant-Tipp: Hast du Angst, dass es zu scharf ist? Sag: „조금만 맵게 해 주세요.“ („Bitte nur ein bisschen scharf.“) Auch hier steckt 만 drin!"
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "오늘 숙제를 했어요.",
+    "다른 일은 못 했어요."
+   ],
+   "de": "Heute habe ich Hausaufgaben gemacht. + Sonst habe ich nichts geschafft.",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N만 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "오늘 숙제만 했어요.",
+    "accepted": [
+     "오늘 숙제만 했어요."
+    ],
+    "target_form": "숙제만",
+    "rule": "p",
+    "tiles": {
+     "tokens": [
+      "오늘",
+      "숙제만",
+      "했어요."
+     ],
+     "distractors": [
+      "숙제를만",
+      "숙제가만"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "숙제만"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "도서관에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "하루 종일"
+     }
+    ],
+    "answer": "오늘 도서관에서 하루 종일 숙제만 했어요.",
+    "accepted": [
+     "오늘 도서관에서 하루 종일 숙제만 했어요.",
+     "오늘 하루 종일 도서관에서 숙제만 했어요.",
+     "도서관에서 오늘 하루 종일 숙제만 했어요."
+    ],
+    "check": {
+     "must_contain": [
+      "도서관에서",
+      "하루 종일",
+      "숙제만"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, N만을 넣어 나의 이야기를 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Satz mit N만."
+    },
+    "question": {
+     "ko": "시험 전날에는 무엇만 해요?",
+     "de": "Was machst du am Tag vor einer Prüfung nur?"
+    },
+    "frame": "시험 전날에는 ______.",
+    "open_answer": true,
+    "samples": [
+     "시험 전날에는 단어만 외워요.",
+     "시험 전날에는 잠만 푹 자요."
+    ],
+    "check": {
+     "must_start_with": "시험 전날에는",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "이 빵집은 주말에 열어요.",
+    "평일에는 안 열어요."
+   ],
+   "de": "Diese Bäckerei hat am Wochenende geöffnet. + Unter der Woche nicht.",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N만 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "이 빵집은 주말에만 열어요.",
+    "accepted": [
+     "이 빵집은 주말에만 열어요."
+    ],
+    "target_form": "주말에만",
+    "rule": "e",
+    "tiles": {
+     "tokens": [
+      "이",
+      "빵집은",
+      "주말에만",
+      "열어요."
+     ],
+     "distractors": [
+      "주말만에",
+      "주말에는만"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "주말에만"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "우리 동네"
+     },
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "사장님이 평일에는 다른 일을 해서"
+     }
+    ],
+    "answer": "사장님이 평일에는 다른 일을 해서 우리 동네 이 빵집은 주말에만 열어요.",
+    "accepted": [
+     "사장님이 평일에는 다른 일을 해서 우리 동네 이 빵집은 주말에만 열어요.",
+     "우리 동네 이 빵집은 사장님이 평일에는 다른 일을 해서 주말에만 열어요."
+    ],
+    "check": {
+     "must_contain": [
+      "우리 동네",
+      "사장님이 평일에는 다른 일을 해서",
+      "주말에만"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, N만을 넣어 나의 이야기를 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Satz mit N만."
+    },
+    "question": {
+     "ko": "한국어는 언제나 어디에서만 써요?",
+     "de": "Wann oder wo benutzt du Koreanisch nur?"
+    },
+    "frame": "저는 한국어를 ______.",
+    "open_answer": true,
+    "samples": [
+     "저는 한국어를 수업에서만 써요.",
+     "저는 한국어를 주말에만 공부해요."
+    ],
+    "check": {
+     "must_start_with": "저는 한국어를",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.b": "Nomen + 만 – mit oder ohne Schlusskonsonant gleich (밥 → 밥만, 커피 → 커피만).",
+   "r.p": "만 ersetzt 이/가 und 을/를 – nie beide zusammen (커피를 마셔요 → 커피만 마셔요).",
+   "r.e": "에 und 에서 bleiben, 만 kommt dahinter (집에 → 집에만, 집에서 → 집에서만).",
+   "ce.0": "만 ersetzt 이/가 und 을/를 (커피를만 ✗ → 커피만 ✓).",
+   "ce.1": "만 kommt hinter 에/에서 (집만에 ✗ → 집에만 ✓).",
+   "ce.2": "은/는 und 만 nicht zusammen – nur 만 (주말에는만 ✗ → 주말에만 ✓).",
+   "v.B-V1": "Wasser",
+   "v.B-V2": "Kaffee",
+   "v.B-V3": "Koreanisch",
+   "v.B-V4": "Freund/in",
+   "v.B-V5": "Obst",
+   "v.B-V6": "heute",
+   "v.B-V7": "Arbeit, Sache",
+   "v.B-V8": "am Wochenende",
+   "v.B-V9": "zu Hause",
+   "v.B-V10": "Blumenweg",
+   "s.B-S1": "Ich trinke morgens Kaffee. + Sonst trinke ich nichts.",
+   "q.B-S1": "Gibt es etwas, das du gerade jeden Tag isst oder trinkst? Sag es mit N만.",
+   "s.B-S2": "Die Hauptfigur liebt eine Person. + Sonst liebt sie niemanden.",
+   "q.B-S2": "Was macht die Hauptfigur deines Lieblings-K-Dramas immer nur?",
+   "c.B-S2": "K-Drama-Tipp: „너만 보여.“ („Ich sehe nur dich.“) ist ein typischer Liebesgeständnis-Satz in Dramen.",
+   "s.B-S3": "Ich höre gerade dieses Lied. + Andere Lieder höre ich nicht.",
+   "q.B-S3": "Gab es diese Woche ein Lied oder Video, das du oft gehört oder gesehen hast? Sag es mit N만.",
+   "c.B-S3": "K-Pop-Fansprache: „최애“ ist das Lieblingsmitglied einer Gruppe. Im Konzert sagt man: „최애만 보여!“ („Ich sehe nur mein Lieblingsmitglied!“)",
+   "s.B-S4": "Das Montagsmeeting dauert 30 Minuten. + Nicht länger.",
+   "q.B-S4": "Gibt es in deiner Firma oder Schule eine Regel „nur das“?",
+   "c.B-S4": "Business-Tipp: Auch „잠깐만요“ („Moment bitte“) ist N만. Am Telefon oder im Meeting sagt man höflich: „잠깐만 기다려 주세요.“ („Bitte warten Sie einen Moment.“)",
+   "s.B-S5": "Am Wochenende war ich zu Hause. + Ich bin nicht rausgegangen.",
+   "q.B-S5": "Was hast du letztes Wochenende nur gemacht?",
+   "s.B-S6": "Mein koreanischer Freund isst scharfes Essen. + Nicht-scharfes isst er nicht.",
+   "q.B-S6": "Gibt es ein Essen, das deine Familie oder Freunde immer essen? Sag es mit N만.",
+   "c.B-S6": "Restaurant-Tipp: Hast du Angst, dass es zu scharf ist? Sag: „조금만 맵게 해 주세요.“ („Bitte nur ein bisschen scharf.“) Auch hier steckt 만 drin!",
+   "s.B-S7": "Heute habe ich Hausaufgaben gemacht. + Sonst habe ich nichts geschafft.",
+   "q.B-S7": "Was machst du am Tag vor einer Prüfung nur?",
+   "s.B-S8": "Diese Bäckerei hat am Wochenende geöffnet. + Unter der Woche nicht.",
+   "q.B-S8": "Wann oder wo benutzt du Koreanisch nur?",
+   "q_rule": "Warum sagt man „커피만“ und nicht „커피를만“? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "커피만 oder 커피를만?",
+   "s3_ins": "Der Anfang bleibt – schreib deinen Satz mit N만.",
+   "s.W-1231": "Möge 2027 voller glücklicher Momente sein. + Sonst nichts.",
+   "q.W-1231": "Was wünschst du dir für 2027, oder was willst du machen? Sag es mit N만.",
+   "c.W-1231": "Satz aus meinem Instagram-Quiz: „행복한 일만 가득하세요“ (Möge es nur voller schöner Dinge sein) schreibt man oft auf Neujahrskarten. Auch „좋은 일만 가득하세요“ hört man oft."
+  },
+  "en": {
+   "r.b": "Noun + 만 – the same with or without a final consonant (밥 → 밥만, 커피 → 커피만).",
+   "r.p": "만 replaces 이/가 and 을/를 – never use both together (커피를 마셔요 → 커피만 마셔요).",
+   "r.e": "에 and 에서 stay, and 만 goes after them (집에 → 집에만, 집에서 → 집에서만).",
+   "ce.0": "만 replaces 이/가 and 을/를 (커피를만 ✗ → 커피만 ✓).",
+   "ce.1": "만 goes after 에/에서 (집만에 ✗ → 집에만 ✓).",
+   "ce.2": "Don’t use 은/는 together with 만 – just 만 (주말에는만 ✗ → 주말에만 ✓).",
+   "v.B-V1": "water",
+   "v.B-V2": "coffee",
+   "v.B-V3": "Korean (language)",
+   "v.B-V4": "friend",
+   "v.B-V5": "fruit",
+   "v.B-V6": "today",
+   "v.B-V7": "work, thing",
+   "v.B-V8": "at the weekend",
+   "v.B-V9": "at home",
+   "v.B-V10": "flower path",
+   "s.B-S1": "I drink coffee in the morning. + I don’t drink anything else.",
+   "q.B-S1": "Is there something you eat or drink every day these days? Say it with N만.",
+   "s.B-S2": "The main character loves one person. + Nobody else.",
+   "q.B-S2": "What does the main character of your favorite K-drama always do (only)?",
+   "c.B-S2": "K-drama tip: “너만 보여.” (“I only see you.”) is a typical love-confession line in dramas.",
+   "s.B-S3": "I’m listening to this song these days. + No other songs.",
+   "q.B-S3": "Was there a song or video you listened to or watched a lot this week? Say it with N만.",
+   "c.B-S3": "K-pop fan talk: “최애” is your favorite member. At concerts people say “최애만 보여!” (“I only see my favorite!”)",
+   "s.B-S4": "The Monday meeting takes 30 minutes. + Not longer.",
+   "q.B-S4": "Is there an “only this” rule at your company or school?",
+   "c.B-S4": "Business tip: “잠깐만요” (“Just a moment”) is N만 too. On the phone or in meetings people politely say “잠깐만 기다려 주세요.” (“Please wait a moment.”)",
+   "s.B-S5": "I was at home at the weekend. + I didn’t go out.",
+   "q.B-S5": "What did you only do last weekend?",
+   "s.B-S6": "My Korean friend eats spicy food. + He doesn’t eat food that isn’t spicy.",
+   "q.B-S6": "Is there a food your family or friends always eat? Say it with N만.",
+   "c.B-S6": "Restaurant tip: worried it’ll be too spicy? Say “조금만 맵게 해 주세요.” (“Only a little spicy, please.”) There’s 만 here too!",
+   "s.B-S7": "Today I did homework. + I couldn’t do anything else.",
+   "q.B-S7": "What do you only do the day before an exam?",
+   "s.B-S8": "This bakery opens at the weekend. + Not on weekdays.",
+   "q.B-S8": "When or where do you only use Korean?",
+   "q_rule": "Why is it “커피만” and not “커피를만”? Please explain in English.",
+   "q_rule_label": "커피만 or 커피를만?",
+   "s3_ins": "Keep the beginning and write your sentence with N만.",
+   "s.W-1231": "May 2027 be full of happy things. + Nothing else.",
+   "q.W-1231": "What do you wish for 2027, or what do you want to do? Say it with N만.",
+   "c.W-1231": "Sentence from my Instagram quiz: “행복한 일만 가득하세요” (may it be full of only happy things) is often written on New Year cards. “좋은 일만 가득하세요” is common too."
+  },
+  "uz": {
+   "r.b": "Ot + 만 – oxirgi undosh bo‘lsa ham, bo‘lmasa ham bir xil (밥 → 밥만, 커피 → 커피만).",
+   "r.p": "만 이/가 va 을/를 o‘rniga keladi – ikkalasi birga ishlatilmaydi (커피를 마셔요 → 커피만 마셔요).",
+   "r.e": "에 va 에서 qoladi, 만 ulardan keyin keladi (집에 → 집에만, 집에서 → 집에서만).",
+   "ce.0": "만 이/가 va 을/를 o‘rniga keladi (커피를만 ✗ → 커피만 ✓).",
+   "ce.1": "만 에/에서 dan keyin keladi (집만에 ✗ → 집에만 ✓).",
+   "ce.2": "은/는 va 만 birga ishlatilmaydi – faqat 만 (주말에는만 ✗ → 주말에만 ✓).",
+   "v.B-V1": "suv",
+   "v.B-V2": "qahva",
+   "v.B-V3": "koreys tili",
+   "v.B-V4": "do‘st",
+   "v.B-V5": "meva",
+   "v.B-V6": "bugun",
+   "v.B-V7": "ish",
+   "v.B-V8": "dam olish kunlari",
+   "v.B-V9": "uyda",
+   "v.B-V10": "gulli yo‘l",
+   "s.B-S1": "Men ertalab qahva ichaman. + Boshqa narsa ichmayman.",
+   "q.B-S1": "Hozir har kuni yeydigan yoki ichadigan narsangiz bormi? N만 bilan ayting.",
+   "s.B-S2": "Bosh qahramon bir kishini sevadi. + Boshqa hech kimni sevmaydi.",
+   "q.B-S2": "Sevimli dramangiz qahramoni doim faqat nima qiladi?",
+   "c.B-S2": "K-drama maslahat: „너만 보여.“ („Men faqat seni ko‘raman.“) dramalarda sevgi izhorining odatiy jumlasi.",
+   "s.B-S3": "Hozir shu qo‘shiqni tinglayapman. + Boshqa qo‘shiqlarni tinglamayman.",
+   "q.B-S3": "Bu hafta ko‘p tinglagan qo‘shiq yoki ko‘rgan videongiz bormi? N만 bilan ayting.",
+   "c.B-S3": "K-pop muxlislari tili: „최애“ – eng sevimli a’zo. Konsertda „최애만 보여!“ („Faqat sevimlimni ko‘ryapman!“) deyishadi.",
+   "s.B-S4": "Dushanbadagi majlis 30 daqiqa davom etadi. + Ko‘proq emas.",
+   "q.B-S4": "Kompaniyangiz yoki maktabingizda „faqat shu“ degan qoida bormi?",
+   "c.B-S4": "Biznes maslahat: „잠깐만요“ („Bir daqiqa“) ham N만. Telefonda yoki majlisda muloyim qilib „잠깐만 기다려 주세요.“ („Bir daqiqa kuting.“) deyiladi.",
+   "s.B-S5": "Dam olish kunlari uyda edim. + Tashqariga chiqmadim.",
+   "q.B-S5": "O‘tgan dam olish kunlari faqat nima qildingiz?",
+   "s.B-S6": "Koreyalik do‘stim achchiq ovqat yeydi. + Achchiq bo‘lmaganini yemaydi.",
+   "q.B-S6": "Oilangiz yoki do‘stlaringiz doim yeydigan ovqat bormi? N만 bilan ayting.",
+   "c.B-S6": "Restoran maslahati: juda achchiq bo‘lishidan qo‘rqsangiz, „조금만 맵게 해 주세요.“ („Ozgina achchiq qiling.“) deng. Bu yerda ham 만 bor!",
+   "s.B-S7": "Bugun uy vazifasini qildim. + Boshqa ish qila olmadim.",
+   "q.B-S7": "Imtihondan oldingi kuni faqat nima qilasiz?",
+   "s.B-S8": "Bu novvoyxona dam olish kunlari ochiladi. + Ish kunlari ochilmaydi.",
+   "q.B-S8": "Koreys tilini qachon yoki qayerda faqat ishlatasiz?",
+   "q_rule": "Nega “커피를만” emas, “커피만”? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "커피만 yoki 커피를만?",
+   "s3_ins": "Boshlanish qoladi – gapingizni N만 bilan yozing.",
+   "s.W-1231": "2027-yil baxtli ishlarga to‘la bo‘lsin. + Boshqa hech narsa.",
+   "q.W-1231": "2027-yilda nimani tilaysiz yoki nima qilmoqchisiz? N만 bilan ayting.",
+   "c.W-1231": "Instagram viktorinamdagi gap: „행복한 일만 가득하세요“ (faqat baxtli ishlarga to‘la bo‘lsin) Yangi yil otkritkalarida ko‘p yoziladi. „좋은 일만 가득하세요“ ham ko‘p ishlatiladi."
+  },
+  "ru": {
+   "r.b": "Существительное + 만 – одинаково с конечной согласной и без неё (밥 → 밥만, 커피 → 커피만).",
+   "r.p": "만 заменяет 이/가 и 을/를 – вместе их не используют (커피를 마셔요 → 커피만 마셔요).",
+   "r.e": "에 и 에서 остаются, 만 ставится после них (집에 → 집에만, 집에서 → 집에서만).",
+   "ce.0": "만 заменяет 이/가 и 을/를 (커피를만 ✗ → 커피만 ✓).",
+   "ce.1": "만 ставится после 에/에서 (집만에 ✗ → 집에만 ✓).",
+   "ce.2": "은/는 и 만 вместе не используют – только 만 (주말에는만 ✗ → 주말에만 ✓).",
+   "v.B-V1": "вода",
+   "v.B-V2": "кофе",
+   "v.B-V3": "корейский язык",
+   "v.B-V4": "друг",
+   "v.B-V5": "фрукты",
+   "v.B-V6": "сегодня",
+   "v.B-V7": "работа, дело",
+   "v.B-V8": "на выходных",
+   "v.B-V9": "дома",
+   "v.B-V10": "дорога из цветов",
+   "s.B-S1": "Утром я пью кофе. + Больше ничего не пью.",
+   "q.B-S1": "Есть что-то, что ты сейчас ешь или пьёшь каждый день? Скажи с N만.",
+   "s.B-S2": "Главный герой любит одного человека. + Больше никого.",
+   "q.B-S2": "Чем всегда занимается (только) главный герой твоей любимой дорамы?",
+   "c.B-S2": "Совет по дорамам: «너만 보여.» («Я вижу только тебя.») – типичная фраза признания в любви.",
+   "s.B-S3": "Сейчас я слушаю эту песню. + Другие не слушаю.",
+   "q.B-S3": "Была ли на этой неделе песня или видео, которое ты часто слушал(а) или смотрел(а)? Скажи с N만.",
+   "c.B-S3": "Язык фанатов K-pop: «최애» – самый любимый участник. На концерте говорят: «최애만 보여!» («Вижу только своего любимчика!»)",
+   "s.B-S4": "Совещание в понедельник длится 30 минут. + Не дольше.",
+   "q.B-S4": "Есть ли в твоей компании или школе правило «только так»?",
+   "c.B-S4": "Деловой совет: «잠깐만요» («Минуточку») – это тоже N만. По телефону или на встрече вежливо говорят: «잠깐만 기다려 주세요.» («Подождите минутку, пожалуйста.»)",
+   "s.B-S5": "На выходных я был(а) дома. + Никуда не выходил(а).",
+   "q.B-S5": "Чем ты только и занимался(-лась) в прошлые выходные?",
+   "s.B-S6": "Мой корейский друг ест острую еду. + Неострую не ест.",
+   "q.B-S6": "Есть ли еда, которую твоя семья или друзья едят всегда? Скажи с N만.",
+   "c.B-S6": "Совет для ресторана: боишься, что будет слишком остро? Скажи: «조금만 맵게 해 주세요.» («Только чуть-чуть остро, пожалуйста.») Здесь тоже есть 만!",
+   "s.B-S7": "Сегодня я делал(а) домашнее задание. + Больше ничего не успел(а).",
+   "q.B-S7": "Чем ты только и занимаешься накануне экзамена?",
+   "s.B-S8": "Эта пекарня открыта на выходных. + В будни не открыта.",
+   "q.B-S8": "Когда или где ты используешь корейский только?",
+   "q_rule": "Почему «커피만», а не «커피를만»? Объясни по-русски.",
+   "q_rule_label": "커피만 или 커피를만?",
+   "s3_ins": "Начало остаётся – напиши своё предложение с N만.",
+   "s.W-1231": "Пусть 2027 год будет полон счастливых событий. + И больше ничего.",
+   "q.W-1231": "Чего ты желаешь на 2027 год или что хочешь сделать? Скажи с N만.",
+   "c.W-1231": "Фраза из моей викторины в Instagram: «행복한 일만 가득하세요» (пусть будет только счастливое) часто пишут на новогодних открытках. Также часто говорят «좋은 일만 가득하세요»."
+  },
+  "vi": {
+   "r.b": "Danh từ + 만 – có hay không có patchim đều giống nhau (밥 → 밥만, 커피 → 커피만).",
+   "r.p": "만 thay cho 이/가 và 을/를 – không dùng cả hai cùng lúc (커피를 마셔요 → 커피만 마셔요).",
+   "r.e": "에 và 에서 giữ nguyên, 만 đứng sau (집에 → 집에만, 집에서 → 집에서만).",
+   "ce.0": "만 thay cho 이/가 và 을/를 (커피를만 ✗ → 커피만 ✓).",
+   "ce.1": "만 đứng sau 에/에서 (집만에 ✗ → 집에만 ✓).",
+   "ce.2": "Không dùng 은/는 cùng với 만 – chỉ dùng 만 (주말에는만 ✗ → 주말에만 ✓).",
+   "v.B-V1": "nước",
+   "v.B-V2": "cà phê",
+   "v.B-V3": "tiếng Hàn",
+   "v.B-V4": "bạn",
+   "v.B-V5": "trái cây",
+   "v.B-V6": "hôm nay",
+   "v.B-V7": "việc",
+   "v.B-V8": "vào cuối tuần",
+   "v.B-V9": "ở nhà",
+   "v.B-V10": "con đường hoa",
+   "s.B-S1": "Buổi sáng tôi uống cà phê. + Tôi không uống gì khác.",
+   "q.B-S1": "Dạo này có món gì bạn ăn hoặc uống mỗi ngày không? Hãy nói với N만.",
+   "s.B-S2": "Nhân vật chính yêu một người. + Không yêu ai khác.",
+   "q.B-S2": "Nhân vật chính trong phim Hàn yêu thích của bạn lúc nào cũng chỉ làm gì?",
+   "c.B-S2": "Mẹo phim Hàn: “너만 보여.” (“Anh chỉ nhìn thấy em.”) là câu tỏ tình thường gặp trong phim.",
+   "s.B-S3": "Dạo này tôi nghe bài hát này. + Không nghe bài khác.",
+   "q.B-S3": "Tuần này có bài hát hay video nào bạn nghe/xem nhiều không? Hãy nói với N만.",
+   "c.B-S3": "Ngôn ngữ fan K-pop: “최애” là thành viên mình thích nhất. Ở concert người ta nói “최애만 보여!” (“Mình chỉ thấy bias thôi!”)",
+   "s.B-S4": "Cuộc họp thứ Hai kéo dài 30 phút. + Không lâu hơn.",
+   "q.B-S4": "Ở công ty hay trường bạn có quy định “chỉ cái này” nào không?",
+   "c.B-S4": "Mẹo công sở: “잠깐만요” (“Chờ một chút”) cũng là N만. Khi gọi điện hay họp, người ta lịch sự nói “잠깐만 기다려 주세요.” (“Xin vui lòng chờ một chút.”)",
+   "s.B-S5": "Cuối tuần tôi ở nhà. + Không ra ngoài.",
+   "q.B-S5": "Cuối tuần trước bạn chỉ làm gì?",
+   "s.B-S6": "Bạn người Hàn của tôi ăn đồ cay. + Không ăn đồ không cay.",
+   "q.B-S6": "Gia đình hoặc bạn bè bạn có món nào lúc nào cũng ăn không? Hãy nói với N만.",
+   "c.B-S6": "Mẹo ở nhà hàng: sợ quá cay thì nói “조금만 맵게 해 주세요.” (“Cho cay một chút thôi ạ.”) Ở đây cũng có 만!",
+   "s.B-S7": "Hôm nay tôi làm bài tập. + Không làm được việc khác.",
+   "q.B-S7": "Ngày trước kỳ thi bạn chỉ làm gì?",
+   "s.B-S8": "Tiệm bánh này mở cửa vào cuối tuần. + Ngày thường không mở.",
+   "q.B-S8": "Bạn chỉ dùng tiếng Hàn khi nào hoặc ở đâu?",
+   "q_rule": "Tại sao là “커피만” mà không phải “커피를만”? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "커피만 hay 커피를만?",
+   "s3_ins": "Giữ nguyên phần đầu – viết câu của bạn với N만.",
+   "s.W-1231": "Chúc năm 2027 tràn đầy niềm vui. + Không gì khác.",
+   "q.W-1231": "Bạn mong gì cho năm 2027, hoặc muốn làm gì? Hãy nói với N만.",
+   "c.W-1231": "Câu trong quiz Instagram của mình: “행복한 일만 가득하세요” (chúc chỉ toàn chuyện vui) thường được viết trên thiệp năm mới. “좋은 일만 가득하세요” cũng rất hay dùng."
+  },
+  "zh": {
+   "r.b": "名词 + 만，有没有收音都一样（밥 → 밥만，커피 → 커피만）。",
+   "r.p": "만 代替 이/가 和 을/를，两个不能一起用（커피를 마셔요 → 커피만 마셔요）。",
+   "r.e": "에 和 에서 保留，만 放在后面（집에 → 집에만，집에서 → 집에서만）。",
+   "ce.0": "만 代替 이/가 和 을/를（커피를만 ✗ → 커피만 ✓）。",
+   "ce.1": "만 放在 에/에서 后面（집만에 ✗ → 집에만 ✓）。",
+   "ce.2": "은/는 和 만 不能一起用，只用 만（주말에는만 ✗ → 주말에만 ✓）。",
+   "v.B-V1": "水",
+   "v.B-V2": "咖啡",
+   "v.B-V3": "韩语",
+   "v.B-V4": "朋友",
+   "v.B-V5": "水果",
+   "v.B-V6": "今天",
+   "v.B-V7": "事情，工作",
+   "v.B-V8": "周末",
+   "v.B-V9": "在家",
+   "v.B-V10": "花路",
+   "s.B-S1": "我早上喝咖啡。+ 别的不喝。",
+   "q.B-S1": "最近有每天都吃或喝的东西吗？用 N만 说一说。",
+   "s.B-S2": "那个主人公爱一个人。+ 不爱别人。",
+   "q.B-S2": "你喜欢的韩剧主人公总是只做什么？",
+   "c.B-S2": "韩剧小贴士：“너만 보여.”（“我眼里只有你。”）是剧里常见的告白台词。",
+   "s.B-S3": "我最近听这首歌。+ 别的歌不听。",
+   "q.B-S3": "这周有常听的歌或常看的视频吗？用 N만 说一说。",
+   "c.B-S3": "K-pop 粉丝用语：“최애”是最喜欢的成员。演唱会上会说“최애만 보여!”（“我眼里只有本命！”）",
+   "s.B-S4": "周一的会开30分钟。+ 不会更长。",
+   "q.B-S4": "你的公司或学校有“只能这样”的规定吗？",
+   "c.B-S4": "职场小贴士：“잠깐만요”（“请稍等”）也是 N만。打电话或开会时会礼貌地说“잠깐만 기다려 주세요.”（“请稍等一下。”）",
+   "s.B-S5": "周末我在家。+ 没出去。",
+   "q.B-S5": "上个周末你只做了什么？",
+   "s.B-S6": "韩国朋友吃辣的菜。+ 不辣的不吃。",
+   "q.B-S6": "你的家人或朋友有总是吃的东西吗？用 N만 说一说。",
+   "c.B-S6": "餐厅小贴士：担心太辣的话，可以说“조금만 맵게 해 주세요.”（“请做得微辣一点。”）这里也有 만！",
+   "s.B-S7": "今天我做了作业。+ 别的事没做成。",
+   "q.B-S7": "考试前一天你只做什么？",
+   "s.B-S8": "这家面包店周末开门。+ 平时不开。",
+   "q.B-S8": "你只在什么时候或什么地方用韩语？",
+   "q_rule": "为什么是“커피만”而不是“커피를만”？请用中文解释。",
+   "q_rule_label": "커피만 还是 커피를만？",
+   "s3_ins": "保留开头，用 N만 写出你的句子。",
+   "s.W-1231": "愿2027年充满幸福的事。+ 没有别的。",
+   "q.W-1231": "你对2027年有什么愿望，或者想做什么？用 N만 说一说。",
+   "c.W-1231": "我 Instagram 小测验里的句子：“행복한 일만 가득하세요”（愿只有幸福的事）常写在新年贺卡上。“좋은 일만 가득하세요”也很常用。"
+  },
+  "ky": {
+   "r.b": "Зат атооч + 만 – акыркы үнсүз болсо да, болбосо да бирдей (밥 → 밥만, 커피 → 커피만).",
+   "r.p": "만 이/가 жана 을/를 ордуна келет – экөө чогуу колдонулбайт (커피를 마셔요 → 커피만 마셔요).",
+   "r.e": "에 жана 에서 калат, 만 алардан кийин келет (집에 → 집에만, 집에서 → 집에서만).",
+   "ce.0": "만 이/가 жана 을/를 ордуна келет (커피를만 ✗ → 커피만 ✓).",
+   "ce.1": "만 에/에서 дан кийин келет (집만에 ✗ → 집에만 ✓).",
+   "ce.2": "은/는 жана 만 чогуу колдонулбайт – 만 гана (주말에는만 ✗ → 주말에만 ✓).",
+   "v.B-V1": "суу",
+   "v.B-V2": "кофе",
+   "v.B-V3": "корей тили",
+   "v.B-V4": "дос",
+   "v.B-V5": "жемиш",
+   "v.B-V6": "бүгүн",
+   "v.B-V7": "иш",
+   "v.B-V8": "дем алыш күндөрү",
+   "v.B-V9": "үйдө",
+   "v.B-V10": "гүлдүү жол",
+   "s.B-S1": "Мен эртең менен кофе ичем. + Башка эч нерсе ичпейм.",
+   "q.B-S1": "Азыр күн сайын жеген же ичкен нерсеңиз барбы? N만 менен айтыңыз.",
+   "s.B-S2": "Башкы каарман бир адамды сүйөт. + Башка эч кимди сүйбөйт.",
+   "q.B-S2": "Сүйүктүү дорамаңыздын башкы каарманы дайыма эмне гана кылат?",
+   "c.B-S2": "K-драма кеңеши: «너만 보여.» («Мен сени гана көрөм.») – драмалардагы кадимки сүйүү айтуу сөзү.",
+   "s.B-S3": "Азыр бул ырды угам. + Башка ырларды укпайм.",
+   "q.B-S3": "Бул жумада көп уккан ыр же көргөн видео болдубу? N만 менен айтыңыз.",
+   "c.B-S3": "K-pop күйөрмандар тили: «최애» – эң жакшы көргөн мүчө. Концертте «최애만 보여!» («Сүйүктүүмдү гана көрөм!») дешет.",
+   "s.B-S4": "Дүйшөмбүдөгү жыйын 30 мүнөт болот. + Узагыраак эмес.",
+   "q.B-S4": "Ишканаңызда же мектебиңизде «ушул гана» деген эреже барбы?",
+   "c.B-S4": "Бизнес кеңеш: «잠깐만요» («Бир азга») да N만. Телефондо же жыйында сылык «잠깐만 기다려 주세요.» («Бир аз күтө туруңуз.») дешет.",
+   "s.B-S5": "Дем алыш күндөрү үйдө болдум. + Сыртка чыккан жокмун.",
+   "q.B-S5": "Өткөн дем алыш күндөрү эмне гана кылдыңыз?",
+   "s.B-S6": "Кореялык досум ачуу тамак жейт. + Ачуу эмесин жебейт.",
+   "q.B-S6": "Үй-бүлөңүз же досторуңуз дайыма жеген тамак барбы? N만 менен айтыңыз.",
+   "c.B-S6": "Ресторан кеңеши: өтө ачуу болот деп кооптонсоңуз, «조금만 맵게 해 주세요.» («Бир аз гана ачуу кылыңыз.») деңиз. Бул жерде да 만 бар!",
+   "s.B-S7": "Бүгүн үй тапшырмасын аткардым. + Башка иш кыла алган жокмун.",
+   "q.B-S7": "Сынактын алдындагы күнү эмне гана кыласыз?",
+   "s.B-S8": "Бул наабайкана дем алыш күндөрү ачылат. + Иш күндөрү ачылбайт.",
+   "q.B-S8": "Корей тилин качан же кайда гана колдоносуз?",
+   "q_rule": "Эмне үчүн «커피를만» эмес, «커피만»? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "커피만 же 커피를만?",
+   "s3_ins": "Башталыш калат – сүйлөмүңүздү N만 менен жазыңыз.",
+   "s.W-1231": "2027-жыл бактылуу иштерге толсун. + Башка эч нерсе.",
+   "q.W-1231": "2027-жылы эмне каалайсыз же эмне кылгыңыз келет? N만 менен айтыңыз.",
+   "c.W-1231": "Instagram викторинамдагы сүйлөм: «행복한 일만 가득하세요» (бактылуу иштер гана толсун) жаңы жылдык открыткаларга көп жазылат. «좋은 일만 가득하세요» да көп колдонулат."
+  }
+ }
+}
