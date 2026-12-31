@@ -350,6 +350,121 @@
  ],
  "sentences": [
   {
+   "id": "W-1231",
+   "source": [
+    "새해가 따뜻했으면 좋겠어요.",
+    "햇살 같아요."
+   ],
+   "de": "Ich wünsche mir, dass das neue Jahr warm ist wie Sonnenschein.",
+   "stage1": {
+    "id": "W-1231-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 N처럼 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "새해는 햇살처럼 따뜻했으면 좋겠어요.",
+    "accepted": [
+     "새해는 햇살처럼 따뜻했으면 좋겠어요."
+    ],
+    "target_form": "햇살처럼",
+    "rule": "n",
+    "tiles": {
+     "tokens": [
+      "새해는",
+      "햇살처럼",
+      "따뜻했으면",
+      "좋겠어요."
+     ],
+     "distractors": [
+      "햇살같은",
+      "햇살도"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "햇살처럼"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "W-1231-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "모두에게"
+     },
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "올해는 추웠으니까"
+     }
+    ],
+    "answer": "올해는 추웠으니까 새해는 모두에게 햇살처럼 따뜻했으면 좋겠어요.",
+    "accepted": [
+     "올해는 추웠으니까 새해는 모두에게 햇살처럼 따뜻했으면 좋겠어요.",
+     "올해는 추웠으니까 새해는 햇살처럼 모두에게 따뜻했으면 좋겠어요."
+    ],
+    "check": {
+     "must_contain": [
+      "모두에게",
+      "올해는 추웠으니까",
+      "햇살처럼"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "W-1231-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, N처럼을 넣어 문장을 끝까지 쓰세요.",
+     "de": "Der Anfang bleibt – schreib den Satz mit N처럼 zu Ende."
+    },
+    "base": "새해는",
+    "question": {
+     "ko": "새해가 어땠으면 좋겠어요? 처럼을 써서 말해 보세요.",
+     "de": "Wie soll das neue Jahr sein? Sag es mit 처럼."
+    },
+    "frame": "새해는 ______처럼 ______.",
+    "open_answer": true,
+    "samples": [
+     "새해는 봄처럼 따뜻했으면 좋겠어요.",
+     "새해는 꽃처럼 예뻤으면 좋겠어요."
+    ],
+    "check": {
+     "must_start_with": "새해는",
+     "must_contain_any": [
+      "처럼"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "이번 주 릴스: ‘햇살처럼 따뜻하다’는 새해 카드에서 자주 쓰는 표현이에요. 햇살 = Sonnenschein.",
+     "de": "Satz aus dem Reel dieser Woche: „햇살처럼 따뜻하다“ (warm wie Sonnenschein) steht oft auf koreanischen Neujahrskarten. 햇살 = Sonnenschein."
+    }
+   }
+  },
+  {
    "id": "B-S1",
    "source": [
     "제 친구는 노래를 잘해요.",
@@ -1318,7 +1433,10 @@
    "q_rule": "Warum heißt es „꿈처럼“ und nicht „처럼 꿈“? Erklär es bitte auf Deutsch.",
    "q_rule_label": "꿈처럼 oder 처럼 꿈?",
    "s3_ins": "Der Anfang bleibt – schreib den Satz mit N처럼 zu Ende.",
-   "scene_btn": "Mit dem Songtitel üben"
+   "scene_btn": "Mit dem Songtitel üben",
+   "s.W-1231": "Ich wünsche mir, dass das neue Jahr warm ist wie Sonnenschein.",
+   "q.W-1231": "Wie soll das neue Jahr sein? Sag es mit 처럼.",
+   "c.W-1231": "Satz aus dem Reel dieser Woche: „햇살처럼 따뜻하다“ (warm wie Sonnenschein) steht oft auf koreanischen Neujahrskarten. 햇살 = Sonnenschein."
   },
   "en": {
    "r.n": "Noun + 처럼, attached directly, with or without a final consonant (가수 → 가수처럼, 꿈 → 꿈처럼).",
@@ -1359,7 +1477,10 @@
    "q_rule": "Why is it “꿈처럼” and not “처럼 꿈”? Please explain in English.",
    "q_rule_label": "꿈처럼 or 처럼 꿈?",
    "s3_ins": "Keep the beginning and finish the sentence with N처럼.",
-   "scene_btn": "Practice with the song title"
+   "scene_btn": "Practice with the song title",
+   "s.W-1231": "I hope the new year will be warm like sunshine.",
+   "q.W-1231": "What should the new year be like? Say it with 처럼.",
+   "c.W-1231": "This week’s reel sentence: “햇살처럼 따뜻하다” (warm like sunshine) is often written on Korean New Year cards. 햇살 = sunshine."
   },
   "uz": {
    "r.n": "Ot + 처럼, to‘g‘ridan-to‘g‘ri qo‘shiladi, oxirgi undoshdan qat’i nazar (가수 → 가수처럼, 꿈 → 꿈처럼).",
@@ -1400,7 +1521,10 @@
    "q_rule": "Nega “처럼 꿈” emas, “꿈처럼”? O‘zbek tilida tushuntiring.",
    "q_rule_label": "꿈처럼 yoki 처럼 꿈?",
    "s3_ins": "Boshlanish qoladi – gapni N처럼 bilan tugating.",
-   "scene_btn": "Qo‘shiq nomi bilan mashq"
+   "scene_btn": "Qo‘shiq nomi bilan mashq",
+   "s.W-1231": "Yangi yil quyosh nuridek iliq bo‘lsa yaxshi bo‘lardi.",
+   "q.W-1231": "Yangi yil qanday bo‘lsin? 처럼 bilan ayting.",
+   "c.W-1231": "Bu haftaning rils gapi: „햇살처럼 따뜻하다“ (quyosh nuridek iliq) koreys Yangi yil otkritkalarida ko‘p yoziladi. 햇살 = quyosh nuri."
   },
   "ru": {
    "r.n": "Сущ. + 처럼, пишется слитно, с конечной согласной или без (가수 → 가수처럼, 꿈 → 꿈처럼).",
@@ -1441,7 +1565,10 @@
    "q_rule": "Почему «꿈처럼», а не «처럼 꿈»? Объясни по-русски.",
    "q_rule_label": "꿈처럼 или 처럼 꿈?",
    "s3_ins": "Начало остаётся – закончи предложение с N처럼.",
-   "scene_btn": "Практика с названием песни"
+   "scene_btn": "Практика с названием песни",
+   "s.W-1231": "Хорошо бы новый год был тёплым, как солнечный свет.",
+   "q.W-1231": "Каким должен быть новый год? Скажи с 처럼.",
+   "c.W-1231": "Фраза из рилса этой недели: «햇살처럼 따뜻하다» (тёплый, как солнечный свет) часто пишут на корейских новогодних открытках. 햇살 = солнечный свет."
   },
   "vi": {
    "r.n": "Danh từ + 처럼, viết liền, dù có patchim hay không (가수 → 가수처럼, 꿈 → 꿈처럼).",
@@ -1482,7 +1609,10 @@
    "q_rule": "Tại sao là “꿈처럼” mà không phải “처럼 꿈”? Giải thích bằng tiếng Việt nhé.",
    "q_rule_label": "꿈처럼 hay 처럼 꿈?",
    "s3_ins": "Giữ nguyên phần đầu – viết tiếp câu bằng N처럼.",
-   "scene_btn": "Luyện với tên bài hát"
+   "scene_btn": "Luyện với tên bài hát",
+   "s.W-1231": "Mong là năm mới ấm áp như ánh nắng.",
+   "q.W-1231": "Bạn mong năm mới thế nào? Hãy nói với 처럼.",
+   "c.W-1231": "Câu trong reel tuần này: “햇살처럼 따뜻하다” (ấm như ánh nắng) thường được viết trên thiệp năm mới ở Hàn. 햇살 = ánh nắng."
   },
   "zh": {
    "r.n": "名词 + 처럼，直接连写，不管有没有收音（가수 → 가수처럼，꿈 → 꿈처럼）。",
@@ -1523,7 +1653,10 @@
    "q_rule": "为什么是“꿈처럼”而不是“처럼 꿈”？请用中文解释。",
    "q_rule_label": "꿈처럼 还是 처럼 꿈？",
    "s3_ins": "保留开头，用 N처럼 把句子写完。",
-   "scene_btn": "用歌名练习"
+   "scene_btn": "用歌名练习",
+   "s.W-1231": "要是新的一年像阳光一样温暖就好了。",
+   "q.W-1231": "你希望新的一年怎么样？用 처럼 说一说。",
+   "c.W-1231": "本周短视频的句子：“햇살처럼 따뜻하다”（像阳光一样温暖）常写在韩国新年贺卡上。햇살 = 阳光。"
   },
   "ky": {
    "r.n": "Зат атооч + 처럼, түз жалганат, акыркы үнсүзгө карабай (가수 → 가수처럼, 꿈 → 꿈처럼).",
@@ -1564,7 +1697,10 @@
    "q_rule": "Эмне үчүн «처럼 꿈» эмес, «꿈처럼»? Кыргызча түшүндүрүп бериңиз.",
    "q_rule_label": "꿈처럼 же 처럼 꿈?",
    "s3_ins": "Башталыш калат – сүйлөмдү N처럼 менен бүтүрүңүз.",
-   "scene_btn": "Ырдын аталышы менен машыгуу"
+   "scene_btn": "Ырдын аталышы менен машыгуу",
+   "s.W-1231": "Жаңы жыл күндүн нурундай жылуу болсо жакшы болмок.",
+   "q.W-1231": "Жаңы жыл кандай болсун? 처럼 менен айтыңыз.",
+   "c.W-1231": "Ушул жуманын рилс сүйлөмү: «햇살처럼 따뜻하다» (күндүн нурундай жылуу) корей жаңы жылдык открыткаларында көп жазылат. 햇살 = күндүн нуру."
   }
  }
 }

@@ -362,6 +362,123 @@
  ],
  "sentences": [
   {
+   "id": "W-1229",
+   "source": [
+    "올해는 집에서 쉬어요.",
+    "그렇게 결심했어요. (결심)"
+   ],
+   "de": "Dieses Jahr habe ich beschlossen, zu Hause zu entspannen.",
+   "stage1": {
+    "id": "W-1229-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기로 하다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "올해는 집에서 쉬기로 했어요.",
+    "accepted": [
+     "올해는 집에서 쉬기로 했어요."
+    ],
+    "target_form": "쉬기로 했어요",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "올해는",
+      "집에서",
+      "쉬기로",
+      "했어요."
+     ],
+     "distractors": [
+      "쉬려고",
+      "쉬기를"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "쉬기로 했어요"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "W-1229-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "밖은 너무 복잡해서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "가족과 함께"
+     }
+    ],
+    "answer": "밖은 너무 복잡해서 올해는 가족과 함께 집에서 쉬기로 했어요.",
+    "accepted": [
+     "밖은 너무 복잡해서 올해는 가족과 함께 집에서 쉬기로 했어요.",
+     "올해는 밖은 너무 복잡해서 가족과 함께 집에서 쉬기로 했어요."
+    ],
+    "check": {
+     "must_contain": [
+      "밖은 너무 복잡해서",
+      "가족과 함께",
+      "쉬기로 했어요"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "W-1229-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 결심하거나 약속한 일을 -기로 했어요로 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib mit -기로 했어요, was du beschlossen oder ausgemacht hast."
+    },
+    "base": "올해는",
+    "question": {
+     "ko": "올해 마지막 날에 무엇을 하기로 했어요?",
+     "de": "Was hast du für den letzten Tag des Jahres beschlossen?"
+    },
+    "frame": "올해는 ______기로 했어요.",
+    "open_answer": true,
+    "samples": [
+     "올해는 친구들과 같이 불꽃놀이를 보기로 했어요.",
+     "올해는 일찍 자기로 했어요."
+    ],
+    "check": {
+     "must_start_with": "올해는",
+     "must_contain_any": [
+      "기로 했어요",
+      "기로 했습니다",
+      "기로 해요"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "이번 주 릴스: 한국에서는 연말에 밖에 나가지 않고 집에서 쉬는 ‘집콕’도 많이 해요. 집콕 = zu Hause bleiben.",
+     "de": "Satz aus dem Reel dieser Woche: Viele Koreaner bleiben an Silvester einfach zu Hause – das nennt man „집콕“ (zu Hause bleiben)."
+    }
+   }
+  },
+  {
    "id": "B-S1",
    "source": [
     "한국어 실력을 키우고 싶어요.",
@@ -1345,7 +1462,10 @@
    "c.B-S8": "Business-Tipp: Für offizielle Firmenentscheidungen sagt man statt -기로 했습니다 lieber „-기로 결정되었습니다“ (es wurde beschlossen, …) oder „-(으)ㄹ 예정입니다“ (… ist geplant): 다음 주 월요일에 회의를 진행하기로 결정되었습니다.",
    "q_rule": "Was ist der Unterschied zwischen „-기로 했어요“ und „-(으)려고 해요“? Erklär es bitte auf Deutsch.",
    "q_rule_label": "-기로 했어요 oder -(으)려고 해요?",
-   "s3_ins": "Der Anfang bleibt – schreib mit -기로 했어요, was du beschlossen oder ausgemacht hast."
+   "s3_ins": "Der Anfang bleibt – schreib mit -기로 했어요, was du beschlossen oder ausgemacht hast.",
+   "s.W-1229": "Dieses Jahr habe ich beschlossen, zu Hause zu entspannen.",
+   "q.W-1229": "Was hast du für den letzten Tag des Jahres beschlossen?",
+   "c.W-1229": "Satz aus dem Reel dieser Woche: Viele Koreaner bleiben an Silvester einfach zu Hause – das nennt man „집콕“ (zu Hause bleiben)."
   },
   "en": {
    "r.v": "Verb stem + -기로 하다, with or without a final consonant. Usually past: -기로 했어요 (가다 → 가기로 했어요, 읽다 → 읽기로 했어요).",
@@ -1384,7 +1504,10 @@
    "c.B-S8": "Business tip: for official company decisions, use “-기로 결정되었습니다” (it has been decided to …) or “-(으)ㄹ 예정입니다” (… is scheduled) instead of -기로 했습니다: 다음 주 월요일에 회의를 진행하기로 결정되었습니다.",
    "q_rule": "What is the difference between “-기로 했어요” and “-(으)려고 해요”? Please explain in English.",
    "q_rule_label": "-기로 했어요 or -(으)려고 해요?",
-   "s3_ins": "Keep the beginning and write what you decided or agreed on with -기로 했어요."
+   "s3_ins": "Keep the beginning and write what you decided or agreed on with -기로 했어요.",
+   "s.W-1229": "This year I decided to rest at home.",
+   "q.W-1229": "What have you decided to do on the last day of the year?",
+   "c.W-1229": "This week’s reel sentence: many Koreans simply stay home on New Year’s Eve – this is called “집콕” (staying home)."
   },
   "uz": {
    "r.v": "Fe’l o‘zagi + -기로 하다. Odatda o‘tgan zamonda: -기로 했어요 (가다 → 가기로 했어요, 읽다 → 읽기로 했어요).",
@@ -1423,7 +1546,10 @@
    "c.B-S8": "Biznes maslahat: kompaniyaning rasmiy qarorlari uchun -기로 했습니다 o‘rniga „-기로 결정되었습니다“ (… qaror qilindi) yoki „-(으)ㄹ 예정입니다“ (… rejalashtirilgan): 다음 주 월요일에 회의를 진행하기로 결정되었습니다.",
    "q_rule": "“-기로 했어요” va “-(으)려고 해요” farqi nimada? O‘zbek tilida tushuntiring.",
    "q_rule_label": "-기로 했어요 yoki -(으)려고 해요?",
-   "s3_ins": "Boshlanish qoladi – nimaga qaror qilganingiz yoki kelishganingizni -기로 했어요 bilan yozing."
+   "s3_ins": "Boshlanish qoladi – nimaga qaror qilganingiz yoki kelishganingizni -기로 했어요 bilan yozing.",
+   "s.W-1229": "Bu yil uyda dam olishga qaror qildim.",
+   "q.W-1229": "Yilning oxirgi kunida nima qilishga qaror qildingiz?",
+   "c.W-1229": "Bu haftaning rils gapi: ko‘p koreyslar Yangi yil kechasi uyda qoladi – buni „집콕“ (uyda qolish) deyishadi."
   },
   "ru": {
    "r.v": "Основа глагола + -기로 하다. Обычно в прошедшем: -기로 했어요 (가다 → 가기로 했어요, 읽다 → 읽기로 했어요).",
@@ -1462,7 +1588,10 @@
    "c.B-S8": "Деловой совет: для официальных решений компании вместо -기로 했습니다 пишут «-기로 결정되었습니다» (было решено …) или «-(으)ㄹ 예정입니다» (запланировано): 다음 주 월요일에 회의를 진행하기로 결정되었습니다.",
    "q_rule": "В чём разница между «-기로 했어요» и «-(으)려고 해요»? Объясни по-русски.",
    "q_rule_label": "-기로 했어요 или -(으)려고 해요?",
-   "s3_ins": "Начало остаётся – напиши с -기로 했어요, что ты решил(а) или о чём договорился(-ась)."
+   "s3_ins": "Начало остаётся – напиши с -기로 했어요, что ты решил(а) или о чём договорился(-ась).",
+   "s.W-1229": "В этом году я решил(а) отдохнуть дома.",
+   "q.W-1229": "Что ты решил(а) делать в последний день года?",
+   "c.W-1229": "Фраза из рилса этой недели: многие корейцы встречают Новый год дома – это называют «집콕» (сидеть дома)."
   },
   "vi": {
    "r.v": "Gốc động từ + -기로 하다. Thường dùng quá khứ: -기로 했어요 (가다 → 가기로 했어요, 읽다 → 읽기로 했어요).",
@@ -1501,7 +1630,10 @@
    "c.B-S8": "Mẹo công sở: với quyết định chính thức của công ty, dùng “-기로 결정되었습니다” (đã quyết định …) hoặc “-(으)ㄹ 예정입니다” (dự kiến …) thay cho -기로 했습니다: 다음 주 월요일에 회의를 진행하기로 결정되었습니다.",
    "q_rule": "“-기로 했어요” và “-(으)려고 해요” khác nhau thế nào? Giải thích bằng tiếng Việt nhé.",
    "q_rule_label": "-기로 했어요 hay -(으)려고 해요?",
-   "s3_ins": "Giữ nguyên phần đầu – viết điều bạn đã quyết định hoặc hẹn bằng -기로 했어요."
+   "s3_ins": "Giữ nguyên phần đầu – viết điều bạn đã quyết định hoặc hẹn bằng -기로 했어요.",
+   "s.W-1229": "Năm nay tôi quyết định nghỉ ngơi ở nhà.",
+   "q.W-1229": "Ngày cuối năm bạn đã quyết định làm gì?",
+   "c.W-1229": "Câu trong reel tuần này: nhiều người Hàn ở nhà vào đêm giao thừa – gọi là “집콕” (ở nhà)."
   },
   "zh": {
    "r.v": "动词词干 + -기로 하다，一般用过去式 -기로 했어요（가다 → 가기로 했어요，읽다 → 읽기로 했어요）。",
@@ -1540,7 +1672,10 @@
    "c.B-S8": "职场小贴士：通知公司正式决定时，用“-기로 결정되었습니다”（已决定……）或“-(으)ㄹ 예정입니다”（预计……）代替 -기로 했습니다：다음 주 월요일에 회의를 진행하기로 결정되었습니다.",
    "q_rule": "“-기로 했어요”和“-(으)려고 해요”有什么区别？请用中文解释。",
    "q_rule_label": "-기로 했어요 还是 -(으)려고 해요？",
-   "s3_ins": "保留开头，用 -기로 했어요 写出你决定或约好的事。"
+   "s3_ins": "保留开头，用 -기로 했어요 写出你决定或约好的事。",
+   "s.W-1229": "今年我决定在家休息。",
+   "q.W-1229": "今年最后一天你决定做什么？",
+   "c.W-1229": "本周短视频的句子：很多韩国人跨年夜就待在家里，这叫“집콕”（宅在家）。"
   },
   "ky": {
    "r.v": "Этиш уңгусу + -기로 하다. Көбүнчө өткөн чакта: -기로 했어요 (가다 → 가기로 했어요, 읽다 → 읽기로 했어요).",
@@ -1579,7 +1714,10 @@
    "c.B-S8": "Бизнес кеңеш: компаниянын расмий чечимдери үчүн -기로 했습니다 ордуна «-기로 결정되었습니다» (… чечилди) же «-(으)ㄹ 예정입니다» (… пландалган) колдонулат: 다음 주 월요일에 회의를 진행하기로 결정되었습니다.",
    "q_rule": "“-기로 했어요” менен “-(으)려고 해요” айырмасы эмнеде? Кыргызча түшүндүрүп бериңиз.",
    "q_rule_label": "-기로 했어요 же -(으)려고 해요?",
-   "s3_ins": "Башталыш калат – эмне чечкениңизди же макулдашканыңызды -기로 했어요 менен жазыңыз."
+   "s3_ins": "Башталыш калат – эмне чечкениңизди же макулдашканыңызды -기로 했어요 менен жазыңыз.",
+   "s.W-1229": "Быйыл үйдө эс алууну чечтим.",
+   "q.W-1229": "Жылдын акыркы күнүндө эмне кылууну чечтиңиз?",
+   "c.W-1229": "Ушул жуманын рилс сүйлөмү: көп корейлер Жаңы жыл түнүн үйдө өткөрүшөт – муну «집콕» (үйдө отуруу) дешет."
   }
  }
 }

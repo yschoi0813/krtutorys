@@ -350,5 +350,37 @@
    "ky": "… берип коюңузчу (өтүнүч)"
   },
   "blog": ""
+ },
+ {
+  "slug": "gibara",
+  "grammar": "-기를 바라다",
+  "level": "초급 · TOPIK 2 · A2",
+  "desc": {
+   "ko": "다른 사람에게 바라는 일 말하기",
+   "de": "Ich wünsche dir, dass …",
+   "en": "I hope … / I wish you …",
+   "uz": "… bo‘lishini tilayman",
+   "ru": "желаю, чтобы …",
+   "vi": "mong rằng … / chúc …",
+   "zh": "希望……／祝……",
+   "ky": "… болушун каалайм"
+  },
+  "blog": ""
+ },
+ {
+  "slug": "asseumyeon",
+  "grammar": "-았/었으면 좋겠다",
+  "level": "초급 · TOPIK 2 · A2",
+  "desc": {
+   "ko": "바라는 일·소원 말하기",
+   "de": "Es wäre schön, wenn … / Ich wünsche mir, dass …",
+   "en": "I wish … / It would be nice if …",
+   "uz": "… bo‘lsa yaxshi bo‘lardi",
+   "ru": "хорошо бы … / хотелось бы, чтобы …",
+   "vi": "giá mà … thì tốt / mong là …",
+   "zh": "要是……就好了",
+   "ky": "… болсо жакшы болмок"
+  },
+  "blog": ""
  }
 ]

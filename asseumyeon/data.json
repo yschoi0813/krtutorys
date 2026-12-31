@@ -1,0 +1,1698 @@
+{
+ "meta": {
+  "title": "-았/었으면 좋겠다 워크북 · 초급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "초급 · TOPIK 2급",
+   "cefr": "A2"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-21",
+  "links": {
+   "grammar_post": "",
+   "culture_post": ""
+  },
+  "slug": "asseumyeon",
+  "grammar": "-았/었으면 좋겠다",
+  "title_ko": "-았/었으면 좋겠다 연습",
+  "level_ko": "초급 · TOPIK 2급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "초급, TOPIK 2급, A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-asseumyeon-basis-v1",
+  "workbook_pdf": true,
+  "quick": [
+   {
+    "label": "-았/었으면 vs -(으)면?",
+    "q": "‘잘됐으면 좋겠어요’와 ‘잘되면 좋겠어요’는 어떻게 달라요?"
+   },
+   {
+    "label": "잘되다 vs 잘하다?",
+    "q": "‘잘됐으면 좋겠어요’와 ‘잘했으면 좋겠어요’는 어떻게 달라요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: -았/었으면 좋겠다",
+  "part_ko": "앞부분",
+  "s3_title_ko": "-았/었으면 좋겠다 + 나의 이야기",
+  "s3_rule_ko": "(-았/었으면 좋겠다: 앞으로 그렇게 되기를 바라는 마음. 앞부분은 이미 주어졌으므로 학습자는 바라는 내용을 동사·형용사 + -았/었으면 좋겠어요(좋겠습니다)로 쓰면 됨. ㅏ·ㅗ → 았으면, 그 밖 → 었으면, 하다 → 했으면, 되다 → 됐으면(됬으면 ✗), ㅂ·ㄷ 불규칙(춥다 → 추웠으면, 듣다 → 들었으면). 과거 형태지만 뜻은 미래의 바람)",
+  "s3_bad_example": "이번 겨울에는 눈이 많이 오았으면 좋겠어요",
+  "selfcheck_form_ko": "동사·형용사에 -았/었으면 좋겠어요를 붙일 수 있다 (갔으면 · 먹었으면 · 했으면 · 됐으면)",
+  "culture_label": "노래 제목으로 배우기 · 홍대광 「잘됐으면 좋겠다」"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "지금은 아니지만 앞으로 그렇게 되기를 바라는 마음을 말해요. 나를 위한 바람에도, 다른 사람을 위한 바람에도 써요. 모양은 과거(-았/었-)지만 뜻은 앞으로의 바람이에요.",
+   "de": "„Es wäre schön, wenn … / Ich wünsche mir, dass …“ – ein Wunsch für die Zukunft. Die Form sieht aus wie Vergangenheit (-았/었-), meint aber einen Wunsch."
+  },
+  "rules": {
+   "a": {
+    "label": "ㅏ·ㅗ + -았으면",
+    "ko": "어간 끝 모음이 ㅏ나 ㅗ이면 -았으면을 붙여요. (가다 → 갔으면, 오다 → 왔으면, 많다 → 많았으면)",
+    "de": "Letzter Vokal ㅏ oder ㅗ: -았으면 (가다 → 갔으면, 오다 → 왔으면, 많다 → 많았으면)."
+   },
+   "e": {
+    "label": "그 밖 + -었으면",
+    "ko": "ㅏ·ㅗ가 아니면 -었으면을 붙여요. (먹다 → 먹었으면, 쉬다 → 쉬었으면, 되다 → 됐으면)",
+    "de": "Andere Vokale: -었으면 (먹다 → 먹었으면, 쉬다 → 쉬었으면, 되다 → 됐으면)."
+   },
+   "h": {
+    "label": "하다 → 했으면",
+    "ko": "하다는 했으면이 돼요. (따뜻하다 → 따뜻했으면, 결혼하다 → 결혼했으면)",
+    "de": "하다 wird zu 했으면 (따뜻하다 → 따뜻했으면, 결혼하다 → 결혼했으면)."
+   },
+   "irr": {
+    "label": "ㅂ·ㄷ 불규칙",
+    "ko": "ㅂ은 우로, 듣다·걷다의 ㄷ은 ㄹ로 바뀌어요. (춥다 → 추웠으면, 쉽다 → 쉬웠으면, 듣다 → 들었으면)",
+    "de": "Unregelmäßig: ㅂ wird zu 우, bei 듣다/걷다 wird ㄷ zu ㄹ (춥다 → 추웠으면, 쉽다 → 쉬웠으면, 듣다 → 들었으면)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "됬",
+   "ko": "‘됬’은 없는 글자예요. 되 + 었 → ‘됐’이에요. (됬으면 ✗ → 됐으면 ✓)",
+   "de": "„됬“ gibt es nicht: 되 + 었 → „됐“ (됬으면 ✗ → 됐으면 ✓)."
+  },
+  {
+   "pattern": "[가-힣]으면좋겠",
+   "ko": "‘-았/었으면’과 ‘좋겠어요’ 사이는 띄어 써요. (갔으면좋겠어요 ✗ → 갔으면 좋겠어요 ✓)",
+   "de": "Zwischen „-았/었으면“ und „좋겠어요“ steht ein Leerzeichen (갔으면좋겠어요 ✗ → 갔으면 좋겠어요 ✓)."
+  },
+  {
+   "pattern": "(하았|해었)으면",
+   "ko": "하다는 ‘했으면’이 돼요. (따뜻하았으면 ✗ → 따뜻했으면 ✓)",
+   "de": "하다 wird zu „했으면“ (따뜻하았으면 ✗ → 따뜻했으면 ✓)."
+  },
+  {
+   "pattern": "(춥|덥|쉽|어렵|듣|걷)었으면",
+   "ko": "ㅂ·ㄷ 불규칙이에요. (춥었으면 ✗ → 추웠으면 ✓, 듣었으면 ✗ → 들었으면 ✓)",
+   "de": "Unregelmäßig: 춥었으면 ✗ → 추웠으면 ✓, 듣었으면 ✗ → 들었으면 ✓."
+  },
+  {
+   "pattern": "(가았|오았|만나았|자았)으면",
+   "ko": "가다·오다·만나다는 줄여서 써요. (가았으면 ✗ → 갔으면 ✓, 오았으면 ✗ → 왔으면 ✓)",
+   "de": "가다/오다/만나다 werden verkürzt (가았으면 ✗ → 갔으면 ✓, 오았으면 ✗ → 왔으면 ✓)."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "가다",
+   "de": "gehen",
+   "answer": "갔으면",
+   "accepted": [
+    "갔으면"
+   ],
+   "rule": "a",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "오다",
+   "de": "kommen",
+   "answer": "왔으면",
+   "rule": "a",
+   "accepted": [
+    "왔으면"
+   ],
+   "common_errors": [
+    {
+     "input": "오았으면",
+     "rule": "a"
+    },
+    {
+     "input": "와었으면",
+     "rule": "a"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "먹다",
+   "de": "essen",
+   "answer": "먹었으면",
+   "rule": "e",
+   "accepted": [
+    "먹었으면"
+   ],
+   "common_errors": [
+    {
+     "input": "먹았으면",
+     "rule": "e"
+    },
+    {
+     "input": "먹으면",
+     "rule": "e"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "되다",
+   "de": "werden, gelingen",
+   "answer": "됐으면",
+   "rule": "e",
+   "accepted": [
+    "됐으면",
+    "되었으면"
+   ],
+   "common_errors": [
+    {
+     "input": "됬으면",
+     "rule": "e"
+    },
+    {
+     "input": "돼었으면",
+     "rule": "e"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "많다",
+   "de": "viel sein",
+   "answer": "많았으면",
+   "rule": "a",
+   "accepted": [
+    "많았으면"
+   ],
+   "common_errors": [
+    {
+     "input": "많었으면",
+     "rule": "a"
+    },
+    {
+     "input": "많으면",
+     "rule": "a"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "쉬다",
+   "de": "sich ausruhen",
+   "answer": "쉬었으면",
+   "rule": "e",
+   "accepted": [
+    "쉬었으면"
+   ],
+   "common_errors": [
+    {
+     "input": "쉬았으면",
+     "rule": "e"
+    },
+    {
+     "input": "쉬면",
+     "rule": "e"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "합격하다",
+   "de": "bestehen (Prüfung)",
+   "answer": "합격했으면",
+   "rule": "h",
+   "accepted": [
+    "합격했으면"
+   ],
+   "common_errors": [
+    {
+     "input": "합격하았으면",
+     "rule": "h"
+    },
+    {
+     "input": "합격해었으면",
+     "rule": "h"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "따뜻하다",
+   "de": "warm sein",
+   "answer": "따뜻했으면",
+   "rule": "h",
+   "accepted": [
+    "따뜻했으면"
+   ],
+   "common_errors": [
+    {
+     "input": "따뜻하았으면",
+     "rule": "h"
+    },
+    {
+     "input": "따뜻해었으면",
+     "rule": "h"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "춥다",
+   "de": "kalt sein",
+   "answer": "추웠으면",
+   "rule": "irr",
+   "accepted": [
+    "추웠으면"
+   ],
+   "common_errors": [
+    {
+     "input": "춥었으면",
+     "rule": "irr"
+    },
+    {
+     "input": "추었으면",
+     "rule": "irr"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "듣다",
+   "de": "hören",
+   "answer": "들었으면",
+   "rule": "irr",
+   "accepted": [
+    "들었으면"
+   ],
+   "common_errors": [
+    {
+     "input": "듣었으면",
+     "rule": "irr"
+    },
+    {
+     "input": "들으면",
+     "rule": "irr"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "만나다",
+   "de": "treffen",
+   "answer": "만났으면",
+   "rule": "a",
+   "accepted": [
+    "만났으면"
+   ],
+   "common_errors": [
+    {
+     "input": "만나았으면",
+     "rule": "a"
+    },
+    {
+     "input": "만나었으면",
+     "rule": "a"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "W-0101",
+   "source": [
+    "새해에는 모두 잘돼요.",
+    "그러면 좋겠어요."
+   ],
+   "de": "Ich wünsche mir, dass im neuen Jahr bei allen alles gut läuft.",
+   "stage1": {
+    "id": "W-0101-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -았/었으면 좋겠다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "새해에는 모두 잘됐으면 좋겠어요.",
+    "accepted": [
+     "새해에는 모두 잘됐으면 좋겠어요."
+    ],
+    "target_form": "잘됐으면",
+    "rule": "e",
+    "tiles": {
+     "tokens": [
+      "새해에는",
+      "모두",
+      "잘됐으면",
+      "좋겠어요."
+     ],
+     "distractors": [
+      "잘됬으면",
+      "잘돼었으면"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "잘됐으면"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "W-0101-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "하는 일이"
+     },
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "올해 고생했으니까"
+     }
+    ],
+    "answer": "올해 고생했으니까 새해에는 모두 하는 일이 잘됐으면 좋겠어요.",
+    "accepted": [
+     "올해 고생했으니까 새해에는 모두 하는 일이 잘됐으면 좋겠어요.",
+     "새해에는 올해 고생했으니까 모두 하는 일이 잘됐으면 좋겠어요."
+    ],
+    "check": {
+     "must_contain": [
+      "하는 일이",
+      "올해 고생했으니까",
+      "잘됐으면"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "W-0101-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 바라는 일을 -았/었으면 좋겠어요로 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Wunsch mit -았/었으면 좋겠어요."
+    },
+    "base": "새해에는",
+    "question": {
+     "ko": "새해에 누구의 일이 잘됐으면 좋겠어요?",
+     "de": "Wem soll es im neuen Jahr gut gehen? Sag es mit 잘됐으면 좋겠어요."
+    },
+    "frame": "새해에는 ______이/가 잘됐으면 좋겠어요.",
+    "open_answer": true,
+    "samples": [
+     "새해에는 친구의 시험이 잘됐으면 좋겠어요.",
+     "새해에는 우리 가족 모두 하는 일이 잘됐으면 좋겠어요."
+    ],
+    "check": {
+     "must_start_with": "새해에는",
+     "must_contain_any": [
+      "잘됐으면",
+      "었으면",
+      "았으면",
+      "했으면"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "이번 주 릴스: 홍대광의 노래 「잘됐으면 좋겠다」. ‘잘되다’는 일이 잘 풀린다는 뜻이고, ‘잘하다’는 무엇을 잘한다는 뜻이에요.",
+     "de": "Satz aus dem Reel dieser Woche: Hong Dae-kwangs Lied „잘됐으면 좋겠다“. „잘되다“ = gut laufen, gelingen – „잘하다“ = etwas gut können."
+    }
+   }
+  },
+  {
+   "id": "B-S1",
+   "source": [
+    "주말에 날씨가 좋아요.",
+    "그러면 좋겠어요."
+   ],
+   "de": "Am Wochenende ist das Wetter schön. + Das wäre schön.",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -았/었으면 좋겠다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "주말에 날씨가 좋았으면 좋겠어요.",
+    "accepted": [
+     "주말에 날씨가 좋았으면 좋겠어요."
+    ],
+    "target_form": "좋았으면",
+    "rule": "a",
+    "tiles": {
+     "tokens": [
+      "주말에",
+      "날씨가",
+      "좋았으면",
+      "좋겠어요."
+     ],
+     "distractors": [
+      "좋었으면",
+      "좋으면서"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "좋았으면"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "바다에 가니까"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "아주"
+     }
+    ],
+    "answer": "주말에 바다에 가니까 날씨가 아주 좋았으면 좋겠어요.",
+    "accepted": [
+     "주말에 바다에 가니까 날씨가 아주 좋았으면 좋겠어요.",
+     "바다에 가니까 주말에 날씨가 아주 좋았으면 좋겠어요."
+    ],
+    "check": {
+     "must_contain": [
+      "바다에 가니까",
+      "아주",
+      "좋았으면"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 바라는 일을 -았/었으면 좋겠어요로 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Wunsch mit -았/었으면 좋겠어요."
+    },
+    "question": {
+     "ko": "이번 겨울에 무엇을 바라요?",
+     "de": "Was wünschst du dir für diesen Winter?"
+    },
+    "frame": "이번 겨울에는 ______.",
+    "open_answer": true,
+    "samples": [
+     "이번 겨울에는 눈이 많이 왔으면 좋겠어요.",
+     "이번 겨울에는 감기에 안 걸렸으면 좋겠어요."
+    ],
+    "check": {
+     "must_start_with": "이번 겨울에는",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "좋아하는 가수가 독일에 와요.",
+    "그러면 좋겠어요."
+   ],
+   "de": "Mein Lieblingssänger kommt nach Deutschland. + Das wäre schön.",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -았/었으면 좋겠다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "좋아하는 가수가 독일에 왔으면 좋겠어요.",
+    "accepted": [
+     "좋아하는 가수가 독일에 왔으면 좋겠어요."
+    ],
+    "target_form": "왔으면",
+    "rule": "a",
+    "tiles": {
+     "tokens": [
+      "좋아하는",
+      "가수가",
+      "독일에",
+      "왔으면",
+      "좋겠어요."
+     ],
+     "distractors": [
+      "오았으면",
+      "와었으면"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "왔으면"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "올해"
+     },
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "콘서트를 하러"
+     }
+    ],
+    "answer": "좋아하는 가수가 올해 콘서트를 하러 독일에 왔으면 좋겠어요.",
+    "accepted": [
+     "좋아하는 가수가 올해 콘서트를 하러 독일에 왔으면 좋겠어요.",
+     "올해 좋아하는 가수가 콘서트를 하러 독일에 왔으면 좋겠어요.",
+     "좋아하는 가수가 콘서트를 하러 올해 독일에 왔으면 좋겠어요."
+    ],
+    "check": {
+     "must_contain": [
+      "올해",
+      "콘서트를 하러",
+      "왔으면"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 바라는 일을 -았/었으면 좋겠어요로 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Wunsch mit -았/었으면 좋겠어요."
+    },
+    "question": {
+     "ko": "좋아하는 노래에 대해 무엇을 바라요?",
+     "de": "Was wünschst du dir für dein Lieblingslied?"
+    },
+    "frame": "좋아하는 노래가 ______.",
+    "open_answer": true,
+    "samples": [
+     "좋아하는 노래가 독일에서도 인기가 많았으면 좋겠어요.",
+     "좋아하는 노래가 라디오에서 자주 나왔으면 좋겠어요."
+    ],
+    "check": {
+     "must_start_with": "좋아하는 노래가",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "K-Pop: 홍대광의 노래 「잘됐으면 좋겠다」처럼, 노래 제목에서는 ‘-았/었으면 좋겠다’를 그대로 써요. 말할 때는 ‘좋겠어요’로 끝내요.",
+     "de": "K-Pop: Wie im Songtitel „잘됐으면 좋겠다“ von Hong Dae-kwang steht in Titeln die Grundform „-았/었으면 좋겠다“. Im Gespräch endet man mit „좋겠어요“."
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "새 프로젝트가 잘돼요.",
+    "그러면 좋겠습니다."
+   ],
+   "de": "Das neue Projekt läuft gut. + Das wäre schön (höflich).",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -았/었으면 좋겠다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "새 프로젝트가 잘됐으면 좋겠습니다.",
+    "accepted": [
+     "새 프로젝트가 잘됐으면 좋겠습니다."
+    ],
+    "target_form": "잘됐으면",
+    "rule": "e",
+    "tiles": {
+     "tokens": [
+      "새",
+      "프로젝트가",
+      "잘됐으면",
+      "좋겠습니다."
+     ],
+     "distractors": [
+      "잘됬으면",
+      "잘돼었으면"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "잘됐으면"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "내년에는"
+     },
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "모두 열심히 준비했으니까"
+     }
+    ],
+    "answer": "모두 열심히 준비했으니까 내년에는 새 프로젝트가 잘됐으면 좋겠습니다.",
+    "accepted": [
+     "모두 열심히 준비했으니까 내년에는 새 프로젝트가 잘됐으면 좋겠습니다.",
+     "내년에는 모두 열심히 준비했으니까 새 프로젝트가 잘됐으면 좋겠습니다."
+    ],
+    "check": {
+     "must_contain": [
+      "내년에는",
+      "모두 열심히 준비했으니까",
+      "잘됐으면"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 바라는 일을 -았/었으면 좋겠어요로 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Wunsch mit -았/었으면 좋겠어요."
+    },
+    "question": {
+     "ko": "새해에 우리 팀에게 무엇을 바라요? 공손하게 말해 보세요.",
+     "de": "Was wünschst du deinem Team für das neue Jahr? Sag es höflich."
+    },
+    "frame": "새해에는 우리 팀이 ______.",
+    "open_answer": true,
+    "samples": [
+     "새해에는 우리 팀이 모두 건강했으면 좋겠습니다.",
+     "새해에는 우리 팀이 좋은 결과를 얻었으면 좋겠습니다."
+    ],
+    "check": {
+     "must_start_with": "새해에는 우리 팀이",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "비즈니스 팁: ‘잘되다’는 일이 잘 풀린다는 뜻이에요. 사람이 무엇을 잘하는 ‘잘하다’와 달라요. 프로젝트, 사업, 시험에는 ‘잘되다’를 써요.",
+     "de": "Business-Tipp: „잘되다“ heißt „gut laufen, gelingen“ – anders als „잘하다“ („etwas gut können“). Für Projekte, Geschäfte und Prüfungen sagt man „잘되다“."
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "설날에 떡국을 먹어요.",
+    "그러면 좋겠어요."
+   ],
+   "de": "Zu Seollal esse ich Tteokguk. + Das wäre schön.",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -았/었으면 좋겠다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "설날에 떡국을 먹었으면 좋겠어요.",
+    "accepted": [
+     "설날에 떡국을 먹었으면 좋겠어요."
+    ],
+    "target_form": "먹었으면",
+    "rule": "e",
+    "tiles": {
+     "tokens": [
+      "설날에",
+      "떡국을",
+      "먹었으면",
+      "좋겠어요."
+     ],
+     "distractors": [
+      "먹았으면",
+      "먹으면"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "먹었으면"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "한국 친구 집에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "같이"
+     }
+    ],
+    "answer": "설날에 한국 친구 집에서 같이 떡국을 먹었으면 좋겠어요.",
+    "accepted": [
+     "설날에 한국 친구 집에서 같이 떡국을 먹었으면 좋겠어요.",
+     "설날에 같이 한국 친구 집에서 떡국을 먹었으면 좋겠어요.",
+     "한국 친구 집에서 설날에 같이 떡국을 먹었으면 좋겠어요."
+    ],
+    "check": {
+     "must_contain": [
+      "한국 친구 집에서",
+      "같이",
+      "먹었으면"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 바라는 일을 -았/었으면 좋겠어요로 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Wunsch mit -았/었으면 좋겠어요."
+    },
+    "question": {
+     "ko": "한국에 가면 무엇을 먹고 싶어요? -았/었으면 좋겠어요로 말해 보세요.",
+     "de": "Was möchtest du essen, wenn du nach Korea fährst? Sag es mit -았/었으면 좋겠어요."
+    },
+    "frame": "한국에 가면 ______.",
+    "open_answer": true,
+    "samples": [
+     "한국에 가면 진짜 김치찌개를 먹었으면 좋겠어요.",
+     "한국에 가면 길거리 음식을 많이 먹었으면 좋겠어요."
+    ],
+    "check": {
+     "must_start_with": "한국에 가면",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "두 주인공이 결혼해요.",
+    "그러면 좋겠어요."
+   ],
+   "de": "Die beiden Hauptfiguren heiraten. + Das wäre schön.",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -았/었으면 좋겠다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "두 주인공이 결혼했으면 좋겠어요.",
+    "accepted": [
+     "두 주인공이 결혼했으면 좋겠어요."
+    ],
+    "target_form": "결혼했으면",
+    "rule": "h",
+    "tiles": {
+     "tokens": [
+      "두",
+      "주인공이",
+      "결혼했으면",
+      "좋겠어요."
+     ],
+     "distractors": [
+      "결혼하았으면",
+      "결혼해었으면"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "결혼했으면"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "마지막 회에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "꼭"
+     }
+    ],
+    "answer": "마지막 회에서 두 주인공이 꼭 결혼했으면 좋겠어요.",
+    "accepted": [
+     "마지막 회에서 두 주인공이 꼭 결혼했으면 좋겠어요.",
+     "두 주인공이 마지막 회에서 꼭 결혼했으면 좋겠어요."
+    ],
+    "check": {
+     "must_contain": [
+      "마지막 회에서",
+      "꼭",
+      "결혼했으면"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 바라는 일을 -았/었으면 좋겠어요로 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Wunsch mit -았/었으면 좋겠어요."
+    },
+    "question": {
+     "ko": "좋아하는 드라마의 다음 시즌에 무엇을 바라요?",
+     "de": "Was wünschst du dir für die nächste Staffel deines Lieblings-K-Dramas?"
+    },
+    "frame": "다음 시즌에서는 ______.",
+    "open_answer": true,
+    "samples": [
+     "다음 시즌에서는 주인공이 꿈을 이뤘으면 좋겠어요.",
+     "다음 시즌에서는 두 사람이 다시 만났으면 좋겠어요."
+    ],
+    "check": {
+     "must_start_with": "다음 시즌에서는",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "한국어 시험이 쉬워요.",
+    "그러면 좋겠어요."
+   ],
+   "de": "Die Koreanischprüfung ist leicht. + Das wäre schön.",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -았/었으면 좋겠다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "한국어 시험이 쉬웠으면 좋겠어요.",
+    "accepted": [
+     "한국어 시험이 쉬웠으면 좋겠어요."
+    ],
+    "target_form": "쉬웠으면",
+    "rule": "irr",
+    "tiles": {
+     "tokens": [
+      "한국어",
+      "시험이",
+      "쉬웠으면",
+      "좋겠어요."
+     ],
+     "distractors": [
+      "쉽었으면",
+      "쉬었으면"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "쉬웠으면"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "다음 주"
+     },
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "열심히 공부했으니까"
+     }
+    ],
+    "answer": "열심히 공부했으니까 다음 주 한국어 시험이 쉬웠으면 좋겠어요.",
+    "accepted": [
+     "열심히 공부했으니까 다음 주 한국어 시험이 쉬웠으면 좋겠어요."
+    ],
+    "check": {
+     "must_contain": [
+      "다음 주",
+      "열심히 공부했으니까",
+      "쉬웠으면"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 바라는 일을 -았/었으면 좋겠어요로 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Wunsch mit -았/었으면 좋겠어요."
+    },
+    "question": {
+     "ko": "이번 주말에 무엇을 바라요?",
+     "de": "Was wünschst du dir für dieses Wochenende?"
+    },
+    "frame": "이번 주말에는 ______.",
+    "open_answer": true,
+    "samples": [
+     "이번 주말에는 날씨가 따뜻했으면 좋겠어요.",
+     "이번 주말에는 늦잠을 잤으면 좋겠어요."
+    ],
+    "check": {
+     "must_start_with": "이번 주말에는",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "친구가 제 이야기를 들어요.",
+    "그러면 좋겠어요."
+   ],
+   "de": "Mein Freund hört mir zu. + Das wäre schön.",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -았/었으면 좋겠다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "친구가 제 이야기를 들었으면 좋겠어요.",
+    "accepted": [
+     "친구가 제 이야기를 들었으면 좋겠어요."
+    ],
+    "target_form": "들었으면",
+    "rule": "irr",
+    "tiles": {
+     "tokens": [
+      "친구가",
+      "제",
+      "이야기를",
+      "들었으면",
+      "좋겠어요."
+     ],
+     "distractors": [
+      "듣었으면",
+      "들으면"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "들었으면"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "힘들 때"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "끝까지"
+     }
+    ],
+    "answer": "힘들 때 친구가 제 이야기를 끝까지 들었으면 좋겠어요.",
+    "accepted": [
+     "힘들 때 친구가 제 이야기를 끝까지 들었으면 좋겠어요.",
+     "힘들 때 친구가 끝까지 제 이야기를 들었으면 좋겠어요."
+    ],
+    "check": {
+     "must_contain": [
+      "힘들 때",
+      "끝까지",
+      "들었으면"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 바라는 일을 -았/었으면 좋겠어요로 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Wunsch mit -았/었으면 좋겠어요."
+    },
+    "question": {
+     "ko": "새해에 친구들과 무엇을 하고 싶어요?",
+     "de": "Was möchtest du im neuen Jahr mit deinen Freunden machen?"
+    },
+    "frame": "새해에는 친구들과 ______.",
+    "open_answer": true,
+    "samples": [
+     "새해에는 친구들과 같이 여행을 갔으면 좋겠어요.",
+     "새해에는 친구들과 더 자주 만났으면 좋겠어요."
+    ],
+    "check": {
+     "must_start_with": "새해에는 친구들과",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "새해에는 좋은 일이 많아요.",
+    "그러면 좋겠어요."
+   ],
+   "de": "Im neuen Jahr gibt es viel Gutes. + Das wäre schön.",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -았/었으면 좋겠다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "새해에는 좋은 일이 많았으면 좋겠어요.",
+    "accepted": [
+     "새해에는 좋은 일이 많았으면 좋겠어요."
+    ],
+    "target_form": "많았으면",
+    "rule": "a",
+    "tiles": {
+     "tokens": [
+      "새해에는",
+      "좋은",
+      "일이",
+      "많았으면",
+      "좋겠어요."
+     ],
+     "distractors": [
+      "많었으면",
+      "많으면"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "많았으면"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "모두에게"
+     },
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "올해 힘들었으니까"
+     }
+    ],
+    "answer": "올해 힘들었으니까 새해에는 모두에게 좋은 일이 많았으면 좋겠어요.",
+    "accepted": [
+     "올해 힘들었으니까 새해에는 모두에게 좋은 일이 많았으면 좋겠어요.",
+     "새해에는 올해 힘들었으니까 모두에게 좋은 일이 많았으면 좋겠어요."
+    ],
+    "check": {
+     "must_contain": [
+      "모두에게",
+      "올해 힘들었으니까",
+      "많았으면"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 바라는 일을 -았/었으면 좋겠어요로 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Wunsch mit -았/었으면 좋겠어요."
+    },
+    "question": {
+     "ko": "2027년에 나에게 무엇을 바라요?",
+     "de": "Was wünschst du dir selbst für 2027?"
+    },
+    "frame": "2027년에는 제가 ______.",
+    "open_answer": true,
+    "samples": [
+     "2027년에는 제가 한국어를 더 잘했으면 좋겠어요.",
+     "2027년에는 제가 한국에 갔으면 좋겠어요."
+    ],
+    "check": {
+     "must_start_with": "2027년에는 제가",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.a": "Letzter Vokal ㅏ oder ㅗ: -았으면 (가다 → 갔으면, 오다 → 왔으면, 많다 → 많았으면).",
+   "r.e": "Andere Vokale: -었으면 (먹다 → 먹었으면, 쉬다 → 쉬었으면, 되다 → 됐으면).",
+   "r.h": "하다 wird zu 했으면 (따뜻하다 → 따뜻했으면, 결혼하다 → 결혼했으면).",
+   "r.irr": "Unregelmäßig: ㅂ wird zu 우, bei 듣다/걷다 wird ㄷ zu ㄹ (춥다 → 추웠으면, 쉽다 → 쉬웠으면, 듣다 → 들었으면).",
+   "ce.0": "„됬“ gibt es nicht: 되 + 었 → „됐“ (됬으면 ✗ → 됐으면 ✓).",
+   "ce.1": "Zwischen „-았/었으면“ und „좋겠어요“ steht ein Leerzeichen (갔으면좋겠어요 ✗ → 갔으면 좋겠어요 ✓).",
+   "ce.2": "하다 wird zu „했으면“ (따뜻하았으면 ✗ → 따뜻했으면 ✓).",
+   "ce.3": "Unregelmäßig: 춥었으면 ✗ → 추웠으면 ✓, 듣었으면 ✗ → 들었으면 ✓.",
+   "ce.4": "가다/오다/만나다 werden verkürzt (가았으면 ✗ → 갔으면 ✓, 오았으면 ✗ → 왔으면 ✓).",
+   "v.B-V1": "kommen",
+   "v.B-V2": "essen",
+   "v.B-V3": "werden, gelingen",
+   "v.B-V4": "viel sein",
+   "v.B-V5": "sich ausruhen",
+   "v.B-V6": "bestehen (Prüfung)",
+   "v.B-V7": "warm sein",
+   "v.B-V8": "kalt sein",
+   "v.B-V9": "hören",
+   "v.B-V10": "treffen",
+   "s.B-S1": "Am Wochenende ist das Wetter schön. + Das wäre schön.",
+   "q.B-S1": "Was wünschst du dir für diesen Winter?",
+   "s.B-S2": "Mein Lieblingssänger kommt nach Deutschland. + Das wäre schön.",
+   "q.B-S2": "Was wünschst du dir für dein Lieblingslied?",
+   "c.B-S2": "K-Pop: Wie im Songtitel „잘됐으면 좋겠다“ von Hong Dae-kwang steht in Titeln die Grundform „-았/었으면 좋겠다“. Im Gespräch endet man mit „좋겠어요“.",
+   "s.B-S3": "Das neue Projekt läuft gut. + Das wäre schön (höflich).",
+   "q.B-S3": "Was wünschst du deinem Team für das neue Jahr? Sag es höflich.",
+   "c.B-S3": "Business-Tipp: „잘되다“ heißt „gut laufen, gelingen“ – anders als „잘하다“ („etwas gut können“). Für Projekte, Geschäfte und Prüfungen sagt man „잘되다“.",
+   "s.B-S4": "Zu Seollal esse ich Tteokguk. + Das wäre schön.",
+   "q.B-S4": "Was möchtest du essen, wenn du nach Korea fährst? Sag es mit -았/었으면 좋겠어요.",
+   "s.B-S5": "Die beiden Hauptfiguren heiraten. + Das wäre schön.",
+   "q.B-S5": "Was wünschst du dir für die nächste Staffel deines Lieblings-K-Dramas?",
+   "s.B-S6": "Die Koreanischprüfung ist leicht. + Das wäre schön.",
+   "q.B-S6": "Was wünschst du dir für dieses Wochenende?",
+   "s.B-S7": "Mein Freund hört mir zu. + Das wäre schön.",
+   "q.B-S7": "Was möchtest du im neuen Jahr mit deinen Freunden machen?",
+   "s.B-S8": "Im neuen Jahr gibt es viel Gutes. + Das wäre schön.",
+   "q.B-S8": "Was wünschst du dir selbst für 2027?",
+   "q_rule": "Warum heißt es „됐으면“ und nicht „됬으면“? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "됐으면 oder 됬으면?",
+   "s3_ins": "Der Anfang bleibt – schreib deinen Wunsch mit -았/었으면 좋겠어요.",
+   "s.W-0101": "Ich wünsche mir, dass im neuen Jahr bei allen alles gut läuft.",
+   "q.W-0101": "Wem soll es im neuen Jahr gut gehen? Sag es mit 잘됐으면 좋겠어요.",
+   "c.W-0101": "Satz aus dem Reel dieser Woche: Hong Dae-kwangs Lied „잘됐으면 좋겠다“. „잘되다“ = gut laufen, gelingen – „잘하다“ = etwas gut können."
+  },
+  "en": {
+   "r.a": "Last vowel ㅏ or ㅗ: -았으면 (가다 → 갔으면, 오다 → 왔으면, 많다 → 많았으면).",
+   "r.e": "Other vowels: -었으면 (먹다 → 먹었으면, 쉬다 → 쉬었으면, 되다 → 됐으면).",
+   "r.h": "하다 becomes 했으면 (따뜻하다 → 따뜻했으면, 결혼하다 → 결혼했으면).",
+   "r.irr": "Irregular: ㅂ becomes 우; in 듣다/걷다, ㄷ becomes ㄹ (춥다 → 추웠으면, 쉽다 → 쉬웠으면, 듣다 → 들었으면).",
+   "ce.0": "“됬” doesn’t exist: 되 + 었 → “됐” (됬으면 ✗ → 됐으면 ✓).",
+   "ce.1": "Put a space between “-았/었으면” and “좋겠어요” (갔으면좋겠어요 ✗ → 갔으면 좋겠어요 ✓).",
+   "ce.2": "하다 becomes “했으면” (따뜻하았으면 ✗ → 따뜻했으면 ✓).",
+   "ce.3": "Irregular: 춥었으면 ✗ → 추웠으면 ✓, 듣었으면 ✗ → 들었으면 ✓.",
+   "ce.4": "가다/오다/만나다 are shortened (가았으면 ✗ → 갔으면 ✓, 오았으면 ✗ → 왔으면 ✓).",
+   "v.B-V1": "to come",
+   "v.B-V2": "to eat",
+   "v.B-V3": "to become, to work out",
+   "v.B-V4": "to be many",
+   "v.B-V5": "to rest",
+   "v.B-V6": "to pass (an exam)",
+   "v.B-V7": "to be warm",
+   "v.B-V8": "to be cold",
+   "v.B-V9": "to hear, to listen",
+   "v.B-V10": "to meet",
+   "s.B-S1": "The weather is nice at the weekend. + That would be nice.",
+   "q.B-S1": "What do you wish for this winter?",
+   "s.B-S2": "My favorite singer comes to Germany. + That would be nice.",
+   "q.B-S2": "What do you wish for your favorite song?",
+   "c.B-S2": "K-pop: as in Hong Dae-kwang’s song title “잘됐으면 좋겠다”, titles use the basic form “-았/었으면 좋겠다”. In conversation you end with “좋겠어요”.",
+   "s.B-S3": "The new project goes well. + That would be nice (polite).",
+   "q.B-S3": "What do you wish your team for the new year? Say it politely.",
+   "c.B-S3": "Business tip: “잘되다” means “to go well, to work out” – unlike “잘하다” (“to be good at something”). For projects, business and exams, use “잘되다”.",
+   "s.B-S4": "I eat tteokguk on Seollal. + That would be nice.",
+   "q.B-S4": "What would you like to eat when you go to Korea? Say it with -았/었으면 좋겠어요.",
+   "s.B-S5": "The two main characters get married. + That would be nice.",
+   "q.B-S5": "What do you wish for the next season of your favorite K-drama?",
+   "s.B-S6": "The Korean exam is easy. + That would be nice.",
+   "q.B-S6": "What do you wish for this weekend?",
+   "s.B-S7": "My friend listens to me. + That would be nice.",
+   "q.B-S7": "What would you like to do with your friends in the new year?",
+   "s.B-S8": "There are lots of good things in the new year. + That would be nice.",
+   "q.B-S8": "What do you wish for yourself in 2027?",
+   "q_rule": "Why is it “됐으면” and not “됬으면”? Please explain in English.",
+   "q_rule_label": "됐으면 or 됬으면?",
+   "s3_ins": "Keep the beginning and write your wish with -았/었으면 좋겠어요.",
+   "s.W-0101": "I hope everything goes well for everyone in the new year.",
+   "q.W-0101": "Whose things should go well in the new year? Say it with 잘됐으면 좋겠어요.",
+   "c.W-0101": "This week’s reel sentence: Hong Dae-kwang’s song “잘됐으면 좋겠다”. “잘되다” = to go well – “잘하다” = to be good at something."
+  },
+  "uz": {
+   "r.a": "Oxirgi unli ㅏ yoki ㅗ: -았으면 (가다 → 갔으면, 오다 → 왔으면, 많다 → 많았으면).",
+   "r.e": "Boshqa unlilar: -었으면 (먹다 → 먹었으면, 쉬다 → 쉬었으면, 되다 → 됐으면).",
+   "r.h": "하다 → 했으면 bo‘ladi (따뜻하다 → 따뜻했으면, 결혼하다 → 결혼했으면).",
+   "r.irr": "Noto‘g‘ri: ㅂ → 우, 듣다/걷다 da ㄷ → ㄹ (춥다 → 추웠으면, 쉽다 → 쉬웠으면, 듣다 → 들었으면).",
+   "ce.0": "„됬“ degan harf yo‘q: 되 + 었 → „됐“ (됬으면 ✗ → 됐으면 ✓).",
+   "ce.1": "„-았/었으면“ va „좋겠어요“ orasida bo‘shliq bo‘ladi (갔으면좋겠어요 ✗ → 갔으면 좋겠어요 ✓).",
+   "ce.2": "하다 → „했으면“ bo‘ladi (따뜻하았으면 ✗ → 따뜻했으면 ✓).",
+   "ce.3": "Noto‘g‘ri fe’l: 춥었으면 ✗ → 추웠으면 ✓, 듣었으면 ✗ → 들었으면 ✓.",
+   "ce.4": "가다/오다/만나다 qisqartiriladi (가았으면 ✗ → 갔으면 ✓, 오았으면 ✗ → 왔으면 ✓).",
+   "v.B-V1": "kelmoq",
+   "v.B-V2": "yemoq",
+   "v.B-V3": "bo‘lmoq",
+   "v.B-V4": "ko‘p bo‘lmoq",
+   "v.B-V5": "dam olmoq",
+   "v.B-V6": "(imtihondan) o‘tmoq",
+   "v.B-V7": "iliq bo‘lmoq",
+   "v.B-V8": "sovuq bo‘lmoq",
+   "v.B-V9": "eshitmoq",
+   "v.B-V10": "uchrashmoq",
+   "s.B-S1": "Dam olish kunlari havo yaxshi. + Shunday bo‘lsa yaxshi bo‘lardi.",
+   "q.B-S1": "Bu qishda nimani xohlaysiz?",
+   "s.B-S2": "Sevimli qo‘shiqchim Germaniyaga keladi. + Shunday bo‘lsa yaxshi bo‘lardi.",
+   "q.B-S2": "Sevimli qo‘shig‘ingiz haqida nimani xohlaysiz?",
+   "c.B-S2": "K-pop: Hong Dekvanning „잘됐으면 좋겠다“ qo‘shig‘i nomidagi kabi, nomlarda asosiy shakl „-았/었으면 좋겠다“ ishlatiladi. Suhbatda „좋겠어요“ bilan tugatiladi.",
+   "s.B-S3": "Yangi loyiha yaxshi ketadi. + Shunday bo‘lsa yaxshi bo‘lardi (hurmat bilan).",
+   "q.B-S3": "Yangi yilda jamoangizga nima tilaysiz? Muloyim ayting.",
+   "c.B-S3": "Biznes maslahat: „잘되다“ – „yaxshi ketmoq, muvaffaqiyatli bo‘lmoq“, „잘하다“ („biror narsani yaxshi qilmoq“) dan farq qiladi. Loyiha, biznes va imtihon uchun „잘되다“ deyiladi.",
+   "s.B-S4": "Seollalda tteokguk yeyman. + Shunday bo‘lsa yaxshi bo‘lardi.",
+   "q.B-S4": "Koreyaga borsangiz nima yemoqchisiz? -았/었으면 좋겠어요 bilan ayting.",
+   "s.B-S5": "Ikki bosh qahramon turmush quradi. + Shunday bo‘lsa yaxshi bo‘lardi.",
+   "q.B-S5": "Sevimli dramangizning keyingi mavsumida nimani xohlaysiz?",
+   "s.B-S6": "Koreys tili imtihoni oson. + Shunday bo‘lsa yaxshi bo‘lardi.",
+   "q.B-S6": "Bu dam olish kunlarida nimani xohlaysiz?",
+   "s.B-S7": "Do‘stim gapimni tinglaydi. + Shunday bo‘lsa yaxshi bo‘lardi.",
+   "q.B-S7": "Yangi yilda do‘stlaringiz bilan nima qilmoqchisiz?",
+   "s.B-S8": "Yangi yilda yaxshi narsalar ko‘p. + Shunday bo‘lsa yaxshi bo‘lardi.",
+   "q.B-S8": "2027-yilda o‘zingizga nima tilaysiz?",
+   "q_rule": "Nega “됬으면” emas, “됐으면”? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "됐으면 yoki 됬으면?",
+   "s3_ins": "Boshlanish qoladi – tilagingizni -았/었으면 좋겠어요 bilan yozing.",
+   "s.W-0101": "Yangi yilda hammaning ishi yaxshi ketsa yaxshi bo‘lardi.",
+   "q.W-0101": "Yangi yilda kimning ishi yaxshi ketsin? 잘됐으면 좋겠어요 bilan ayting.",
+   "c.W-0101": "Bu haftaning rils gapi: Hong Dekvanning „잘됐으면 좋겠다“ qo‘shig‘i. „잘되다“ = yaxshi ketmoq, „잘하다“ = yaxshi qila olmoq."
+  },
+  "ru": {
+   "r.a": "Последняя гласная ㅏ или ㅗ: -았으면 (가다 → 갔으면, 오다 → 왔으면, 많다 → 많았으면).",
+   "r.e": "Другие гласные: -었으면 (먹다 → 먹었으면, 쉬다 → 쉬었으면, 되다 → 됐으면).",
+   "r.h": "하다 превращается в 했으면 (따뜻하다 → 따뜻했으면, 결혼하다 → 결혼했으면).",
+   "r.irr": "Неправильные: ㅂ → 우, в 듣다/걷다 ㄷ → ㄹ (춥다 → 추웠으면, 쉽다 → 쉬웠으면, 듣다 → 들었으면).",
+   "ce.0": "Слога «됬» не существует: 되 + 었 → «됐» (됬으면 ✗ → 됐으면 ✓).",
+   "ce.1": "Между «-았/었으면» и «좋겠어요» ставится пробел (갔으면좋겠어요 ✗ → 갔으면 좋겠어요 ✓).",
+   "ce.2": "하다 превращается в «했으면» (따뜻하았으면 ✗ → 따뜻했으면 ✓).",
+   "ce.3": "Неправильные: 춥었으면 ✗ → 추웠으면 ✓, 듣었으면 ✗ → 들었으면 ✓.",
+   "ce.4": "가다/오다/만나다 сокращаются (가았으면 ✗ → 갔으면 ✓, 오았으면 ✗ → 왔으면 ✓).",
+   "v.B-V1": "приходить",
+   "v.B-V2": "есть",
+   "v.B-V3": "становиться, получаться",
+   "v.B-V4": "быть многочисленным",
+   "v.B-V5": "отдыхать",
+   "v.B-V6": "сдать (экзамен)",
+   "v.B-V7": "быть тёплым",
+   "v.B-V8": "быть холодным",
+   "v.B-V9": "слышать, слушать",
+   "v.B-V10": "встречаться",
+   "s.B-S1": "На выходных хорошая погода. + Было бы хорошо.",
+   "q.B-S1": "Чего тебе хотелось бы этой зимой?",
+   "s.B-S2": "Любимый певец приезжает в Германию. + Было бы хорошо.",
+   "q.B-S2": "Чего ты хочешь для своей любимой песни?",
+   "c.B-S2": "K-pop: как в названии песни Хон Дэ Гвана «잘됐으면 좋겠다», в названиях стоит словарная форма «-았/었으면 좋겠다». В разговоре говорят «좋겠어요».",
+   "s.B-S3": "Новый проект идёт хорошо. + Было бы хорошо (вежливо).",
+   "q.B-S3": "Что ты желаешь своей команде в новом году? Скажи вежливо.",
+   "c.B-S3": "Деловой совет: «잘되다» значит «идти хорошо, получаться» – в отличие от «잘하다» («хорошо уметь»). О проектах, бизнесе и экзаменах говорят «잘되다».",
+   "s.B-S4": "На Соллаль я ем ттоккук. + Было бы хорошо.",
+   "q.B-S4": "Что ты хочешь съесть, когда поедешь в Корею? Скажи с -았/었으면 좋겠어요.",
+   "s.B-S5": "Двое главных героев женятся. + Было бы хорошо.",
+   "q.B-S5": "Чего ты хочешь от следующего сезона любимой дорамы?",
+   "s.B-S6": "Экзамен по корейскому лёгкий. + Было бы хорошо.",
+   "q.B-S6": "Чего тебе хотелось бы в эти выходные?",
+   "s.B-S7": "Друг слушает меня. + Было бы хорошо.",
+   "q.B-S7": "Что ты хочешь делать с друзьями в новом году?",
+   "s.B-S8": "В новом году много хорошего. + Было бы хорошо.",
+   "q.B-S8": "Чего ты желаешь себе в 2027 году?",
+   "q_rule": "Почему «됐으면», а не «됬으면»? Объясни по-русски.",
+   "q_rule_label": "됐으면 или 됬으면?",
+   "s3_ins": "Начало остаётся – напиши своё желание с -았/었으면 좋겠어요.",
+   "s.W-0101": "Хорошо бы в новом году у всех всё получилось.",
+   "q.W-0101": "У кого в новом году всё должно получиться? Скажи с 잘됐으면 좋겠어요.",
+   "c.W-0101": "Фраза из рилса этой недели: песня Хон Дэ Гвана «잘됐으면 좋겠다». «잘되다» = получаться, «잘하다» = хорошо уметь."
+  },
+  "vi": {
+   "r.a": "Nguyên âm cuối là ㅏ hoặc ㅗ: -았으면 (가다 → 갔으면, 오다 → 왔으면, 많다 → 많았으면).",
+   "r.e": "Nguyên âm khác: -었으면 (먹다 → 먹었으면, 쉬다 → 쉬었으면, 되다 → 됐으면).",
+   "r.h": "하다 thành 했으면 (따뜻하다 → 따뜻했으면, 결혼하다 → 결혼했으면).",
+   "r.irr": "Bất quy tắc: ㅂ → 우, 듣다/걷다 thì ㄷ → ㄹ (춥다 → 추웠으면, 쉽다 → 쉬웠으면, 듣다 → 들었으면).",
+   "ce.0": "Không có chữ “됬”: 되 + 었 → “됐” (됬으면 ✗ → 됐으면 ✓).",
+   "ce.1": "Giữa “-았/었으면” và “좋겠어요” có dấu cách (갔으면좋겠어요 ✗ → 갔으면 좋겠어요 ✓).",
+   "ce.2": "하다 thành “했으면” (따뜻하았으면 ✗ → 따뜻했으면 ✓).",
+   "ce.3": "Bất quy tắc: 춥었으면 ✗ → 추웠으면 ✓, 듣었으면 ✗ → 들었으면 ✓.",
+   "ce.4": "가다/오다/만나다 được rút gọn (가았으면 ✗ → 갔으면 ✓, 오았으면 ✗ → 왔으면 ✓).",
+   "v.B-V1": "đến",
+   "v.B-V2": "ăn",
+   "v.B-V3": "trở thành, thành công",
+   "v.B-V4": "nhiều",
+   "v.B-V5": "nghỉ ngơi",
+   "v.B-V6": "thi đỗ",
+   "v.B-V7": "ấm áp",
+   "v.B-V8": "lạnh",
+   "v.B-V9": "nghe",
+   "v.B-V10": "gặp",
+   "s.B-S1": "Cuối tuần trời đẹp. + Như vậy thì tốt quá.",
+   "q.B-S1": "Mùa đông này bạn mong điều gì?",
+   "s.B-S2": "Ca sĩ tôi thích đến Đức. + Như vậy thì tốt quá.",
+   "q.B-S2": "Bạn mong gì cho bài hát yêu thích của mình?",
+   "c.B-S2": "K-pop: giống tên bài hát “잘됐으면 좋겠다” của Hong Dae-kwang, tên bài dùng dạng gốc “-았/었으면 좋겠다”. Khi nói chuyện thì kết thúc bằng “좋겠어요”.",
+   "s.B-S3": "Dự án mới suôn sẻ. + Như vậy thì tốt quá (lịch sự).",
+   "q.B-S3": "Năm mới bạn mong gì cho nhóm của mình? Hãy nói lịch sự.",
+   "c.B-S3": "Mẹo công sở: “잘되다” nghĩa là “suôn sẻ, thành công”, khác với “잘하다” (“làm giỏi việc gì”). Với dự án, kinh doanh, kỳ thi thì dùng “잘되다”.",
+   "s.B-S4": "Tết Seollal tôi ăn tteokguk. + Như vậy thì tốt quá.",
+   "q.B-S4": "Nếu đi Hàn Quốc, bạn muốn ăn gì? Hãy nói với -았/었으면 좋겠어요.",
+   "s.B-S5": "Hai nhân vật chính kết hôn. + Như vậy thì tốt quá.",
+   "q.B-S5": "Bạn mong gì ở mùa tiếp theo của phim Hàn yêu thích?",
+   "s.B-S6": "Bài thi tiếng Hàn dễ. + Như vậy thì tốt quá.",
+   "q.B-S6": "Cuối tuần này bạn mong điều gì?",
+   "s.B-S7": "Bạn tôi lắng nghe câu chuyện của tôi. + Như vậy thì tốt quá.",
+   "q.B-S7": "Năm mới bạn muốn làm gì với bạn bè?",
+   "s.B-S8": "Năm mới có nhiều điều tốt đẹp. + Như vậy thì tốt quá.",
+   "q.B-S8": "Năm 2027 bạn mong điều gì cho bản thân?",
+   "q_rule": "Tại sao là “됐으면” mà không phải “됬으면”? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "됐으면 hay 됬으면?",
+   "s3_ins": "Giữ nguyên phần đầu – viết mong ước của bạn với -았/었으면 좋겠어요.",
+   "s.W-0101": "Mong là năm mới mọi người đều suôn sẻ.",
+   "q.W-0101": "Năm mới bạn mong việc của ai suôn sẻ? Hãy nói với 잘됐으면 좋겠어요.",
+   "c.W-0101": "Câu trong reel tuần này: bài hát “잘됐으면 좋겠다” của Hong Dae-kwang. “잘되다” = suôn sẻ, “잘하다” = làm giỏi."
+  },
+  "zh": {
+   "r.a": "最后的元音是 ㅏ 或 ㅗ：-았으면（가다 → 갔으면，오다 → 왔으면，많다 → 많았으면）。",
+   "r.e": "其他元音：-었으면（먹다 → 먹었으면，쉬다 → 쉬었으면，되다 → 됐으면）。",
+   "r.h": "하다 变成 했으면（따뜻하다 → 따뜻했으면，결혼하다 → 결혼했으면）。",
+   "r.irr": "不规则：ㅂ 变成 우，듣다/걷다 的 ㄷ 变成 ㄹ（춥다 → 추웠으면，쉽다 → 쉬웠으면，듣다 → 들었으면）。",
+   "ce.0": "没有“됬”这个字：되 + 었 → “됐”（됬으면 ✗ → 됐으면 ✓）。",
+   "ce.1": "“-았/었으면”和“좋겠어요”之间要空格（갔으면좋겠어요 ✗ → 갔으면 좋겠어요 ✓）。",
+   "ce.2": "하다 变成“했으면”（따뜻하았으면 ✗ → 따뜻했으면 ✓）。",
+   "ce.3": "不规则：춥었으면 ✗ → 추웠으면 ✓，듣었으면 ✗ → 들었으면 ✓。",
+   "ce.4": "가다/오다/만나다 要缩写（가았으면 ✗ → 갔으면 ✓，오았으면 ✗ → 왔으면 ✓）。",
+   "v.B-V1": "来",
+   "v.B-V2": "吃",
+   "v.B-V3": "成为，顺利",
+   "v.B-V4": "多",
+   "v.B-V5": "休息",
+   "v.B-V6": "考上，合格",
+   "v.B-V7": "温暖",
+   "v.B-V8": "冷",
+   "v.B-V9": "听",
+   "v.B-V10": "见面",
+   "s.B-S1": "周末天气好。+ 那样就好了。",
+   "q.B-S1": "这个冬天你希望怎么样？",
+   "s.B-S2": "喜欢的歌手来德国。+ 那样就好了。",
+   "q.B-S2": "对喜欢的歌，你希望怎么样？",
+   "c.B-S2": "K-pop：就像洪大光的歌名《잘됐으면 좋겠다》，标题用原形“-았/었으면 좋겠다”。说话时用“좋겠어요”结尾。",
+   "s.B-S3": "新项目进展顺利。+ 那样就好了（礼貌）。",
+   "q.B-S3": "新的一年你希望你们团队怎么样？请礼貌地说。",
+   "c.B-S3": "职场小贴士：“잘되다”是“顺利、成功”的意思，和“잘하다”（“擅长做某事”）不同。项目、生意、考试用“잘되다”。",
+   "s.B-S4": "春节吃年糕汤。+ 那样就好了。",
+   "q.B-S4": "去韩国的话想吃什么？用 -았/었으면 좋겠어요 说一说。",
+   "s.B-S5": "两位主人公结婚。+ 那样就好了。",
+   "q.B-S5": "你希望喜欢的韩剧下一季怎么样？",
+   "s.B-S6": "韩语考试很简单。+ 那样就好了。",
+   "q.B-S6": "这个周末你希望怎么样？",
+   "s.B-S7": "朋友听我说话。+ 那样就好了。",
+   "q.B-S7": "新的一年你想和朋友们做什么？",
+   "s.B-S8": "新的一年好事很多。+ 那样就好了。",
+   "q.B-S8": "2027年你希望自己怎么样？",
+   "q_rule": "为什么是“됐으면”而不是“됬으면”？请用中文解释。",
+   "q_rule_label": "됐으면 还是 됬으면？",
+   "s3_ins": "保留开头，用 -았/었으면 좋겠어요 写出你的愿望。",
+   "s.W-0101": "要是新的一年大家都顺利就好了。",
+   "q.W-0101": "新的一年你希望谁的事情顺利？用 잘됐으면 좋겠어요 说一说。",
+   "c.W-0101": "本周短视频的句子：洪大光的歌《잘됐으면 좋겠다》。“잘되다”= 顺利，“잘하다”= 擅长。"
+  },
+  "ky": {
+   "r.a": "Акыркы үндүү ㅏ же ㅗ: -았으면 (가다 → 갔으면, 오다 → 왔으면, 많다 → 많았으면).",
+   "r.e": "Башка үндүүлөр: -었으면 (먹다 → 먹었으면, 쉬다 → 쉬었으면, 되다 → 됐으면).",
+   "r.h": "하다 → 했으면 болот (따뜻하다 → 따뜻했으면, 결혼하다 → 결혼했으면).",
+   "r.irr": "Туура эмес: ㅂ → 우, 듣다/걷다 да ㄷ → ㄹ (춥다 → 추웠으면, 쉽다 → 쉬웠으면, 듣다 → 들었으면).",
+   "ce.0": "«됬» деген тамга жок: 되 + 었 → «됐» (됬으면 ✗ → 됐으면 ✓).",
+   "ce.1": "«-았/었으면» менен «좋겠어요» ортосунда бош орун болот (갔으면좋겠어요 ✗ → 갔으면 좋겠어요 ✓).",
+   "ce.2": "하다 → «했으면» болот (따뜻하았으면 ✗ → 따뜻했으면 ✓).",
+   "ce.3": "Туура эмес: 춥었으면 ✗ → 추웠으면 ✓, 듣었으면 ✗ → 들었으면 ✓.",
+   "ce.4": "가다/오다/만나다 кыскартылат (가았으면 ✗ → 갔으면 ✓, 오았으면 ✗ → 왔으면 ✓).",
+   "v.B-V1": "келүү",
+   "v.B-V2": "жеш",
+   "v.B-V3": "болуу",
+   "v.B-V4": "көп болуу",
+   "v.B-V5": "эс алуу",
+   "v.B-V6": "(сынактан) өтүү",
+   "v.B-V7": "жылуу болуу",
+   "v.B-V8": "суук болуу",
+   "v.B-V9": "угуу",
+   "v.B-V10": "жолугуу",
+   "s.B-S1": "Дем алыш күндөрү аба ырайы жакшы. + Ошондой болсо жакшы болмок.",
+   "q.B-S1": "Бул кышта эмнени каалайсыз?",
+   "s.B-S2": "Сүйүктүү ырчым Германияга келет. + Ошондой болсо жакшы болмок.",
+   "q.B-S2": "Сүйүктүү ырыңыз тууралуу эмнени каалайсыз?",
+   "c.B-S2": "K-pop: Хон Дэ Гвандын «잘됐으면 좋겠다» ырынын аталышындай, аталыштарда негизги форма «-았/었으면 좋겠다» колдонулат. Сүйлөшкөндө «좋겠어요» менен бүтүрүшөт.",
+   "s.B-S3": "Жаңы долбоор жакшы жүрөт. + Ошондой болсо жакшы болмок (сылык).",
+   "q.B-S3": "Жаңы жылда командаңызга эмне каалайсыз? Сылык айтыңыз.",
+   "c.B-S3": "Бизнес кеңеш: «잘되다» – «жакшы жүрүү, ийгиликтүү болуу» дегенди билдирет, «잘하다» («бир нерсени жакшы кылуу») менен айырмаланат. Долбоор, бизнес жана сынак жөнүндө «잘되다» дешет.",
+   "s.B-S4": "Соллалда ттоккук ичем. + Ошондой болсо жакшы болмок.",
+   "q.B-S4": "Кореяга барсаңыз эмне жегиңиз келет? -았/었으면 좋겠어요 менен айтыңыз.",
+   "s.B-S5": "Эки башкы каарман үйлөнөт. + Ошондой болсо жакшы болмок.",
+   "q.B-S5": "Сүйүктүү дорамаңыздын кийинки сезонунда эмнени каалайсыз?",
+   "s.B-S6": "Корей тили сынагы жеңил. + Ошондой болсо жакшы болмок.",
+   "q.B-S6": "Ушул дем алыш күндөрү эмнени каалайсыз?",
+   "s.B-S7": "Досум менин сөзүмдү угат. + Ошондой болсо жакшы болмок.",
+   "q.B-S7": "Жаңы жылда досторуңуз менен эмне кылгыңыз келет?",
+   "s.B-S8": "Жаңы жылда жакшы нерселер көп. + Ошондой болсо жакшы болмок.",
+   "q.B-S8": "2027-жылы өзүңүзгө эмне каалайсыз?",
+   "q_rule": "Эмне үчүн «됬으면» эмес, «됐으면»? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "됐으면 же 됬으면?",
+   "s3_ins": "Башталыш калат – каалооңузду -았/었으면 좋겠어요 менен жазыңыз.",
+   "s.W-0101": "Жаңы жылда баарыныкы жакшы болсо жакшы болмок.",
+   "q.W-0101": "Жаңы жылда кимдин иши жакшы болсун? 잘됐으면 좋겠어요 менен айтыңыз.",
+   "c.W-0101": "Ушул жуманын рилс сүйлөмү: Хон Дэ Гвандын «잘됐으면 좋겠다» ыры. «잘되다» = жакшы жүрүү, «잘하다» = жакшы кылуу."
+  }
+ }
+}

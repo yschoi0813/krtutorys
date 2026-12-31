@@ -1,0 +1,1733 @@
+{
+ "meta": {
+  "title": "-기를 바라다 워크북 · 초급",
+  "brand": "차곡차곡 한국어 노트 · Tutor YS",
+  "level": {
+   "ko": "초급 · TOPIK 2급",
+   "cefr": "A2"
+  },
+  "languages": [
+   "ko",
+   "de",
+   "en",
+   "uz",
+   "ru",
+   "vi",
+   "zh",
+   "ky"
+  ],
+  "version": "1.0",
+  "date": "2026-12-21",
+  "links": {
+   "grammar_post": "",
+   "culture_post": ""
+  },
+  "slug": "gibara",
+  "grammar": "-기를 바라다",
+  "title_ko": "-기를 바라다 연습",
+  "level_ko": "초급 · TOPIK 2급 · 어휘 바꾸기 + 문장 확장 3단계",
+  "level_ai": "초급, TOPIK 2급, A2 (쉬운 어휘와 짧은 문장으로 답할 것)",
+  "storage_key": "ys-gibara-basis-v1",
+  "workbook_pdf": true,
+  "quick": [
+   {
+    "label": "바라요 vs 바래요?",
+    "q": "‘바라요’와 ‘바래요’ 중에 뭐가 맞아요?"
+   },
+   {
+    "label": "-기를 바라요 vs -았/었으면 좋겠어요?",
+    "q": "‘행복하기를 바라요’와 ‘행복했으면 좋겠어요’는 어떻게 달라요?"
+   }
+  ],
+  "blog_label": "블로그 문법 글: -기를 바라다",
+  "part_ko": "앞부분",
+  "s3_title_ko": "-기를 바라다 + 나의 이야기",
+  "s3_rule_ko": "(-기를 바라다: 다른 사람이나 나에게 좋은 일이 일어나기를 바라는 마음. 앞부분(누가/무엇이)은 이미 주어졌으므로 학습자는 바라는 내용을 동사·형용사 어간 + -기를 바라요/바랍니다로 쓰면 됨. 어간에 바로 -기를 붙이고 받침·불규칙과 상관없음(걷다 → 걷기를, 즐겁다 → 즐겁기를). ‘바래요’는 틀린 표기이고 ‘바라요’가 맞음. 윗사람·격식 상황에서는 -(으)시기를 바랍니다)",
+  "s3_bad_example": "새해에는 우리 가족이 건강해기를 바래요",
+  "selfcheck_form_ko": "동사·형용사 어간에 바로 -기를 바라요를 붙일 수 있다 (받침·불규칙 상관없음, 바래요 ✗ → 바라요 ✓)",
+  "culture_label": "새해 인사로 배우기 · 꽃길만 걷기를 바라요"
+ },
+ "grammar": {
+  "meaning": {
+   "ko": "다른 사람이나 나에게 좋은 일이 일어나기를 바라는 마음을 말해요. 새해 인사, 카드, 메일 끝인사에서 많이 써요. 말할 때는 ‘-길 바라요’로 줄여서도 써요.",
+   "de": "„Ich wünsche (dir), dass … / Ich hoffe, dass …“ – man wünscht jemandem etwas Gutes, z. B. zum neuen Jahr oder am Ende einer Nachricht. Gesprochen oft kurz: -길 바라요."
+  },
+  "rules": {
+   "v": {
+    "label": "동사 + -기를 바라요",
+    "ko": "동사 어간에 바로 -기를 바라요를 붙여요. 받침이 있어도 없어도 똑같아요. (가다 → 가기를, 먹다 → 먹기를)",
+    "de": "Verbstamm + -기를 바라요 – mit oder ohne Schlusskonsonant gleich (가다 → 가기를, 먹다 → 먹기를)."
+   },
+   "a": {
+    "label": "형용사 + -기를 바라요",
+    "ko": "형용사도 어간에 바로 -기를 바라요를 붙여요. (건강하다 → 건강하기를, 행복하다 → 행복하기를)",
+    "de": "Auch Adjektive: Stamm + -기를 바라요 (건강하다 → 건강하기를, 행복하다 → 행복하기를)."
+   },
+   "k": {
+    "label": "ㄷ·ㅂ 불규칙도 그대로",
+    "ko": "-기 앞에서는 어간이 바뀌지 않아요. (걷다 → 걷기를, 즐겁다 → 즐겁기를)",
+    "de": "Vor -기 ändert sich der Stamm nicht – auch nicht bei unregelmäßigen Wörtern (걷다 → 걷기를, 즐겁다 → 즐겁기를)."
+   },
+   "h": {
+    "label": "높임 -(으)시기를 바랍니다",
+    "ko": "윗사람이나 고객에게는 -(으)시기를 바랍니다를 써요. (건강하다 → 건강하시기를, 받다 → 받으시기를)",
+    "de": "Höflich (Chef, Kunden): -(으)시기를 바랍니다 (건강하다 → 건강하시기를, 받다 → 받으시기를)."
+   }
+  }
+ },
+ "normalization": {
+  "trim": true,
+  "collapse_spaces": true,
+  "ignore_final_punctuation": true,
+  "ignore_comma_after_euro": true,
+  "note": "공백·마침표·'-므로,' 뒤 쉼표 차이는 정답으로 처리"
+ },
+ "connector_errors": [
+  {
+   "pattern": "바래요|바랬어요|바래$",
+   "ko": "‘바래요’가 아니라 ‘바라요’가 맞아요. (바래요 ✗ → 바라요 ✓)",
+   "de": "Richtig ist „바라요“, nicht „바래요“ (바래요 ✗ → 바라요 ✓)."
+  },
+  {
+   "pattern": "기을\\s?바라",
+   "ko": "-기 뒤에는 ‘을’이 아니라 ‘를’을 써요. (가기을 ✗ → 가기를 ✓)",
+   "de": "Nach -기 kommt „를“, nicht „을“ (가기을 ✗ → 가기를 ✓)."
+  },
+  {
+   "pattern": "(해|워|뤄)기를",
+   "ko": "-기는 어간에 바로 붙여요. (건강해기를 ✗ → 건강하기를 ✓, 즐거워기를 ✗ → 즐겁기를 ✓)",
+   "de": "-기 kommt direkt an den Stamm (건강해기를 ✗ → 건강하기를 ✓, 즐거워기를 ✗ → 즐겁기를 ✓)."
+  },
+  {
+   "pattern": "(받|먹|붙|읽|찾|웃|입)으기를",
+   "ko": "받침이 있어도 ‘으’를 넣지 않아요. (받으기를 ✗ → 받기를 ✓)",
+   "de": "Auch mit Schlusskonsonant kein „으“ (받으기를 ✗ → 받기를 ✓)."
+  },
+  {
+   "pattern": "돼기를",
+   "ko": "되다에 -기를 붙이면 ‘되기를’이에요. (돼기를 ✗ → 되기를 ✓)",
+   "de": "되다 + -기를 = „되기를“ (돼기를 ✗ → 되기를 ✓)."
+  }
+ ],
+ "opinion_patterns": [
+  {
+   "id": "want",
+   "pattern": "고 싶습니다",
+   "de": "Ich möchte …"
+  },
+  {
+   "id": "plan",
+   "pattern": "(으)?려고 합니다",
+   "de": "Ich habe vor …"
+  },
+  {
+   "id": "think",
+   "pattern": "다고 생각합니다",
+   "de": "Ich denke, dass …"
+  },
+  {
+   "id": "think_good",
+   "pattern": "는 것이 좋다고 생각합니다",
+   "de": "Ich finde es gut, …"
+  },
+  {
+   "id": "past_action",
+   "pattern": "었습니다|았습니다|였습니다|했습니다",
+   "de": "(Erlebnis in der Vergangenheit)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "B-V0",
+   "word": "가다",
+   "de": "gehen",
+   "answer": "가기를",
+   "accepted": [
+    "가기를"
+   ],
+   "rule": "v",
+   "is_example": true
+  },
+  {
+   "id": "B-V1",
+   "word": "행복하다",
+   "de": "glücklich sein",
+   "answer": "행복하기를",
+   "rule": "a",
+   "accepted": [
+    "행복하기를",
+    "행복하길"
+   ],
+   "common_errors": [
+    {
+     "input": "행복하기을",
+     "rule": "a"
+    },
+    {
+     "input": "행복해기를",
+     "rule": "a"
+    }
+   ]
+  },
+  {
+   "id": "B-V2",
+   "word": "먹다",
+   "de": "essen",
+   "answer": "먹기를",
+   "rule": "v",
+   "accepted": [
+    "먹기를",
+    "먹길"
+   ],
+   "common_errors": [
+    {
+     "input": "먹기을",
+     "rule": "v"
+    },
+    {
+     "input": "먹으기를",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V3",
+   "word": "이루다",
+   "de": "verwirklichen, erreichen",
+   "answer": "이루기를",
+   "rule": "v",
+   "accepted": [
+    "이루기를",
+    "이루길"
+   ],
+   "common_errors": [
+    {
+     "input": "이뤄기를",
+     "rule": "v"
+    },
+    {
+     "input": "이루기을",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V4",
+   "word": "건강하다",
+   "de": "gesund sein",
+   "answer": "건강하기를",
+   "rule": "a",
+   "accepted": [
+    "건강하기를",
+    "건강하길"
+   ],
+   "common_errors": [
+    {
+     "input": "건강해기를",
+     "rule": "a"
+    },
+    {
+     "input": "건강하기을",
+     "rule": "a"
+    }
+   ]
+  },
+  {
+   "id": "B-V5",
+   "word": "받다",
+   "de": "bekommen",
+   "answer": "받기를",
+   "rule": "v",
+   "accepted": [
+    "받기를",
+    "받길"
+   ],
+   "common_errors": [
+    {
+     "input": "받으기를",
+     "rule": "v"
+    },
+    {
+     "input": "받아기를",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V6",
+   "word": "쉬다",
+   "de": "sich ausruhen",
+   "answer": "쉬기를",
+   "rule": "v",
+   "accepted": [
+    "쉬기를",
+    "쉬길"
+   ],
+   "common_errors": [
+    {
+     "input": "쉬어기를",
+     "rule": "v"
+    },
+    {
+     "input": "쉬기을",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V7",
+   "word": "붙다",
+   "de": "(eine Prüfung) bestehen",
+   "answer": "붙기를",
+   "rule": "v",
+   "accepted": [
+    "붙기를",
+    "붙길"
+   ],
+   "common_errors": [
+    {
+     "input": "붙으기를",
+     "rule": "v"
+    },
+    {
+     "input": "붙어기를",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V8",
+   "word": "즐겁다",
+   "de": "fröhlich sein, Spaß haben",
+   "answer": "즐겁기를",
+   "rule": "k",
+   "accepted": [
+    "즐겁기를",
+    "즐겁길"
+   ],
+   "common_errors": [
+    {
+     "input": "즐거워기를",
+     "rule": "k"
+    },
+    {
+     "input": "즐거우기를",
+     "rule": "k"
+    }
+   ]
+  },
+  {
+   "id": "B-V9",
+   "word": "만나다",
+   "de": "treffen",
+   "answer": "만나기를",
+   "rule": "v",
+   "accepted": [
+    "만나기를",
+    "만나길"
+   ],
+   "common_errors": [
+    {
+     "input": "만나를",
+     "rule": "v"
+    },
+    {
+     "input": "만나기을",
+     "rule": "v"
+    }
+   ]
+  },
+  {
+   "id": "B-V10",
+   "word": "걷다",
+   "de": "zu Fuß gehen",
+   "answer": "걷기를",
+   "rule": "k",
+   "accepted": [
+    "걷기를",
+    "걷길"
+   ],
+   "common_errors": [
+    {
+     "input": "걸기를",
+     "rule": "k"
+    },
+    {
+     "input": "걸어기를",
+     "rule": "k"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "W-0105",
+   "source": [
+    "새해에는 꽃길만 걸어요.",
+    "저는 그것을 바라요."
+   ],
+   "de": "Im neuen Jahr gehst du nur auf Blumenwegen. + Das wünsche ich dir.",
+   "stage1": {
+    "id": "W-0105-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기를 바라다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "새해에는 꽃길만 걷기를 바라요.",
+    "accepted": [
+     "새해에는 꽃길만 걷기를 바라요."
+    ],
+    "target_form": "걷기를",
+    "rule": "k",
+    "tiles": {
+     "tokens": [
+      "새해에는",
+      "꽃길만",
+      "걷기를",
+      "바라요."
+     ],
+     "distractors": [
+      "걸기를",
+      "걸어기를"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "걷기를"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "W-0105-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "다 같이"
+     },
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "올해 고생했으니까"
+     }
+    ],
+    "answer": "올해 고생했으니까 새해에는 다 같이 꽃길만 걷기를 바라요.",
+    "accepted": [
+     "올해 고생했으니까 새해에는 다 같이 꽃길만 걷기를 바라요.",
+     "새해에는 올해 고생했으니까 다 같이 꽃길만 걷기를 바라요."
+    ],
+    "check": {
+     "must_contain": [
+      "다 같이",
+      "올해 고생했으니까",
+      "걷기를"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "W-0105-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 바라는 일을 -기를 바라요(바랍니다)로 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Wunsch mit -기를 바라요."
+    },
+    "base": "새해에는 친구가",
+    "question": {
+     "ko": "새해에 친구에게 무엇을 바라요? -기를 바라요로 말해 보세요.",
+     "de": "Was wünschst du einem Freund für das neue Jahr? Sag es mit -기를 바라요."
+    },
+    "frame": "새해에는 친구가 ______기를 바라요.",
+    "open_answer": true,
+    "samples": [
+     "새해에는 친구가 행복하기를 바라요.",
+     "새해에는 친구가 한국에 오기를 바라요."
+    ],
+    "check": {
+     "must_start_with": "새해에는 친구가",
+     "must_contain_any": [
+      "기를 바라",
+      "길 바라",
+      "기를 바랍니다",
+      "시기를"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "이번 주 릴스 문장: ‘꽃길만 걷다’는 ‘앞으로 좋은 일만 있다’는 뜻이에요. 새해에 친구나 좋아하는 가수에게 ‘꽃길만 걷기를 바라요!’라고 응원해요.",
+     "de": "Satz aus dem Reel dieser Woche: „꽃길만 걷다“ (nur auf Blumenwegen gehen) heißt „nur Gutes erleben“. Zum neuen Jahr wünscht man Freunden oder seinem Lieblingsstar: „꽃길만 걷기를 바라요!“"
+    }
+   }
+  },
+  {
+   "id": "B-S1",
+   "source": [
+    "친구가 시험에 붙어요.",
+    "저는 그것을 바라요."
+   ],
+   "de": "Mein Freund besteht die Prüfung. + Das wünsche ich mir.",
+   "stage1": {
+    "id": "B-S1-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기를 바라다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "친구가 시험에 붙기를 바라요.",
+    "accepted": [
+     "친구가 시험에 붙기를 바라요."
+    ],
+    "target_form": "붙기를",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "친구가",
+      "시험에",
+      "붙기를",
+      "바라요."
+     ],
+     "distractors": [
+      "붙으기를",
+      "붙어기를"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "붙기를"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S1-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "이번에는"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "꼭"
+     }
+    ],
+    "answer": "이번에는 친구가 시험에 꼭 붙기를 바라요.",
+    "accepted": [
+     "이번에는 친구가 시험에 꼭 붙기를 바라요.",
+     "친구가 이번에는 시험에 꼭 붙기를 바라요.",
+     "이번에는 친구가 꼭 시험에 붙기를 바라요.",
+     "친구가 이번에는 꼭 시험에 붙기를 바라요."
+    ],
+    "check": {
+     "must_contain": [
+      "이번에는",
+      "꼭",
+      "붙기를"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S1-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 바라는 일을 -기를 바라요(바랍니다)로 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Wunsch mit -기를 바라요."
+    },
+    "question": {
+     "ko": "새해에 가족에게 무엇을 바라요?",
+     "de": "Was wünschst du deiner Familie für das neue Jahr?"
+    },
+    "frame": "새해에는 우리 가족이 ______.",
+    "open_answer": true,
+    "samples": [
+     "새해에는 우리 가족이 모두 건강하기를 바라요.",
+     "새해에는 우리 가족이 함께 여행을 가기를 바라요."
+    ],
+    "check": {
+     "must_start_with": "새해에는 우리 가족이",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S2",
+   "source": [
+    "팀장님이 새해에도 건강하세요.",
+    "저는 그것을 바랍니다."
+   ],
+   "de": "Mein Teamleiter soll auch im neuen Jahr gesund sein. + Das wünsche ich (höflich).",
+   "stage1": {
+    "id": "B-S2-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기를 바라다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "팀장님이 새해에도 건강하시기를 바랍니다.",
+    "accepted": [
+     "팀장님이 새해에도 건강하시기를 바랍니다."
+    ],
+    "target_form": "건강하시기를",
+    "rule": "h",
+    "tiles": {
+     "tokens": [
+      "팀장님이",
+      "새해에도",
+      "건강하시기를",
+      "바랍니다."
+     ],
+     "distractors": [
+      "건강해시기를",
+      "건강하시기을"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "건강하시기를"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S2-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "올해처럼"
+     },
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "항상"
+     }
+    ],
+    "answer": "팀장님이 새해에도 올해처럼 항상 건강하시기를 바랍니다.",
+    "accepted": [
+     "팀장님이 새해에도 올해처럼 항상 건강하시기를 바랍니다.",
+     "팀장님이 올해처럼 새해에도 항상 건강하시기를 바랍니다.",
+     "올해처럼 팀장님이 새해에도 항상 건강하시기를 바랍니다.",
+     "팀장님이 새해에도 항상 올해처럼 건강하시기를 바랍니다."
+    ],
+    "check": {
+     "must_contain": [
+      "올해처럼",
+      "항상",
+      "건강하시기를"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S2-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 바라는 일을 -기를 바라요(바랍니다)로 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Wunsch mit -기를 바라요."
+    },
+    "question": {
+     "ko": "거래처 고객에게 새해 인사 메일을 써요. 무엇을 바라요? 공손하게 말해 보세요.",
+     "de": "Du schreibst einem Kunden eine Neujahrs-E-Mail. Was wünschst du ihm? Sag es höflich."
+    },
+    "frame": "새해에는 고객님께서도 ______.",
+    "open_answer": true,
+    "samples": [
+     "새해에는 고객님께서도 늘 건강하시고 행복하시기를 바랍니다.",
+     "새해에는 고객님께서도 원하시는 일을 모두 이루시기를 바랍니다."
+    ],
+    "check": {
+     "must_start_with": "새해에는 고객님께서도",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "비즈니스 팁: 한국에서는 메일이나 카드의 끝인사로 ‘-(으)시기를 바랍니다’를 많이 써요. 친한 사이에서는 ‘-길 바라요’처럼 줄여서 말해요.",
+     "de": "Business-Tipp: In Korea endet man E-Mails und Karten oft mit „-(으)시기를 바랍니다“. Unter Freunden sagt man kürzer „-길 바라요“."
+    }
+   }
+  },
+  {
+   "id": "B-S3",
+   "source": [
+    "올해도 맛있는 음식을 많이 먹어요.",
+    "저는 그것을 바라요."
+   ],
+   "de": "Ich esse auch dieses Jahr viel leckeres Essen. + Das wünsche ich mir.",
+   "stage1": {
+    "id": "B-S3-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기를 바라다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "올해도 맛있는 음식을 많이 먹기를 바라요.",
+    "accepted": [
+     "올해도 맛있는 음식을 많이 먹기를 바라요."
+    ],
+    "target_form": "먹기를",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "올해도",
+      "맛있는",
+      "음식을",
+      "많이",
+      "먹기를",
+      "바라요."
+     ],
+     "distractors": [
+      "먹으기를",
+      "먹어기를"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "먹기를"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S3-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "한국에서"
+     },
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "설날에"
+     }
+    ],
+    "answer": "올해도 설날에 한국에서 맛있는 음식을 많이 먹기를 바라요.",
+    "accepted": [
+     "올해도 설날에 한국에서 맛있는 음식을 많이 먹기를 바라요.",
+     "올해도 한국에서 설날에 맛있는 음식을 많이 먹기를 바라요.",
+     "설날에 올해도 한국에서 맛있는 음식을 많이 먹기를 바라요."
+    ],
+    "check": {
+     "must_contain": [
+      "한국에서",
+      "설날에",
+      "먹기를"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S3-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 바라는 일을 -기를 바라요(바랍니다)로 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Wunsch mit -기를 바라요."
+    },
+    "question": {
+     "ko": "설날에 떡국을 먹어요. 친구들에게 무엇을 바라요?",
+     "de": "Zu Seollal isst man Tteokguk. Was wünschst du deinen Freunden?"
+    },
+    "frame": "이번 설날에는 친구들이 ______.",
+    "open_answer": true,
+    "samples": [
+     "이번 설날에는 친구들이 떡국을 맛있게 먹기를 바라요.",
+     "이번 설날에는 친구들이 가족과 즐겁게 보내기를 바라요."
+    ],
+    "check": {
+     "must_start_with": "이번 설날에는 친구들이",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "설날과 떡국: 한국에서는 설날 아침에 떡국을 먹어요. 떡국을 먹으면 한 살을 더 먹는다고 말해요. 그래서 ‘떡국 많이 드세요!’도 새해 인사가 돼요.",
+     "de": "Seollal und Tteokguk: In Korea isst man am Morgen des Neujahrsfests (Seollal) Reiskuchensuppe (떡국). Man sagt, damit wird man ein Jahr älter. Deshalb ist „떡국 많이 드세요!“ auch ein Neujahrsgruß."
+    }
+   }
+  },
+  {
+   "id": "B-S4",
+   "source": [
+    "우리 가수가 올해 상을 받아요.",
+    "팬들은 그것을 바라요."
+   ],
+   "de": "Unser Sänger bekommt dieses Jahr einen Preis. + Das wünschen sich die Fans.",
+   "stage1": {
+    "id": "B-S4-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기를 바라다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "우리 가수가 올해 상을 받기를 바라요.",
+    "accepted": [
+     "우리 가수가 올해 상을 받기를 바라요."
+    ],
+    "target_form": "받기를",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "우리",
+      "가수가",
+      "올해",
+      "상을",
+      "받기를",
+      "바라요."
+     ],
+     "distractors": [
+      "받으기를",
+      "받아기를"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "받기를"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S4-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "시상식에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "꼭"
+     }
+    ],
+    "answer": "우리 가수가 올해 시상식에서 꼭 상을 받기를 바라요.",
+    "accepted": [
+     "우리 가수가 올해 시상식에서 꼭 상을 받기를 바라요.",
+     "올해 우리 가수가 시상식에서 꼭 상을 받기를 바라요.",
+     "우리 가수가 올해 시상식에서 상을 꼭 받기를 바라요.",
+     "올해 우리 가수가 시상식에서 상을 꼭 받기를 바라요."
+    ],
+    "check": {
+     "must_contain": [
+      "시상식에서",
+      "꼭",
+      "받기를"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S4-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 바라는 일을 -기를 바라요(바랍니다)로 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Wunsch mit -기를 바라요."
+    },
+    "question": {
+     "ko": "좋아하는 가수에게 새해에 무엇을 바라요?",
+     "de": "Was wünschst du deinem Lieblingssänger für das neue Jahr?"
+    },
+    "frame": "좋아하는 가수가 새해에도 ______.",
+    "open_answer": true,
+    "samples": [
+     "좋아하는 가수가 새해에도 행복하게 노래하기를 바라요.",
+     "좋아하는 가수가 새해에도 독일에서 콘서트를 하기를 바라요."
+    ],
+    "check": {
+     "must_start_with": "좋아하는 가수가 새해에도",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "K-Pop 팬 문화: 팬들은 좋아하는 가수에게 ‘꽃길만 걷자!’라고 응원해요. ‘앞으로 좋은 일만 있기를 바란다’는 뜻이에요.",
+     "de": "K-Pop-Fankultur: Fans feuern ihre Stars mit „꽃길만 걷자!“ („Lass uns nur auf Blumenwegen gehen!“) an. Gemeint ist: „Ich wünsche dir, dass dir nur Gutes passiert.“"
+    }
+   }
+  },
+  {
+   "id": "B-S5",
+   "source": [
+    "두 사람이 다시 만나요.",
+    "시청자들은 그것을 바라요."
+   ],
+   "de": "Die beiden treffen sich wieder. + Das wünschen sich die Zuschauer.",
+   "stage1": {
+    "id": "B-S5-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기를 바라다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "두 사람이 다시 만나기를 바라요.",
+    "accepted": [
+     "두 사람이 다시 만나기를 바라요."
+    ],
+    "target_form": "만나기를",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "두",
+      "사람이",
+      "다시",
+      "만나기를",
+      "바라요."
+     ],
+     "distractors": [
+      "만나를",
+      "만나서기를"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "만나기를"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S5-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "마지막 회에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "꼭"
+     }
+    ],
+    "answer": "마지막 회에서 두 사람이 꼭 다시 만나기를 바라요.",
+    "accepted": [
+     "마지막 회에서 두 사람이 꼭 다시 만나기를 바라요.",
+     "두 사람이 마지막 회에서 꼭 다시 만나기를 바라요.",
+     "마지막 회에서 두 사람이 다시 꼭 만나기를 바라요.",
+     "두 사람이 마지막 회에서 다시 꼭 만나기를 바라요."
+    ],
+    "check": {
+     "must_contain": [
+      "마지막 회에서",
+      "꼭",
+      "만나기를"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S5-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 바라는 일을 -기를 바라요(바랍니다)로 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Wunsch mit -기를 바라요."
+    },
+    "question": {
+     "ko": "좋아하는 드라마의 주인공에게 무엇을 바라요?",
+     "de": "Was wünschst du der Hauptfigur deines Lieblings-K-Dramas?"
+    },
+    "frame": "드라마 주인공이 ______.",
+    "open_answer": true,
+    "samples": [
+     "드라마 주인공이 마지막에 꼭 행복하기를 바라요.",
+     "드라마 주인공이 꿈을 이루기를 바라요."
+    ],
+    "check": {
+     "must_start_with": "드라마 주인공이",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S6",
+   "source": [
+    "주말에는 푹 쉬어요.",
+    "저는 그것을 바라요."
+   ],
+   "de": "Am Wochenende ruhst du dich gut aus. + Das wünsche ich mir.",
+   "stage1": {
+    "id": "B-S6-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기를 바라다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "주말에는 푹 쉬기를 바라요.",
+    "accepted": [
+     "주말에는 푹 쉬기를 바라요."
+    ],
+    "target_form": "쉬기를",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "주말에는",
+      "푹",
+      "쉬기를",
+      "바라요."
+     ],
+     "distractors": [
+      "쉬어기를",
+      "쉬기을"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "쉬기를"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S6-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "집에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "아무 걱정 없이"
+     }
+    ],
+    "answer": "주말에는 집에서 아무 걱정 없이 푹 쉬기를 바라요.",
+    "accepted": [
+     "주말에는 집에서 아무 걱정 없이 푹 쉬기를 바라요.",
+     "주말에는 아무 걱정 없이 집에서 푹 쉬기를 바라요.",
+     "집에서 주말에는 아무 걱정 없이 푹 쉬기를 바라요."
+    ],
+    "check": {
+     "must_contain": [
+      "집에서",
+      "아무 걱정 없이",
+      "쉬기를"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S6-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 바라는 일을 -기를 바라요(바랍니다)로 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Wunsch mit -기를 바라요."
+    },
+    "question": {
+     "ko": "요즘 동료가 아주 바빠요. 연휴에는 동료에게 무엇을 바라요?",
+     "de": "Dein Kollege ist gerade sehr beschäftigt. Was wünschst du ihm für die Feiertage?"
+    },
+    "frame": "바쁜 동료가 연휴에는 ______.",
+    "open_answer": true,
+    "samples": [
+     "바쁜 동료가 연휴에는 푹 쉬기를 바라요.",
+     "바쁜 동료가 연휴에는 가족과 즐거운 시간을 보내기를 바라요."
+    ],
+    "check": {
+     "must_start_with": "바쁜 동료가 연휴에는",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S7",
+   "source": [
+    "새해에는 매일 즐거워요.",
+    "저는 그것을 바라요."
+   ],
+   "de": "Im neuen Jahr ist jeder Tag fröhlich. + Das wünsche ich mir.",
+   "stage1": {
+    "id": "B-S7-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기를 바라다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "새해에는 매일 즐겁기를 바라요.",
+    "accepted": [
+     "새해에는 매일 즐겁기를 바라요."
+    ],
+    "target_form": "즐겁기를",
+    "rule": "k",
+    "tiles": {
+     "tokens": [
+      "새해에는",
+      "매일",
+      "즐겁기를",
+      "바라요."
+     ],
+     "distractors": [
+      "즐거워기를",
+      "즐거우기를"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "즐겁기를"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S7-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "회사에서도"
+     },
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "좋은 동료들이 있어서"
+     }
+    ],
+    "answer": "새해에는 좋은 동료들이 있어서 회사에서도 매일 즐겁기를 바라요.",
+    "accepted": [
+     "새해에는 좋은 동료들이 있어서 회사에서도 매일 즐겁기를 바라요.",
+     "새해에는 회사에서도 좋은 동료들이 있어서 매일 즐겁기를 바라요.",
+     "좋은 동료들이 있어서 새해에는 회사에서도 매일 즐겁기를 바라요."
+    ],
+    "check": {
+     "must_contain": [
+      "회사에서도",
+      "좋은 동료들이 있어서",
+      "즐겁기를"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S7-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 바라는 일을 -기를 바라요(바랍니다)로 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Wunsch mit -기를 바라요."
+    },
+    "question": {
+     "ko": "새해에 나의 한국어 공부에 무엇을 바라요?",
+     "de": "Was wünschst du dir im neuen Jahr für dein Koreanischlernen?"
+    },
+    "frame": "새해에는 제 한국어 공부가 ______.",
+    "open_answer": true,
+    "samples": [
+     "새해에는 제 한국어 공부가 더 즐겁기를 바라요.",
+     "새해에는 제 한국어 공부가 조금 더 쉬워지기를 바라요."
+    ],
+    "check": {
+     "must_start_with": "새해에는 제 한국어 공부가",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B-S8",
+   "source": [
+    "내년은 좋은 한 해가 돼요.",
+    "저는 그것을 바랍니다."
+   ],
+   "de": "Nächstes Jahr wird ein gutes Jahr. + Das wünsche ich (höflich).",
+   "stage1": {
+    "id": "B-S8-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -기를 바라다 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "내년은 좋은 한 해가 되기를 바랍니다.",
+    "accepted": [
+     "내년은 좋은 한 해가 되기를 바랍니다."
+    ],
+    "target_form": "되기를",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "내년은",
+      "좋은",
+      "한",
+      "해가",
+      "되기를",
+      "바랍니다."
+     ],
+     "distractors": [
+      "돼기를",
+      "되기을"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "되기를"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "B-S8-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "모두에게"
+     },
+     {
+      "type_ko": "왜",
+      "type_de": "warum",
+      "text": "올해 힘들었으니까"
+     }
+    ],
+    "answer": "올해 힘들었으니까 내년은 모두에게 좋은 한 해가 되기를 바랍니다.",
+    "accepted": [
+     "올해 힘들었으니까 내년은 모두에게 좋은 한 해가 되기를 바랍니다.",
+     "올해 힘들었으니까 모두에게 내년은 좋은 한 해가 되기를 바랍니다.",
+     "내년은 올해 힘들었으니까 모두에게 좋은 한 해가 되기를 바랍니다."
+    ],
+    "check": {
+     "must_contain": [
+      "모두에게",
+      "올해 힘들었으니까",
+      "되기를"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "B-S8-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 바라는 일을 -기를 바라요(바랍니다)로 써 보세요.",
+     "de": "Der Anfang bleibt – schreib deinen Wunsch mit -기를 바라요."
+    },
+    "question": {
+     "ko": "친구들에게 새해 카드를 써요. 2027년에 무엇을 바라요?",
+     "de": "Du schreibst deinen Freunden eine Neujahrskarte. Was wünschst du ihnen für 2027?"
+    },
+    "frame": "2027년이 여러분에게 ______.",
+    "open_answer": true,
+    "samples": [
+     "2027년이 여러분에게 행복한 한 해가 되기를 바랍니다.",
+     "2027년이 여러분에게 꽃길만 걷는 한 해가 되기를 바랍니다."
+    ],
+    "check": {
+     "must_start_with": "2027년이 여러분에게",
+     "sep": "",
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    }
+   }
+  }
+ ],
+ "feedback_levels": {
+  "correct": {
+   "ko": "정답이에요! 👏",
+   "de": "Richtig!"
+  },
+  "almost": {
+   "ko": "거의 맞았어요! 한 군데만 확인해 보세요.",
+   "de": "Fast richtig – prüfe noch eine Stelle."
+  },
+  "retry": {
+   "ko": "규칙을 다시 보고 한 번 더 해 볼까요?",
+   "de": "Schau dir die Regel an und versuch es noch einmal."
+  }
+ },
+ "ui": {
+  "check": {
+   "ko": "확인",
+   "de": "Prüfen"
+  },
+  "hint": {
+   "ko": "힌트",
+   "de": "Tipp"
+  },
+  "show_sample": {
+   "ko": "예시 보기",
+   "de": "Beispiel zeigen"
+  },
+  "next": {
+   "ko": "다음",
+   "de": "Weiter"
+  }
+ },
+ "tr": {
+  "de": {
+   "r.v": "Verbstamm + -기를 바라요 – mit oder ohne Schlusskonsonant gleich (가다 → 가기를, 먹다 → 먹기를).",
+   "r.a": "Auch Adjektive: Stamm + -기를 바라요 (건강하다 → 건강하기를, 행복하다 → 행복하기를).",
+   "r.k": "Vor -기 ändert sich der Stamm nicht – auch nicht bei unregelmäßigen Wörtern (걷다 → 걷기를, 즐겁다 → 즐겁기를).",
+   "r.h": "Höflich (Chef, Kunden): -(으)시기를 바랍니다 (건강하다 → 건강하시기를, 받다 → 받으시기를).",
+   "ce.0": "Richtig ist „바라요“, nicht „바래요“ (바래요 ✗ → 바라요 ✓).",
+   "ce.1": "Nach -기 kommt „를“, nicht „을“ (가기을 ✗ → 가기를 ✓).",
+   "ce.2": "-기 kommt direkt an den Stamm (건강해기를 ✗ → 건강하기를 ✓, 즐거워기를 ✗ → 즐겁기를 ✓).",
+   "ce.3": "Auch mit Schlusskonsonant kein „으“ (받으기를 ✗ → 받기를 ✓).",
+   "ce.4": "되다 + -기를 = „되기를“ (돼기를 ✗ → 되기를 ✓).",
+   "v.B-V1": "glücklich sein",
+   "v.B-V2": "essen",
+   "v.B-V3": "verwirklichen, erreichen",
+   "v.B-V4": "gesund sein",
+   "v.B-V5": "bekommen",
+   "v.B-V6": "sich ausruhen",
+   "v.B-V7": "(eine Prüfung) bestehen",
+   "v.B-V8": "fröhlich sein, Spaß haben",
+   "v.B-V9": "treffen",
+   "v.B-V10": "zu Fuß gehen",
+   "s.B-S1": "Mein Freund besteht die Prüfung. + Das wünsche ich mir.",
+   "q.B-S1": "Was wünschst du deiner Familie für das neue Jahr?",
+   "s.B-S2": "Mein Teamleiter soll auch im neuen Jahr gesund sein. + Das wünsche ich (höflich).",
+   "q.B-S2": "Du schreibst einem Kunden eine Neujahrs-E-Mail. Was wünschst du ihm? Sag es höflich.",
+   "c.B-S2": "Business-Tipp: In Korea endet man E-Mails und Karten oft mit „-(으)시기를 바랍니다“. Unter Freunden sagt man kürzer „-길 바라요“.",
+   "s.B-S3": "Ich esse auch dieses Jahr viel leckeres Essen. + Das wünsche ich mir.",
+   "q.B-S3": "Zu Seollal isst man Tteokguk. Was wünschst du deinen Freunden?",
+   "c.B-S3": "Seollal und Tteokguk: In Korea isst man am Morgen des Neujahrsfests (Seollal) Reiskuchensuppe (떡국). Man sagt, damit wird man ein Jahr älter. Deshalb ist „떡국 많이 드세요!“ auch ein Neujahrsgruß.",
+   "s.B-S4": "Unser Sänger bekommt dieses Jahr einen Preis. + Das wünschen sich die Fans.",
+   "q.B-S4": "Was wünschst du deinem Lieblingssänger für das neue Jahr?",
+   "c.B-S4": "K-Pop-Fankultur: Fans feuern ihre Stars mit „꽃길만 걷자!“ („Lass uns nur auf Blumenwegen gehen!“) an. Gemeint ist: „Ich wünsche dir, dass dir nur Gutes passiert.“",
+   "s.B-S5": "Die beiden treffen sich wieder. + Das wünschen sich die Zuschauer.",
+   "q.B-S5": "Was wünschst du der Hauptfigur deines Lieblings-K-Dramas?",
+   "s.B-S6": "Am Wochenende ruhst du dich gut aus. + Das wünsche ich mir.",
+   "q.B-S6": "Dein Kollege ist gerade sehr beschäftigt. Was wünschst du ihm für die Feiertage?",
+   "s.B-S7": "Im neuen Jahr ist jeder Tag fröhlich. + Das wünsche ich mir.",
+   "q.B-S7": "Was wünschst du dir im neuen Jahr für dein Koreanischlernen?",
+   "s.B-S8": "Nächstes Jahr wird ein gutes Jahr. + Das wünsche ich (höflich).",
+   "q.B-S8": "Du schreibst deinen Freunden eine Neujahrskarte. Was wünschst du ihnen für 2027?",
+   "q_rule": "Warum heißt es „바라요“ und nicht „바래요“? Erklär es bitte auf Deutsch.",
+   "q_rule_label": "바라요 oder 바래요?",
+   "s3_ins": "Der Anfang bleibt – schreib deinen Wunsch mit -기를 바라요.",
+   "s.W-0105": "Im neuen Jahr gehst du nur auf Blumenwegen. + Das wünsche ich dir.",
+   "q.W-0105": "Was wünschst du einem Freund für das neue Jahr? Sag es mit -기를 바라요.",
+   "c.W-0105": "Satz aus dem Reel dieser Woche: „꽃길만 걷다“ (nur auf Blumenwegen gehen) heißt „nur Gutes erleben“. Zum neuen Jahr wünscht man Freunden oder seinem Lieblingsstar: „꽃길만 걷기를 바라요!“"
+  },
+  "en": {
+   "r.v": "Verb stem + -기를 바라요 – the same with or without a final consonant (가다 → 가기를, 먹다 → 먹기를).",
+   "r.a": "Adjectives too: stem + -기를 바라요 (건강하다 → 건강하기를, 행복하다 → 행복하기를).",
+   "r.k": "The stem doesn’t change before -기 – not even for irregular words (걷다 → 걷기를, 즐겁다 → 즐겁기를).",
+   "r.h": "Polite (boss, customers): -(으)시기를 바랍니다 (건강하다 → 건강하시기를, 받다 → 받으시기를).",
+   "ce.0": "The correct form is “바라요”, not “바래요” (바래요 ✗ → 바라요 ✓).",
+   "ce.1": "After -기 use “를”, not “을” (가기을 ✗ → 가기를 ✓).",
+   "ce.2": "-기 goes straight onto the stem (건강해기를 ✗ → 건강하기를 ✓, 즐거워기를 ✗ → 즐겁기를 ✓).",
+   "ce.3": "No “으”, even with a final consonant (받으기를 ✗ → 받기를 ✓).",
+   "ce.4": "되다 + -기를 = “되기를” (돼기를 ✗ → 되기를 ✓).",
+   "v.B-V1": "to be happy",
+   "v.B-V2": "to eat",
+   "v.B-V3": "to achieve",
+   "v.B-V4": "to be healthy",
+   "v.B-V5": "to receive",
+   "v.B-V6": "to rest",
+   "v.B-V7": "to pass (an exam)",
+   "v.B-V8": "to be joyful",
+   "v.B-V9": "to meet",
+   "v.B-V10": "to walk",
+   "s.B-S1": "My friend passes the exam. + That’s what I hope.",
+   "q.B-S1": "What do you wish your family for the new year?",
+   "s.B-S2": "I hope my team leader stays healthy in the new year too. + That’s my (polite) wish.",
+   "q.B-S2": "You write a New Year email to a customer. What do you wish them? Say it politely.",
+   "c.B-S2": "Business tip: in Korea, emails and cards often end with “-(으)시기를 바랍니다”. Among friends people say the shorter “-길 바라요”.",
+   "s.B-S3": "I eat lots of delicious food this year too. + That’s what I hope.",
+   "q.B-S3": "You eat tteokguk on Seollal. What do you wish your friends?",
+   "c.B-S3": "Seollal and tteokguk: in Korea, people eat rice cake soup (떡국) on the morning of Lunar New Year (Seollal). They say it makes you one year older, so “떡국 많이 드세요!” is also a New Year greeting.",
+   "s.B-S4": "Our singer receives an award this year. + That’s what the fans hope.",
+   "q.B-S4": "What do you wish your favorite singer for the new year?",
+   "c.B-S4": "K-pop fan culture: fans cheer on their stars with “꽃길만 걷자!” (“Let’s walk only on flower paths!”). It means “I hope only good things happen to you.”",
+   "s.B-S5": "The two meet again. + That’s what the viewers hope.",
+   "q.B-S5": "What do you wish the main character of your favorite K-drama?",
+   "s.B-S6": "You get a good rest at the weekend. + That’s what I hope.",
+   "q.B-S6": "Your colleague is very busy these days. What do you wish them for the holidays?",
+   "s.B-S7": "Every day is fun in the new year. + That’s what I hope.",
+   "q.B-S7": "What do you wish for your Korean studies in the new year?",
+   "s.B-S8": "Next year will be a good year. + That’s my (polite) wish.",
+   "q.B-S8": "You write a New Year card to your friends. What do you wish them for 2027?",
+   "q_rule": "Why is it “바라요” and not “바래요”? Please explain in English.",
+   "q_rule_label": "바라요 or 바래요?",
+   "s3_ins": "Keep the beginning and write your wish with -기를 바라요.",
+   "s.W-0105": "In the new year you walk only on flower paths. + That’s what I wish you.",
+   "q.W-0105": "What do you wish a friend for the new year? Say it with -기를 바라요.",
+   "c.W-0105": "This week’s reel sentence: “꽃길만 걷다” (to walk only on flower paths) means “to have only good things happen”. For the new year, people wish friends or their favorite star: “꽃길만 걷기를 바라요!”"
+  },
+  "uz": {
+   "r.v": "Fe’l o‘zagi + -기를 바라요 – oxirgi undosh bo‘lsa ham, bo‘lmasa ham bir xil (가다 → 가기를, 먹다 → 먹기를).",
+   "r.a": "Sifatlar ham: o‘zak + -기를 바라요 (건강하다 → 건강하기를, 행복하다 → 행복하기를).",
+   "r.k": "-기 oldidan o‘zak o‘zgarmaydi – noto‘g‘ri so‘zlarda ham (걷다 → 걷기를, 즐겁다 → 즐겁기를).",
+   "r.h": "Hurmat bilan (rahbar, mijozlar): -(으)시기를 바랍니다 (건강하다 → 건강하시기를, 받다 → 받으시기를).",
+   "ce.0": "To‘g‘risi „바라요“, „바래요“ emas (바래요 ✗ → 바라요 ✓).",
+   "ce.1": "-기 dan keyin „을“ emas, „를“ keladi (가기을 ✗ → 가기를 ✓).",
+   "ce.2": "-기 to‘g‘ridan-to‘g‘ri o‘zakka qo‘shiladi (건강해기를 ✗ → 건강하기를 ✓, 즐거워기를 ✗ → 즐겁기를 ✓).",
+   "ce.3": "Oxirgi undosh bo‘lsa ham „으“ qo‘shilmaydi (받으기를 ✗ → 받기를 ✓).",
+   "ce.4": "되다 + -기를 = „되기를“ (돼기를 ✗ → 되기를 ✓).",
+   "v.B-V1": "baxtli bo‘lmoq",
+   "v.B-V2": "yemoq",
+   "v.B-V3": "amalga oshirmoq",
+   "v.B-V4": "sog‘lom bo‘lmoq",
+   "v.B-V5": "olmoq",
+   "v.B-V6": "dam olmoq",
+   "v.B-V7": "(imtihondan) o‘tmoq",
+   "v.B-V8": "quvnoq bo‘lmoq",
+   "v.B-V9": "uchrashmoq",
+   "v.B-V10": "yurmoq",
+   "s.B-S1": "Do‘stim imtihondan o‘tadi. + Men shuni tilayman.",
+   "q.B-S1": "Yangi yilda oilangizga nima tilaysiz?",
+   "s.B-S2": "Jamoa rahbarim yangi yilda ham sog‘lom bo‘lsin. + Men shuni tilayman (hurmat bilan).",
+   "q.B-S2": "Mijozga Yangi yil xatini yozyapsiz. Unga nima tilaysiz? Muloyim ayting.",
+   "c.B-S2": "Biznes maslahat: Koreyada e-pochta va otkritkalar ko‘pincha „-(으)시기를 바랍니다“ bilan tugaydi. Do‘stlar orasida qisqaroq „-길 바라요“ deyiladi.",
+   "s.B-S3": "Bu yil ham ko‘p mazali ovqat yeyman. + Men shuni tilayman.",
+   "q.B-S3": "Seollalda tteokguk yeyiladi. Do‘stlaringizga nima tilaysiz?",
+   "c.B-S3": "Seollal va tteokguk: Koreyada Seollal (Oy taqvimi bo‘yicha Yangi yil) ertalabi guruch pishiriqli sho‘rva (떡국) yeyiladi. Uni yesangiz bir yoshga ulg‘ayasiz deyishadi. Shuning uchun „떡국 많이 드세요!“ ham Yangi yil tabrigi.",
+   "s.B-S4": "Bizning qo‘shiqchimiz bu yil mukofot oladi. + Muxlislar shuni tilaydi.",
+   "q.B-S4": "Yangi yilda sevimli qo‘shiqchingizga nima tilaysiz?",
+   "c.B-S4": "K-pop muxlislari madaniyati: muxlislar sevimli qo‘shiqchisini „꽃길만 걷자!“ („Faqat gulli yo‘llardan yuraylik!“) deb qo‘llab-quvvatlaydi. Ma’nosi: „Senga faqat yaxshilik tilayman.“",
+   "s.B-S5": "Ikkalasi yana uchrashadi. + Tomoshabinlar shuni tilaydi.",
+   "q.B-S5": "Sevimli dramangiz qahramoniga nima tilaysiz?",
+   "s.B-S6": "Dam olish kunlari yaxshi dam olasan. + Men shuni tilayman.",
+   "q.B-S6": "Hamkasbingiz hozir juda band. Bayram kunlari unga nima tilaysiz?",
+   "s.B-S7": "Yangi yilda har kun quvnoq. + Men shuni tilayman.",
+   "q.B-S7": "Yangi yilda koreys tilini o‘rganishingizga nima tilaysiz?",
+   "s.B-S8": "Kelasi yil yaxshi yil bo‘ladi. + Men shuni tilayman (hurmat bilan).",
+   "q.B-S8": "Do‘stlaringizga Yangi yil otkritkasini yozyapsiz. 2027-yilda ularga nima tilaysiz?",
+   "q_rule": "Nega “바래요” emas, “바라요”? O‘zbek tilida tushuntiring.",
+   "q_rule_label": "바라요 yoki 바래요?",
+   "s3_ins": "Boshlanish qoladi – tilagingizni -기를 바라요 bilan yozing.",
+   "s.W-0105": "Yangi yilda faqat gulli yo‘llardan yurasan. + Men senga shuni tilayman.",
+   "q.W-0105": "Yangi yilda do‘stingizga nima tilaysiz? -기를 바라요 bilan ayting.",
+   "c.W-0105": "Bu haftaning rils gapi: „꽃길만 걷다“ (faqat gulli yo‘ldan yurmoq) – „faqat yaxshilik ko‘rmoq“ degani. Yangi yilda do‘stlarga yoki sevimli yulduzga „꽃길만 걷기를 바라요!“ deyishadi."
+  },
+  "ru": {
+   "r.v": "Основа глагола + -기를 바라요 – одинаково с конечной согласной и без неё (가다 → 가기를, 먹다 → 먹기를).",
+   "r.a": "Прилагательные тоже: основа + -기를 바라요 (건강하다 → 건강하기를, 행복하다 → 행복하기를).",
+   "r.k": "Перед -기 основа не меняется – даже у неправильных слов (걷다 → 걷기를, 즐겁다 → 즐겁기를).",
+   "r.h": "Вежливо (начальник, клиенты): -(으)시기를 바랍니다 (건강하다 → 건강하시기를, 받다 → 받으시기를).",
+   "ce.0": "Правильно «바라요», а не «바래요» (바래요 ✗ → 바라요 ✓).",
+   "ce.1": "После -기 пишется «를», а не «을» (가기을 ✗ → 가기를 ✓).",
+   "ce.2": "-기 присоединяется прямо к основе (건강해기를 ✗ → 건강하기를 ✓, 즐거워기를 ✗ → 즐겁기를 ✓).",
+   "ce.3": "Даже с конечной согласной «으» не нужен (받으기를 ✗ → 받기를 ✓).",
+   "ce.4": "되다 + -기를 = «되기를» (돼기를 ✗ → 되기를 ✓).",
+   "v.B-V1": "быть счастливым",
+   "v.B-V2": "есть",
+   "v.B-V3": "осуществить",
+   "v.B-V4": "быть здоровым",
+   "v.B-V5": "получать",
+   "v.B-V6": "отдыхать",
+   "v.B-V7": "сдать (экзамен)",
+   "v.B-V8": "быть радостным",
+   "v.B-V9": "встречаться",
+   "v.B-V10": "ходить пешком",
+   "s.B-S1": "Друг сдаёт экзамен. + Я на это надеюсь.",
+   "q.B-S1": "Что ты желаешь своей семье в новом году?",
+   "s.B-S2": "Пусть руководитель будет здоров и в новом году. + Я этого желаю (вежливо).",
+   "q.B-S2": "Ты пишешь клиенту новогоднее письмо. Что ты ему желаешь? Скажи вежливо.",
+   "c.B-S2": "Деловой совет: в Корее письма и открытки часто заканчивают фразой «-(으)시기를 바랍니다». Среди друзей говорят короче: «-길 바라요».",
+   "s.B-S3": "В этом году тоже ем много вкусной еды. + Я на это надеюсь.",
+   "q.B-S3": "На Соллаль едят ттоккук. Что ты желаешь друзьям?",
+   "c.B-S3": "Соллаль и ттоккук: в Корее утром в Соллаль (Новый год по лунному календарю) едят суп с рисовыми клёцками (떡국). Говорят, что после него становишься на год старше, поэтому «떡국 많이 드세요!» – тоже новогоднее поздравление.",
+   "s.B-S4": "Наш певец в этом году получает награду. + Фанаты на это надеются.",
+   "q.B-S4": "Что ты желаешь любимому певцу в новом году?",
+   "c.B-S4": "Фанатская культура K-pop: фанаты поддерживают кумиров словами «꽃길만 걷자!» («Пойдём только по дороге из цветов!»). Это значит: «Желаю, чтобы с тобой случалось только хорошее».",
+   "s.B-S5": "Двое снова встречаются. + Зрители на это надеются.",
+   "q.B-S5": "Что ты желаешь главному герою любимой дорамы?",
+   "s.B-S6": "На выходных хорошо отдыхаешь. + Я на это надеюсь.",
+   "q.B-S6": "Твой коллега сейчас очень занят. Что ты желаешь ему на праздники?",
+   "s.B-S7": "В новом году каждый день радостный. + Я на это надеюсь.",
+   "q.B-S7": "Чего ты желаешь своей учёбе корейского в новом году?",
+   "s.B-S8": "Следующий год будет хорошим. + Я этого желаю (вежливо).",
+   "q.B-S8": "Ты пишешь друзьям новогоднюю открытку. Что ты желаешь им в 2027 году?",
+   "q_rule": "Почему «바라요», а не «바래요»? Объясни по-русски.",
+   "q_rule_label": "바라요 или 바래요?",
+   "s3_ins": "Начало остаётся – напиши своё пожелание с -기를 바라요.",
+   "s.W-0105": "В новом году ты идёшь только по дороге из цветов. + Я тебе этого желаю.",
+   "q.W-0105": "Что ты желаешь другу в новом году? Скажи с -기를 바라요.",
+   "c.W-0105": "Фраза из рилса этой недели: «꽃길만 걷다» (идти только по дороге из цветов) значит «чтобы было только хорошее». На Новый год друзьям или любимому артисту желают: «꽃길만 걷기를 바라요!»"
+  },
+  "vi": {
+   "r.v": "Gốc động từ + -기를 바라요 – có hay không có patchim đều giống nhau (가다 → 가기를, 먹다 → 먹기를).",
+   "r.a": "Tính từ cũng vậy: gốc + -기를 바라요 (건강하다 → 건강하기를, 행복하다 → 행복하기를).",
+   "r.k": "Trước -기 gốc từ không đổi – kể cả từ bất quy tắc (걷다 → 걷기를, 즐겁다 → 즐겁기를).",
+   "r.h": "Lịch sự (cấp trên, khách hàng): -(으)시기를 바랍니다 (건강하다 → 건강하시기를, 받다 → 받으시기를).",
+   "ce.0": "Đúng là “바라요”, không phải “바래요” (바래요 ✗ → 바라요 ✓).",
+   "ce.1": "Sau -기 dùng “를”, không dùng “을” (가기을 ✗ → 가기를 ✓).",
+   "ce.2": "-기 gắn thẳng vào gốc từ (건강해기를 ✗ → 건강하기를 ✓, 즐거워기를 ✗ → 즐겁기를 ✓).",
+   "ce.3": "Dù có patchim cũng không thêm “으” (받으기를 ✗ → 받기를 ✓).",
+   "ce.4": "되다 + -기를 = “되기를” (돼기를 ✗ → 되기를 ✓).",
+   "v.B-V1": "hạnh phúc",
+   "v.B-V2": "ăn",
+   "v.B-V3": "đạt được, thực hiện",
+   "v.B-V4": "khỏe mạnh",
+   "v.B-V5": "nhận",
+   "v.B-V6": "nghỉ ngơi",
+   "v.B-V7": "đỗ (kỳ thi)",
+   "v.B-V8": "vui vẻ",
+   "v.B-V9": "gặp",
+   "v.B-V10": "đi bộ",
+   "s.B-S1": "Bạn tôi đỗ kỳ thi. + Tôi mong điều đó.",
+   "q.B-S1": "Năm mới bạn mong điều gì cho gia đình?",
+   "s.B-S2": "Mong trưởng nhóm năm mới cũng khỏe mạnh. + Tôi mong điều đó (lịch sự).",
+   "q.B-S2": "Bạn viết email chúc năm mới cho khách hàng. Bạn chúc họ điều gì? Hãy nói lịch sự.",
+   "c.B-S2": "Mẹo công sở: ở Hàn Quốc, email và thiệp thường kết thúc bằng “-(으)시기를 바랍니다”. Giữa bạn bè người ta nói ngắn hơn: “-길 바라요”.",
+   "s.B-S3": "Năm nay tôi cũng ăn nhiều món ngon. + Tôi mong điều đó.",
+   "q.B-S3": "Tết Seollal người ta ăn tteokguk. Bạn chúc bạn bè điều gì?",
+   "c.B-S3": "Seollal và tteokguk: ở Hàn Quốc, sáng Tết Seollal người ta ăn canh bánh gạo (떡국). Người ta nói ăn xong sẽ thêm một tuổi, nên “떡국 많이 드세요!” cũng là lời chúc năm mới.",
+   "s.B-S4": "Ca sĩ của chúng tôi nhận giải năm nay. + Người hâm mộ mong điều đó.",
+   "q.B-S4": "Năm mới bạn chúc ca sĩ yêu thích điều gì?",
+   "c.B-S4": "Văn hóa fan K-pop: fan cổ vũ thần tượng bằng câu “꽃길만 걷자!” (“Chỉ đi trên con đường đầy hoa thôi!”). Nghĩa là “Mong bạn chỉ gặp điều tốt đẹp”.",
+   "s.B-S5": "Hai người gặp lại nhau. + Khán giả mong điều đó.",
+   "q.B-S5": "Bạn mong điều gì cho nhân vật chính trong phim Hàn yêu thích?",
+   "s.B-S6": "Cuối tuần bạn nghỉ ngơi thật thoải mái. + Tôi mong điều đó.",
+   "q.B-S6": "Dạo này đồng nghiệp rất bận. Bạn mong gì cho đồng nghiệp trong kỳ nghỉ?",
+   "s.B-S7": "Năm mới ngày nào cũng vui. + Tôi mong điều đó.",
+   "q.B-S7": "Năm mới bạn mong gì cho việc học tiếng Hàn của mình?",
+   "s.B-S8": "Năm sau sẽ là một năm tốt đẹp. + Tôi mong điều đó (lịch sự).",
+   "q.B-S8": "Bạn viết thiệp năm mới cho bạn bè. Bạn chúc họ điều gì cho năm 2027?",
+   "q_rule": "Tại sao là “바라요” mà không phải “바래요”? Giải thích bằng tiếng Việt nhé.",
+   "q_rule_label": "바라요 hay 바래요?",
+   "s3_ins": "Giữ nguyên phần đầu – viết mong ước của bạn với -기를 바라요.",
+   "s.W-0105": "Năm mới bạn chỉ đi trên con đường đầy hoa. + Tôi chúc bạn như vậy.",
+   "q.W-0105": "Năm mới bạn chúc bạn bè điều gì? Hãy nói với -기를 바라요.",
+   "c.W-0105": "Câu trong reel tuần này: “꽃길만 걷다” (chỉ đi trên đường hoa) nghĩa là “chỉ gặp điều tốt đẹp”. Dịp năm mới, người ta chúc bạn bè hay thần tượng: “꽃길만 걷기를 바라요!”"
+  },
+  "zh": {
+   "r.v": "动词词干 + -기를 바라요，有没有收音都一样（가다 → 가기를，먹다 → 먹기를）。",
+   "r.a": "形容词也一样：词干 + -기를 바라요（건강하다 → 건강하기를，행복하다 → 행복하기를）。",
+   "r.k": "在 -기 前面词干不变，不规则词也一样（걷다 → 걷기를，즐겁다 → 즐겁기를）。",
+   "r.h": "敬语（上司、客户）：-(으)시기를 바랍니다（건강하다 → 건강하시기를，받다 → 받으시기를）。",
+   "ce.0": "正确的是“바라요”，不是“바래요”（바래요 ✗ → 바라요 ✓）。",
+   "ce.1": "-기 后面用“를”，不用“을”（가기을 ✗ → 가기를 ✓）。",
+   "ce.2": "-기 直接接在词干后面（건강해기를 ✗ → 건강하기를 ✓，즐거워기를 ✗ → 즐겁기를 ✓）。",
+   "ce.3": "有收音也不加“으”（받으기를 ✗ → 받기를 ✓）。",
+   "ce.4": "되다 + -기를 = “되기를”（돼기를 ✗ → 되기를 ✓）。",
+   "v.B-V1": "幸福",
+   "v.B-V2": "吃",
+   "v.B-V3": "实现",
+   "v.B-V4": "健康",
+   "v.B-V5": "得到，收到",
+   "v.B-V6": "休息",
+   "v.B-V7": "考上，通过",
+   "v.B-V8": "愉快",
+   "v.B-V9": "见面",
+   "v.B-V10": "走路",
+   "s.B-S1": "朋友考试通过。+ 我希望这样。",
+   "q.B-S1": "新的一年你希望家人怎么样？",
+   "s.B-S2": "希望组长新的一年也健康。+ 我（礼貌地）这样希望。",
+   "q.B-S2": "你给客户写新年邮件。你祝他什么？请礼貌地说。",
+   "c.B-S2": "职场小贴士：在韩国，邮件和贺卡常用“-(으)시기를 바랍니다”结尾。朋友之间常说更短的“-길 바라요”。",
+   "s.B-S3": "今年也吃很多好吃的。+ 我希望这样。",
+   "q.B-S3": "春节吃年糕汤。你祝朋友们什么？",
+   "c.B-S3": "春节和年糕汤：在韩国，春节（설날）早上要吃年糕汤（떡국）。人们说吃了年糕汤就长了一岁，所以“떡국 많이 드세요!”也是新年祝福。",
+   "s.B-S4": "我们的歌手今年获奖。+ 粉丝们希望这样。",
+   "q.B-S4": "新的一年你希望喜欢的歌手怎么样？",
+   "c.B-S4": "K-pop 粉丝文化：粉丝们会用“꽃길만 걷자!”（“只走花路吧！”）为偶像加油，意思是“希望你以后只有好事”。",
+   "s.B-S5": "两个人再次相遇。+ 观众们希望这样。",
+   "q.B-S5": "你希望喜欢的韩剧主人公怎么样？",
+   "s.B-S6": "周末好好休息。+ 我希望这样。",
+   "q.B-S6": "最近同事很忙。你希望同事假期怎么样？",
+   "s.B-S7": "新的一年每天都很愉快。+ 我希望这样。",
+   "q.B-S7": "新的一年你希望自己的韩语学习怎么样？",
+   "s.B-S8": "明年会是美好的一年。+ 我（礼貌地）这样希望。",
+   "q.B-S8": "你给朋友们写新年贺卡。你祝他们2027年怎么样？",
+   "q_rule": "为什么是“바라요”而不是“바래요”？请用中文解释。",
+   "q_rule_label": "바라요 还是 바래요？",
+   "s3_ins": "保留开头，用 -기를 바라요 写出你的愿望。",
+   "s.W-0105": "新的一年你只走花路。+ 我这样祝福你。",
+   "q.W-0105": "新的一年你祝朋友什么？用 -기를 바라요 说一说。",
+   "c.W-0105": "本周短视频的句子：“꽃길만 걷다”（只走花路）意思是“以后只有好事”。新年时人们会对朋友或喜欢的明星说：“꽃길만 걷기를 바라요!”"
+  },
+  "ky": {
+   "r.v": "Этиш уңгусу + -기를 바라요 – акыркы үнсүз болсо да, болбосо да бирдей (가다 → 가기를, 먹다 → 먹기를).",
+   "r.a": "Сын атоочтор да: уңгу + -기를 바라요 (건강하다 → 건강하기를, 행복하다 → 행복하기를).",
+   "r.k": "-기 алдында уңгу өзгөрбөйт – туура эмес сөздөрдө да (걷다 → 걷기를, 즐겁다 → 즐겁기를).",
+   "r.h": "Сылык (жетекчи, кардарлар): -(으)시기를 바랍니다 (건강하다 → 건강하시기를, 받다 → 받으시기를).",
+   "ce.0": "Туурасы «바라요», «바래요» эмес (바래요 ✗ → 바라요 ✓).",
+   "ce.1": "-기 дан кийин «을» эмес, «를» келет (가기을 ✗ → 가기를 ✓).",
+   "ce.2": "-기 түз эле уңгуга уланат (건강해기를 ✗ → 건강하기를 ✓, 즐거워기를 ✗ → 즐겁기를 ✓).",
+   "ce.3": "Акыркы үнсүз болсо да «으» кошулбайт (받으기를 ✗ → 받기를 ✓).",
+   "ce.4": "되다 + -기를 = «되기를» (돼기를 ✗ → 되기를 ✓).",
+   "v.B-V1": "бактылуу болуу",
+   "v.B-V2": "жеш",
+   "v.B-V3": "ишке ашыруу",
+   "v.B-V4": "ден соолугу чың болуу",
+   "v.B-V5": "алуу",
+   "v.B-V6": "эс алуу",
+   "v.B-V7": "(сынактан) өтүү",
+   "v.B-V8": "шайыр болуу",
+   "v.B-V9": "жолугуу",
+   "v.B-V10": "басуу",
+   "s.B-S1": "Досум сынактан өтөт. + Мен ушуну каалайм.",
+   "q.B-S1": "Жаңы жылда үй-бүлөңүзгө эмне каалайсыз?",
+   "s.B-S2": "Жетекчим жаңы жылда да дени сак болсун. + Мен ушуну каалайм (сылык).",
+   "q.B-S2": "Кардарга Жаңы жыл катын жазып жатасыз. Ага эмне каалайсыз? Сылык айтыңыз.",
+   "c.B-S2": "Бизнес кеңеш: Кореяда каттар жана открыткалар көбүнчө «-(으)시기를 바랍니다» менен бүтөт. Достор арасында кыскараак «-길 바라요» дешет.",
+   "s.B-S3": "Быйыл да көп даамдуу тамак жейм. + Мен ушуну каалайм.",
+   "q.B-S3": "Соллалда ттоккук ичишет. Досторуңузга эмне каалайсыз?",
+   "c.B-S3": "Соллал жана ттоккук: Кореяда Соллалдын (ай календары боюнча Жаңы жыл) эртеси күрүч токочу салынган шорпо (떡국) ичишет. Аны ичсең бир жашка чоңоёсуң дешет, ошондуктан «떡국 많이 드세요!» да жаңы жылдык куттуктоо.",
+   "s.B-S4": "Биздин ырчы быйыл сыйлык алат. + Күйөрмандар ушуну каалашат.",
+   "q.B-S4": "Жаңы жылда сүйүктүү ырчыңызга эмне каалайсыз?",
+   "c.B-S4": "K-pop күйөрмандар маданияты: күйөрмандар сүйүктүү ырчысын «꽃길만 걷자!» («Гүлдүү жол менен гана жүрөлү!») деп колдошот. Мааниси: «Сага жакшылык гана каалайм».",
+   "s.B-S5": "Экөө кайра жолугушат. + Көрүүчүлөр ушуну каалашат.",
+   "q.B-S5": "Сүйүктүү дорамаңыздын башкы каарманына эмне каалайсыз?",
+   "s.B-S6": "Дем алыш күндөрү жакшы эс аласың. + Мен ушуну каалайм.",
+   "q.B-S6": "Кесиптешиңиз азыр абдан бош эмес. Майрам күндөрү ага эмне каалайсыз?",
+   "s.B-S7": "Жаңы жылда күн сайын шайыр. + Мен ушуну каалайм.",
+   "q.B-S7": "Жаңы жылда корей тилин үйрөнүүңүзгө эмне каалайсыз?",
+   "s.B-S8": "Келерки жыл жакшы жыл болот. + Мен ушуну каалайм (сылык).",
+   "q.B-S8": "Досторуңузга жаңы жылдык открытка жазып жатасыз. 2027-жылы аларга эмне каалайсыз?",
+   "q_rule": "Эмне үчүн «바래요» эмес, «바라요»? Кыргызча түшүндүрүп бериңиз.",
+   "q_rule_label": "바라요 же 바래요?",
+   "s3_ins": "Башталыш калат – каалооңузду -기를 바라요 менен жазыңыз.",
+   "s.W-0105": "Жаңы жылда гүлдүү жол менен гана жүрөсүң. + Сага ушуну каалайм.",
+   "q.W-0105": "Жаңы жылда досуңузга эмне каалайсыз? -기를 바라요 менен айтыңыз.",
+   "c.W-0105": "Ушул жуманын рилс сүйлөмү: «꽃길만 걷다» (гүлдүү жол менен гана жүрүү) – «жакшылыкты гана көрүү» дегенди билдирет. Жаңы жылда досторго же сүйүктүү жылдызга «꽃길만 걷기를 바라요!» дешет."
+  }
+ }
+}
