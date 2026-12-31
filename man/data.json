@@ -338,10 +338,9 @@
   {
    "id": "W-1231",
    "source": [
-    "2027년에는 행복한 일이 가득하세요.",
-    "다른 일은 없어요."
+    "2027년에는 행복한 일이 가득하세요."
    ],
-   "de": "Möge 2027 voller glücklicher Momente sein. + Sonst nichts.",
+   "de": "Möge 2027 voller glücklicher Momente sein.",
    "stage1": {
     "id": "W-1231-1",
     "instruction": {
@@ -1415,7 +1414,7 @@
    "q_rule": "Warum sagt man „커피만“ und nicht „커피를만“? Erklär es bitte auf Deutsch.",
    "q_rule_label": "커피만 oder 커피를만?",
    "s3_ins": "Der Anfang bleibt – schreib deinen Satz mit N만.",
-   "s.W-1231": "Möge 2027 voller glücklicher Momente sein. + Sonst nichts.",
+   "s.W-1231": "Möge 2027 voller glücklicher Momente sein.",
    "q.W-1231": "Was wünschst du dir für 2027, oder was willst du machen? Sag es mit N만.",
    "c.W-1231": "Satz aus meinem Instagram-Quiz: „행복한 일만 가득하세요“ (Möge es nur voller schöner Dinge sein) schreibt man oft auf Neujahrskarten. Auch „좋은 일만 가득하세요“ hört man oft."
   },
@@ -1459,7 +1458,7 @@
    "q_rule": "Why is it “커피만” and not “커피를만”? Please explain in English.",
    "q_rule_label": "커피만 or 커피를만?",
    "s3_ins": "Keep the beginning and write your sentence with N만.",
-   "s.W-1231": "May 2027 be full of happy things. + Nothing else.",
+   "s.W-1231": "May 2027 be full of happy things.",
    "q.W-1231": "What do you wish for 2027, or what do you want to do? Say it with N만.",
    "c.W-1231": "Sentence from my Instagram quiz: “행복한 일만 가득하세요” (may it be full of only happy things) is often written on New Year cards. “좋은 일만 가득하세요” is common too."
   },
@@ -1503,7 +1502,7 @@
    "q_rule": "Nega “커피를만” emas, “커피만”? O‘zbek tilida tushuntiring.",
    "q_rule_label": "커피만 yoki 커피를만?",
    "s3_ins": "Boshlanish qoladi – gapingizni N만 bilan yozing.",
-   "s.W-1231": "2027-yil baxtli ishlarga to‘la bo‘lsin. + Boshqa hech narsa.",
+   "s.W-1231": "2027-yil baxtli ishlarga to‘la bo‘lsin.",
    "q.W-1231": "2027-yilda nimani tilaysiz yoki nima qilmoqchisiz? N만 bilan ayting.",
    "c.W-1231": "Instagram viktorinamdagi gap: „행복한 일만 가득하세요“ (faqat baxtli ishlarga to‘la bo‘lsin) Yangi yil otkritkalarida ko‘p yoziladi. „좋은 일만 가득하세요“ ham ko‘p ishlatiladi."
   },
@@ -1547,7 +1546,7 @@
    "q_rule": "Почему «커피만», а не «커피를만»? Объясни по-русски.",
    "q_rule_label": "커피만 или 커피를만?",
    "s3_ins": "Начало остаётся – напиши своё предложение с N만.",
-   "s.W-1231": "Пусть 2027 год будет полон счастливых событий. + И больше ничего.",
+   "s.W-1231": "Пусть 2027 год будет полон счастливых событий.",
    "q.W-1231": "Чего ты желаешь на 2027 год или что хочешь сделать? Скажи с N만.",
    "c.W-1231": "Фраза из моей викторины в Instagram: «행복한 일만 가득하세요» (пусть будет только счастливое) часто пишут на новогодних открытках. Также часто говорят «좋은 일만 가득하세요»."
   },
@@ -1591,7 +1590,7 @@
    "q_rule": "Tại sao là “커피만” mà không phải “커피를만”? Giải thích bằng tiếng Việt nhé.",
    "q_rule_label": "커피만 hay 커피를만?",
    "s3_ins": "Giữ nguyên phần đầu – viết câu của bạn với N만.",
-   "s.W-1231": "Chúc năm 2027 tràn đầy niềm vui. + Không gì khác.",
+   "s.W-1231": "Chúc năm 2027 tràn đầy niềm vui.",
    "q.W-1231": "Bạn mong gì cho năm 2027, hoặc muốn làm gì? Hãy nói với N만.",
    "c.W-1231": "Câu trong quiz Instagram của mình: “행복한 일만 가득하세요” (chúc chỉ toàn chuyện vui) thường được viết trên thiệp năm mới. “좋은 일만 가득하세요” cũng rất hay dùng."
   },
@@ -1635,7 +1634,7 @@
    "q_rule": "为什么是“커피만”而不是“커피를만”？请用中文解释。",
    "q_rule_label": "커피만 还是 커피를만？",
    "s3_ins": "保留开头，用 N만 写出你的句子。",
-   "s.W-1231": "愿2027年充满幸福的事。+ 没有别的。",
+   "s.W-1231": "愿2027年充满幸福的事。",
    "q.W-1231": "你对2027年有什么愿望，或者想做什么？用 N만 说一说。",
    "c.W-1231": "我 Instagram 小测验里的句子：“행복한 일만 가득하세요”（愿只有幸福的事）常写在新年贺卡上。“좋은 일만 가득하세요”也很常用。"
   },
@@ -1679,7 +1678,7 @@
    "q_rule": "Эмне үчүн «커피를만» эмес, «커피만»? Кыргызча түшүндүрүп бериңиз.",
    "q_rule_label": "커피만 же 커피를만?",
    "s3_ins": "Башталыш калат – сүйлөмүңүздү N만 менен жазыңыз.",
-   "s.W-1231": "2027-жыл бактылуу иштерге толсун. + Башка эч нерсе.",
+   "s.W-1231": "2027-жыл бактылуу иштерге толсун.",
    "q.W-1231": "2027-жылы эмне каалайсыз же эмне кылгыңыз келет? N만 менен айтыңыз.",
    "c.W-1231": "Instagram викторинамдагы сүйлөм: «행복한 일만 가득하세요» (бактылуу иштер гана толсун) жаңы жылдык открыткаларга көп жазылат. «좋은 일만 가득하세요» да көп колдонулат."
   }

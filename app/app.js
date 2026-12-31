@@ -112,7 +112,7 @@ function sentView(i){
   const i2=st.inp[id+'-2']??(r1?s.stage1.answer:'');
   const used=c=>tight(i2).includes(tight(c));
   return `<div class="card"><div class="kick">문장 확장 ${i+1} / ${S.length}</div>
-  <div class="src">${esc(s.source[0])}<span class="plus">+</span>${esc(s.source[1])}</div><div class="de">${esc(T('s.'+s.id))}</div></div>
+  <div class="src">${esc(s.source[0])}${s.source[1]?'<span class="plus">+</span>'+esc(s.source[1]):''}</div><div class="de">${esc(T('s.'+s.id))}</div></div>
 
   <div class="card stage"><div><span class="tag">1단계</span><b>두 문장 잇기</b></div>
   <p class="ins">${esc(s.stage1.instruction.ko)} <span class="de">${esc(T('s1_ins'))}</span><br><span class="tip">놓은 단어를 누르면 되돌아가고, 끌면 자리를 옮길 수 있어요.</span></p>
