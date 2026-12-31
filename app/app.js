@@ -114,7 +114,7 @@ function sentView(i){
   return `<div class="card"><div class="kick">문장 확장 ${i+1} / ${S.length}</div>
   <div class="src">${esc(s.source[0])}${s.source[1]?'<span class="plus">+</span>'+esc(s.source[1]):''}</div><div class="de">${esc(T('s.'+s.id))}</div></div>
 
-  <div class="card stage"><div><span class="tag">1단계</span><b>두 문장 잇기</b></div>
+  <div class="card stage"><div><span class="tag">1단계</span><b>${s.source.length>1?'두 문장 잇기':'문장 만들기'}</b></div>
   <p class="ins">${esc(s.stage1.instruction.ko)} <span class="de">${esc(T('s1_ins'))}</span><br><span class="tip">놓은 단어를 누르면 되돌아가고, 끌면 자리를 옮길 수 있어요.</span></p>
   ${tileUI(s)}
   <div class="row"><button class="btn" data-act="c1">${D.ui.check.ko}</button><button class="btn ghost" data-act="clr1">다시 · ${esc(T('reset1'))}</button>${(st.att[id+'-1']||0)>=2&&!r1?`<button class="btn ghost" data-act="s1">정답 보기</button>`:''}</div>

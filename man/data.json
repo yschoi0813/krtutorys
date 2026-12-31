@@ -453,10 +453,9 @@
   {
    "id": "B-S1",
    "source": [
-    "저는 아침에 커피를 마셔요.",
-    "다른 것은 안 마셔요."
+    "저는 아침에 커피를 마셔요."
    ],
-   "de": "Ich trinke morgens Kaffee. + Sonst trinke ich nichts.",
+   "de": "Ich trinke morgens Kaffee.",
    "stage1": {
     "id": "B-S1-1",
     "instruction": {
@@ -563,10 +562,9 @@
   {
    "id": "B-S2",
    "source": [
-    "그 주인공은 한 사람을 사랑해요.",
-    "다른 사람은 안 사랑해요."
+    "그 주인공은 한 사람을 사랑해요."
    ],
-   "de": "Die Hauptfigur liebt eine Person. + Sonst liebt sie niemanden.",
+   "de": "Die Hauptfigur liebt eine Person.",
    "stage1": {
     "id": "B-S2-1",
     "instruction": {
@@ -607,26 +605,26 @@
     },
     "chips": [
      {
-      "type_ko": "어디서",
-      "type_de": "wo",
-      "text": "드라마에서"
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "10년 동안"
      },
      {
       "type_ko": "어떻게",
       "type_de": "wie",
-      "text": "끝까지"
+      "text": "변함없이"
      }
     ],
-    "answer": "그 주인공은 드라마에서 끝까지 한 사람만 사랑해요.",
+    "answer": "그 주인공은 10년 동안 변함없이 한 사람만 사랑해요.",
     "accepted": [
-     "그 주인공은 드라마에서 끝까지 한 사람만 사랑해요.",
-     "드라마에서 그 주인공은 끝까지 한 사람만 사랑해요.",
-     "그 주인공은 드라마에서 한 사람만 끝까지 사랑해요."
+     "그 주인공은 10년 동안 변함없이 한 사람만 사랑해요.",
+     "10년 동안 그 주인공은 변함없이 한 사람만 사랑해요.",
+     "그 주인공은 변함없이 10년 동안 한 사람만 사랑해요."
     ],
     "check": {
      "must_contain": [
-      "드라마에서",
-      "끝까지",
+      "10년 동안",
+      "변함없이",
       "사람만"
      ]
     },
@@ -677,10 +675,9 @@
   {
    "id": "B-S3",
    "source": [
-    "저는 요즘 이 노래를 들어요.",
-    "다른 노래는 안 들어요."
+    "저는 요즘 이 노래를 들어요."
    ],
-   "de": "Ich höre gerade dieses Lied. + Andere Lieder höre ich nicht.",
+   "de": "Ich höre gerade dieses Lied.",
    "stage1": {
     "id": "B-S3-1",
     "instruction": {
@@ -731,12 +728,11 @@
       "text": "너무 좋아서"
      }
     ],
-    "answer": "저는 너무 좋아서 요즘 지하철에서 이 노래만 들어요.",
+    "answer": "너무 좋아서 저는 요즘 지하철에서 이 노래만 들어요.",
     "accepted": [
-     "저는 너무 좋아서 요즘 지하철에서 이 노래만 들어요.",
-     "저는 요즘 너무 좋아서 지하철에서 이 노래만 들어요.",
      "너무 좋아서 저는 요즘 지하철에서 이 노래만 들어요.",
-     "저는 요즘 지하철에서 너무 좋아서 이 노래만 들어요."
+     "저는 요즘 너무 좋아서 지하철에서 이 노래만 들어요.",
+     "저는 너무 좋아서 요즘 지하철에서 이 노래만 들어요."
     ],
     "check": {
      "must_contain": [
@@ -792,10 +788,9 @@
   {
    "id": "B-S4",
    "source": [
-    "월요일 회의는 30분 해요.",
-    "더 길게 안 해요."
+    "월요일 회의는 30분 해요."
    ],
-   "de": "Das Montagsmeeting dauert 30 Minuten. + Nicht länger.",
+   "de": "Das Montagsmeeting dauert 30 Minuten.",
    "stage1": {
     "id": "B-S4-1",
     "instruction": {
@@ -848,8 +843,7 @@
     "answer": "다들 바빠서 월요일 회의는 온라인으로 30분만 해요.",
     "accepted": [
      "다들 바빠서 월요일 회의는 온라인으로 30분만 해요.",
-     "월요일 회의는 다들 바빠서 온라인으로 30분만 해요.",
-     "월요일 회의는 온라인으로 30분만 해요. 다들 바빠서요."
+     "월요일 회의는 다들 바빠서 온라인으로 30분만 해요."
     ],
     "check": {
      "must_contain": [
@@ -905,10 +899,9 @@
   {
    "id": "B-S5",
    "source": [
-    "주말에 집에 있었어요.",
-    "밖에 안 나갔어요."
+    "주말에 집에 있었어요."
    ],
-   "de": "Am Wochenende war ich zu Hause. + Ich bin nicht rausgegangen.",
+   "de": "Am Wochenende war ich zu Hause.",
    "stage1": {
     "id": "B-S5-1",
     "instruction": {
@@ -960,8 +953,7 @@
     "answer": "비가 와서 주말에 하루 종일 집에만 있었어요.",
     "accepted": [
      "비가 와서 주말에 하루 종일 집에만 있었어요.",
-     "주말에 비가 와서 하루 종일 집에만 있었어요.",
-     "비가 와서 하루 종일 주말에 집에만 있었어요."
+     "주말에 비가 와서 하루 종일 집에만 있었어요."
     ],
     "check": {
      "must_contain": [
@@ -1013,10 +1005,9 @@
   {
    "id": "B-S6",
    "source": [
-    "한국 친구는 매운 음식을 먹어요.",
-    "안 매운 음식은 안 먹어요."
+    "한국 친구는 매운 음식을 먹어요."
    ],
-   "de": "Mein koreanischer Freund isst scharfes Essen. + Nicht-scharfes isst er nicht.",
+   "de": "Mein koreanischer Freund isst scharfes Essen.",
    "stage1": {
     "id": "B-S6-1",
     "instruction": {
@@ -1127,10 +1118,9 @@
   {
    "id": "B-S7",
    "source": [
-    "오늘 숙제를 했어요.",
-    "다른 일은 못 했어요."
+    "오늘 숙제를 했어요."
    ],
-   "de": "Heute habe ich Hausaufgaben gemacht. + Sonst habe ich nichts geschafft.",
+   "de": "Heute habe ich Hausaufgaben gemacht.",
    "stage1": {
     "id": "B-S7-1",
     "instruction": {
@@ -1217,7 +1207,7 @@
     "open_answer": true,
     "samples": [
      "시험 전날에는 단어만 외워요.",
-     "시험 전날에는 잠만 푹 자요."
+     "시험 전날에는 복습만 해요."
     ],
     "check": {
      "must_start_with": "시험 전날에는",
@@ -1235,10 +1225,9 @@
   {
    "id": "B-S8",
    "source": [
-    "이 빵집은 주말에 열어요.",
-    "평일에는 안 열어요."
+    "이 빵집은 주말에 열어요."
    ],
-   "de": "Diese Bäckerei hat am Wochenende geöffnet. + Unter der Woche nicht.",
+   "de": "Diese Bäckerei hat am Wochenende geöffnet.",
    "stage1": {
     "id": "B-S8-1",
     "instruction": {
@@ -1278,25 +1267,25 @@
     },
     "chips": [
      {
-      "type_ko": "어디서",
-      "type_de": "wo",
-      "text": "우리 동네"
+      "type_ko": "언제",
+      "type_de": "wann",
+      "text": "아침 8시부터"
      },
      {
-      "type_ko": "왜",
-      "type_de": "warum",
-      "text": "사장님이 평일에는 다른 일을 해서"
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "딱 세 시간"
      }
     ],
-    "answer": "사장님이 평일에는 다른 일을 해서 우리 동네 이 빵집은 주말에만 열어요.",
+    "answer": "이 빵집은 주말에만 아침 8시부터 딱 세 시간 열어요.",
     "accepted": [
-     "사장님이 평일에는 다른 일을 해서 우리 동네 이 빵집은 주말에만 열어요.",
-     "우리 동네 이 빵집은 사장님이 평일에는 다른 일을 해서 주말에만 열어요."
+     "이 빵집은 주말에만 아침 8시부터 딱 세 시간 열어요.",
+     "이 빵집은 아침 8시부터 주말에만 딱 세 시간 열어요."
     ],
     "check": {
      "must_contain": [
-      "우리 동네",
-      "사장님이 평일에는 다른 일을 해서",
+      "아침 8시부터",
+      "딱 세 시간",
       "주말에만"
      ]
     },
@@ -1391,25 +1380,25 @@
    "v.B-V8": "am Wochenende",
    "v.B-V9": "zu Hause",
    "v.B-V10": "Blumenweg",
-   "s.B-S1": "Ich trinke morgens Kaffee. + Sonst trinke ich nichts.",
+   "s.B-S1": "Ich trinke morgens Kaffee.",
    "q.B-S1": "Gibt es etwas, das du gerade jeden Tag isst oder trinkst? Sag es mit N만.",
-   "s.B-S2": "Die Hauptfigur liebt eine Person. + Sonst liebt sie niemanden.",
+   "s.B-S2": "Die Hauptfigur liebt eine Person.",
    "q.B-S2": "Was macht die Hauptfigur deines Lieblings-K-Dramas immer nur?",
    "c.B-S2": "K-Drama-Tipp: „너만 보여.“ („Ich sehe nur dich.“) ist ein typischer Liebesgeständnis-Satz in Dramen.",
-   "s.B-S3": "Ich höre gerade dieses Lied. + Andere Lieder höre ich nicht.",
+   "s.B-S3": "Ich höre gerade dieses Lied.",
    "q.B-S3": "Gab es diese Woche ein Lied oder Video, das du oft gehört oder gesehen hast? Sag es mit N만.",
    "c.B-S3": "K-Pop-Fansprache: „최애“ ist das Lieblingsmitglied einer Gruppe. Im Konzert sagt man: „최애만 보여!“ („Ich sehe nur mein Lieblingsmitglied!“)",
-   "s.B-S4": "Das Montagsmeeting dauert 30 Minuten. + Nicht länger.",
+   "s.B-S4": "Das Montagsmeeting dauert 30 Minuten.",
    "q.B-S4": "Gibt es in deiner Firma oder Schule eine Regel „nur das“?",
    "c.B-S4": "Business-Tipp: Auch „잠깐만요“ („Moment bitte“) ist N만. Am Telefon oder im Meeting sagt man höflich: „잠깐만 기다려 주세요.“ („Bitte warten Sie einen Moment.“)",
-   "s.B-S5": "Am Wochenende war ich zu Hause. + Ich bin nicht rausgegangen.",
+   "s.B-S5": "Am Wochenende war ich zu Hause.",
    "q.B-S5": "Was hast du letztes Wochenende nur gemacht?",
-   "s.B-S6": "Mein koreanischer Freund isst scharfes Essen. + Nicht-scharfes isst er nicht.",
+   "s.B-S6": "Mein koreanischer Freund isst scharfes Essen.",
    "q.B-S6": "Gibt es ein Essen, das deine Familie oder Freunde immer essen? Sag es mit N만.",
    "c.B-S6": "Restaurant-Tipp: Hast du Angst, dass es zu scharf ist? Sag: „조금만 맵게 해 주세요.“ („Bitte nur ein bisschen scharf.“) Auch hier steckt 만 drin!",
-   "s.B-S7": "Heute habe ich Hausaufgaben gemacht. + Sonst habe ich nichts geschafft.",
+   "s.B-S7": "Heute habe ich Hausaufgaben gemacht.",
    "q.B-S7": "Was machst du am Tag vor einer Prüfung nur?",
-   "s.B-S8": "Diese Bäckerei hat am Wochenende geöffnet. + Unter der Woche nicht.",
+   "s.B-S8": "Diese Bäckerei hat am Wochenende geöffnet.",
    "q.B-S8": "Wann oder wo benutzt du Koreanisch nur?",
    "q_rule": "Warum sagt man „커피만“ und nicht „커피를만“? Erklär es bitte auf Deutsch.",
    "q_rule_label": "커피만 oder 커피를만?",
@@ -1435,25 +1424,25 @@
    "v.B-V8": "at the weekend",
    "v.B-V9": "at home",
    "v.B-V10": "flower path",
-   "s.B-S1": "I drink coffee in the morning. + I don’t drink anything else.",
+   "s.B-S1": "I drink coffee in the morning.",
    "q.B-S1": "Is there something you eat or drink every day these days? Say it with N만.",
-   "s.B-S2": "The main character loves one person. + Nobody else.",
+   "s.B-S2": "The main character loves one person.",
    "q.B-S2": "What does the main character of your favorite K-drama always do (only)?",
    "c.B-S2": "K-drama tip: “너만 보여.” (“I only see you.”) is a typical love-confession line in dramas.",
-   "s.B-S3": "I’m listening to this song these days. + No other songs.",
+   "s.B-S3": "I’m listening to this song these days.",
    "q.B-S3": "Was there a song or video you listened to or watched a lot this week? Say it with N만.",
    "c.B-S3": "K-pop fan talk: “최애” is your favorite member. At concerts people say “최애만 보여!” (“I only see my favorite!”)",
-   "s.B-S4": "The Monday meeting takes 30 minutes. + Not longer.",
+   "s.B-S4": "The Monday meeting takes 30 minutes.",
    "q.B-S4": "Is there an “only this” rule at your company or school?",
    "c.B-S4": "Business tip: “잠깐만요” (“Just a moment”) is N만 too. On the phone or in meetings people politely say “잠깐만 기다려 주세요.” (“Please wait a moment.”)",
-   "s.B-S5": "I was at home at the weekend. + I didn’t go out.",
+   "s.B-S5": "I was at home at the weekend.",
    "q.B-S5": "What did you only do last weekend?",
-   "s.B-S6": "My Korean friend eats spicy food. + He doesn’t eat food that isn’t spicy.",
+   "s.B-S6": "My Korean friend eats spicy food.",
    "q.B-S6": "Is there a food your family or friends always eat? Say it with N만.",
    "c.B-S6": "Restaurant tip: worried it’ll be too spicy? Say “조금만 맵게 해 주세요.” (“Only a little spicy, please.”) There’s 만 here too!",
-   "s.B-S7": "Today I did homework. + I couldn’t do anything else.",
+   "s.B-S7": "Today I did homework.",
    "q.B-S7": "What do you only do the day before an exam?",
-   "s.B-S8": "This bakery opens at the weekend. + Not on weekdays.",
+   "s.B-S8": "This bakery opens at the weekend.",
    "q.B-S8": "When or where do you only use Korean?",
    "q_rule": "Why is it “커피만” and not “커피를만”? Please explain in English.",
    "q_rule_label": "커피만 or 커피를만?",
@@ -1479,25 +1468,25 @@
    "v.B-V8": "dam olish kunlari",
    "v.B-V9": "uyda",
    "v.B-V10": "gulli yo‘l",
-   "s.B-S1": "Men ertalab qahva ichaman. + Boshqa narsa ichmayman.",
+   "s.B-S1": "Men ertalab qahva ichaman.",
    "q.B-S1": "Hozir har kuni yeydigan yoki ichadigan narsangiz bormi? N만 bilan ayting.",
-   "s.B-S2": "Bosh qahramon bir kishini sevadi. + Boshqa hech kimni sevmaydi.",
+   "s.B-S2": "Bosh qahramon bir kishini sevadi.",
    "q.B-S2": "Sevimli dramangiz qahramoni doim faqat nima qiladi?",
    "c.B-S2": "K-drama maslahat: „너만 보여.“ („Men faqat seni ko‘raman.“) dramalarda sevgi izhorining odatiy jumlasi.",
-   "s.B-S3": "Hozir shu qo‘shiqni tinglayapman. + Boshqa qo‘shiqlarni tinglamayman.",
+   "s.B-S3": "Hozir shu qo‘shiqni tinglayapman.",
    "q.B-S3": "Bu hafta ko‘p tinglagan qo‘shiq yoki ko‘rgan videongiz bormi? N만 bilan ayting.",
    "c.B-S3": "K-pop muxlislari tili: „최애“ – eng sevimli a’zo. Konsertda „최애만 보여!“ („Faqat sevimlimni ko‘ryapman!“) deyishadi.",
-   "s.B-S4": "Dushanbadagi majlis 30 daqiqa davom etadi. + Ko‘proq emas.",
+   "s.B-S4": "Dushanbadagi majlis 30 daqiqa davom etadi.",
    "q.B-S4": "Kompaniyangiz yoki maktabingizda „faqat shu“ degan qoida bormi?",
    "c.B-S4": "Biznes maslahat: „잠깐만요“ („Bir daqiqa“) ham N만. Telefonda yoki majlisda muloyim qilib „잠깐만 기다려 주세요.“ („Bir daqiqa kuting.“) deyiladi.",
-   "s.B-S5": "Dam olish kunlari uyda edim. + Tashqariga chiqmadim.",
+   "s.B-S5": "Dam olish kunlari uyda edim.",
    "q.B-S5": "O‘tgan dam olish kunlari faqat nima qildingiz?",
-   "s.B-S6": "Koreyalik do‘stim achchiq ovqat yeydi. + Achchiq bo‘lmaganini yemaydi.",
+   "s.B-S6": "Koreyalik do‘stim achchiq ovqat yeydi.",
    "q.B-S6": "Oilangiz yoki do‘stlaringiz doim yeydigan ovqat bormi? N만 bilan ayting.",
    "c.B-S6": "Restoran maslahati: juda achchiq bo‘lishidan qo‘rqsangiz, „조금만 맵게 해 주세요.“ („Ozgina achchiq qiling.“) deng. Bu yerda ham 만 bor!",
-   "s.B-S7": "Bugun uy vazifasini qildim. + Boshqa ish qila olmadim.",
+   "s.B-S7": "Bugun uy vazifasini qildim.",
    "q.B-S7": "Imtihondan oldingi kuni faqat nima qilasiz?",
-   "s.B-S8": "Bu novvoyxona dam olish kunlari ochiladi. + Ish kunlari ochilmaydi.",
+   "s.B-S8": "Bu novvoyxona dam olish kunlari ochiladi.",
    "q.B-S8": "Koreys tilini qachon yoki qayerda faqat ishlatasiz?",
    "q_rule": "Nega “커피를만” emas, “커피만”? O‘zbek tilida tushuntiring.",
    "q_rule_label": "커피만 yoki 커피를만?",
@@ -1523,25 +1512,25 @@
    "v.B-V8": "на выходных",
    "v.B-V9": "дома",
    "v.B-V10": "дорога из цветов",
-   "s.B-S1": "Утром я пью кофе. + Больше ничего не пью.",
+   "s.B-S1": "Утром я пью кофе.",
    "q.B-S1": "Есть что-то, что ты сейчас ешь или пьёшь каждый день? Скажи с N만.",
-   "s.B-S2": "Главный герой любит одного человека. + Больше никого.",
+   "s.B-S2": "Главный герой любит одного человека.",
    "q.B-S2": "Чем всегда занимается (только) главный герой твоей любимой дорамы?",
    "c.B-S2": "Совет по дорамам: «너만 보여.» («Я вижу только тебя.») – типичная фраза признания в любви.",
-   "s.B-S3": "Сейчас я слушаю эту песню. + Другие не слушаю.",
+   "s.B-S3": "Сейчас я слушаю эту песню.",
    "q.B-S3": "Была ли на этой неделе песня или видео, которое ты часто слушал(а) или смотрел(а)? Скажи с N만.",
    "c.B-S3": "Язык фанатов K-pop: «최애» – самый любимый участник. На концерте говорят: «최애만 보여!» («Вижу только своего любимчика!»)",
-   "s.B-S4": "Совещание в понедельник длится 30 минут. + Не дольше.",
+   "s.B-S4": "Совещание в понедельник длится 30 минут.",
    "q.B-S4": "Есть ли в твоей компании или школе правило «только так»?",
    "c.B-S4": "Деловой совет: «잠깐만요» («Минуточку») – это тоже N만. По телефону или на встрече вежливо говорят: «잠깐만 기다려 주세요.» («Подождите минутку, пожалуйста.»)",
-   "s.B-S5": "На выходных я был(а) дома. + Никуда не выходил(а).",
+   "s.B-S5": "На выходных я был(а) дома.",
    "q.B-S5": "Чем ты только и занимался(-лась) в прошлые выходные?",
-   "s.B-S6": "Мой корейский друг ест острую еду. + Неострую не ест.",
+   "s.B-S6": "Мой корейский друг ест острую еду.",
    "q.B-S6": "Есть ли еда, которую твоя семья или друзья едят всегда? Скажи с N만.",
    "c.B-S6": "Совет для ресторана: боишься, что будет слишком остро? Скажи: «조금만 맵게 해 주세요.» («Только чуть-чуть остро, пожалуйста.») Здесь тоже есть 만!",
-   "s.B-S7": "Сегодня я делал(а) домашнее задание. + Больше ничего не успел(а).",
+   "s.B-S7": "Сегодня я делал(а) домашнее задание.",
    "q.B-S7": "Чем ты только и занимаешься накануне экзамена?",
-   "s.B-S8": "Эта пекарня открыта на выходных. + В будни не открыта.",
+   "s.B-S8": "Эта пекарня открыта на выходных.",
    "q.B-S8": "Когда или где ты используешь корейский только?",
    "q_rule": "Почему «커피만», а не «커피를만»? Объясни по-русски.",
    "q_rule_label": "커피만 или 커피를만?",
@@ -1567,25 +1556,25 @@
    "v.B-V8": "vào cuối tuần",
    "v.B-V9": "ở nhà",
    "v.B-V10": "con đường hoa",
-   "s.B-S1": "Buổi sáng tôi uống cà phê. + Tôi không uống gì khác.",
+   "s.B-S1": "Buổi sáng tôi uống cà phê.",
    "q.B-S1": "Dạo này có món gì bạn ăn hoặc uống mỗi ngày không? Hãy nói với N만.",
-   "s.B-S2": "Nhân vật chính yêu một người. + Không yêu ai khác.",
+   "s.B-S2": "Nhân vật chính yêu một người.",
    "q.B-S2": "Nhân vật chính trong phim Hàn yêu thích của bạn lúc nào cũng chỉ làm gì?",
    "c.B-S2": "Mẹo phim Hàn: “너만 보여.” (“Anh chỉ nhìn thấy em.”) là câu tỏ tình thường gặp trong phim.",
-   "s.B-S3": "Dạo này tôi nghe bài hát này. + Không nghe bài khác.",
+   "s.B-S3": "Dạo này tôi nghe bài hát này.",
    "q.B-S3": "Tuần này có bài hát hay video nào bạn nghe/xem nhiều không? Hãy nói với N만.",
    "c.B-S3": "Ngôn ngữ fan K-pop: “최애” là thành viên mình thích nhất. Ở concert người ta nói “최애만 보여!” (“Mình chỉ thấy bias thôi!”)",
-   "s.B-S4": "Cuộc họp thứ Hai kéo dài 30 phút. + Không lâu hơn.",
+   "s.B-S4": "Cuộc họp thứ Hai kéo dài 30 phút.",
    "q.B-S4": "Ở công ty hay trường bạn có quy định “chỉ cái này” nào không?",
    "c.B-S4": "Mẹo công sở: “잠깐만요” (“Chờ một chút”) cũng là N만. Khi gọi điện hay họp, người ta lịch sự nói “잠깐만 기다려 주세요.” (“Xin vui lòng chờ một chút.”)",
-   "s.B-S5": "Cuối tuần tôi ở nhà. + Không ra ngoài.",
+   "s.B-S5": "Cuối tuần tôi ở nhà.",
    "q.B-S5": "Cuối tuần trước bạn chỉ làm gì?",
-   "s.B-S6": "Bạn người Hàn của tôi ăn đồ cay. + Không ăn đồ không cay.",
+   "s.B-S6": "Bạn người Hàn của tôi ăn đồ cay.",
    "q.B-S6": "Gia đình hoặc bạn bè bạn có món nào lúc nào cũng ăn không? Hãy nói với N만.",
    "c.B-S6": "Mẹo ở nhà hàng: sợ quá cay thì nói “조금만 맵게 해 주세요.” (“Cho cay một chút thôi ạ.”) Ở đây cũng có 만!",
-   "s.B-S7": "Hôm nay tôi làm bài tập. + Không làm được việc khác.",
+   "s.B-S7": "Hôm nay tôi làm bài tập.",
    "q.B-S7": "Ngày trước kỳ thi bạn chỉ làm gì?",
-   "s.B-S8": "Tiệm bánh này mở cửa vào cuối tuần. + Ngày thường không mở.",
+   "s.B-S8": "Tiệm bánh này mở cửa vào cuối tuần.",
    "q.B-S8": "Bạn chỉ dùng tiếng Hàn khi nào hoặc ở đâu?",
    "q_rule": "Tại sao là “커피만” mà không phải “커피를만”? Giải thích bằng tiếng Việt nhé.",
    "q_rule_label": "커피만 hay 커피를만?",
@@ -1611,25 +1600,25 @@
    "v.B-V8": "周末",
    "v.B-V9": "在家",
    "v.B-V10": "花路",
-   "s.B-S1": "我早上喝咖啡。+ 别的不喝。",
+   "s.B-S1": "我早上喝咖啡。",
    "q.B-S1": "最近有每天都吃或喝的东西吗？用 N만 说一说。",
-   "s.B-S2": "那个主人公爱一个人。+ 不爱别人。",
+   "s.B-S2": "那个主人公爱一个人。",
    "q.B-S2": "你喜欢的韩剧主人公总是只做什么？",
    "c.B-S2": "韩剧小贴士：“너만 보여.”（“我眼里只有你。”）是剧里常见的告白台词。",
-   "s.B-S3": "我最近听这首歌。+ 别的歌不听。",
+   "s.B-S3": "我最近听这首歌。",
    "q.B-S3": "这周有常听的歌或常看的视频吗？用 N만 说一说。",
    "c.B-S3": "K-pop 粉丝用语：“최애”是最喜欢的成员。演唱会上会说“최애만 보여!”（“我眼里只有本命！”）",
-   "s.B-S4": "周一的会开30分钟。+ 不会更长。",
+   "s.B-S4": "周一的会开30分钟。",
    "q.B-S4": "你的公司或学校有“只能这样”的规定吗？",
    "c.B-S4": "职场小贴士：“잠깐만요”（“请稍等”）也是 N만。打电话或开会时会礼貌地说“잠깐만 기다려 주세요.”（“请稍等一下。”）",
-   "s.B-S5": "周末我在家。+ 没出去。",
+   "s.B-S5": "周末我在家。",
    "q.B-S5": "上个周末你只做了什么？",
-   "s.B-S6": "韩国朋友吃辣的菜。+ 不辣的不吃。",
+   "s.B-S6": "韩国朋友吃辣的菜。",
    "q.B-S6": "你的家人或朋友有总是吃的东西吗？用 N만 说一说。",
    "c.B-S6": "餐厅小贴士：担心太辣的话，可以说“조금만 맵게 해 주세요.”（“请做得微辣一点。”）这里也有 만！",
-   "s.B-S7": "今天我做了作业。+ 别的事没做成。",
+   "s.B-S7": "今天我做了作业。",
    "q.B-S7": "考试前一天你只做什么？",
-   "s.B-S8": "这家面包店周末开门。+ 平时不开。",
+   "s.B-S8": "这家面包店周末开门。",
    "q.B-S8": "你只在什么时候或什么地方用韩语？",
    "q_rule": "为什么是“커피만”而不是“커피를만”？请用中文解释。",
    "q_rule_label": "커피만 还是 커피를만？",
@@ -1655,25 +1644,25 @@
    "v.B-V8": "дем алыш күндөрү",
    "v.B-V9": "үйдө",
    "v.B-V10": "гүлдүү жол",
-   "s.B-S1": "Мен эртең менен кофе ичем. + Башка эч нерсе ичпейм.",
+   "s.B-S1": "Мен эртең менен кофе ичем.",
    "q.B-S1": "Азыр күн сайын жеген же ичкен нерсеңиз барбы? N만 менен айтыңыз.",
-   "s.B-S2": "Башкы каарман бир адамды сүйөт. + Башка эч кимди сүйбөйт.",
+   "s.B-S2": "Башкы каарман бир адамды сүйөт.",
    "q.B-S2": "Сүйүктүү дорамаңыздын башкы каарманы дайыма эмне гана кылат?",
    "c.B-S2": "K-драма кеңеши: «너만 보여.» («Мен сени гана көрөм.») – драмалардагы кадимки сүйүү айтуу сөзү.",
-   "s.B-S3": "Азыр бул ырды угам. + Башка ырларды укпайм.",
+   "s.B-S3": "Азыр бул ырды угам.",
    "q.B-S3": "Бул жумада көп уккан ыр же көргөн видео болдубу? N만 менен айтыңыз.",
    "c.B-S3": "K-pop күйөрмандар тили: «최애» – эң жакшы көргөн мүчө. Концертте «최애만 보여!» («Сүйүктүүмдү гана көрөм!») дешет.",
-   "s.B-S4": "Дүйшөмбүдөгү жыйын 30 мүнөт болот. + Узагыраак эмес.",
+   "s.B-S4": "Дүйшөмбүдөгү жыйын 30 мүнөт болот.",
    "q.B-S4": "Ишканаңызда же мектебиңизде «ушул гана» деген эреже барбы?",
    "c.B-S4": "Бизнес кеңеш: «잠깐만요» («Бир азга») да N만. Телефондо же жыйында сылык «잠깐만 기다려 주세요.» («Бир аз күтө туруңуз.») дешет.",
-   "s.B-S5": "Дем алыш күндөрү үйдө болдум. + Сыртка чыккан жокмун.",
+   "s.B-S5": "Дем алыш күндөрү үйдө болдум.",
    "q.B-S5": "Өткөн дем алыш күндөрү эмне гана кылдыңыз?",
-   "s.B-S6": "Кореялык досум ачуу тамак жейт. + Ачуу эмесин жебейт.",
+   "s.B-S6": "Кореялык досум ачуу тамак жейт.",
    "q.B-S6": "Үй-бүлөңүз же досторуңуз дайыма жеген тамак барбы? N만 менен айтыңыз.",
    "c.B-S6": "Ресторан кеңеши: өтө ачуу болот деп кооптонсоңуз, «조금만 맵게 해 주세요.» («Бир аз гана ачуу кылыңыз.») деңиз. Бул жерде да 만 бар!",
-   "s.B-S7": "Бүгүн үй тапшырмасын аткардым. + Башка иш кыла алган жокмун.",
+   "s.B-S7": "Бүгүн үй тапшырмасын аткардым.",
    "q.B-S7": "Сынактын алдындагы күнү эмне гана кыласыз?",
-   "s.B-S8": "Бул наабайкана дем алыш күндөрү ачылат. + Иш күндөрү ачылбайт.",
+   "s.B-S8": "Бул наабайкана дем алыш күндөрү ачылат.",
    "q.B-S8": "Корей тилин качан же кайда гана колдоносуз?",
    "q_rule": "Эмне үчүн «커피를만» эмес, «커피만»? Кыргызча түшүндүрүп бериңиз.",
    "q_rule_label": "커피만 же 커피를만?",
