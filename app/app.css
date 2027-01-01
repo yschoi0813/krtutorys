@@ -108,3 +108,15 @@ ul.check{list-style:none;padding:0;margin:0}ul.check li{padding:6px 0;border-bot
 .wbdl{display:inline-flex;align-items:center;gap:4px;margin:12px 0 0 10px;height:40px;padding:0 16px;border-radius:20px;background:#c0674a;color:#fff;text-decoration:none;font-size:14px;font-weight:600}.wbdl:hover{background:#a9573d}
 @media(max-width:520px){.wbdl{margin-left:0}}
 .wbdl.scene{background:#1f3442}
+
+.b2{min-height:64px}
+.b2 .w2{display:inline-flex;align-items:center;box-shadow:none;background:var(--card);border-color:var(--line);cursor:default}
+.b2 .tile.ch2{border-color:var(--peach);background:light-dark(#fdf3ec,#2c2a28)}
+.b2 .tile.ch2 b,.chip b{font-size:12px}
+.b2 .tile.ch2 b{color:#fff;background:var(--peach);border-radius:8px;padding:1px 7px;margin-right:6px;font-weight:700}
+.s2 .chip{touch-action:none;cursor:grab;position:relative}
+.s2 .chip.gone{display:none}
+.s2 .chip.sel{outline:3px solid var(--coral);outline-offset:2px}
+.s2 .chip.drag{z-index:5;opacity:.9;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.slot2{width:30px;height:30px;border-radius:15px;border:1.5px dashed var(--coral);background:transparent;color:var(--coral);font-size:18px;line-height:1;padding:0;cursor:pointer}
+.b2.selecting{border-color:var(--coral)}

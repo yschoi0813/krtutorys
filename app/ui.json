@@ -23,7 +23,7 @@
    "tiles_ph": "Tippe die Wörter unten an",
    "s1_ins": "Tippe die Wortkarten der Reihe nach an und bilde einen Satz mit {g}. Tippe eine gelegte Karte an, um sie zurückzulegen, oder ziehe sie an eine andere Stelle.",
    "reset1": "Zurücksetzen",
-   "s2_ins": "Setze die Wortkarten ein. Die Karte „wie“ ist freiwillig. Tippe eine Karte an – sie wird an der Cursorposition eingefügt.",
+   "s2_ins": "Setze die Wortkarten ein. Die Karte „wie“ ist freiwillig. Zieh eine Karte in den Satz – oder tippe sie an und dann auf ＋ an der richtigen Stelle.",
    "s3_ins": "Behalte den ersten Satzteil und ergänze deine eigene Meinung.",
    "example": "Beispiel",
    "show_sample": "Beispiel zeigen",
@@ -75,7 +75,8 @@
    "hub_blog": "Zum Blog",
    "wb_dl": "Download (Deutsch)",
    "scene_btn": "Mit dem Kultzitat üben",
-   "song_btn": "Mit dem Songtitel üben"
+   "song_btn": "Mit dem Songtitel üben",
+   "s2_best": "Am natürlichsten klingt:"
   },
   "en": {
    "sub": "Beginner · Change word forms + expand sentences in 3 steps",
@@ -91,7 +92,7 @@
    "tiles_ph": "Tap the words below",
    "s1_ins": "Tap the word cards in order to build a sentence with {g}. Tap a placed card to put it back, or drag it to another spot.",
    "reset1": "Reset",
-   "s2_ins": "Insert the word cards. The “how” card is optional. Tap a card to insert it at the cursor.",
+   "s2_ins": "Insert the word cards. The “how” card is optional. Drag a card into the sentence – or tap it, then tap ＋ where it belongs.",
    "s3_ins": "Keep the first part of the sentence and add your own opinion.",
    "example": "Example",
    "show_sample": "Show example",
@@ -143,7 +144,8 @@
    "hub_blog": "Read the blog",
    "wb_dl": "Download (English)",
    "scene_btn": "Practice with the famous line",
-   "song_btn": "Practice with the song title"
+   "song_btn": "Practice with the song title",
+   "s2_best": "Most natural:"
   },
   "uz": {
    "sub": "Boshlang‘ich daraja · So‘z shaklini o‘zgartirish + gapni 3 bosqichda kengaytirish",
@@ -159,7 +161,7 @@
    "tiles_ph": "Pastdagi so‘zlarni bosing",
    "s1_ins": "So‘z kartalarini tartib bilan bosib, {g} bilan gap tuzing. Qo‘yilgan kartani bossangiz qaytadi, sudrab boshqa joyga ko‘chirish ham mumkin.",
    "reset1": "Qayta boshlash",
-   "s2_ins": "So‘z kartalarini qo‘shing. “Qanday” kartasi ixtiyoriy. Kartani bossangiz, kursor turgan joyga qo‘shiladi.",
+   "s2_ins": "So‘z kartalarini qo‘shing. “Qanday” kartasi ixtiyoriy. Kartani gapga torting – yoki kartani bosib, keyin kerakli joydagi ＋ ni bosing.",
    "s3_ins": "Gapning birinchi qismini qoldiring va o‘z fikringizni qo‘shing.",
    "example": "Namuna",
    "show_sample": "Namunani ko‘rish",
@@ -211,7 +213,8 @@
    "hub_blog": "Blogni o‘qish",
    "wb_dl": "Yuklab olish (o‘zbekcha)",
    "scene_btn": "Mashhur ibora bilan mashq",
-   "song_btn": "Qo‘shiq nomi bilan mashq"
+   "song_btn": "Qo‘shiq nomi bilan mashq",
+   "s2_best": "Eng tabiiy tartib:"
   },
   "ru": {
    "sub": "Начальный уровень · Изменение форм слов + расширение предложений в 3 шага",
@@ -227,7 +230,7 @@
    "tiles_ph": "Нажимай на слова внизу",
    "s1_ins": "Нажимай на карточки по порядку и составь предложение с {g}. Нажми на поставленную карточку, чтобы вернуть её, или перетащи её в другое место.",
    "reset1": "Сбросить",
-   "s2_ins": "Вставь карточки со словами. Карточка «как» – по желанию. Нажми на карточку, и она появится там, где стоит курсор.",
+   "s2_ins": "Вставь карточки со словами. Карточка «как» – по желанию. Перетащи карточку в предложение – или нажми на неё, а потом на ＋ в нужном месте.",
    "s3_ins": "Оставь первую часть предложения и добавь своё мнение.",
    "example": "Пример",
    "show_sample": "Показать пример",
@@ -279,7 +282,8 @@
    "hub_blog": "Читать блог",
    "wb_dl": "Скачать (на русском)",
    "scene_btn": "Практика со знаменитой фразой",
-   "song_btn": "Практика с названием песни"
+   "song_btn": "Практика с названием песни",
+   "s2_best": "Естественнее всего звучит:"
   },
   "vi": {
    "sub": "Sơ cấp · Biến đổi từ + mở rộng câu theo 3 bước",
@@ -295,7 +299,7 @@
    "tiles_ph": "Chạm vào các từ bên dưới",
    "s1_ins": "Chạm lần lượt vào các thẻ từ để tạo câu với {g}. Chạm vào thẻ đã đặt để trả lại, hoặc kéo sang vị trí khác.",
    "reset1": "Làm lại",
-   "s2_ins": "Hãy chèn các thẻ từ. Thẻ “như thế nào” là tùy chọn. Chạm vào thẻ để chèn vào vị trí con trỏ.",
+   "s2_ins": "Hãy chèn các thẻ từ. Thẻ “như thế nào” là tùy chọn. Kéo thẻ vào câu – hoặc chạm vào thẻ rồi chạm ＋ ở vị trí đúng.",
    "s3_ins": "Giữ nguyên vế đầu của câu và thêm ý kiến của bạn.",
    "example": "Ví dụ",
    "show_sample": "Xem ví dụ",
@@ -347,7 +351,8 @@
    "hub_blog": "Đọc blog",
    "wb_dl": "Tải về (tiếng Việt)",
    "scene_btn": "Luyện với câu thoại kinh điển",
-   "song_btn": "Luyện với tên bài hát"
+   "song_btn": "Luyện với tên bài hát",
+   "s2_best": "Tự nhiên nhất là:"
   },
   "zh": {
    "sub": "初级 · 词形变换 + 三步扩展句子",
@@ -363,7 +368,7 @@
    "tiles_ph": "点击下面的词语",
    "s1_ins": "按顺序点击词卡，用 {g} 组成句子。点击已放好的词卡可以放回，也可以拖动到别的位置。",
    "reset1": "重置",
-   "s2_ins": "请插入词卡。“怎么样”卡可选。点击词卡，它会插入到光标位置。",
+   "s2_ins": "请插入词卡。“怎么样”卡可选。把词卡拖进句子里，或者先点词卡，再点正确位置上的＋。",
    "s3_ins": "保留句子的前半部分，补充你自己的想法。",
    "example": "例句",
    "show_sample": "查看例句",
@@ -415,7 +420,8 @@
    "hub_blog": "阅读博客",
    "wb_dl": "下载（中文）",
    "scene_btn": "用经典台词练习",
-   "song_btn": "用歌名练习"
+   "song_btn": "用歌名练习",
+   "s2_best": "最自然的说法："
   },
   "ky": {
    "sub": "Баштапкы деңгээл · Сөз формасын өзгөртүү + сүйлөмдү 3 кадамда кеңейтүү",
@@ -431,7 +437,7 @@
    "tiles_ph": "Төмөнкү сөздөрдү басыңыз",
    "s1_ins": "Сөз карталарын ирети менен басып, {g} менен сүйлөм түзүңүз. Коюлган картаны бассаңыз кайра кайтат, сүйрөп башка жерге жылдырсаңыз да болот.",
    "reset1": "Кайра баштоо",
-   "s2_ins": "Сөз карталарын кошуңуз. “Кантип” картасы милдеттүү эмес. Картаны бассаңыз, курсор турган жерге кошулат.",
+   "s2_ins": "Сөз карталарын кошуңуз. “Кантип” картасы милдеттүү эмес. Картаны сүйлөмгө сүйрөңүз – же картаны басып, анан керектүү жердеги ＋ ту басыңыз.",
    "s3_ins": "Сүйлөмдүн биринчи бөлүгүн калтырып, өз оюңузду кошуңуз.",
    "example": "Мисал",
    "show_sample": "Мисалды көрүү",
@@ -483,7 +489,8 @@
    "hub_blog": "Блогду окуу",
    "wb_dl": "Жүктөп алуу (кыргызча)",
    "scene_btn": "Атактуу сөз менен машыгуу",
-   "song_btn": "Ырдын аталышы менен машыгуу"
+   "song_btn": "Ырдын аталышы менен машыгуу",
+   "s2_best": "Эң табигый тартип:"
   }
  }
 }

@@ -121,9 +121,8 @@ function sentView(i){
   ${st.inp['fb_'+id+'-1']||''}</div>
 
   <div class="card stage s2 ${u1?'':'lock'}"><div><span class="tag">2단계</span><b>단어 카드 넣기</b></div>
-  <p class="ins">${esc(st2.instruction.ko)} 카드를 누르면 커서 위치에 들어가요. <span class="de">${esc(T('s2_ins'))}</span></p>
-  <div class="row" style="margin:0 0 10px">${[...st2.chips,...(st2.optional_chip?[st2.optional_chip]:[])].map((c,k)=>`<button class="chip ${c.optional?'opt':''} ${used(c.text)?'used':''}" data-chip="${k}" ${u1?'':'disabled'}><b>${esc(c.type_ko)}${c.optional?' · 선택':''}</b>${esc(c.text)}</button>`).join('')}</div>
-  <textarea id="t2" aria-label="2단계 답" ${u1?'':'disabled'}>${esc(i2)}</textarea>
+  <p class="ins">${esc(st2.instruction.ko)} 카드를 문장 안으로 끌어 넣거나, 카드를 누른 뒤 넣을 자리의 ＋를 누르세요. <span class="de">${esc(T('s2_ins'))}</span></p>
+  ${b2UI(s,u1)}
   <div class="row"><button class="btn" data-act="c2" ${u1?'':'disabled'}>${D.ui.check.ko}</button><button class="btn ghost" data-act="clr2" ${u1?'':'disabled'}>다시 · ${esc(T('reset1'))}</button>${(st.att[id+'-2']||0)>=2&&!r2?`<button class="btn ghost" data-act="s2">정답 보기</button>`:''}</div>
   ${st.inp['fb_'+id+'-2']||''}</div>
 
@@ -187,6 +186,38 @@ async function sendFeedback(){
   st.fbBusy=false;render();
 }
 let drag=null,dragJustEnded=false;
+let drag2=null;
+function dropIdx2(x,y){
+  const tiles=[...document.querySelectorAll('.b2 .tile')].filter(el=>!drag2||el!==drag2.el);
+  tiles.forEach(el=>el.classList.remove('ins-before','ins-after'));
+  const box=document.querySelector('.b2');if(!box)return null;const br=box.getBoundingClientRect();
+  if(x<br.left-30||x>br.right+30||y<br.top-40||y>br.bottom+40)return null;
+  let idx=tiles.length,mark=null,after=false;
+  for(let i=0;i<tiles.length;i++){const r=tiles[i].getBoundingClientRect();
+    if(y<r.top-4){idx=i;mark=tiles[i];break}
+    if(y<=r.bottom+4&&x<r.left+r.width/2){idx=i;mark=tiles[i];break}}
+  if(!mark&&tiles.length){mark=tiles[tiles.length-1];after=true}
+  if(mark)mark.classList.add(after?'ins-after':'ins-before');
+  // map index among visible tiles (excluding dragged) back to units index
+  if(drag2&&drag2.from!=null&&idx>drag2.from)idx++;
+  return idx}
+document.addEventListener('pointerdown',e=>{
+  const el=e.target.closest('.s2 .chip[data-chip], .b2 .tile.ch2');if(!el||el.disabled)return;
+  drag2={el,k:el.dataset.chip!=null?+el.dataset.chip:null,from:el.dataset.in2!=null?+el.dataset.in2:null,x:e.clientX,y:e.clientY,moved:false,to:null};
+  try{el.setPointerCapture(e.pointerId)}catch(_){}});
+document.addEventListener('pointermove',e=>{
+  if(!drag2)return;const dx=e.clientX-drag2.x,dy=e.clientY-drag2.y;
+  if(!drag2.moved&&Math.hypot(dx,dy)<6)return;
+  drag2.moved=true;drag2.el.classList.add('drag');drag2.el.style.transform=`translate(${dx}px,${dy}px)`;
+  drag2.to=dropIdx2(e.clientX,e.clientY)});
+document.addEventListener('pointerup',()=>{
+  if(!drag2)return;const d=drag2;drag2=null;if(!d.moved)return;
+  dragJustEnded=true;setTimeout(()=>{dragJustEnded=false},300);
+  const s=S[st.view-1];
+  if(d.to==null){if(d.from!=null){units2(s).splice(d.from,1);sync2(s)}render();return}
+  const k=d.k!=null?d.k:units2(s)[d.from].c; put2(s,k,d.to)});
+document.addEventListener('pointercancel',()=>{if(drag2){drag2.el.style.transform='';drag2.el.classList.remove('drag');drag2=null;render()}});
+
 function moveTile(s,from,to){const [p,pl]=pool(s);if(to<0||to>=pl.length||from===to)return;const [k]=pl.splice(from,1);pl.splice(to,0,k);st.inp[s.id+'-1']=pl.map(x=>p[x]).join(' ');delete st.inp['fb_'+s.id+'-1'];render()}
 function dropIndex(x,y){
   const tiles=[...document.querySelectorAll('.build .tile')].filter(el=>el!==drag.el);
@@ -274,14 +305,39 @@ function flex2(s,val){
     return false}
   return go(0,0,chips.map(()=>false),[])?(chips.length>c.chips.length?'opt':'ok'):''
 }
+
+function allChips(s){return [...s.stage2.chips,...(s.stage2.optional_chip?[s.stage2.optional_chip]:[])]}
+function seq2(s,val){ // split a sentence into stage1 tokens / chips; null if not possible
+  const toks=s.stage1.tiles.tokens, ch=allChips(s), cl=x=>tight(x).replace(/[.?!。]/g,''), v=cl(val);
+  function go(pos,ti,used,out){
+    if(pos===v.length)return ti===toks.length?out:null;
+    if(ti<toks.length){const t=cl(toks[ti]);if(t&&v.startsWith(t,pos)){const r=go(pos+t.length,ti+1,used,out.concat({t:toks[ti],c:-1}));if(r)return r}}
+    for(let k=0;k<ch.length;k++){if(used.includes(k))continue;const t=cl(ch[k].text);if(t&&v.startsWith(t,pos)){const r=go(pos+t.length,ti,used.concat(k),out.concat({t:ch[k].text,c:k}));if(r)return r}}
+    return null}
+  return go(0,0,[],[])}
+function units2(s){const id=s.id+'-2';st.b2=st.b2||{};
+  if(!st.b2[id]){const prev=st.inp[id];st.b2[id]=(prev&&seq2(s,prev))||s.stage1.tiles.tokens.map(t=>({t,c:-1}))}
+  return st.b2[id]}
+function sync2(s){const id=s.id+'-2';st.inp[id]=units2(s).map(x=>x.t).join(' ');delete st.inp['fb_'+id]}
+function b2UI(s,u1){const id=s.id+'-2',un=units2(s),done=st.res[id]==='ok'||st.res[id]==='shown',sel=st.sel2==null?null:st.sel2,ch=allChips(s);
+  const inSent=un.filter(x=>x.c>=0).map(x=>x.c);
+  const slot=i=>sel!=null&&!done?`<button class="slot2" data-slot="${i}" aria-label="여기에 넣기">＋</button>`:'';
+  let h=`<div class="build b2 ${st.res[id]==='ok'?'ok':''} ${sel!=null?'selecting':''}" aria-label="2단계 문장">`;
+  un.forEach((x,i)=>{h+=slot(i)+(x.c>=0?`<button class="tile ch2" data-in2="${i}" ${done||!u1?'disabled':''} aria-label="${esc(x.t)} (누르면 빼기)"><b>${esc(ch[x.c].type_ko)}</b>${esc(x.t)}</button>`:`<span class="tile w2">${esc(x.t)}</span>`)});
+  h+=slot(un.length)+'</div>';
+  if(!done)h+=`<div class="row" style="margin:10px 0 0">${ch.map((c,k)=>`<button class="chip ${c.optional?'opt':''} ${inSent.includes(k)?'gone':''} ${sel===k?'sel':''}" data-chip="${k}" ${u1?'':'disabled'}><b>${esc(c.type_ko)}${c.optional?' · 선택':''}</b>${esc(c.text)}</button>`).join('')}</div>`;
+  if(sel!=null&&!done)h+=`<p class="tip">＋를 눌러 ‘${esc(ch[sel].text)}’ 카드를 넣을 자리를 고르세요.</p>`;
+  return h}
+function put2(s,k,i){const un=units2(s);const old=un.findIndex(x=>x.c===k);let at=i;if(old>=0){un.splice(old,1);if(old<at)at--}un.splice(Math.max(0,Math.min(un.length,at)),0,{t:allChips(s)[k].text,c:k});st.sel2=null;sync2(s);render()}
 function check2(s){
-  const id=s.id+'-2', val=document.getElementById('t2').value; st.inp[id]=val; const c=s.stage2;
+  const id=s.id+'-2'; sync2(s); const val=st.inp[id]; const c=s.stage2;
   let html;
   const pf2=preFb(id,val);if(pf2){st.inp['fb_'+id]=pf2+askBtn(2);render();return}
   const opt=c.optional_chip?c.optional_chip.text:'';
-  if((c.accepted_with_optional||[]).some(a=>tight(a)===tight(val))){st.res[id]='ok';html=fbBox('ok','정답이에요! ‘어떻게’ 카드까지 넣어서 문장이 더 풍부해졌어요. 👏',T('s2_opt_ok'))}
-  else if(c.accepted.some(a=>tight(a)===tight(val))){st.res[id]='ok';html=fbBox('ok',FL.correct.ko+(opt?` 다음에는 ‘${opt}’ 카드도 넣어 보세요.`:''),T('correct')+(opt?' '+T('s2_try_opt',opt):''))}
-  else if(flex2(s,val)){const f=flex2(s,val);st.res[id]='ok';const best=f==='opt'&&(c.accepted_with_optional||[])[0]?c.accepted_with_optional[0]:c.answer;html=fbBox('ok','정답이에요! 👏 이런 순서도 자주 써요: '+best,T('correct')+' → '+best)}
+  const bestMsg=(b)=>tight(b)===tight(val)?'':' 💡 가장 자연스러운 순서는 이거예요: '+b, bestDe=(b)=>tight(b)===tight(val)?'':' '+T('s2_best')+' '+b;
+  if((c.accepted_with_optional||[]).some(a=>tight(a)===tight(val))){st.res[id]='ok';const b=c.accepted_with_optional[0];html=fbBox('ok','정답이에요! ‘어떻게’ 카드까지 넣어서 문장이 더 풍부해졌어요. 👏'+bestMsg(b),T('s2_opt_ok')+bestDe(b))}
+  else if(c.accepted.some(a=>tight(a)===tight(val))){st.res[id]='ok';html=fbBox('ok',FL.correct.ko+bestMsg(c.answer)+(opt?` 다음에는 ‘${opt}’ 카드도 넣어 보세요.`:''),T('correct')+bestDe(c.answer)+(opt?' '+T('s2_try_opt',opt):''))}
+  else if(flex2(s,val)){const f=flex2(s,val);st.res[id]='ok';const b=f==='opt'&&(c.accepted_with_optional||[])[0]?c.accepted_with_optional[0]:c.answer;html=fbBox('ok',FL.correct.ko+bestMsg(b),T('correct')+bestDe(b))}
   else{attempt(id);
     const miss=c.chips.map(x=>x.text).filter(t=>!tight(val).includes(tight(t)));
     if(miss.length)html=fbBox('retry',c.feedback.missing_chip.ko.replace('{chip}',miss[0]),T('s2_missing_chip',miss[0]));
@@ -354,16 +410,15 @@ document.querySelector('#tpanel .quick').addEventListener('click',e=>{const b=e.
 
 document.addEventListener('click',e=>{
   const g=e.target.closest('[data-go]');
-  if(g){st.view=Math.max(0,Math.min(views.length-1,+g.dataset.go));render();window.scrollTo({top:0});return}
+  if(g){st.sel2=null;st.view=Math.max(0,Math.min(views.length-1,+g.dataset.go));render();window.scrollTo({top:0});return}
   const rt=e.target.closest('[data-rate]');
   if(rt){st.fbTxt=(document.getElementById('fbtxt')||{}).value||st.fbTxt;st.fbRate=+rt.dataset.rate;st.fbErr='';render();return}
   const ch=e.target.closest('[data-chip]');
-  if(ch){const s=S[st.view-1], ta=document.getElementById('t2'), txt=[...s.stage2.chips,...(s.stage2.optional_chip?[s.stage2.optional_chip]:[])][+ch.dataset.chip].text;
-    const p=document.activeElement===ta||ta.dataset.pos?(+ta.dataset.pos||ta.selectionStart):0;
-    const v=ta.value, before=v.slice(0,p), after=v.slice(p);
-    const ins=(before&&!/\s$/.test(before)?' ':'')+txt+(after&&!/^\s/.test(after)?' ':'');
-    st.inp[s.id+'-2']=before+ins+after; render();
-    const t2=document.getElementById('t2'); const np=(before+ins).length; t2.focus(); t2.setSelectionRange(np,np); t2.dataset.pos=np; return}
+  if(ch){if(dragJustEnded){dragJustEnded=false;return}const k=+ch.dataset.chip;st.sel2=st.sel2===k?null:k;render();return}
+  const sl=e.target.closest('[data-slot]');
+  if(sl){const s=S[st.view-1];if(st.sel2!=null)put2(s,st.sel2,+sl.dataset.slot);return}
+  const in2=e.target.closest('[data-in2]');
+  if(in2){if(dragJustEnded){dragJustEnded=false;return}const s=S[st.view-1];units2(s).splice(+in2.dataset.in2,1);st.sel2=null;sync2(s);render();return}
   const tl=e.target.closest('[data-tile]');
   if(tl){const s=S[st.view-1],[p,pl]=pool(s),k=+tl.dataset.tile;if(!pl.includes(k)){pl.push(k);st.inp[s.id+'-1']=pl.map(x=>p[x]).join(' ');delete st.inp['fb_'+s.id+'-1']}render();return}
   if(dragJustEnded){dragJustEnded=false;return}
@@ -379,10 +434,10 @@ document.addEventListener('click',e=>{
     if(st.res[id1]){st.open[s.id+'-2']=true;if(st.res[s.id+'-2'])st.open[s.id+'-3']=true}
     delete st.res[id1];st.placed[id1]=[];st.inp[id1]='';delete st.inp['fb_'+id1];render()}
   else if(act==='c2')check2(s);
-  else if(act==='clr2'){const id2=s.id+'-2';st.open=st.open||{};if(st.res[id2])st.open[s.id+'-3']=true;delete st.res[id2];st.inp[id2]=st.res[s.id+'-1']?s.stage1.answer:'';delete st.inp['fb_'+id2];render();const t=document.getElementById('t2');if(t){t.focus();const n=t.value.length;t.setSelectionRange(n,n);t.dataset.pos=n}}
+  else if(act==='clr2'){const id2=s.id+'-2';st.open=st.open||{};if(st.res[id2])st.open[s.id+'-3']=true;delete st.res[id2];st.b2=st.b2||{};delete st.b2[id2];st.sel2=null;delete st.inp[id2];units2(s);sync2(s);render()}
   else if(act==='c3')check3(s);
   else if(act==='s1'){const [p]=pool(s),used=[];st.placed[s.id+'-1']=s.stage1.tiles.tokens.map(t=>{const k=p.findIndex((w,i)=>w===t&&!used.includes(i));used.push(k);return k});st.res[s.id+'-1']='shown';st.inp[s.id+'-1']=s.stage1.answer;st.inp['fb_'+s.id+'-1']=fbBox('almost','정답: '+s.stage1.answer,T('s1_shown'));render()}
-  else if(act==='s2'){st.res[s.id+'-2']='shown';st.inp[s.id+'-2']=s.stage2.answer;st.inp['fb_'+s.id+'-2']=fbBox('almost','정답: '+s.stage2.answer+((s.stage2.accepted_with_optional||[])[0]?' / 어떻게 카드까지: '+s.stage2.accepted_with_optional[0]:''),T('s2_shown'));render()}
+  else if(act==='s2'){st.res[s.id+'-2']='shown';st.inp[s.id+'-2']=s.stage2.answer;st.b2=st.b2||{};st.b2[s.id+'-2']=seq2(s,s.stage2.answer)||st.b2[s.id+'-2'];st.sel2=null;st.inp['fb_'+s.id+'-2']=fbBox('almost','정답: '+s.stage2.answer+((s.stage2.accepted_with_optional||[])[0]?' / 어떻게 카드까지: '+s.stage2.accepted_with_optional[0]:''),T('s2_shown'));render()}
   else if(act==='ask'){const n=a.dataset.st;const mine=s?st.inp[s.id+'-'+n]||'':'';openTutor(`${n}단계 제 답은 '${mine}'이에요. 어디를 고치면 좋을까요? 정답은 말하지 말고 힌트를 주세요.`)}
   else if(act==='fbsend')sendFeedback();
   else if(act==='ex3'){st.inp['ex_'+s.id]=1;render()}
