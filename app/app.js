@@ -124,7 +124,7 @@ function sentView(i){
   <p class="ins">${esc(st2.instruction.ko)} 카드를 누르면 커서 위치에 들어가요. <span class="de">${esc(T('s2_ins'))}</span></p>
   <div class="row" style="margin:0 0 10px">${[...st2.chips,...(st2.optional_chip?[st2.optional_chip]:[])].map((c,k)=>`<button class="chip ${c.optional?'opt':''} ${used(c.text)?'used':''}" data-chip="${k}" ${u1?'':'disabled'}><b>${esc(c.type_ko)}${c.optional?' · 선택':''}</b>${esc(c.text)}</button>`).join('')}</div>
   <textarea id="t2" aria-label="2단계 답" ${u1?'':'disabled'}>${esc(i2)}</textarea>
-  <div class="row"><button class="btn" data-act="c2" ${u1?'':'disabled'}>${D.ui.check.ko}</button>${(st.att[id+'-2']||0)>=2&&!r2?`<button class="btn ghost" data-act="s2">정답 보기</button>`:''}</div>
+  <div class="row"><button class="btn" data-act="c2" ${u1?'':'disabled'}>${D.ui.check.ko}</button><button class="btn ghost" data-act="clr2" ${u1?'':'disabled'}>다시 · ${esc(T('reset1'))}</button>${(st.att[id+'-2']||0)>=2&&!r2?`<button class="btn ghost" data-act="s2">정답 보기</button>`:''}</div>
   ${st.inp['fb_'+id+'-2']||''}</div>
 
   <div class="card stage s3 ${u2?'':'lock'}"><div><span class="tag">3단계</span><b>${esc(D.meta.s3_title_ko||PART+' + 나의 생각')}</b></div>
@@ -259,6 +259,21 @@ function check1(s){
   st.inp['fb_'+id]=html; render();
 }
 
+
+function flex2(s,val){
+  const c=s.stage2, toks=s.stage1.tiles.tokens, cl=x=>tight(x).replace(/[.?!。]/g,'');
+  const opt=c.optional_chip?c.optional_chip.text:'';
+  const chips=c.chips.map(x=>x.text).concat(opt&&cl(val).includes(cl(opt))?[opt]:[]);
+  const acc=(c.accepted||[]).concat(c.accepted_with_optional||[]);
+  const glue=[];for(let i=0;i<toks.length-1;i++){const pr=cl(toks[i])+cl(toks[i+1]);if(acc.length&&acc.every(a=>cl(a).includes(pr)))glue.push(i)}
+  const v=cl(val);
+  function go(pos,ti,used,seq){
+    if(pos===v.length)return ti===toks.length&&used.every(Boolean)&&seq[seq.length-1]==='t'+(toks.length-1)&&glue.every(g=>{const k=seq.indexOf('t'+g);return seq[k+1]==='t'+(g+1)});
+    if(ti<toks.length){const t=cl(toks[ti]);if(t&&v.startsWith(t,pos)&&go(pos+t.length,ti+1,used,seq.concat('t'+ti)))return true}
+    for(let k=0;k<chips.length;k++){if(used[k])continue;const t=cl(chips[k]);if(t&&v.startsWith(t,pos)){const u=used.slice();u[k]=true;if(go(pos+t.length,ti,u,seq.concat('c'+k)))return true}}
+    return false}
+  return go(0,0,chips.map(()=>false),[])?(chips.length>c.chips.length?'opt':'ok'):''
+}
 function check2(s){
   const id=s.id+'-2', val=document.getElementById('t2').value; st.inp[id]=val; const c=s.stage2;
   let html;
@@ -266,6 +281,7 @@ function check2(s){
   const opt=c.optional_chip?c.optional_chip.text:'';
   if((c.accepted_with_optional||[]).some(a=>tight(a)===tight(val))){st.res[id]='ok';html=fbBox('ok','정답이에요! ‘어떻게’ 카드까지 넣어서 문장이 더 풍부해졌어요. 👏',T('s2_opt_ok'))}
   else if(c.accepted.some(a=>tight(a)===tight(val))){st.res[id]='ok';html=fbBox('ok',FL.correct.ko+(opt?` 다음에는 ‘${opt}’ 카드도 넣어 보세요.`:''),T('correct')+(opt?' '+T('s2_try_opt',opt):''))}
+  else if(flex2(s,val)){const f=flex2(s,val);st.res[id]='ok';const best=f==='opt'&&(c.accepted_with_optional||[])[0]?c.accepted_with_optional[0]:c.answer;html=fbBox('ok','정답이에요! 👏 이런 순서도 자주 써요: '+best,T('correct')+' → '+best)}
   else{attempt(id);
     const miss=c.chips.map(x=>x.text).filter(t=>!tight(val).includes(tight(t)));
     if(miss.length)html=fbBox('retry',c.feedback.missing_chip.ko.replace('{chip}',miss[0]),T('s2_missing_chip',miss[0]));
@@ -363,6 +379,7 @@ document.addEventListener('click',e=>{
     if(st.res[id1]){st.open[s.id+'-2']=true;if(st.res[s.id+'-2'])st.open[s.id+'-3']=true}
     delete st.res[id1];st.placed[id1]=[];st.inp[id1]='';delete st.inp['fb_'+id1];render()}
   else if(act==='c2')check2(s);
+  else if(act==='clr2'){const id2=s.id+'-2';st.open=st.open||{};if(st.res[id2])st.open[s.id+'-3']=true;delete st.res[id2];st.inp[id2]=st.res[s.id+'-1']?s.stage1.answer:'';delete st.inp['fb_'+id2];render();const t=document.getElementById('t2');if(t){t.focus();const n=t.value.length;t.setSelectionRange(n,n);t.dataset.pos=n}}
   else if(act==='c3')check3(s);
   else if(act==='s1'){const [p]=pool(s),used=[];st.placed[s.id+'-1']=s.stage1.tiles.tokens.map(t=>{const k=p.findIndex((w,i)=>w===t&&!used.includes(i));used.push(k);return k});st.res[s.id+'-1']='shown';st.inp[s.id+'-1']=s.stage1.answer;st.inp['fb_'+s.id+'-1']=fbBox('almost','정답: '+s.stage1.answer,T('s1_shown'));render()}
   else if(act==='s2'){st.res[s.id+'-2']='shown';st.inp[s.id+'-2']=s.stage2.answer;st.inp['fb_'+s.id+'-2']=fbBox('almost','정답: '+s.stage2.answer+((s.stage2.accepted_with_optional||[])[0]?' / 어떻게 카드까지: '+s.stage2.accepted_with_optional[0]:''),T('s2_shown'));render()}
@@ -375,7 +392,7 @@ document.addEventListener('input',e=>{
   if(e.target.id==='fbtxt'){st.fbTxt=e.target.value;save();return}
   const s=S[st.view-1];
   if(e.target.id==='vin')st.inp[V[st.vi].id]=e.target.value;
-  if(s&&/^t[123]$/.test(e.target.id)){st.inp[s.id+'-'+e.target.id[1]]=e.target.value;if(e.target.id==='t2')e.target.dataset.pos=e.target.selectionStart}
+  if(s&&/^t[123]$/.test(e.target.id)){st.inp[s.id+'-'+e.target.id[1]]=e.target.value;if(e.target.id==='t2'){e.target.dataset.pos=e.target.selectionStart;const v=tight(e.target.value);document.querySelectorAll('.s2 [data-chip]').forEach(b=>{const x=[...s.stage2.chips,...(s.stage2.optional_chip?[s.stage2.optional_chip]:[])][+b.dataset.chip];if(x)b.classList.toggle('used',v.includes(tight(x.text)))})}}
   save();
 });
 document.addEventListener('keyup',e=>{if(e.target.id==='t2')e.target.dataset.pos=e.target.selectionStart});
