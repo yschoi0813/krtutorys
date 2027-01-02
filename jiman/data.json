@@ -834,29 +834,29 @@
   {
    "id": "B-S3",
    "source": [
-    "성균관 기숙사는 무료였어요.",
-    "지금은 기숙사비를 내요."
+    "옛날에는 기숙사가 무료였어요.",
+    "지금은 돈을 내요."
    ],
-   "de": "Das Wohnheim des Seonggyungwan war kostenlos. + Heute zahlt man Wohnheimgebühren.",
+   "de": "Früher war das Wohnheim kostenlos. + Heute zahlt man Geld.",
    "stage1": {
     "id": "B-S3-1",
     "instruction": {
      "ko": "단어 타일을 순서대로 눌러 -지만 문장을 만드세요.",
      "de": ""
     },
-    "answer": "성균관 기숙사는 무료였지만 지금은 기숙사비를 내요.",
+    "answer": "옛날에는 기숙사가 무료였지만 지금은 돈을 내요.",
     "accepted": [
-     "성균관 기숙사는 무료였지만 지금은 기숙사비를 내요."
+     "옛날에는 기숙사가 무료였지만 지금은 돈을 내요."
     ],
     "target_form": "무료였지만",
     "rule": "past",
     "tiles": {
      "tokens": [
-      "성균관",
-      "기숙사는",
+      "옛날에는",
+      "기숙사가",
       "무료였지만",
       "지금은",
-      "기숙사비를",
+      "돈을",
       "내요."
      ],
      "distractors": [
@@ -879,9 +879,9 @@
     },
     "chips": [
      {
-      "type_ko": "언제",
-      "type_de": "wann",
-      "text": "조선 시대에"
+      "type_ko": "어디",
+      "type_de": "wo",
+      "text": "학교"
      },
      {
       "type_ko": "얼마나",
@@ -895,18 +895,16 @@
      "text": "대학생들이",
      "optional": true
     },
-    "answer": "조선 시대에 성균관 기숙사는 무료였지만 지금은 매달 기숙사비를 내요.",
+    "answer": "옛날에는 학교 기숙사가 무료였지만 지금은 매달 돈을 내요.",
     "accepted": [
-     "조선 시대에 성균관 기숙사는 무료였지만 지금은 매달 기숙사비를 내요.",
-     "성균관 기숙사는 조선 시대에 무료였지만 지금은 매달 기숙사비를 내요."
+     "옛날에는 학교 기숙사가 무료였지만 지금은 매달 돈을 내요."
     ],
     "accepted_with_optional": [
-     "조선 시대에 성균관 기숙사는 무료였지만 지금은 대학생들이 매달 기숙사비를 내요.",
-     "성균관 기숙사는 조선 시대에 무료였지만 지금은 대학생들이 매달 기숙사비를 내요."
+     "옛날에는 학교 기숙사가 무료였지만 지금은 대학생들이 매달 돈을 내요."
     ],
     "check": {
      "must_contain": [
-      "조선 시대에",
+      "학교",
       "매달",
       "무료였지만"
      ]
@@ -928,19 +926,19 @@
      "ko": "앞 내용은 그대로, 뒤에 다르거나 반대되는 내용, 또는 나의 생각을 쓰세요.",
      "de": "Der erste Teil bleibt – ergänze etwas Gegensätzliches oder deine eigene Meinung."
     },
-    "base": "성균관 기숙사는 무료였다",
+    "base": "옛날에는 기숙사가 무료였지만",
     "question": {
-     "ko": "성균관 학생들의 생활은 어땠을까요?",
-     "de": "Wie war wohl das Leben der Seonggyungwan-Studenten?"
+     "ko": "옛날 학생들의 생활은 어땠을까요?",
+     "de": "Wie war das Leben der Studierenden früher?"
     },
-    "frame": "성균관 기숙사는 무료였다 ➜ ______지만, ______.",
+    "frame": "옛날에는 기숙사가 무료였다 ➜ ______지만, ______.",
     "open_answer": true,
     "samples": [
-     "성균관 기숙사는 무료였지만, 시험을 아주 많이 봤어요.",
-     "성균관 기숙사는 무료였지만, 생활은 쉽지 않았을 거예요."
+     "옛날에는 기숙사가 무료였지만, 방이 아주 작았어요.",
+     "옛날에는 기숙사가 무료였지만, 시험을 아주 많이 봤어요."
     ],
     "check": {
-     "must_start_with": "성균관 기숙사는 무료였지만",
+     "must_start_with": "옛날에는 기숙사가 무료였지만",
      "must_contain_any": [
       "저는",
       "제가"
@@ -1634,8 +1632,8 @@
    "q.B-S1": "Was denkst du über Sport? Was ist gut daran?",
    "s.B-S2": "Die Prüfung ist schwer. + Ich lerne fleißig.",
    "q.B-S2": "Was machst du, wenn eine Prüfung schwer ist?",
-   "s.B-S3": "Das Wohnheim des Seonggyungwan war kostenlos. + Heute zahlt man Wohnheimgebühren.",
-   "q.B-S3": "Wie war wohl das Leben der Seonggyungwan-Studenten?",
+   "s.B-S3": "Früher war das Wohnheim kostenlos. + Heute zahlt man Geld.",
+   "q.B-S3": "Wie war das Leben der Studierenden früher?",
    "c.B-S3": "Seonggyungwan: die staatliche Universität der Joseon-Zeit. Die Studenten zahlten weder Studien- noch Wohnheimgebühren – schrieben aber über 30 Prüfungen im Monat.",
    "s.B-S4": "Koreaner essen viel Reis. + Deutsche essen viel Brot.",
    "q.B-S4": "Was essen die Menschen in Deutschland zum Frühstück?",
@@ -1682,8 +1680,8 @@
    "q.B-S1": "What do you think about exercise? What’s good about it?",
    "s.B-S2": "The exam is difficult. + I study hard.",
    "q.B-S2": "What do you do when an exam is difficult?",
-   "s.B-S3": "The Seonggyungwan dorm was free. + Now students pay dorm fees.",
-   "q.B-S3": "What do you think life was like for Seonggyungwan students?",
+   "s.B-S3": "In the past, the dorm was free. + Now you pay money.",
+   "q.B-S3": "What was student life like in the past?",
    "c.B-S3": "Seonggyungwan: the national university of the Joseon era. Students paid no tuition or dorm fees – but took over 30 exams a month.",
    "s.B-S4": "Koreans eat a lot of rice. + Germans eat a lot of bread.",
    "q.B-S4": "What do people in your country eat for breakfast?",
@@ -1730,8 +1728,8 @@
    "q.B-S1": "Sport haqida nima deb o‘ylaysiz? Uning nimasi yaxshi?",
    "s.B-S2": "Imtihon qiyin. + Tirishib o‘qiyman.",
    "q.B-S2": "Imtihon qiyin bo‘lsa, nima qilasiz?",
-   "s.B-S3": "Seonggyungvan yotoqxonasi bepul edi. + Hozir yotoqxona uchun pul to‘lanadi.",
-   "q.B-S3": "Seonggyungvan talabalarining hayoti qanday bo‘lgan deb o‘ylaysiz?",
+   "s.B-S3": "Ilgari yotoqxona bepul edi. + Hozir pul to‘lanadi.",
+   "q.B-S3": "Qadimda talabalar hayoti qanday bo‘lgan?",
    "c.B-S3": "Seonggyungvan: Joseon davrining davlat universiteti. Talabalar o‘qish va yotoqxona uchun pul to‘lamagan, lekin oyiga 30 dan ortiq imtihon topshirgan.",
    "s.B-S4": "Koreyslar ko‘p guruch yeydi. + Nemislar ko‘p non yeydi.",
    "q.B-S4": "Sizning mamlakatingizda odamlar nonushtaga nima yeydi?",
@@ -1778,8 +1776,8 @@
    "q.B-S1": "Что ты думаешь о спорте? Что в нём хорошего?",
    "s.B-S2": "Экзамен трудный. + Я усердно учусь.",
    "q.B-S2": "Что ты делаешь, когда экзамен трудный?",
-   "s.B-S3": "Общежитие Сонгюнгвана было бесплатным. + Сейчас за общежитие платят.",
-   "q.B-S3": "Как, по-твоему, жили студенты Сонгюнгвана?",
+   "s.B-S3": "Раньше общежитие было бесплатным. + Сейчас за него платят.",
+   "q.B-S3": "Какой была жизнь студентов раньше?",
    "c.B-S3": "Сонгюнгван: государственный университет эпохи Чосон. Студенты не платили за учёбу и общежитие, но сдавали больше 30 экзаменов в месяц.",
    "s.B-S4": "Корейцы едят много риса. + Немцы едят много хлеба.",
    "q.B-S4": "Что едят на завтрак в твоей стране?",
@@ -1826,8 +1824,8 @@
    "q.B-S1": "Bạn nghĩ gì về tập thể dục? Điều gì tốt?",
    "s.B-S2": "Kỳ thi khó. + Tôi học chăm chỉ.",
    "q.B-S2": "Khi kỳ thi khó, bạn làm gì?",
-   "s.B-S3": "Ký túc xá Seonggyungwan từng miễn phí. + Bây giờ phải trả tiền ký túc xá.",
-   "q.B-S3": "Bạn nghĩ cuộc sống của học sinh Seonggyungwan thế nào?",
+   "s.B-S3": "Ngày xưa ký túc xá miễn phí. + Bây giờ phải trả tiền.",
+   "q.B-S3": "Cuộc sống của sinh viên ngày xưa thế nào?",
    "c.B-S3": "Seonggyungwan: trường đại học quốc lập thời Joseon. Học sinh không phải đóng học phí và tiền ký túc xá, nhưng thi hơn 30 lần mỗi tháng.",
    "s.B-S4": "Người Hàn ăn nhiều cơm. + Người Đức ăn nhiều bánh mì.",
    "q.B-S4": "Người ở nước bạn ăn gì vào bữa sáng?",
@@ -1874,8 +1872,8 @@
    "q.B-S1": "你怎么看运动？有什么好处？",
    "s.B-S2": "考试很难。+ 我努力学习。",
    "q.B-S2": "考试难的时候你怎么办？",
-   "s.B-S3": "成均馆的宿舍以前是免费的。+ 现在要交住宿费。",
-   "q.B-S3": "你觉得成均馆学生的生活是什么样的？",
+   "s.B-S3": "以前宿舍是免费的。+ 现在要交钱。",
+   "q.B-S3": "以前学生的生活是什么样的？",
    "c.B-S3": "成均馆：朝鲜时代的国立大学。学生不交学费和住宿费，但每个月要考三十多次试。",
    "s.B-S4": "韩国人吃很多米饭。+ 德国人吃很多面包。",
    "q.B-S4": "你们国家的人早饭吃什么？",
@@ -1922,8 +1920,8 @@
    "q.B-S1": "Спорт жөнүндө эмне ойлойсуз? Анын эмнеси жакшы?",
    "s.B-S2": "Сынак кыйын. + Тырышып окуйм.",
    "q.B-S2": "Сынак кыйын болгондо эмне кыласыз?",
-   "s.B-S3": "Сонгюнгвандын жатаканасы акысыз болгон. + Азыр жатакана акысын төлөшөт.",
-   "q.B-S3": "Сонгюнгван студенттеринин жашоосу кандай болгон деп ойлойсуз?",
+   "s.B-S3": "Илгери жатакана акысыз болчу. + Азыр акча төлөшөт.",
+   "q.B-S3": "Илгери студенттердин жашоосу кандай болгон?",
    "c.B-S3": "Сонгюнгван: Чосон доорунун мамлекеттик университети. Студенттер окуу жана жатакана акысын төлөгөн эмес, бирок айына 30дан ашык сынак тапшырышкан.",
    "s.B-S4": "Корейлер көп күрүч жешет. + Немецтер көп нан жешет.",
    "q.B-S4": "Сиздин өлкөдө адамдар эртең менен эмне жешет?",

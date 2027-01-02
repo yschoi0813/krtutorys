@@ -1243,42 +1243,42 @@
   {
    "id": "B-S8",
    "source": [
-    "스펙을 많이 쌓아요.",
-    "그것보다 일을 잘하는 능력이 더 중요해요."
+    "자격증을 많이 따요.",
+    "그것보다 일을 잘하는 것이 더 중요해요."
    ],
-   "de": "Ich sammle viele Qualifikationen (Specs). + Die Arbeit gut machen zu können ist wichtiger.",
+   "de": "Ich mache viele Zertifikate. + Die Arbeit gut zu machen ist wichtiger.",
    "stage1": {
     "id": "B-S8-1",
     "instruction": {
      "ko": "단어 타일을 순서대로 눌러 -(으)ㄴ/는 것 문장을 만드세요.",
      "de": ""
     },
-    "answer": "스펙을 많이 쌓는 것보다 일을 잘하는 능력이 더 중요해요.",
+    "answer": "자격증을 많이 따는 것보다 일을 잘하는 것이 더 중요해요.",
     "accepted": [
-     "스펙을 많이 쌓는 것보다 일을 잘하는 능력이 더 중요해요."
+     "자격증을 많이 따는 것보다 일을 잘하는 것이 더 중요해요."
     ],
-    "target_form": "쌓는",
+    "target_form": "따는",
     "rule": "verb",
     "tiles": {
      "tokens": [
-      "스펙을",
+      "자격증을",
       "많이",
-      "쌓는",
+      "따는",
       "것보다",
       "일을",
       "잘하는",
-      "능력이",
+      "것이",
       "더",
       "중요해요."
      ],
      "distractors": [
-      "쌓은",
-      "쌓을"
+      "딴",
+      "딸"
      ]
     },
     "check": {
      "must_contain": [
-      "쌓는"
+      "따는"
      ],
      "connector_errors": true
     }
@@ -1307,20 +1307,20 @@
      "text": "실제로",
      "optional": true
     },
-    "answer": "요즘 회사에서는 스펙을 많이 쌓는 것보다 일을 잘하는 능력이 더 중요해요.",
+    "answer": "요즘 회사에서는 자격증을 많이 따는 것보다 일을 잘하는 것이 더 중요해요.",
     "accepted": [
-     "요즘 회사에서는 스펙을 많이 쌓는 것보다 일을 잘하는 능력이 더 중요해요.",
-     "회사에서는 요즘 스펙을 많이 쌓는 것보다 일을 잘하는 능력이 더 중요해요."
+     "요즘 회사에서는 자격증을 많이 따는 것보다 일을 잘하는 것이 더 중요해요.",
+     "회사에서는 요즘 자격증을 많이 따는 것보다 일을 잘하는 것이 더 중요해요."
     ],
     "accepted_with_optional": [
-     "요즘 회사에서는 스펙을 많이 쌓는 것보다 실제로 일을 잘하는 능력이 더 중요해요.",
-     "회사에서는 요즘 스펙을 많이 쌓는 것보다 실제로 일을 잘하는 능력이 더 중요해요."
+     "요즘 회사에서는 자격증을 많이 따는 것보다 실제로 일을 잘하는 것이 더 중요해요.",
+     "회사에서는 요즘 자격증을 많이 따는 것보다 실제로 일을 잘하는 것이 더 중요해요."
     ],
     "check": {
      "must_contain": [
       "요즘",
       "회사에서는",
-      "쌓는"
+      "따는"
      ]
     },
     "feedback": {
@@ -1340,19 +1340,19 @@
      "ko": "‘-는 것’ 부분은 그대로, 뒤에 그것에 대한 나의 생각을 쓰세요.",
      "de": "Der „-는 것“-Teil bleibt – sag, was du darüber denkst."
     },
-    "base": "스펙을 많이 쌓다",
+    "base": "자격증을 많이 따는 것은",
     "question": {
-     "ko": "취업을 위해 스펙을 쌓는 것에 대해 어떻게 생각해요?",
-     "de": "Was denkst du darüber, für die Jobsuche Specs zu sammeln?"
+     "ko": "자격증을 많이 따는 것에 대해 어떻게 생각해요?",
+     "de": "Was denkst du darüber, viele Zertifikate zu machen?"
     },
-    "frame": "스펙을 많이 쌓다 ➜ 스펙을 많이 쌓는 것은 ______.",
+    "frame": "자격증을 많이 따다 ➜ 자격증을 많이 따는 것은 ______.",
     "open_answer": true,
     "samples": [
-     "스펙을 많이 쌓는 것은 중요하지만, 경험도 필요하다고 생각해요.",
-     "스펙을 많이 쌓는 것은 시간과 돈이 많이 들어요."
+     "자격증을 많이 따는 것은 중요하지만, 경험도 필요하다고 생각해요.",
+     "자격증을 많이 따는 것은 시간과 돈이 많이 들어요."
     ],
     "check": {
-     "must_start_with": "스펙을 많이 쌓는 것은",
+     "must_start_with": "자격증을 많이 따는 것은",
      "sep": "",
      "must_contain_any": [
       "저는",
@@ -1443,8 +1443,8 @@
    "s.B-S7": "Was schmeckt am besten? + Tteokbokki.",
    "q.B-S7": "Was schmeckt dir am besten?",
    "c.B-S7": "Hotteok: ein warmer, süßer Pfannkuchen vom Markt im Winter, gefüllt mit Honig und Zucker.",
-   "s.B-S8": "Ich sammle viele Qualifikationen (Specs). + Die Arbeit gut machen zu können ist wichtiger.",
-   "q.B-S8": "Was denkst du darüber, für die Jobsuche Specs zu sammeln?",
+   "s.B-S8": "Ich mache viele Zertifikate. + Die Arbeit gut zu machen ist wichtiger.",
+   "q.B-S8": "Was denkst du darüber, viele Zertifikate zu machen?",
    "c.B-S8": "„Spec“ (von engl. specification): Noten, Zertifikate, Sprachtests – alles, was man für die Jobsuche vorweisen kann.",
    "q_rule": "Warum heißt es „재미있는 것“ und nicht „재미있은 것“? Erklär es bitte auf Deutsch.",
    "q_rule_label": "재미있는 것 oder 재미있은 것?",
@@ -1487,8 +1487,8 @@
    "s.B-S7": "What tastes best? + Tteokbokki.",
    "q.B-S7": "What tastes best to you?",
    "c.B-S7": "Hotteok: a warm, sweet pancake sold at markets in winter, filled with honey and sugar.",
-   "s.B-S8": "I build up lots of qualifications (specs). + Being able to do the job well is more important.",
-   "q.B-S8": "What do you think about building specs to get a job?",
+   "s.B-S8": "I get many certificates. + Doing the job well is more important.",
+   "q.B-S8": "What do you think about getting lots of certificates?",
    "c.B-S8": "“Spec” (from specification): grades, certificates, language scores – everything you show when job hunting.",
    "q_rule": "Why is it “재미있는 것” and not “재미있은 것”? Please explain in English.",
    "q_rule_label": "재미있는 것 or 재미있은 것?",
@@ -1531,8 +1531,8 @@
    "s.B-S7": "Eng mazali narsa nima? + Tteokbokki.",
    "q.B-S7": "Siz uchun eng mazali narsa nima?",
    "c.B-S7": "Hotteok: qishda bozorda sotiladigan iliq, shirin quymoq; ichida asal va shakar bor.",
-   "s.B-S8": "Ko‘p spek (malaka) to‘playman. + Ishni yaxshi bajarish qobiliyati muhimroq.",
-   "q.B-S8": "Ish topish uchun spek to‘plash haqida nima deb o‘ylaysiz?",
+   "s.B-S8": "Ko‘p sertifikat olaman. + Ishni yaxshi qilish muhimroq.",
+   "q.B-S8": "Ko‘p sertifikat olish haqida nima deb o‘ylaysiz?",
    "c.B-S8": "“Spek” (ingl. specification): baholar, sertifikatlar, til ballari – ish qidirishda kerakli shartlar.",
    "q_rule": "Nega “재미있은 것” emas, “재미있는 것”? O‘zbek tilida tushuntiring.",
    "q_rule_label": "재미있는 것 yoki 재미있은 것?",
@@ -1575,8 +1575,8 @@
    "s.B-S7": "Что самое вкусное? + Ттокпокки.",
    "q.B-S7": "Что для тебя самое вкусное?",
    "c.B-S7": "Хоттокк: тёплый сладкий блин с рынка зимой, внутри мёд и сахар.",
-   "s.B-S8": "Я набираю много «спеков». + Умение хорошо работать важнее.",
-   "q.B-S8": "Что ты думаешь о том, чтобы набирать «спеки» для работы?",
+   "s.B-S8": "Я получаю много сертификатов. + Хорошо работать важнее.",
+   "q.B-S8": "Что ты думаешь о том, чтобы получать много сертификатов?",
    "c.B-S8": "«Спек» (от англ. specification): оценки, сертификаты, баллы языковых тестов – всё, что нужно для поиска работы.",
    "q_rule": "Почему «재미있는 것», а не «재미있은 것»? Объясни по-русски.",
    "q_rule_label": "재미있는 것 или 재미있은 것?",
@@ -1619,8 +1619,8 @@
    "s.B-S7": "Món gì ngon nhất? + Tteokbokki.",
    "q.B-S7": "Với bạn, món gì ngon nhất?",
    "c.B-S7": "Hotteok: bánh nóng ngọt bán ở chợ vào mùa đông, nhân mật ong và đường.",
-   "s.B-S8": "Tôi tích lũy nhiều spec. + Năng lực làm việc tốt quan trọng hơn.",
-   "q.B-S8": "Bạn nghĩ gì về việc tích lũy spec để xin việc?",
+   "s.B-S8": "Tôi lấy nhiều chứng chỉ. + Làm việc giỏi quan trọng hơn.",
+   "q.B-S8": "Bạn nghĩ gì về việc lấy nhiều chứng chỉ?",
    "c.B-S8": "“Spec” (từ specification): điểm học tập, chứng chỉ, điểm ngoại ngữ – những điều kiện cần khi xin việc.",
    "q_rule": "Tại sao là “재미있는 것” mà không phải “재미있은 것”? Giải thích bằng tiếng Việt nhé.",
    "q_rule_label": "재미있는 것 hay 재미있은 것?",
@@ -1663,8 +1663,8 @@
    "s.B-S7": "什么最好吃？+ 是炒年糕。",
    "q.B-S7": "对你来说，什么最好吃？",
    "c.B-S7": "糖饼（호떡）：冬天市场上卖的热乎乎的甜饼，里面有蜂蜜和糖。",
-   "s.B-S8": "我积累很多“스펙”。+ 把工作做好的能力更重要。",
-   "q.B-S8": "你怎么看为了找工作积累“스펙”这件事？",
+   "s.B-S8": "我考很多证书。+ 把工作做好更重要。",
+   "q.B-S8": "你怎么看考很多证书这件事？",
    "c.B-S8": "스펙（来自英语 specification）：成绩、证书、语言分数等找工作需要的条件。",
    "q_rule": "为什么是“재미있는 것”而不是“재미있은 것”？请用中文解释。",
    "q_rule_label": "재미있는 것 还是 재미있은 것？",
@@ -1707,8 +1707,8 @@
    "s.B-S7": "Эмне эң даамдуу? + Ттокпокки.",
    "q.B-S7": "Сиз үчүн эң даамдуу нерсе эмне?",
    "c.B-S7": "Хотток: кышында базарда сатылган жылуу, таттуу куймак; ичинде бал жана шекер бар.",
-   "s.B-S8": "Көп спек топтойм. + Жумушту жакшы аткаруу жөндөмү маанилүүрөөк.",
-   "q.B-S8": "Жумуш табуу үчүн спек топтоо жөнүндө эмне ойлойсуз?",
+   "s.B-S8": "Көп сертификат алам. + Ишти жакшы аткаруу маанилүүрөөк.",
+   "q.B-S8": "Көп сертификат алуу тууралуу эмне деп ойлойсуз?",
    "c.B-S8": "«Спек» (англ. specification): баалар, сертификаттар, тил упайлары – жумуш издөөдө керектүү шарттар.",
    "q_rule": "Эмне үчүн “재미있은 것” эмес, “재미있는 것”? Кыргызча түшүндүрүп бериңиз.",
    "q_rule_label": "재미있는 것 же 재미있은 것?",

@@ -1107,40 +1107,38 @@
   {
    "id": "B-S6",
    "source": [
-    "페트병 라벨을 떼요.",
-    "분리수거를 할 수 있어요."
+    "페트병을 씻어요.",
+    "버릴 수 있어요."
    ],
-   "de": "Ich ziehe das Etikett von der PET-Flasche ab. + Ich kann sie richtig trennen (recyceln).",
+   "de": "Ich wasche die PET-Flasche. + Dann kann ich sie wegwerfen.",
    "stage1": {
     "id": "B-S6-1",
     "instruction": {
      "ko": "단어 타일을 순서대로 눌러 -아/어야 문장을 만드세요.",
      "de": ""
     },
-    "answer": "페트병 라벨을 떼어야 분리수거를 할 수 있어요.",
+    "answer": "페트병을 씻어야 버릴 수 있어요.",
     "accepted": [
-     "페트병 라벨을 떼어야 분리수거를 할 수 있어요."
+     "페트병을 씻어야 버릴 수 있어요."
     ],
-    "target_form": "떼어야",
+    "target_form": "씻어야",
     "rule": "eo",
     "tiles": {
      "tokens": [
-      "페트병",
-      "라벨을",
-      "떼어야",
-      "분리수거를",
-      "할",
+      "페트병을",
+      "씻어야",
+      "버릴",
       "수",
       "있어요."
      ],
      "distractors": [
-      "뗐어야",
-      "떼어서"
+      "씻었어야",
+      "씻어서"
      ]
     },
     "check": {
      "must_contain": [
-      "떼어야"
+      "씻어야"
      ],
      "connector_errors": true
     }
@@ -1158,31 +1156,20 @@
       "text": "한국에서는"
      },
      {
-      "type_ko": "언제",
-      "type_de": "wann",
-      "text": "버리기 전에"
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "깨끗하게"
      }
     ],
-    "optional_chip": {
-     "type_ko": "어떻게",
-     "type_de": "wie",
-     "text": "깨끗하게",
-     "optional": true
-    },
-    "answer": "한국에서는 버리기 전에 페트병 라벨을 떼어야 분리수거를 할 수 있어요.",
+    "answer": "한국에서는 페트병을 깨끗하게 씻어야 버릴 수 있어요.",
     "accepted": [
-     "한국에서는 버리기 전에 페트병 라벨을 떼어야 분리수거를 할 수 있어요.",
-     "버리기 전에 한국에서는 페트병 라벨을 떼어야 분리수거를 할 수 있어요."
-    ],
-    "accepted_with_optional": [
-     "한국에서는 버리기 전에 페트병 라벨을 깨끗하게 떼어야 분리수거를 할 수 있어요.",
-     "버리기 전에 한국에서는 페트병 라벨을 깨끗하게 떼어야 분리수거를 할 수 있어요."
+     "한국에서는 페트병을 깨끗하게 씻어야 버릴 수 있어요."
     ],
     "check": {
      "must_contain": [
       "한국에서는",
-      "버리기 전에",
-      "떼어야"
+      "깨끗하게",
+      "씻어야"
      ]
     },
     "feedback": {
@@ -1202,19 +1189,19 @@
      "ko": "조건은 그대로, 뒤에 나의 생각이나 그 조건이 있어야 할 수 있는 일을 쓰세요.",
      "de": "Die Bedingung bleibt – ergänze, was du denkst oder was dann möglich ist."
     },
-    "base": "페트병 라벨을 떼다",
+    "base": "페트병을 씻어야",
     "question": {
      "ko": "여러분 나라에서는 쓰레기를 어떻게 버려요?",
      "de": "Wie wirft man in deinem Land Müll weg?"
     },
-    "frame": "페트병 라벨을 떼다 ➜ ______아/어야, ______.",
+    "frame": "페트병을 씻다 ➜ ______아/어야, ______.",
     "open_answer": true,
     "samples": [
-     "페트병 라벨을 떼어야, 페트병을 다시 쓸 수 있어요.",
-     "페트병 라벨을 떼어야, 환경을 지킬 수 있다고 생각해요."
+     "페트병을 씻어야, 다시 쓸 수 있어요.",
+     "페트병을 씻어야, 환경을 지킬 수 있다고 생각해요."
     ],
     "check": {
-     "must_start_with": "페트병 라벨을 떼어야",
+     "must_start_with": "페트병을 씻어야",
      "must_contain_any": [
       "저는",
       "제가"
@@ -1553,7 +1540,7 @@
    "c.B-S4": "Piketting = „Blut“ (피) + Ticketing: Karten für beliebte Konzerte sind in wenigen Minuten weg – ein harter Kampf!",
    "s.B-S5": "Ich habe Hunger. + Das Essen schmeckt gut.",
    "q.B-S5": "Wann schmeckt dir das Essen am besten?",
-   "s.B-S6": "Ich ziehe das Etikett von der PET-Flasche ab. + Ich kann sie richtig trennen (recyceln).",
+   "s.B-S6": "Ich wasche die PET-Flasche. + Dann kann ich sie wegwerfen.",
    "q.B-S6": "Wie wirft man in deinem Land Müll weg?",
    "c.B-S6": "Mülltrennung in Korea: PET-Flaschen, Dosen und Papier kommen getrennt raus – nur an festen Tagen und Uhrzeiten.",
    "s.B-S7": "Ich höre jeden Tag koreanische Nachrichten. + Mein Hörverstehen wird besser.",
@@ -1600,7 +1587,7 @@
    "c.B-S4": "Piketting = “blood” (피) + ticketing: tickets for popular concerts sell out in minutes – a bloody battle!",
    "s.B-S5": "I’m hungry. + The food tastes good.",
    "q.B-S5": "When does food taste best to you?",
-   "s.B-S6": "I peel the label off the PET bottle. + I can recycle it.",
+   "s.B-S6": "I wash the PET bottle. + Then I can throw it away.",
    "q.B-S6": "How do people throw away trash in your country?",
    "c.B-S6": "Recycling in Korea: PET bottles, cans and paper go out separately – only on set days and at set times.",
    "s.B-S7": "I listen to Korean news every day. + My listening improves.",
@@ -1647,7 +1634,7 @@
    "c.B-S4": "Piketting = “qon” (피) + ticketing: mashhur konsert chiptalari bir necha daqiqada tugaydi – qattiq kurash!",
    "s.B-S5": "Qornim och. + Ovqat mazali bo‘ladi.",
    "q.B-S5": "Sizga ovqat qachon eng mazali bo‘ladi?",
-   "s.B-S6": "PET butilkaning yorlig‘ini olib tashlayman. + Chiqindini saralab tashlay olaman.",
+   "s.B-S6": "PET shishani yuvaman. + Keyin uni tashlay olaman.",
    "q.B-S6": "Sizning mamlakatingizda chiqindi qanday tashlanadi?",
    "c.B-S6": "Koreyada chiqindilarni saralash: PET butilkalar, bankalar va qog‘oz alohida, faqat belgilangan kun va vaqtda chiqariladi.",
    "s.B-S7": "Har kuni koreyscha yangiliklarni eshitaman. + Tinglash qobiliyatim oshadi.",
@@ -1694,7 +1681,7 @@
    "c.B-S4": "Пикеттинг = «кровь» (피) + тикетинг: билеты на популярные концерты раскупают за минуты – настоящая битва!",
    "s.B-S5": "Я голоден (голодна). + Еда вкусная.",
    "q.B-S5": "Когда тебе еда кажется самой вкусной?",
-   "s.B-S6": "Я снимаю этикетку с ПЭТ-бутылки. + Я могу сдать её на переработку.",
+   "s.B-S6": "Я мою пластиковую бутылку. + Потом её можно выбросить.",
    "q.B-S6": "Как выбрасывают мусор в твоей стране?",
    "c.B-S6": "Сортировка мусора в Корее: ПЭТ-бутылки, банки и бумагу выносят отдельно – только в определённые дни и часы.",
    "s.B-S7": "Я каждый день слушаю новости на корейском. + Моё аудирование улучшается.",
@@ -1741,7 +1728,7 @@
    "c.B-S4": "Piketting = “máu” (피) + ticketing: vé concert nổi tiếng hết sạch trong vài phút – cuộc chiến căng thẳng!",
    "s.B-S5": "Tôi đói. + Cơm ngon.",
    "q.B-S5": "Khi nào bạn thấy cơm ngon nhất?",
-   "s.B-S6": "Tôi bóc nhãn chai nhựa. + Tôi có thể phân loại rác.",
+   "s.B-S6": "Tôi rửa chai nhựa. + Rồi mới vứt đi được.",
    "q.B-S6": "Ở nước bạn, người ta bỏ rác thế nào?",
    "c.B-S6": "Phân loại rác ở Hàn Quốc: chai nhựa, lon và giấy bỏ riêng – chỉ vào ngày và giờ quy định.",
    "s.B-S7": "Tôi nghe tin tức tiếng Hàn mỗi ngày. + Kỹ năng nghe tiến bộ.",
@@ -1788,7 +1775,7 @@
    "c.B-S4": "피켓팅 =“血”（피）+ 抢票：热门演唱会的票几分钟就卖光，像一场血战！",
    "s.B-S5": "我饿了。+ 饭很好吃。",
    "q.B-S5": "你什么时候觉得饭最好吃？",
-   "s.B-S6": "我把塑料瓶的标签撕下来。+ 就可以垃圾分类了。",
+   "s.B-S6": "我把塑料瓶洗干净。+ 然后才能扔掉。",
    "q.B-S6": "在你的国家，垃圾怎么扔？",
    "c.B-S6": "韩国的垃圾分类：塑料瓶、易拉罐和纸要分开扔，而且要在规定的日子和时间拿出去。",
    "s.B-S7": "我每天听韩语新闻。+ 听力会提高。",
@@ -1835,7 +1822,7 @@
    "c.B-S4": "Пикеттинг = «кан» (피) + тикетинг: белгилүү концерттердин билеттери бир нече мүнөттө бүтөт – катуу күрөш!",
    "s.B-S5": "Ачка болдум. + Тамак даамдуу болот.",
    "q.B-S5": "Сизге тамак качан эң даамдуу болот?",
-   "s.B-S6": "ПЭТ бөтөлкөнүн этикеткасын алып салам. + Таштандыны бөлүп таштай алам.",
+   "s.B-S6": "Пластик бөтөлкөнү жууйм. + Анан аны ыргыта алам.",
    "q.B-S6": "Сиздин өлкөдө таштандыны кантип ыргытышат?",
    "c.B-S6": "Кореяда таштандыны бөлүү: ПЭТ бөтөлкөлөр, банкалар жана кагаз өзүнчө, белгиленген күн жана саатта гана чыгарылат.",
    "s.B-S7": "Күн сайын корейче жаңылыктарды угам. + Угуу жөндөмүм жакшырат.",

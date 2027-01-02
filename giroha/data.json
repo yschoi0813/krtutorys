@@ -873,22 +873,21 @@
       "text": "백화점에서"
      },
      {
-      "type_ko": "어떻게",
-      "type_de": "wie",
-      "text": "다른 친구들과 같이"
+      "type_ko": "누구와",
+      "type_de": "mit wem",
+      "text": "친구들과"
      }
     ],
-    "answer": "다음 주에 친구의 생일이 있어서 다른 친구들과 같이 백화점에서 예쁜 선물을 사기로 했어요.",
+    "answer": "다음 주에 친구의 생일이 있어서 친구들과 백화점에서 예쁜 선물을 사기로 했어요.",
     "accepted": [
-     "다음 주에 친구의 생일이 있어서 다른 친구들과 같이 백화점에서 예쁜 선물을 사기로 했어요.",
-     "저는 다음 주에 친구의 생일이 있어서 다른 친구들과 같이 백화점에서 예쁜 선물을 사기로 했어요.",
-     "다음 주에 친구의 생일이 있어서 백화점에서 다른 친구들과 같이 예쁜 선물을 사기로 했어요.",
-     "저는 다음 주에 친구의 생일이 있어서 백화점에서 다른 친구들과 같이 예쁜 선물을 사기로 했어요."
+     "다음 주에 친구의 생일이 있어서 친구들과 백화점에서 예쁜 선물을 사기로 했어요.",
+     "다음 주에 친구의 생일이 있어서 백화점에서 친구들과 예쁜 선물을 사기로 했어요.",
+     "저는 다음 주에 친구의 생일이 있어서 친구들과 백화점에서 예쁜 선물을 사기로 했어요."
     ],
     "check": {
      "must_contain": [
       "백화점에서",
-      "다른 친구들과 같이",
+      "친구들과",
       "사기로 했어요"
      ]
     },
@@ -1164,29 +1163,29 @@
   {
    "id": "B-S7",
    "source": [
-    "세종대왕은 백성을 사랑했어요.",
-    "새로운 글자를 만들어요. (결심)"
+    "세종대왕은 사람들을 도와주고 싶었어요.",
+    "한글을 만들어요. (결심)"
    ],
-   "de": "König Sejong liebte sein Volk. + Er schafft eine neue Schrift. (Entschluss)",
+   "de": "König Sejong wollte den Menschen helfen. + Er schafft das Hangeul. (Entschluss)",
    "stage1": {
     "id": "B-S7-1",
     "instruction": {
      "ko": "단어 타일을 순서대로 눌러 -기로 하다 문장을 만드세요.",
      "de": ""
     },
-    "answer": "세종대왕은 백성을 사랑해서 새로운 글자를 만들기로 했어요.",
+    "answer": "세종대왕은 사람들을 도와주고 싶어서 한글을 만들기로 했어요.",
     "accepted": [
-     "세종대왕은 백성을 사랑해서 새로운 글자를 만들기로 했어요."
+     "세종대왕은 사람들을 도와주고 싶어서 한글을 만들기로 했어요."
     ],
     "target_form": "만들기로 했어요",
     "rule": "irr",
     "tiles": {
      "tokens": [
       "세종대왕은",
-      "백성을",
-      "사랑해서",
-      "새로운",
-      "글자를",
+      "사람들을",
+      "도와주고",
+      "싶어서",
+      "한글을",
       "만들기로",
       "했어요."
      ],
@@ -1212,23 +1211,24 @@
      {
       "type_ko": "언제",
       "type_de": "wann",
-      "text": "조선 시대에"
+      "text": "옛날에"
      },
      {
       "type_ko": "어떻게",
       "type_de": "wie",
-      "text": "학자들과 함께"
+      "text": "직접"
      }
     ],
-    "answer": "조선 시대에 세종대왕은 백성을 사랑해서 학자들과 함께 새로운 글자를 만들기로 했어요.",
+    "answer": "옛날에 세종대왕은 사람들을 도와주고 싶어서 한글을 직접 만들기로 했어요.",
     "accepted": [
-     "조선 시대에 세종대왕은 백성을 사랑해서 학자들과 함께 새로운 글자를 만들기로 했어요.",
-     "세종대왕은 조선 시대에 백성을 사랑해서 학자들과 함께 새로운 글자를 만들기로 했어요."
+     "옛날에 세종대왕은 사람들을 도와주고 싶어서 한글을 직접 만들기로 했어요.",
+     "옛날에 세종대왕은 사람들을 도와주고 싶어서 직접 한글을 만들기로 했어요.",
+     "세종대왕은 옛날에 사람들을 도와주고 싶어서 한글을 직접 만들기로 했어요."
     ],
     "check": {
      "must_contain": [
-      "조선 시대에",
-      "학자들과 함께",
+      "옛날에",
+      "직접",
       "만들기로 했어요"
      ]
     },
@@ -1326,26 +1326,25 @@
     },
     "chips": [
      {
-      "type_ko": "언제",
-      "type_de": "wann",
-      "text": "오전 10시에"
+      "type_ko": "누구와",
+      "type_de": "mit wem",
+      "text": "팀원들과"
      },
      {
       "type_ko": "어디서",
       "type_de": "wo",
-      "text": "3층 회의실에서"
+      "text": "회의실에서"
      }
     ],
-    "answer": "팀장님과 이야기해서 다음 주 월요일 오전 10시에 3층 회의실에서 회의를 하기로 했어요.",
+    "answer": "팀장님과 이야기해서 다음 주 월요일에 팀원들과 회의실에서 회의를 하기로 했어요.",
     "accepted": [
-     "팀장님과 이야기해서 다음 주 월요일 오전 10시에 3층 회의실에서 회의를 하기로 했어요.",
-     "팀장님과 이야기해서 다음 주 월요일 오전 10시에 회의를 3층 회의실에서 하기로 했어요.",
-     "팀장님과 이야기해서 다음 주 월요일 오전 10시에 3층 회의실에서 회의하기로 했어요."
+     "팀장님과 이야기해서 다음 주 월요일에 팀원들과 회의실에서 회의를 하기로 했어요.",
+     "팀장님과 이야기해서 다음 주 월요일에 회의실에서 팀원들과 회의를 하기로 했어요."
     ],
     "check": {
      "must_contain": [
-      "오전 10시에",
-      "3층 회의실에서",
+      "팀원들과",
+      "회의실에서",
       "하기로 했어요"
      ]
     },
@@ -1456,7 +1455,7 @@
    "q.B-S5": "Was hast du mit einem Freund für dieses Wochenende ausgemacht?",
    "s.B-S6": "Das Zimmer ist sehr schmutzig. + Ich räume das Zimmer auf. (Entschluss)",
    "q.B-S6": "Bist du in letzter Zeit müde? Was hast du beschlossen?",
-   "s.B-S7": "König Sejong liebte sein Volk. + Er schafft eine neue Schrift. (Entschluss)",
+   "s.B-S7": "König Sejong wollte den Menschen helfen. + Er schafft das Hangeul. (Entschluss)",
    "q.B-S7": "Was hast du für dein Koreanischlernen beschlossen?",
    "c.B-S7": "König Sejong und Hangeul: In der Joseon-Zeit konnten viele Menschen wegen der schwierigen chinesischen Schriftzeichen nicht lesen. König Sejong beschloss, für sein Volk eine neue Schrift („Hunminjeongeum“, Hangeul) zu schaffen, und vollendete sie 1443.",
    "s.B-S8": "Ich habe mit der Teamleitung gesprochen. + Wir haben nächsten Montag ein Meeting. (Entscheidung)",
@@ -1498,7 +1497,7 @@
    "q.B-S5": "What have you planned with a friend for this weekend?",
    "s.B-S6": "The room is very dirty. + I clean the room. (decision)",
    "q.B-S6": "Are you tired lately? What have you decided?",
-   "s.B-S7": "King Sejong loved his people. + He creates new letters. (decision)",
+   "s.B-S7": "King Sejong wanted to help people. + He creates Hangeul. (decision)",
    "q.B-S7": "What have you decided to do for your Korean studies?",
    "c.B-S7": "King Sejong and Hangeul: in the Joseon era, many people couldn’t read because Chinese characters were difficult. King Sejong decided to create a new script for his people (“Hunminjeongeum”, Hangeul) and completed it in 1443.",
    "s.B-S8": "I talked with the team leader. + We hold a meeting next Monday. (decision)",
@@ -1540,7 +1539,7 @@
    "q.B-S5": "Bu dam olish kunlari do‘stingiz bilan nima qilishga kelishdingiz?",
    "s.B-S6": "Xona juda iflos. + Xonani tozalayman. (qaror)",
    "q.B-S6": "So‘nggi paytda charchayapsizmi? Qanday qaror qildingiz?",
-   "s.B-S7": "Sejong qirol xalqini sevgan. + Yangi yozuv yaratadi. (qaror)",
+   "s.B-S7": "Qirol Sejong odamlarga yordam bermoqchi edi. + U Hangeulni yaratadi. (qaror)",
    "q.B-S7": "Koreys tilini o‘rganish uchun qanday qaror qildingiz?",
    "c.B-S7": "Sejong qirol va Hangeul: Joseon davrida ko‘p odamlar murakkab xitoy ieroglifi tufayli o‘qiy olmagan. Sejong qirol xalqi uchun yangi yozuv („Hunminjeongeum“, Hangeul) yaratishga qaror qildi va uni 1443-yilda tugatdi.",
    "s.B-S8": "Jamoa rahbari bilan gaplashdim. + Keyingi dushanba yig‘ilish o‘tkazamiz. (qaror)",
@@ -1582,7 +1581,7 @@
    "q.B-S5": "О чём ты договорился(-ась) с другом на эти выходные?",
    "s.B-S6": "В комнате очень грязно. + Убираю комнату. (решение)",
    "q.B-S6": "Ты в последнее время устаёшь? Что ты решил(а)?",
-   "s.B-S7": "Король Седжон любил свой народ. + Он создаёт новую письменность. (решение)",
+   "s.B-S7": "Король Седжон хотел помочь людям. + Он создаёт хангыль. (решение)",
    "q.B-S7": "Что ты решил(а) делать для изучения корейского?",
    "c.B-S7": "Король Седжон и хангыль: в эпоху Чосон многие не умели читать из-за сложных иероглифов. Король Седжон решил создать для народа новую письменность («Хунмин чоным», хангыль) и завершил её в 1443 году.",
    "s.B-S8": "Я поговорил(а) с руководителем. + В следующий понедельник проводим встречу. (решение)",
@@ -1624,7 +1623,7 @@
    "q.B-S5": "Cuối tuần này bạn đã hẹn làm gì với bạn?",
    "s.B-S6": "Phòng rất bẩn. + Tôi dọn phòng. (quyết định)",
    "q.B-S6": "Dạo này bạn mệt không? Bạn đã quyết định gì?",
-   "s.B-S7": "Vua Sejong yêu dân. + Ông tạo ra chữ viết mới. (quyết định)",
+   "s.B-S7": "Vua Sejong muốn giúp mọi người. + Ông tạo ra chữ Hangeul. (quyết định)",
    "q.B-S7": "Bạn đã quyết tâm điều gì cho việc học tiếng Hàn?",
    "c.B-S7": "Vua Sejong và Hangeul: thời Joseon, nhiều người dân không đọc được vì chữ Hán quá khó. Vua Sejong quyết định tạo ra chữ viết mới cho dân (“Huấn dân chính âm”, Hangeul) và hoàn thành năm 1443.",
    "s.B-S8": "Tôi đã nói chuyện với trưởng nhóm. + Thứ Hai tuần sau họp. (quyết định)",
@@ -1666,7 +1665,7 @@
    "q.B-S5": "这个周末你和朋友约好做什么？",
    "s.B-S6": "房间太脏了。+ 打扫房间。（决定）",
    "q.B-S6": "最近累吗？你决定了什么？",
-   "s.B-S7": "世宗大王爱百姓。+ 创造新文字。（决心）",
+   "s.B-S7": "世宗大王想帮助人们。+ 他创造韩文。（决定）",
    "q.B-S7": "为了学韩语，你下了什么决心？",
    "c.B-S7": "世宗大王与韩文：朝鲜时代很多百姓因为汉字难而不识字。世宗大王决定为百姓创造新文字“训民正音（韩文）”，并于1443年完成。",
    "s.B-S8": "我和组长谈了。+ 下周一开会。（决定）",
@@ -1708,7 +1707,7 @@
    "q.B-S5": "Ушул дем алышта досуңуз менен эмне кылууга макулдаштыңыз?",
    "s.B-S6": "Бөлмө абдан кир. + Бөлмөнү тазалайм. (чечим)",
    "q.B-S6": "Акыркы убакта чарчап жүрөсүзбү? Эмне чечтиңиз?",
-   "s.B-S7": "Сежон падыша элин сүйгөн. + Жаңы жазуу түзөт. (чечим)",
+   "s.B-S7": "Сежон падыша адамдарга жардам бергиси келген. + Ал хангылды жаратат. (чечим)",
    "q.B-S7": "Корей тилин үйрөнүү үчүн эмне чечтиңиз?",
    "c.B-S7": "Сежон падыша жана хангыл: Чосон доорунда көп адамдар татаал кытай иероглифтеринен улам окуй алган эмес. Сежон падыша эли үчүн жаңы жазуу («Хунмин чоным», хангыл) түзүүнү чечип, аны 1443-жылы бүтүргөн.",
    "s.B-S8": "Команда жетекчиси менен сүйлөштүм. + Кийинки дүйшөмбүдө жыйын өткөрөбүз. (чечим)",

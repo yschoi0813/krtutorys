@@ -76,7 +76,8 @@
    "wb_dl": "Download (Deutsch)",
    "scene_btn": "Mit dem Kultzitat üben",
    "song_btn": "Mit dem Songtitel üben",
-   "s2_best": "Am natürlichsten klingt:"
+   "s2_best": "Am natürlichsten klingt:",
+   "my_sentence": "Mein Satz"
   },
   "en": {
    "sub": "Beginner · Change word forms + expand sentences in 3 steps",
@@ -145,7 +146,8 @@
    "wb_dl": "Download (English)",
    "scene_btn": "Practice with the famous line",
    "song_btn": "Practice with the song title",
-   "s2_best": "Most natural:"
+   "s2_best": "Most natural:",
+   "my_sentence": "My sentence"
   },
   "uz": {
    "sub": "Boshlang‘ich daraja · So‘z shaklini o‘zgartirish + gapni 3 bosqichda kengaytirish",
@@ -214,7 +216,8 @@
    "wb_dl": "Yuklab olish (o‘zbekcha)",
    "scene_btn": "Mashhur ibora bilan mashq",
    "song_btn": "Qo‘shiq nomi bilan mashq",
-   "s2_best": "Eng tabiiy tartib:"
+   "s2_best": "Eng tabiiy tartib:",
+   "my_sentence": "Mening gapim"
   },
   "ru": {
    "sub": "Начальный уровень · Изменение форм слов + расширение предложений в 3 шага",
@@ -283,7 +286,8 @@
    "wb_dl": "Скачать (на русском)",
    "scene_btn": "Практика со знаменитой фразой",
    "song_btn": "Практика с названием песни",
-   "s2_best": "Естественнее всего звучит:"
+   "s2_best": "Естественнее всего звучит:",
+   "my_sentence": "Моё предложение"
   },
   "vi": {
    "sub": "Sơ cấp · Biến đổi từ + mở rộng câu theo 3 bước",
@@ -352,7 +356,8 @@
    "wb_dl": "Tải về (tiếng Việt)",
    "scene_btn": "Luyện với câu thoại kinh điển",
    "song_btn": "Luyện với tên bài hát",
-   "s2_best": "Tự nhiên nhất là:"
+   "s2_best": "Tự nhiên nhất là:",
+   "my_sentence": "Câu của tôi"
   },
   "zh": {
    "sub": "初级 · 词形变换 + 三步扩展句子",
@@ -421,7 +426,8 @@
    "wb_dl": "下载（中文）",
    "scene_btn": "用经典台词练习",
    "song_btn": "用歌名练习",
-   "s2_best": "最自然的说法："
+   "s2_best": "最自然的说法：",
+   "my_sentence": "我的句子"
   },
   "ky": {
    "sub": "Баштапкы деңгээл · Сөз формасын өзгөртүү + сүйлөмдү 3 кадамда кеңейтүү",
@@ -490,7 +496,8 @@
    "wb_dl": "Жүктөп алуу (кыргызча)",
    "scene_btn": "Атактуу сөз менен машыгуу",
    "song_btn": "Ырдын аталышы менен машыгуу",
-   "s2_best": "Эң табигый тартип:"
+   "s2_best": "Эң табигый тартип:",
+   "my_sentence": "Менин сүйлөмүм"
   }
  }
 }

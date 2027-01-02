@@ -1029,18 +1029,18 @@
    "id": "B-S7",
    "source": [
     "전쟁이 일어났어요.",
-    "그때까지 농사가 중심인 사회였어요."
+    "그때까지 한국 사람들은 농사를 많이 지었어요."
    ],
-   "de": "Ein Krieg brach aus. + Bis dahin war es eine Agrargesellschaft.",
+   "de": "Ein Krieg brach aus. + Bis dahin betrieben die Koreaner viel Landwirtschaft.",
    "stage1": {
     "id": "B-S7-1",
     "instruction": {
      "ko": "단어 타일을 순서대로 눌러 -기 전까지 문장을 만드세요.",
      "de": ""
     },
-    "answer": "전쟁이 일어나기 전까지 농사가 중심인 사회였어요.",
+    "answer": "전쟁이 일어나기 전까지 한국 사람들은 농사를 많이 지었어요.",
     "accepted": [
-     "전쟁이 일어나기 전까지 농사가 중심인 사회였어요."
+     "전쟁이 일어나기 전까지 한국 사람들은 농사를 많이 지었어요."
     ],
     "target_form": "일어나기 전까지",
     "rule": "v",
@@ -1049,9 +1049,11 @@
       "전쟁이",
       "일어나기",
       "전까지",
-      "농사가",
-      "중심인",
-      "사회였어요."
+      "한국",
+      "사람들은",
+      "농사를",
+      "많이",
+      "지었어요."
      ],
      "distractors": [
       "일어났기",
@@ -1078,20 +1080,20 @@
       "text": "1950년에"
      },
      {
-      "type_ko": "어디",
+      "type_ko": "어디서",
       "type_de": "wo",
-      "text": "한국은"
+      "text": "시골에서"
      }
     ],
-    "answer": "1950년에 전쟁이 일어나기 전까지 한국은 농사가 중심인 사회였어요.",
+    "answer": "1950년에 전쟁이 일어나기 전까지 한국 사람들은 시골에서 농사를 많이 지었어요.",
     "accepted": [
-     "1950년에 전쟁이 일어나기 전까지 한국은 농사가 중심인 사회였어요.",
-     "한국은 1950년에 전쟁이 일어나기 전까지 농사가 중심인 사회였어요."
+     "1950년에 전쟁이 일어나기 전까지 한국 사람들은 시골에서 농사를 많이 지었어요.",
+     "전쟁이 1950년에 일어나기 전까지 한국 사람들은 시골에서 농사를 많이 지었어요."
     ],
     "check": {
      "must_contain": [
       "1950년에",
-      "한국은",
+      "시골에서",
       "일어나기 전까지"
      ]
     },
@@ -1318,7 +1320,7 @@
    "q.B-S5": "Gibt es etwas, das du in Korea unbedingt machen möchtest, bevor du in deine Heimat zurückkehrst?",
    "s.B-S6": "Meine Mutter kommt nach Hause. + Bis dahin mache ich meine Hausaufgaben fertig.",
    "q.B-S6": "Was musst du heute fertig machen, bevor du schlafen gehst?",
-   "s.B-S7": "Ein Krieg brach aus. + Bis dahin war es eine Agrargesellschaft.",
+   "s.B-S7": "Ein Krieg brach aus. + Bis dahin betrieben die Koreaner viel Landwirtschaft.",
    "q.B-S7": "Wo haben die Menschen früher eingekauft, bevor es große Supermärkte gab?",
    "c.B-S7": "Oiljang und Bobusang: Bis es große Supermärkte gab, kauften die Menschen in Korea auf dem „Oiljang“ ein – einem Markt, der alle fünf Tage stattfand. „Bobusang“ waren Händler, die zu Fuß durchs ganze Land zogen und Waren und Neuigkeiten brachten.",
    "s.B-S8": "Das Meeting beginnt. + Bitte schicken Sie mir bis dahin die Unterlagen.",
@@ -1358,7 +1360,7 @@
    "q.B-S5": "Is there something you really want to do in Korea before you return home?",
    "s.B-S6": "My mother comes home. + Until then, I’ll finish all my homework.",
    "q.B-S6": "What do you have to finish today before you go to bed?",
-   "s.B-S7": "A war broke out. + Until then, it was a farming society.",
+   "s.B-S7": "A war broke out. + Until then, Koreans did a lot of farming.",
    "q.B-S7": "Where did people shop in the past, before big supermarkets appeared?",
    "c.B-S7": "Oiljang and bobusang: until big supermarkets appeared, Koreans shopped at the “oiljang”, a market held every five days. “Bobusang” were merchants who walked across the country bringing goods and news.",
    "s.B-S8": "The meeting starts. + Please send me the materials before then.",
@@ -1398,7 +1400,7 @@
    "q.B-S5": "Vataningizga qaytguncha Koreyada albatta qilmoqchi bo‘lgan ishingiz bormi?",
    "s.B-S6": "Onam uyga keladi. + Ungacha uy vazifamni tugataman.",
    "q.B-S6": "Bugun uxlaguningizcha nimani tugatishingiz kerak?",
-   "s.B-S7": "Urush boshlandi. + Ungacha dehqonchilikka asoslangan jamiyat edi.",
+   "s.B-S7": "Urush boshlandi. + Shu vaqtgacha koreyslar ko‘p dehqonchilik qilgan.",
    "q.B-S7": "Qadimda katta supermarketlar paydo bo‘lgunicha odamlar qayerdan xarid qilgan?",
    "c.B-S7": "Oiljang va bobusang: katta supermarketlar paydo bo‘lgunicha koreyslar har besh kunda ochiladigan „oiljang“ bozoridan xarid qilishgan. „Bobusang“ – butun mamlakat bo‘ylab piyoda yurib, mol va xabar yetkazgan savdogarlar.",
    "s.B-S8": "Yig‘ilish boshlanadi. + Ungacha hujjatlarni yuboring.",
@@ -1438,7 +1440,7 @@
    "q.B-S5": "Есть ли что-то, что ты обязательно хочешь сделать в Корее до возвращения домой?",
    "s.B-S6": "Мама придёт домой. + До этого я сделаю всё домашнее задание.",
    "q.B-S6": "Что тебе нужно закончить сегодня до сна?",
-   "s.B-S7": "Началась война. + До этого общество было аграрным.",
+   "s.B-S7": "Началась война. + До этого корейцы много занимались сельским хозяйством.",
    "q.B-S7": "Где раньше покупали вещи, пока не появились большие супермаркеты?",
    "c.B-S7": "Оильчжан и бобусан: до появления больших супермаркетов корейцы делали покупки на «оильчжане» – рынке, который проходил раз в пять дней. «Бобусаны» – торговцы, которые пешком ходили по всей стране, разнося товары и новости.",
    "s.B-S8": "Начинается встреча. + Пожалуйста, пришлите материалы до этого.",
@@ -1478,7 +1480,7 @@
    "q.B-S5": "Trước khi về nước, có việc gì bạn nhất định muốn làm ở Hàn Quốc không?",
    "s.B-S6": "Mẹ về nhà. + Trước đó tôi sẽ làm xong bài tập.",
    "q.B-S6": "Hôm nay trước khi đi ngủ bạn phải làm xong việc gì?",
-   "s.B-S7": "Chiến tranh nổ ra. + Trước đó là xã hội lấy nông nghiệp làm trung tâm.",
+   "s.B-S7": "Chiến tranh nổ ra. + Trước đó người Hàn làm nông rất nhiều.",
    "q.B-S7": "Ngày xưa, trước khi có siêu thị lớn, người ta mua đồ ở đâu?",
    "c.B-S7": "Chợ phiên 5 ngày và bobusang: trước khi có siêu thị lớn, người Hàn mua sắm ở “oiljang” – chợ họp 5 ngày một lần. “Bobusang” là những thương nhân đi bộ khắp đất nước mang hàng hóa và tin tức.",
    "s.B-S8": "Cuộc họp bắt đầu. + Vui lòng gửi tài liệu trước đó.",
@@ -1518,7 +1520,7 @@
    "q.B-S5": "回国之前，你在韩国有一定要做的事吗？",
    "s.B-S6": "妈妈回家。+ 在那之前我要把作业都做完。",
    "q.B-S6": "今天睡觉之前你得做完什么？",
-   "s.B-S7": "战争爆发了。+ 在那之前是以农业为中心的社会。",
+   "s.B-S7": "战争爆发了。+ 在那之前韩国人大多务农。",
    "q.B-S7": "以前在大型超市出现之前，人们在哪儿买东西？",
    "c.B-S7": "五日集与褓负商：在大型超市出现之前，韩国人在每五天开一次的“五日集”买东西。“褓负商”是走遍全国、传递货物和消息的商人。",
    "s.B-S8": "会议开始。+ 请在那之前把资料发过来。",
@@ -1558,7 +1560,7 @@
    "q.B-S5": "Мекениңизге кайтканга чейин Кореяда сөзсүз кылгыңыз келген иш барбы?",
    "s.B-S6": "Апам үйгө келет. + Ага чейин үй тапшырмамды бүтүрөм.",
    "q.B-S6": "Бүгүн уктаганга чейин эмнени бүтүрүшүңүз керек?",
-   "s.B-S7": "Согуш башталды. + Ага чейин дыйканчылыкка негизделген коом болгон.",
+   "s.B-S7": "Согуш башталды. + Ага чейин корейлер көп дыйканчылык кылышкан.",
    "q.B-S7": "Илгери чоң супермаркеттер пайда болгонго чейин адамдар кайдан соода кылышкан?",
    "c.B-S7": "Оилжан жана бобусан: чоң супермаркеттер пайда болгонго чейин корейлер беш күндө бир ачылуучу «оилжан» базарынан соода кылышкан. «Бобусан» – бүт өлкөнү жөө кыдырып, товар жана кабар таркаткан соодагерлер.",
    "s.B-S8": "Жыйын башталат. + Ага чейин материалдарды жибериңиз.",

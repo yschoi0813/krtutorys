@@ -974,20 +974,19 @@
       "text": "집에서"
      },
      {
-      "type_ko": "언제",
-      "type_de": "wann",
-      "text": "토요일 밤에는"
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "같이"
      }
     ],
-    "answer": "주말에는 보통 집에서 쉬지만 가끔 토요일 밤에는 친구와 노래방에 가기도 해요.",
+    "answer": "주말에는 보통 집에서 쉬지만 가끔 친구와 같이 노래방에 가기도 해요.",
     "accepted": [
-     "주말에는 보통 집에서 쉬지만 가끔 토요일 밤에는 친구와 노래방에 가기도 해요.",
-     "주말에는 보통 집에서 쉬지만 토요일 밤에는 가끔 친구와 노래방에 가기도 해요."
+     "주말에는 보통 집에서 쉬지만 가끔 친구와 같이 노래방에 가기도 해요."
     ],
     "check": {
      "must_contain": [
       "집에서",
-      "토요일 밤에는",
+      "같이",
       "가기도 해요"
      ]
     },
@@ -1034,40 +1033,40 @@
   {
    "id": "B-S7",
    "source": [
-    "신혼여행을 다녀왔어요.",
-    "결혼식 답례품을 돌려요."
+    "결혼식이 끝났어요.",
+    "회사 사람들에게 선물을 줘요."
    ],
-   "de": "Man kommt aus den Flitterwochen zurück. + Man verteilt Hochzeitsgeschenke.",
+   "de": "Die Hochzeit ist vorbei. + Man gibt den Kollegen ein Geschenk.",
    "stage1": {
     "id": "B-S7-1",
     "instruction": {
      "ko": "단어 타일을 순서대로 눌러 -기도 하다 문장을 만드세요.",
      "de": ""
     },
-    "answer": "신혼여행을 다녀온 후에 결혼식 답례품을 돌리기도 해요.",
+    "answer": "결혼식 후에 회사 사람들에게 선물을 주기도 해요.",
     "accepted": [
-     "신혼여행을 다녀온 후에 결혼식 답례품을 돌리기도 해요."
+     "결혼식 후에 회사 사람들에게 선물을 주기도 해요."
     ],
-    "target_form": "돌리기도 해요",
+    "target_form": "주기도 해요",
     "rule": "v",
     "tiles": {
      "tokens": [
-      "신혼여행을",
-      "다녀온",
-      "후에",
       "결혼식",
-      "답례품을",
-      "돌리기도",
+      "후에",
+      "회사",
+      "사람들에게",
+      "선물을",
+      "주기도",
       "해요."
      ],
      "distractors": [
-      "돌려기도",
-      "돌리고"
+      "줘기도",
+      "주고"
      ]
     },
     "check": {
      "must_contain": [
-      "돌리기도 해요"
+      "주기도 해요"
      ],
      "connector_errors": true
     }
@@ -1080,9 +1079,9 @@
     },
     "chips": [
      {
-      "type_ko": "어디서",
-      "type_de": "wo",
-      "text": "회사에서"
+      "type_ko": "어떤",
+      "type_de": "welche",
+      "text": "작은"
      },
      {
       "type_ko": "어떻게",
@@ -1090,17 +1089,16 @@
       "text": "직접"
      }
     ],
-    "answer": "신혼여행을 다녀온 후에 회사에서 결혼식 답례품을 직접 돌리기도 해요.",
+    "answer": "결혼식 후에 회사 사람들에게 작은 선물을 직접 주기도 해요.",
     "accepted": [
-     "신혼여행을 다녀온 후에 회사에서 결혼식 답례품을 직접 돌리기도 해요.",
-     "신혼여행을 다녀온 후에 회사에서 직접 결혼식 답례품을 돌리기도 해요.",
-     "신혼여행을 다녀온 후에 결혼식 답례품을 회사에서 직접 돌리기도 해요."
+     "결혼식 후에 회사 사람들에게 작은 선물을 직접 주기도 해요.",
+     "결혼식 후에 회사 사람들에게 직접 작은 선물을 주기도 해요."
     ],
     "check": {
      "must_contain": [
-      "회사에서",
+      "작은",
       "직접",
-      "돌리기도 해요"
+      "주기도 해요"
      ]
     },
     "feedback": {
@@ -1327,7 +1325,7 @@
    "q.B-S5": "Was machst du, wenn du schlechte Laune hast? Erzähl auch, was du manchmal machst.",
    "s.B-S6": "Am Wochenende ruhe ich mich normalerweise aus. + Manchmal gehe ich mit Freunden ins Noraebang.",
    "q.B-S6": "Was trinkst du normalerweise? Erzähl auch, was du manchmal trinkst.",
-   "s.B-S7": "Man kommt aus den Flitterwochen zurück. + Man verteilt Hochzeitsgeschenke.",
+   "s.B-S7": "Die Hochzeit ist vorbei. + Man gibt den Kollegen ein Geschenk.",
    "q.B-S7": "Was macht man in deinem Land nach der Hochzeit? Erzähl auch, was man manchmal macht.",
    "c.B-S7": "Hochzeiten in Korea heute: Man heiratet meist in einer Hochzeitshalle oder einem Hotel. Nach den Flitterwochen verteilt man manchmal kleine Dankesgeschenke an Kollegen und Freunde.",
    "s.B-S8": "Normalerweise arbeite ich im Büro. + Wenn viel los ist, arbeite ich im Homeoffice.",
@@ -1365,7 +1363,7 @@
    "q.B-S5": "What do you do when you’re in a bad mood? Also tell what you sometimes do.",
    "s.B-S6": "On weekends I usually rest. + Sometimes I go to a karaoke room with friends.",
    "q.B-S6": "What do you usually drink? Also tell what you sometimes drink.",
-   "s.B-S7": "They come back from the honeymoon. + They hand out wedding gifts.",
+   "s.B-S7": "The wedding is over. + You give your coworkers a gift.",
    "q.B-S7": "What do people do after a wedding in your country? Also tell what they sometimes do.",
    "c.B-S7": "Weddings in Korea today: people usually marry in a wedding hall or hotel. After the honeymoon, they sometimes hand out small thank-you gifts to colleagues and friends.",
    "s.B-S8": "I usually work at the office. + When I’m busy, I work from home.",
@@ -1403,7 +1401,7 @@
    "q.B-S5": "Kayfiyatingiz yomon bo‘lganda nima qilasiz? Ba’zan nima qilishingizni ham ayting.",
    "s.B-S6": "Dam olish kunlari odatda dam olaman. + Ba’zan do‘stlarim bilan noraebangga boraman.",
    "q.B-S6": "Odatda nima ichasiz? Ba’zan nima ichishingizni ham ayting.",
-   "s.B-S7": "Asal oyidan qaytishadi. + To‘y sovg‘alarini tarqatishadi.",
+   "s.B-S7": "To‘y tugadi. + Hamkasblarga sovg‘a beriladi.",
    "q.B-S7": "Mamlakatingizda to‘ydan keyin nima qilinadi? Ba’zan nima qilinishini ham ayting.",
    "c.B-S7": "Bugungi Koreyada to‘y: odatda to‘yxona yoki mehmonxonada nikoh o‘tkaziladi. Asal oyidan keyin hamkasblar va do‘stlarga ba’zan kichik minnatdorchilik sovg‘alari tarqatiladi.",
    "s.B-S8": "Odatda ofisda ishlayman. + Band bo‘lganda uydan ishlayman.",
@@ -1441,7 +1439,7 @@
    "q.B-S5": "Что ты делаешь, когда у тебя плохое настроение? Расскажи и о том, что делаешь иногда.",
    "s.B-S6": "В выходные я обычно отдыхаю. + Иногда хожу с друзьями в караоке.",
    "q.B-S6": "Что ты обычно пьёшь? Расскажи и о том, что пьёшь иногда.",
-   "s.B-S7": "Возвращаются из медового месяца. + Раздают свадебные подарки.",
+   "s.B-S7": "Свадьба закончилась. + Коллегам дарят подарки.",
    "q.B-S7": "Что делают в твоей стране после свадьбы? Расскажи и о том, что делают иногда.",
    "c.B-S7": "Свадьбы в Корее сегодня: обычно женятся в свадебном зале или отеле. После медового месяца иногда раздают небольшие подарки-благодарности коллегам и друзьям.",
    "s.B-S8": "Обычно я работаю в офисе. + Когда занят(а), работаю из дома.",
@@ -1479,7 +1477,7 @@
    "q.B-S5": "Khi tâm trạng không tốt, bạn làm gì? Hãy kể cả việc thỉnh thoảng bạn làm.",
    "s.B-S6": "Cuối tuần tôi thường nghỉ ngơi. + Thỉnh thoảng tôi đi hát karaoke với bạn.",
    "q.B-S6": "Bạn thường uống gì? Hãy kể cả thứ thỉnh thoảng bạn uống.",
-   "s.B-S7": "Đi tuần trăng mật về. + Tặng quà cưới.",
+   "s.B-S7": "Đám cưới đã xong. + Tặng quà cho đồng nghiệp.",
    "q.B-S7": "Ở nước bạn, sau đám cưới người ta làm gì? Hãy kể cả việc thỉnh thoảng họ làm.",
    "c.B-S7": "Đám cưới ở Hàn Quốc ngày nay: thường tổ chức ở nhà hàng tiệc cưới hoặc khách sạn. Sau tuần trăng mật, đôi khi cô dâu chú rể tặng quà cảm ơn nhỏ cho đồng nghiệp và bạn bè.",
    "s.B-S8": "Tôi thường làm việc ở công ty. + Khi bận, tôi làm việc tại nhà.",
@@ -1517,7 +1515,7 @@
    "q.B-S5": "心情不好的时候你做什么？也说说有时做的事。",
    "s.B-S6": "周末我一般休息。+ 有时和朋友去练歌房。",
    "q.B-S6": "你一般喝什么？也说说有时喝的东西。",
-   "s.B-S7": "度完蜜月回来。+ 分发婚礼回礼。",
+   "s.B-S7": "婚礼结束了。+ 给同事们送礼物。",
    "q.B-S7": "在你们国家，婚礼后做什么？也说说有时做的事。",
    "c.B-S7": "如今韩国的婚礼：一般在婚礼堂或酒店举行。度完蜜月后，有时会给同事和朋友送小礼物（回礼）。",
    "s.B-S8": "我一般在公司上班。+ 忙的时候居家办公。",
@@ -1555,7 +1553,7 @@
    "q.B-S5": "Көңүлүңүз жок болгондо эмне кыласыз? Кээде эмне кыларыңызды да айтыңыз.",
    "s.B-S6": "Дем алышта адатта эс алам. + Кээде достор менен караокеге барам.",
    "q.B-S6": "Адатта эмне ичесиз? Кээде эмне ичкениңизди да айтыңыз.",
-   "s.B-S7": "Бал айынан кайтышат. + Той белектерин таратышат.",
+   "s.B-S7": "Той бүттү. + Кесиптештерге белек беришет.",
    "q.B-S7": "Өлкөңүздө тойдон кийин эмне кылышат? Кээде эмне кыларын да айтыңыз.",
    "c.B-S7": "Азыркы Кореядагы той: көбүнчө той залында же мейманканада үйлөнүшөт. Бал айынан кийин кесиптештерге жана досторго кээде кичинекей ыраазычылык белектерин таратышат.",
    "s.B-S8": "Адатта кеңседе иштейм. + Бош эмес болгондо үйдөн иштейм.",

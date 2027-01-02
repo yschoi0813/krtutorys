@@ -132,7 +132,7 @@ function sentView(i){
   ${st3.culture_note?`<div class="cult">🇰🇷 ${esc(st3.culture_note.ko)}<br><span class="de">${esc(T('c.'+s.id))}</span></div>`:''}
   <div class="fix3"><span class="pre">${esc(pre3(s))}</span>
   <textarea id="t3" aria-label="3단계 나의 생각" ${u2?'':'disabled'} placeholder="나의 생각을 이어 쓰세요 …">${esc(st.inp[id+'-3']||'')}</textarea></div>
-  <div class="row"><button class="btn" data-act="c3" ${u2?'':'disabled'}>${D.ui.check.ko}</button><button class="btn ghost" data-act="ex3" ${u2?'':'disabled'}>${D.ui.show_sample.ko} · ${esc(T('show_sample'))}</button></div>
+  <div class="row"><button class="btn" data-act="c3" ${u2?'':'disabled'}>${D.ui.check.ko}</button><button class="btn ghost" data-act="ex3" ${u2?'':'disabled'}>${D.ui.show_sample.ko} · ${esc(T('show_sample'))}</button><button class="btn ghost" data-act="clr3" ${u2?'':'disabled'}>다시 · ${esc(T('reset1'))}</button></div>
   ${st.inp['fb_'+id+'-3']||''}${st.inp['ex_'+id]?`<div class="ans">예시 · ${esc(T('example'))}:<br>${st3.samples.map(x=>esc(x.replace(/독일/g,T('_country_s')))).join('<br>')}</div>`:''}</div>
 
   <div class="foot"><button class="btn ghost" data-go="${i}">← 이전</button><button class="btn coral" data-go="${i+2}">${i===S.length-1?'결과 보기 →':'다음 문장 →'}</button></div>`;
@@ -361,8 +361,14 @@ function check3(s){
   st.inp['fb_'+id]=html; render();
 }
 const LV={good:['잘했어요','#2f7d5b'],almost:['거의 다 왔어요','#b07a10'],retry:['다시 생각해 봐요','#b3452c']};
+function mine3(full,used){
+  const rg=[];(Array.isArray(used)?used:[]).forEach(u=>{u=String(u||'').trim();if(!u||u.length>24)return;let k=full.indexOf(u);while(k>=0){rg.push([k,k+u.length]);k=full.indexOf(u,k+u.length)}});
+  if(!rg.length)return '';rg.sort((a,b)=>a[0]-b[0]);let out='',p=0;
+  rg.forEach(([a,b])=>{if(a<p)return;out+=esc(full.slice(p,a))+'<mark class="hl3">'+esc(full.slice(a,b))+'</mark>';p=b});out+=esc(full.slice(p));
+  return `<div class="mine3"><span class="lab">✍️ 내 문장 · ${esc(T('my_sentence'))} <b>${esc(G)} ✓</b></span><p>${out}</p></div>`;
+}
 async function aiCheck3(s,val){
-  const id=s.id+'-3';
+  const id=s.id+'-3', tok=st.cancel3||0;
   if(!sample){st.res[id]='form';st.inp['fb_'+id]=fbBox('almost','좋아요! '+PART+WA+' 나의 생각이 자연스럽게 이어지는지 예시와 비교해 보세요.',T('s3_noai'));render();return}
   st.inp['fb_'+id]=`<div class="aifb"><div class="who">🤖 AI 튜터 YS</div>문장을 읽고 있어요… · ${esc(T('ai_reading'))}</div>`;render();
   const prompt=persona()+`
@@ -375,14 +381,14 @@ async function aiCheck3(s,val){
 생각의 내용(취향, 계획)이 무엇인지는 평가하지 말고, ${PART}${WA} 자연스럽게 연결되는지만 보세요.
 verdict: good = ${PART}${WA} 자연스럽게 연결되고 문법이 맞음 / almost = 연결은 되지만 작은 문법·표현 문제 / retry = ${PART}${WA} 생각이 이어지지 않거나 큰 오류.
 학습자 문장 (JSON 문자열): ${JSON.stringify(val)}
-JSON만 출력: {"verdict":"good|almost|retry","praise":{"ko":"칭찬 1문장","de":"${T('_langko')} 번역"},"fix":{"ko":"고칠 점 1문장 (없으면 빈 문자열)","de":"${T('_langko')} 번역"},"better":{"ko":"학습자 생각을 살린 더 자연스러운 문장 1개","de":"${T('_langko')} 번역"}}`;
+JSON만 출력: {"verdict":"good|almost|retry","praise":{"ko":"칭찬 1문장","de":"${T('_langko')} 번역"},"fix":{"ko":"고칠 점 1문장 (없으면 빈 문자열)","de":"${T('_langko')} 번역"},"better":{"ko":"학습자 생각을 살린 더 자연스러운 문장 1개","de":"${T('_langko')} 번역"},"used":["학습자 문장에서 ${G} 문형이 쓰인 부분을 문장에 나온 글자 그대로 (짧게, 문형 부분만). 제대로 쓰지 않았으면 빈 배열"]}`;
   try{
-    const r=await sample.json(prompt);
+    const r=await sample.json(prompt);if(tok!==(st.cancel3||0))return;
     const lv=LV[r&&r.verdict]?r.verdict:'almost';
     if(lv==='good')st.res[id]='ok';else if(st.res[id]!=='ok')delete st.res[id];
     const P=(o,icon)=>o&&o.ko?`<p>${icon}${esc(o.ko)}<span class="de">${esc(o.de||'')}</span></p>`:'';
-    st.inp['fb_'+id]=`<div class="aifb"><div class="who">🤖 AI 튜터 YS<span class="lv" style="background:${LV[lv][1]}">${LV[lv][0]}</span></div>${P(r.praise,'')}${P(r.fix,'✏️ ')}${P(r.better,'💡 ')}</div>${lv!=='good'?askBtn(3):''}`;
-  }catch(e){
+    st.inp['fb_'+id]=`<div class="aifb"><div class="who">🤖 AI 튜터 YS<span class="lv" style="background:${LV[lv][1]}">${LV[lv][0]}</span></div>${lv!=='retry'?mine3(val,r.used):''}${P(r.praise,'')}${P(r.fix,'✏️ ')}${P(r.better,'💡 ')}</div>${lv!=='good'?askBtn(3):''}`;
+  }catch(e){if(tok!==(st.cancel3||0))return;
     const rl=e&&e.code==='rate_limited';
     st.inp['fb_'+id]=fbBox('almost',rl?'AI 튜터가 잠시 바빠요. 조금 뒤에 다시 확인해 주세요.':'좋아요! 지금은 AI 피드백을 받을 수 없으니 예시와 비교해 보세요.',rl?T('ai_busy'):T('ai_unavail'));
   }
@@ -436,6 +442,7 @@ document.addEventListener('click',e=>{
   else if(act==='c2')check2(s);
   else if(act==='clr2'){const id2=s.id+'-2';st.open=st.open||{};if(st.res[id2])st.open[s.id+'-3']=true;delete st.res[id2];st.b2=st.b2||{};delete st.b2[id2];st.sel2=null;delete st.inp[id2];units2(s);sync2(s);render()}
   else if(act==='c3')check3(s);
+  else if(act==='clr3'){const id3=s.id+'-3';st.cancel3=(st.cancel3||0)+1;delete st.res[id3];delete st.inp[id3];delete st.inp['fb_'+id3];render();const t=document.getElementById('t3');if(t)t.focus()}
   else if(act==='s1'){const [p]=pool(s),used=[];st.placed[s.id+'-1']=s.stage1.tiles.tokens.map(t=>{const k=p.findIndex((w,i)=>w===t&&!used.includes(i));used.push(k);return k});st.res[s.id+'-1']='shown';st.inp[s.id+'-1']=s.stage1.answer;st.inp['fb_'+s.id+'-1']=fbBox('almost','정답: '+s.stage1.answer,T('s1_shown'));render()}
   else if(act==='s2'){st.res[s.id+'-2']='shown';st.inp[s.id+'-2']=s.stage2.answer;st.b2=st.b2||{};st.b2[s.id+'-2']=seq2(s,s.stage2.answer)||st.b2[s.id+'-2'];st.sel2=null;st.inp['fb_'+s.id+'-2']=fbBox('almost','정답: '+s.stage2.answer+((s.stage2.accepted_with_optional||[])[0]?' / 어떻게 카드까지: '+s.stage2.accepted_with_optional[0]:''),T('s2_shown'));render()}
   else if(act==='ask'){const n=a.dataset.st;const mine=s?st.inp[s.id+'-'+n]||'':'';openTutor(`${n}단계 제 답은 '${mine}'이에요. 어디를 고치면 좋을까요? 정답은 말하지 말고 힌트를 주세요.`)}

@@ -120,3 +120,8 @@ ul.check{list-style:none;padding:0;margin:0}ul.check li{padding:6px 0;border-bot
 .s2 .chip.drag{z-index:5;opacity:.9;box-shadow:0 6px 16px rgba(0,0,0,.25)}
 .slot2{width:30px;height:30px;border-radius:15px;border:1.5px dashed var(--coral);background:transparent;color:var(--coral);font-size:18px;line-height:1;padding:0;cursor:pointer}
 .b2.selecting{border-color:var(--coral)}
+
+.mine3{background:#fff8e6;border:1.5px solid #f1c75b;border-radius:12px;padding:10px 12px;margin:8px 0 10px}
+.mine3 .lab{font-size:.85em;color:#7a5a12}.mine3 .lab b{margin-left:6px;background:#2f7d5b;color:#fff;border-radius:999px;padding:1px 8px;font-size:.9em}
+.mine3 p{margin:6px 0 0;font-size:1.08em;line-height:1.7}
+mark.hl3{background:linear-gradient(transparent 38%,#ffc93c 38%);color:inherit;font-weight:700;padding:0 2px;border-radius:3px}

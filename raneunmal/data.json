@@ -603,18 +603,18 @@
    "id": "B-S3",
    "source": [
     "‘가성비가 좋다’가 무슨 뜻이에요?",
-    "가격에 비해 품질이 좋아요."
+    "값에 비해 물건이 좋아요."
    ],
-   "de": "Was bedeutet „Gaseongbi ga jota“? + Die Qualität ist gut im Verhältnis zum Preis.",
+   "de": "Was bedeutet „Gaseongbi ga jota“? + Die Sache ist gut im Verhältnis zum Preis.",
    "stage1": {
     "id": "B-S3-1",
     "instruction": {
      "ko": "단어 타일을 순서대로 눌러 N(이)라는 말은 -ㄴ/는다는 뜻이다 문장을 만드세요.",
      "de": ""
     },
-    "answer": "‘가성비가 좋다’라는 말은 가격에 비해 품질이 좋다는 뜻이에요.",
+    "answer": "‘가성비가 좋다’라는 말은 값에 비해 물건이 좋다는 뜻이에요.",
     "accepted": [
-     "‘가성비가 좋다’라는 말은 가격에 비해 품질이 좋다는 뜻이에요."
+     "‘가성비가 좋다’라는 말은 값에 비해 물건이 좋다는 뜻이에요."
     ],
     "target_form": "좋다는 뜻이에요",
     "rule": "a",
@@ -623,9 +623,9 @@
       "‘가성비가",
       "좋다’라는",
       "말은",
-      "가격에",
+      "값에",
       "비해",
-      "품질이",
+      "물건이",
       "좋다는",
       "뜻이에요."
      ],
@@ -651,7 +651,7 @@
      {
       "type_ko": "언제",
       "type_de": "wann",
-      "text": "물건을 살 때"
+      "text": "쇼핑할 때"
      },
      {
       "type_ko": "어떻게",
@@ -659,14 +659,14 @@
       "text": "훨씬"
      }
     ],
-    "answer": "‘가성비가 좋다’라는 말은 물건을 살 때 가격에 비해 품질이 훨씬 좋다는 뜻이에요.",
+    "answer": "‘가성비가 좋다’라는 말은 쇼핑할 때 값에 비해 물건이 훨씬 좋다는 뜻이에요.",
     "accepted": [
-     "‘가성비가 좋다’라는 말은 물건을 살 때 가격에 비해 품질이 훨씬 좋다는 뜻이에요.",
-     "‘가성비가 좋다’라는 말은 물건을 살 때 가격에 비해 훨씬 품질이 좋다는 뜻이에요."
+     "‘가성비가 좋다’라는 말은 쇼핑할 때 값에 비해 물건이 훨씬 좋다는 뜻이에요.",
+     "‘가성비가 좋다’라는 말은 쇼핑할 때 값에 비해 훨씬 물건이 좋다는 뜻이에요."
     ],
     "check": {
      "must_contain": [
-      "물건을 살 때",
+      "쇼핑할 때",
       "훨씬",
       "좋다는 뜻이에요"
      ]
@@ -1335,7 +1335,7 @@
    "q.B-S1": "Was könnte „Honsul“ bedeuten? Erkläre es.",
    "s.B-S2": "Was bedeutet „Kaltoegeun“? + Wenn die Arbeit vorbei ist, geht man nach Hause.",
    "q.B-S2": "Was könnte „Bulgeum“ (brennender Freitag) bedeuten?",
-   "s.B-S3": "Was bedeutet „Gaseongbi ga jota“? + Die Qualität ist gut im Verhältnis zum Preis.",
+   "s.B-S3": "Was bedeutet „Gaseongbi ga jota“? + Die Sache ist gut im Verhältnis zum Preis.",
    "q.B-S3": "Was könnte „Kkultip“ bedeuten?",
    "s.B-S4": "Was bedeutet „Sosikhada“? + Man isst nur wenig.",
    "q.B-S4": "„Gwasikhada“ ist das Gegenteil von „Sosikhada“. Was könnte es bedeuten?",
@@ -1379,7 +1379,7 @@
    "q.B-S1": "What might “honsul” mean? Explain it.",
    "s.B-S2": "What does “kaltoegeun” mean? + When work is over, you go home.",
    "q.B-S2": "What might “bulgeum” (burning Friday) mean?",
-   "s.B-S3": "What does “gaseongbi ga jota” mean? + The quality is good for the price.",
+   "s.B-S3": "What does “gaseongbi ga jota” mean? + The item is good for its price.",
    "q.B-S3": "What might “kkultip” mean?",
    "s.B-S4": "What does “sosikhada” mean? + You eat only a little.",
    "q.B-S4": "“Gwasikhada” is the opposite of “sosikhada”. What might it mean?",
@@ -1423,7 +1423,7 @@
    "q.B-S1": "„Honsul“ nima degani bo‘lishi mumkin? Tushuntiring.",
    "s.B-S2": "„Kaltoegeun“ nima degani? + Ish tugasa uyga ketish.",
    "q.B-S2": "„Bulgeum“ (yonayotgan juma) nima degani bo‘lishi mumkin?",
-   "s.B-S3": "„Gaseongbi ga jota“ nima degani? + Narxiga nisbatan sifati yaxshi.",
+   "s.B-S3": "„Gaseongbi ga jota“ nimani anglatadi? + Narxiga nisbatan buyum yaxshi.",
    "q.B-S3": "„Kkultip“ nima degani bo‘lishi mumkin?",
    "s.B-S4": "„Sosikhada“ nima degani? + Ozgina ovqat yeyish.",
    "q.B-S4": "„Gwasikhada“ – „sosikhada“ning teskarisi. Nima degani bo‘lishi mumkin?",
@@ -1467,7 +1467,7 @@
    "q.B-S1": "Что может значить «хонсуль»? Объясни.",
    "s.B-S2": "Что значит «кхальтхвегын»? + Когда работа закончилась, идёшь домой.",
    "q.B-S2": "Что может значить «пульгым» (пылающая пятница)?",
-   "s.B-S3": "Что значит «касонби ка чотха»? + Качество хорошее для своей цены.",
+   "s.B-S3": "Что значит «가성비가 좋다»? + Вещь хорошая для своей цены.",
    "q.B-S3": "Что может значить «ккультхип»?",
    "s.B-S4": "Что значит «сосикхада»? + Есть совсем немного.",
    "q.B-S4": "«Квасикхада» – противоположность «сосикхада». Что это может значить?",
@@ -1511,7 +1511,7 @@
    "q.B-S1": "“Honsul” có thể có nghĩa là gì? Hãy giải thích.",
    "s.B-S2": "“Kaltoegeun” nghĩa là gì? + Hết giờ làm là về nhà.",
    "q.B-S2": "“Bulgeum” (thứ Sáu bùng cháy) có thể có nghĩa là gì?",
-   "s.B-S3": "“Gaseongbi ga jota” nghĩa là gì? + Chất lượng tốt so với giá.",
+   "s.B-S3": "“가성비가 좋다” nghĩa là gì? + Đồ tốt so với giá tiền.",
    "q.B-S3": "“Kkultip” có thể có nghĩa là gì?",
    "s.B-S4": "“Sosikhada” nghĩa là gì? + Chỉ ăn một chút.",
    "q.B-S4": "“Gwasikhada” là từ trái nghĩa của “sosikhada”. Nó có thể có nghĩa là gì?",
@@ -1555,7 +1555,7 @@
    "q.B-S1": "“혼술”可能是什么意思？请解释一下。",
    "s.B-S2": "“칼퇴근”是什么意思？+ 下班就回家。",
    "q.B-S2": "“불금”（火热的星期五）可能是什么意思？",
-   "s.B-S3": "“가성비가 좋다”是什么意思？+ 相对价格质量很好。",
+   "s.B-S3": "“가성비가 좋다”是什么意思？+ 东西相对价格来说很好。",
    "q.B-S3": "“꿀팁”可能是什么意思？",
    "s.B-S4": "“소식하다”是什么意思？+ 只吃一点点。",
    "q.B-S4": "“과식하다”是“소식하다”的反义词。可能是什么意思？",
@@ -1599,7 +1599,7 @@
    "q.B-S1": "«Хонсул» эмнени билдириши мүмкүн? Түшүндүрүңүз.",
    "s.B-S2": "«Калтөгүн» эмнени билдирет? + Иш бүтсө үйгө кетүү.",
    "q.B-S2": "«Пулгым» (күйгөн жума) эмнени билдириши мүмкүн?",
-   "s.B-S3": "«Касонби га жота» эмнени билдирет? + Баасына карата сапаты жакшы.",
+   "s.B-S3": "«가성비가 좋다» эмнени билдирет? + Буюм баасына карата жакшы.",
    "q.B-S3": "«Култип» эмнени билдириши мүмкүн?",
    "s.B-S4": "«Сосикхада» эмнени билдирет? + Аз гана жеш.",
    "q.B-S4": "«Квасикхада» – «сосикхада» сөзүнүн карама-каршысы. Эмнени билдириши мүмкүн?",

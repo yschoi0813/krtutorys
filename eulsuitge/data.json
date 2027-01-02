@@ -363,6 +363,126 @@
  ],
  "sentences": [
   {
+   "id": "W-0108",
+   "source": [
+    "한국어로 말하고 싶어요.",
+    "새해에는 매일 연습할 거예요."
+   ],
+   "de": "Damit ich Koreanisch sprechen kann, übe ich im neuen Jahr jeden Tag.",
+   "stage1": {
+    "id": "W-0108-1",
+    "instruction": {
+     "ko": "단어 타일을 순서대로 눌러 -(으)ㄹ 수 있게 문장을 만드세요.",
+     "de": ""
+    },
+    "answer": "새해에는 한국어로 말할 수 있게 매일 연습할 거예요.",
+    "accepted": [
+     "새해에는 한국어로 말할 수 있게 매일 연습할 거예요."
+    ],
+    "target_form": "말할 수 있게",
+    "rule": "v",
+    "tiles": {
+     "tokens": [
+      "새해에는",
+      "한국어로",
+      "말할",
+      "수",
+      "있게",
+      "매일",
+      "연습할",
+      "거예요."
+     ],
+     "distractors": [
+      "말해서",
+      "말하을"
+     ]
+    },
+    "check": {
+     "must_contain": [
+      "말할 수 있게"
+     ],
+     "connector_errors": true
+    }
+   },
+   "stage2": {
+    "id": "W-0108-2",
+    "instruction": {
+     "ko": "1단계 문장에 단어 카드를 모두 넣으세요.",
+     "de": ""
+    },
+    "chips": [
+     {
+      "type_ko": "어디서",
+      "type_de": "wo",
+      "text": "집에서"
+     },
+     {
+      "type_ko": "어떻게",
+      "type_de": "wie",
+      "text": "30분씩"
+     }
+    ],
+    "answer": "새해에는 한국어로 말할 수 있게 집에서 매일 30분씩 연습할 거예요.",
+    "accepted": [
+     "새해에는 한국어로 말할 수 있게 집에서 매일 30분씩 연습할 거예요.",
+     "새해에는 한국어로 말할 수 있게 매일 집에서 30분씩 연습할 거예요.",
+     "새해에는 한국어로 말할 수 있게 집에서 30분씩 매일 연습할 거예요."
+    ],
+    "check": {
+     "must_contain": [
+      "집에서",
+      "30분씩",
+      "말할 수 있게"
+     ]
+    },
+    "feedback": {
+     "missing_chip": {
+      "ko": "단어 카드 '{chip}'를 넣어 보세요.",
+      "de": ""
+     },
+     "missing_form": {
+      "ko": "'{form}' 부분을 확인하세요.",
+      "de": ""
+     }
+    }
+   },
+   "stage3": {
+    "id": "W-0108-3",
+    "instruction": {
+     "ko": "앞부분은 그대로, 그 목적을 위해 하는 행동을 이어 쓰세요.",
+     "de": "Der Anfang bleibt – schreib, was du dafür tust."
+    },
+    "base": "2027년에는",
+    "question": {
+     "ko": "2027년에 할 수 있게 되고 싶은 일이 있어요? 그걸 위해 무엇을 할 거예요?",
+     "de": "Was möchtest du 2027 können? Und was tust du dafür? Sag es mit -(으)ㄹ 수 있게."
+    },
+    "frame": "2027년에는 ______ 수 있게 ______.",
+    "open_answer": true,
+    "samples": [
+     "2027년에는 한국 드라마를 자막 없이 볼 수 있게 매일 단어를 외울 거예요.",
+     "2027년에는 한국 친구와 이야기할 수 있게 한국어 수업을 들을 거예요."
+    ],
+    "check": {
+     "must_start_with": "2027년에는",
+     "must_contain_any": [
+      "수 있게"
+     ],
+     "opinion_patterns": [
+      "want",
+      "plan",
+      "think",
+      "think_good",
+      "past_action"
+     ]
+    },
+    "culture_note": {
+     "ko": "새해 다짐: 한국에서도 1월 1일에 ‘새해 다짐’을 세우는 사람이 많아요. 운동과 외국어 공부가 특히 인기예요.",
+     "de": "Neujahrsvorsatz: Auch in Korea fassen viele Leute am 1. Januar einen „새해 다짐“ (Neujahrsvorsatz). Sport und eine neue Sprache sind dabei sehr beliebt."
+    }
+   }
+  },
+  {
    "id": "B-S1",
    "source": [
     "뒤에 있는 사람도 들어야 해요.",
@@ -1357,7 +1477,10 @@
    "q.B-S8": "Was kannst du tun, damit sich deine Familie am Wochenende gut erholen kann?",
    "q_rule": "Warum heißt es „들을 수 있게“ und nicht „듣을 수 있게“? Erklär es bitte auf Deutsch.",
    "q_rule_label": "들을 oder 듣을?",
-   "s3_ins": "Der Anfang bleibt – schreib, was du dafür tust."
+   "s3_ins": "Der Anfang bleibt – schreib, was du dafür tust.",
+   "s.W-0108": "Damit ich Koreanisch sprechen kann, übe ich im neuen Jahr jeden Tag.",
+   "q.W-0108": "Was möchtest du 2027 können? Und was tust du dafür? Sag es mit -(으)ㄹ 수 있게.",
+   "c.W-0108": "Neujahrsvorsatz: Auch in Korea fassen viele Leute am 1. Januar einen „새해 다짐“ (Neujahrsvorsatz). Sport und eine neue Sprache sind dabei sehr beliebt."
   },
   "en": {
    "r.v": "Stem without a final consonant: -ㄹ 수 있게 (보다 → 볼 수 있게, 쉬다 → 쉴 수 있게).",
@@ -1401,7 +1524,10 @@
    "q.B-S8": "What can you do so that your family can rest well on the weekend?",
    "q_rule": "Why is it “들을 수 있게” and not “듣을 수 있게”? Please explain in English.",
    "q_rule_label": "들을 or 듣을?",
-   "s3_ins": "Keep the beginning and write what you do for that purpose."
+   "s3_ins": "Keep the beginning and write what you do for that purpose.",
+   "s.W-0108": "So that I can speak Korean, I’ll practise every day in the new year.",
+   "q.W-0108": "What would you like to be able to do in 2027? And what will you do for it? Say it with -(으)ㄹ 수 있게.",
+   "c.W-0108": "New Year’s resolution: in Korea, too, many people make a “새해 다짐” (resolution) on January 1. Exercise and learning a new language are popular choices."
   },
   "uz": {
    "r.v": "Oxirgi undoshsiz o‘zak: -ㄹ 수 있게 (보다 → 볼 수 있게, 쉬다 → 쉴 수 있게).",
@@ -1445,7 +1571,10 @@
    "q.B-S8": "Oilangiz dam olish kunlari yaxshi dam ola olishi uchun nima qila olasiz?",
    "q_rule": "Nega “듣을 수 있게” emas, “들을 수 있게”? O‘zbek tilida tushuntiring.",
    "q_rule_label": "들을 yoki 듣을?",
-   "s3_ins": "Boshlanish qoladi – buning uchun nima qilishingizni yozing."
+   "s3_ins": "Boshlanish qoladi – buning uchun nima qilishingizni yozing.",
+   "s.W-0108": "Koreys tilida gapira olishim uchun yangi yilda har kuni mashq qilaman.",
+   "q.W-0108": "2027-yilda nimani qila olishni xohlaysiz? Buning uchun nima qilasiz? -(으)ㄹ 수 있게 bilan ayting.",
+   "c.W-0108": "Yangi yil niyati: Koreyada ham ko‘pchilik 1-yanvarda „새해 다짐“ (yangi yil niyati) qiladi. Sport va yangi til o‘rganish ayniqsa mashhur."
   },
   "ru": {
    "r.v": "Основа без конечной согласной: -ㄹ 수 있게 (보다 → 볼 수 있게, 쉬다 → 쉴 수 있게).",
@@ -1489,7 +1618,10 @@
    "q.B-S8": "Что ты можешь сделать, чтобы твоя семья хорошо отдохнула в выходные?",
    "q_rule": "Почему «들을 수 있게», а не «듣을 수 있게»? Объясни по-русски.",
    "q_rule_label": "들을 или 듣을?",
-   "s3_ins": "Начало остаётся – напиши, что ты для этого делаешь."
+   "s3_ins": "Начало остаётся – напиши, что ты для этого делаешь.",
+   "s.W-0108": "Чтобы говорить по-корейски, в новом году я буду заниматься каждый день.",
+   "q.W-0108": "Что ты хочешь уметь в 2027 году? И что ты для этого сделаешь? Скажи с -(으)ㄹ 수 있게.",
+   "c.W-0108": "Новогоднее обещание: в Корее тоже многие 1 января дают себе «새해 다짐» (новогоднее обещание). Особенно популярны спорт и изучение языка."
   },
   "vi": {
    "r.v": "Gốc không có patchim: -ㄹ 수 있게 (보다 → 볼 수 있게, 쉬다 → 쉴 수 있게).",
@@ -1533,7 +1665,10 @@
    "q.B-S8": "Bạn có thể làm gì để gia đình có thể nghỉ ngơi thật tốt vào cuối tuần?",
    "q_rule": "Tại sao là “들을 수 있게” mà không phải “듣을 수 있게”? Giải thích bằng tiếng Việt nhé.",
    "q_rule_label": "들을 hay 듣을?",
-   "s3_ins": "Giữ nguyên phần đầu – viết điều bạn làm cho mục đích đó."
+   "s3_ins": "Giữ nguyên phần đầu – viết điều bạn làm cho mục đích đó.",
+   "s.W-0108": "Để có thể nói tiếng Hàn, năm mới tôi sẽ luyện tập mỗi ngày.",
+   "q.W-0108": "Năm 2027 bạn muốn có thể làm được gì? Và bạn sẽ làm gì để đạt được? Hãy nói với -(으)ㄹ 수 있게.",
+   "c.W-0108": "Quyết tâm năm mới: ở Hàn Quốc, nhiều người cũng đặt “새해 다짐” (quyết tâm năm mới) vào ngày 1/1. Tập thể dục và học ngoại ngữ là lựa chọn phổ biến."
   },
   "zh": {
    "r.v": "词干没有收音：-ㄹ 수 있게（보다 → 볼 수 있게，쉬다 → 쉴 수 있게）。",
@@ -1577,7 +1712,10 @@
    "q.B-S8": "为了让家人周末能好好休息，你能做什么？",
    "q_rule": "为什么是“들을 수 있게”而不是“듣을 수 있게”？请用中文解释。",
    "q_rule_label": "들을 还是 듣을？",
-   "s3_ins": "保留开头，写出你为此做的事。"
+   "s3_ins": "保留开头，写出你为此做的事。",
+   "s.W-0108": "为了能说韩语，新的一年我每天都会练习。",
+   "q.W-0108": "2027年你想学会做什么？为此你会做什么？用 -(으)ㄹ 수 있게 说一说。",
+   "c.W-0108": "新年愿望：在韩国，很多人也会在1月1日定下“새해 다짐”（新年计划）。运动和学外语都很受欢迎。"
   },
   "ky": {
    "r.v": "Акыркы үнсүзү жок уңгу: -ㄹ 수 있게 (보다 → 볼 수 있게, 쉬다 → 쉴 수 있게).",
@@ -1621,7 +1759,10 @@
    "q.B-S8": "Үй-бүлөңүз дем алыш күндөрү жакшы эс ала алышы үчүн эмне кыла аласыз?",
    "q_rule": "Эмне үчүн «듣을 수 있게» эмес, «들을 수 있게»? Кыргызча түшүндүрүп бериңиз.",
    "q_rule_label": "들을 же 듣을?",
-   "s3_ins": "Башталыш калат – бул үчүн эмне кыларыңызды жазыңыз."
+   "s3_ins": "Башталыш калат – бул үчүн эмне кыларыңызды жазыңыз.",
+   "s.W-0108": "Корейче сүйлөй алышым үчүн жаңы жылы күн сайын машыгам.",
+   "q.W-0108": "2027-жылы эмнени кыла алгыңыз келет? Ал үчүн эмне кыласыз? -(으)ㄹ 수 있게 менен айтыңыз.",
+   "c.W-0108": "Жаңы жылдык максат: Кореяда да көп адамдар 1-январда «새해 다짐» (жаңы жылдык максат) коюшат. Спорт жана жаңы тил үйрөнүү өзгөчө популярдуу."
   }
  }
 }
